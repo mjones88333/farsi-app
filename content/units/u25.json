@@ -1,0 +1,228 @@
+{
+  "id": "u25",
+  "title": "Checkpoint 3: a story and a busy table",
+  "blurb": "Units 20 to 24 in one go. A 20-question check, then two scenes with no hints: tell the story of a trip, then handle a dinner with four people talking.",
+  "checkpointUnit": true,
+  "review": true,
+  "grammar": [],
+  "items": {},
+  "lessons": [
+    {
+      "id": "u25check",
+      "title": "Checkpoint 3: the quiz",
+      "checkpoint": { "covers": ["u20", "u21", "u22", "u23", "u24"], "size": 20, "pass": 0.8 },
+      "intro": "Twenty questions from everything in Units 20 to 24. You need 80% to pass. Miss one and it comes back at the end of the check. After it, try the two scenes below, which give no hints."
+    }
+  ],
+  "dialogues": [
+    {
+      "id": "rp-event-3",
+      "title": "Tell the story of your trip",
+      "scene": "Your cousins want to hear about your trip. Past tense only, no hints.",
+      "level": "u24l5",
+      "nodes": [
+        { "id": "start", "t": "narr", "text": "At a family dinner, your cousins ask you to tell them about your trip.", "next": "h1" },
+        { "id": "h1", "t": "host", "rom": "Safar chetor bood?", "en": "How was the trip?", "fa": "سفر چطور بود؟", "next": "t1" },
+        {
+          "id": "t1",
+          "t": "type",
+          "prompt": "Say it was very good.",
+          "target": "Kheli khoob bood.",
+          "accept": ["Khoob bood", "Safar kheli khoob bood"],
+          "en": "It was very good.",
+          "fa": "خیلی خوب بود.",
+          "faAccept": ["خوب بود", "سفر خیلی خوب بود"],
+          "next": "h2"
+        },
+        { "id": "h2", "t": "host", "rom": "Baa chi raftin?", "en": "How did you go?", "fa": "با چی رفتین؟", "next": "t2" },
+        {
+          "id": "t2",
+          "t": "type",
+          "prompt": "Say you went by train.",
+          "target": "Baa ghatar raftam.",
+          "accept": ["Ghatar raftam", "Man baa ghatar raftam"],
+          "en": "I went by train.",
+          "fa": "با قطار رفتم.",
+          "faAccept": ["قطار رفتم", "من با قطار رفتم"],
+          "traps": [{ "wrong": "raftim", "why": "Raftim is we went. About yourself: raftam." }],
+          "next": "h3"
+        },
+        { "id": "h3", "t": "host", "rom": "Kojaa budin? Tu hotel?", "en": "Where did you stay? In a hotel?", "fa": "کجا بودین؟ تو هتل؟", "next": "t3" },
+        {
+          "id": "t3",
+          "t": "type",
+          "prompt": "Say yes, you were in a hotel.",
+          "target": "Baleh, tu hotel budam.",
+          "accept": ["Tu hotel budam", "Aare, tu hotel budam"],
+          "en": "Yes, I was in a hotel.",
+          "fa": "بله، تو هتل بودم.",
+          "faAccept": ["تو هتل بودم", "آره، تو هتل بودم", "بله، در هتل بودم"],
+          "traps": [{ "wrong": "hastam", "why": "Hastam is I am now. The trip is over: budam." }],
+          "next": "h4"
+        },
+        { "id": "h4", "t": "host", "rom": "Chi khordin?", "en": "What did you eat?", "fa": "چی خوردین؟", "next": "c1" },
+        {
+          "id": "c1",
+          "t": "choose",
+          "prompt": "Say you ate rice and fish.",
+          "options": [
+            { "rom": "Polo o mahi khordam.", "grade": "best", "say": "Right. Khordam is I ate." },
+            { "rom": "Polo o mahi mikhoram.", "grade": "bad", "say": "Mikhoram is I eat. It's over: khordam." },
+            { "rom": "Polo o mahi khordin.", "grade": "bad", "say": "Khordin is you ate. About yourself: khordam." }
+          ],
+          "next": "h5"
+        },
+        { "id": "h5", "t": "host", "rom": "Hamsar-e shomaa ham umad?", "en": "Did your spouse come too?", "fa": "همسر شما هم اومد؟", "next": "t4" },
+        {
+          "id": "t4",
+          "t": "type",
+          "prompt": "Say yes, you both went.",
+          "target": "Baleh, har do raftim.",
+          "accept": ["Har do raftim", "Baleh, maa raftim"],
+          "en": "Yes, we both went.",
+          "fa": "بله، هر دو رفتیم.",
+          "faAccept": ["هر دو رفتیم", "بله، ما رفتیم"],
+          "traps": [{ "wrong": "raftam", "why": "Raftam is I went. For both of you: raftim." }],
+          "next": "h6"
+        },
+        { "id": "h6", "t": "host", "rom": "Che khoob! Hadiye aavordin?", "en": "How lovely! Did you bring us a gift?", "fa": "چه خوب! هدیه آوردین؟", "next": "t5" },
+        {
+          "id": "t5",
+          "t": "type",
+          "prompt": "Say yes, you brought a gift for them.",
+          "target": "Baleh, baraashoon hadiye aavordam.",
+          "accept": ["Hadiye aavordam", "Baleh, baraatoon hadiye aavordam"],
+          "en": "Yes, I brought a gift for you.",
+          "fa": "بله، براشون هدیه آوردم.",
+          "faAccept": ["هدیه آوردم", "بله، براتون هدیه آوردم", "بله، برایشان هدیه آوردم"],
+          "traps": [{ "wrong": "aavordin", "why": "Aavordin is you brought. About yourself: aavordam." }],
+          "next": "end"
+        },
+        { "id": "end", "t": "end", "text": "You told the whole trip: how it was, how you went, where you stayed, what you ate and what you brought. All in the past tense." }
+      ]
+    },
+    {
+      "id": "rp-visit-3",
+      "title": "Four people at one table",
+      "scene": "Dinner at the in-laws'. Your mother-in-law, an uncle, an aunt and a small cousin all talk to you in turn. No hints.",
+      "level": "u24l5",
+      "nodes": [
+        { "id": "start", "t": "narr", "text": "Dinner at the in-laws'. Your mother-in-law, an uncle, an aunt and a small cousin are all at the table. Your mother-in-law speaks first.", "next": "h1" },
+        { "id": "h1", "t": "host", "rom": "Salaam! Befarmaayin. Chaayi mikhorin?", "en": "Hello! Come in. Would you like tea?", "fa": "سلام! بفرمایین. چایی میخورین؟", "next": "c1" },
+        {
+          "id": "c1",
+          "t": "choose",
+          "prompt": "Accept the tea.",
+          "options": [
+            { "rom": "Baleh, mersi. Chaayi, lotfan.", "grade": "best", "say": "Right. Yes, thanks, tea please." },
+            { "rom": "Baleh, mersi.", "grade": "ok", "say": "Fine. Adding chaayi, lotfan is warmer." },
+            { "rom": "Chaayi befarmaayin.", "grade": "bad", "say": "Befarmaayin is the host's word. You'd be offering her her own tea." }
+          ],
+          "next": "n1"
+        },
+        { "id": "n1", "t": "narr", "text": "An uncle sits down next to you.", "next": "h2" },
+        { "id": "h2", "t": "host", "rom": "Salaam! Shomaa daamaad-e maa hastin?", "en": "Hello! Are you our son-in-law?", "fa": "سلام! شما داماد ما هستین؟", "next": "t1" },
+        {
+          "id": "t1",
+          "t": "type",
+          "prompt": "Say yes, and nice to meet you.",
+          "target": "Baleh, khoshbakhtam.",
+          "accept": ["Baleh, man ham khoshbakhtam", "Khoshbakhtam"],
+          "en": "Yes, nice to meet you.",
+          "fa": "بله، خوشبختم.",
+          "faAccept": ["بله، من هم خوشبختم", "خوشبختم"],
+          "next": "h3"
+        },
+        { "id": "h3", "t": "host", "rom": "Shoghl-e shomaa chiye?", "en": "What do you do?", "fa": "شغل شما چیه؟", "next": "c2" },
+        {
+          "id": "c2",
+          "t": "choose",
+          "prompt": "Say you're an engineer.",
+          "options": [
+            { "rom": "Man mohandes hastam.", "grade": "best", "say": "Right. A job takes hastam." },
+            { "rom": "Man mohandes daaram.", "grade": "bad", "say": "Daaram is I have. A job is something you are." },
+            { "rom": "Man mohandes-e.", "grade": "bad", "say": "-e is he or she. For I, hastam." }
+          ],
+          "next": "n2"
+        },
+        { "id": "n2", "t": "narr", "text": "Your aunt arrives with a heaped plate and puts it in front of you.", "next": "h4" },
+        { "id": "h4", "t": "host", "rom": "Bokhorin! Khejaalat nakeshin.", "en": "Please eat! Don't be shy.", "fa": "بخورین! خجالت نکشین.", "next": "c3" },
+        {
+          "id": "c3",
+          "t": "choose",
+          "prompt": "Say you're full, kindly.",
+          "options": [
+            { "rom": "Mersi, sir shodam, kheli khoshmaze-s.", "grade": "best", "say": "Right. Thanks, I'm full, and a compliment." },
+            { "rom": "Na, mersi.", "grade": "ok", "say": "Fine, but short. Add sir shodam and a compliment." },
+            { "rom": "Taarof nakonin.", "grade": "bad", "say": "That tells her not to taarof. She's the one offering." }
+          ],
+          "next": "h5"
+        },
+        { "id": "h5", "t": "host", "rom": "Ye lokme dobaare!", "en": "One more bite!", "fa": "یه لقمه دوباره!", "next": "t2" },
+        {
+          "id": "t2",
+          "t": "type",
+          "prompt": "Say yes to just one bite.",
+          "target": "Faghat ye lokme, lotfan.",
+          "accept": ["Ye lokme, lotfan", "Faghat ye lokme"],
+          "en": "Just one bite, please.",
+          "fa": "فقط یه لقمه، لطفا.",
+          "faAccept": ["یه لقمه، لطفا", "فقط یه لقمه"],
+          "next": "n3"
+        },
+        { "id": "n3", "t": "narr", "text": "A small cousin runs over and looks up at you.", "next": "h6" },
+        { "id": "h6", "t": "host", "rom": "Shomaa kie hastin?", "en": "Who are you?", "fa": "شما کی هستین؟", "next": "t3" },
+        {
+          "id": "t3",
+          "t": "type",
+          "prompt": "Tell the child your name is Sam.",
+          "target": "Esm-e man Sam-e.",
+          "accept": ["Man Sam hastam"],
+          "en": "My name is Sam.",
+          "fa": "اسم من سمه.",
+          "faAccept": ["من سم هستم", "اسم من سم است"],
+          "next": "h7"
+        },
+        { "id": "h7", "t": "host", "rom": "Dishab chikaar kardin?", "en": "What did you do last night?", "fa": "دیشب چیکار کردین؟", "next": "t4" },
+        {
+          "id": "t4",
+          "t": "type",
+          "prompt": "Say you slept well.",
+          "target": "Khoob khaabidam.",
+          "accept": ["Dishab khoob khaabidam", "Man khoob khaabidam"],
+          "en": "I slept well.",
+          "fa": "خوب خوابیدم.",
+          "faAccept": ["دیشب خوب خوابیدم", "من خوب خوابیدم"],
+          "traps": [{ "wrong": "mikhaabam", "why": "Mikhaabam is I sleep. Last night: khaabidam." }],
+          "next": "n4"
+        },
+        { "id": "n4", "t": "narr", "text": "Your mother-in-law calls from the kitchen.", "next": "h8" },
+        { "id": "h8", "t": "host", "rom": "Namak-o biyaarin, lotfan.", "en": "Please bring the salt.", "fa": "نمکو بیارین، لطفا.", "next": "c4" },
+        {
+          "id": "c4",
+          "t": "choose",
+          "prompt": "Say you'll bring it right away.",
+          "options": [
+            { "rom": "Cheshm. Namak-o miyaaram.", "grade": "best", "say": "Right. Cheshm, of course, and miyaaram, I'll bring it." },
+            { "rom": "Cheshm. Namak-o miyaaran.", "grade": "bad", "say": "Miyaaran is they bring. You're the one going: miyaaram." },
+            { "rom": "Nemishe, bebakhshin.", "grade": "bad", "say": "That says it's not possible. Bringing the salt is easy." }
+          ],
+          "next": "h9"
+        },
+        { "id": "h9", "t": "host", "rom": "Mersi! Shab bekheyr.", "en": "Thank you! Good night.", "fa": "مرسی! شب بخیر.", "next": "t5" },
+        {
+          "id": "t5",
+          "t": "type",
+          "prompt": "Wish everyone good night and thank them for everything.",
+          "target": "Shab-e shomaa bekheyr. Mersi baraaye hame chiz.",
+          "accept": ["Shab bekheyr, mersi baraaye hame chiz", "Shab-e shomaa bekheyr"],
+          "en": "Good night. Thank you for everything.",
+          "fa": "شب شما بخیر. مرسی برای همه چیز.",
+          "faAccept": ["شب بخیر، مرسی برای همه چیز", "شب شما بخیر"],
+          "next": "end"
+        },
+        { "id": "end", "t": "end", "text": "Four voices, one conversation, and you answered each in turn. That's a real family dinner." }
+      ]
+    }
+  ]
+}

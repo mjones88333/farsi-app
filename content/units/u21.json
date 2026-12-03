@@ -1,0 +1,251 @@
+{
+  "id": "u21",
+  "title": "Past tense, part 2",
+  "blurb": "He, she, we and they in the past. Tell a short story about a trip or a dinner.",
+  "review": true,
+  "grammar": [
+    {
+      "id": "g-past-all",
+      "title": "The past for everyone",
+      "body": "In the past, he and she have no ending at all: the bare stem. For we, add *-im*. For they, add *-an*.\n\n- man: *raftam*\n- to: *rafti*\n- un (he, she): *raft*\n- maa: *raftim*\n- shomaa: *raftin*\n- unaa: *raftan*\n\nSo *Un raft* is he went and *Unaa raftan* is they went. Learn the bare stem as one word, because it is the one you will hear most.\n\n*Bood* is was and *budan* is they were. The same pattern works for every past verb."
+    },
+    {
+      "id": "g-story-words",
+      "title": "Telling a short story",
+      "body": "A story needs a few small words. *Vaghti* is when, *avvalin* and *aakharin* are first and last, *ba'd* is then. *Ghesse* is a story.\n\n*Yaadam-e* means I remember, literally it is in my memory. *Faraamoosh kardam* means I forgot.\n\nTravel is *safar*. You go *baa havaapeymaa* (by plane) or *baa ghatar* (by train). Use *baa* with the means of travel.\n\nA past story keeps using the same verbs you already have: *raftam, umadam, khordam, didam, goftam*."
+    }
+  ],
+  "items": {
+    "raft": { "rom": "raft", "en": "he, she went", "fa": "رفت" },
+    "umad": { "rom": "umad", "en": "he, she came", "fa": "اومد", "faAccept": ["آمد"] },
+    "khord": { "rom": "khord", "en": "he, she ate", "fa": "خورد" },
+    "goft": { "rom": "goft", "en": "he, she said", "fa": "گفت" },
+    "did": { "rom": "did", "en": "he, she saw", "fa": "دید" },
+    "shod": { "rom": "shod", "en": "he, she, it became, it happened", "fa": "شد", "note": "The past of *misham*: *khaste shod* is got tired." },
+    "bood": { "rom": "bood", "en": "he, she, it was", "fa": "بود" },
+
+    "raftim": { "rom": "raftim", "en": "we went", "fa": "رفتیم" },
+    "umadim": { "rom": "umadim", "en": "we came", "fa": "اومدیم", "faAccept": ["آمدیم"] },
+    "khordim": { "rom": "khordim", "en": "we ate", "fa": "خوردیم" },
+    "didim": { "rom": "didim", "en": "we saw", "fa": "دیدیم" },
+    "goftim": { "rom": "goftim", "en": "we said", "fa": "گفتیم" },
+    "kardim": { "rom": "kardim", "en": "we did", "fa": "کردیم" },
+    "budim": { "rom": "budim", "en": "we were", "fa": "بودیم" },
+
+    "raftan": { "rom": "raftan", "en": "they went", "fa": "رفتن", "faAccept": ["رفتند"] },
+    "umadan": { "rom": "umadan", "en": "they came", "fa": "اومدن", "faAccept": ["آمدند", "اومدند"] },
+    "khordan": { "rom": "khordan", "en": "they ate", "fa": "خوردن", "faAccept": ["خوردند"] },
+    "didan": { "rom": "didan", "en": "they saw", "fa": "دیدن", "faAccept": ["دیدند"] },
+    "goftan": { "rom": "goftan", "en": "they said", "fa": "گفتن", "faAccept": ["گفتند"] },
+    "kardan": { "rom": "kardan", "en": "they did", "fa": "کردن", "faAccept": ["کردند"] },
+    "budan": { "rom": "budan", "en": "they were", "fa": "بودن", "faAccept": ["بودند"] },
+
+    "vaghti": { "rom": "vaghti", "en": "when (at the time)", "fa": "وقتی" },
+    "avvalin": { "rom": "avvalin", "en": "first (in a list)", "fa": "اولین", "faAccept": ["اوّلین"] },
+    "aakharin": { "rom": "aakharin", "en": "last (in a list)", "fa": "آخرین" },
+    "ghesse": { "rom": "ghesse", "en": "story", "fa": "قصه" },
+    "ta'rif": { "rom": "ta'rif", "en": "telling, describing, a compliment", "fa": "تعریف", "note": "*Ta'rif kardam* is I told or I praised. Context tells you which." },
+    "yaadam-e": { "rom": "yaadam-e", "en": "I remember", "fa": "یادمه", "faAccept": ["یادم است"], "note": "Literally \"it is in my memory\"." },
+    "faraamoosh": { "rom": "faraamoosh", "en": "forgotten", "fa": "فراموش", "note": "*Faraamoosh kardam* is I forgot." },
+
+    "safar": { "rom": "safar", "en": "trip, journey", "fa": "سفر" },
+    "havaapeymaa": { "rom": "havaapeymaa", "en": "aeroplane", "fa": "هواپیما" },
+    "ghatar": { "rom": "ghatar", "en": "train", "fa": "قطار" },
+    "hotel": { "rom": "hotel", "en": "hotel", "fa": "هتل" },
+    "chamedoon": { "rom": "chamedoon", "en": "suitcase", "fa": "چمدون", "faAccept": ["چمدان"], "note": "Written *chamedaan*, spoken *chamedoon*." },
+    "bilit": { "rom": "bilit", "en": "ticket", "fa": "بلیط" },
+    "paasport": { "rom": "paasport", "en": "passport", "fa": "پاسپورت" }
+  },
+
+  "lessons": [
+    {
+      "id": "u21l1",
+      "title": "He went, she came",
+      "intro": "For he and she the past has no ending: just the stem. Raft is he or she went, umad is came, khord ate, goft said.",
+      "teach": ["raft", "umad", "khord", "goft", "did", "shod", "bood"],
+      "sentences": [
+        { "id": "u21l1s1", "rom": "Un dirooz raft.", "en": "He went yesterday. / She went yesterday.", "fa": "اون دیروز رفت.", "faAccept": ["او دیروز رفت"] },
+        { "id": "u21l1s2", "rom": "Un dirooz umad.", "en": "He came yesterday. / She came yesterday.", "fa": "اون دیروز اومد.", "faAccept": ["او دیروز آمد"] },
+        { "id": "u21l1s3", "rom": "Un shaam khord.", "en": "He had dinner. / She had dinner.", "fa": "اون شام خورد." },
+        { "id": "u21l1s4", "rom": "Un chi goft?", "en": "What did he say? / What did she say?", "fa": "اون چی گفت؟", "faAccept": ["او چه گفت؟"] },
+        { "id": "u21l1s5", "rom": "Un ye film did.", "en": "He watched a film. / She watched a film.", "fa": "اون یه فیلم دید.", "faAccept": ["او یک فیلم دید"] },
+        { "id": "u21l1s6", "rom": "Un khaste shod.", "en": "He got tired. / She got tired.", "fa": "اون خسته شد." },
+        { "id": "u21l1s7", "rom": "Un khaane bood.", "en": "He was at home. / She was at home.", "fa": "اون خونه بود.", "faAccept": ["او خانه بود"] }
+      ],
+      "contrasts": [
+        { "prompt": "Say \"he came yesterday\".", "right": "Un dirooz umad", "wrong": "Un dirooz umadam", "why": "-am is I. For he or she, no ending at all." }
+      ]
+    },
+    {
+      "id": "u21l2",
+      "title": "We went, we ate",
+      "intro": "For we the past takes -im: raftim, umadim, khordim, didim.",
+      "teach": ["raftim", "umadim", "khordim", "didim", "goftim", "kardim", "budim"],
+      "sentences": [
+        { "id": "u21l2s1", "rom": "Maa raftim.", "en": "We went.", "fa": "ما رفتیم." },
+        { "id": "u21l2s2", "rom": "Maa dirooz umadim.", "en": "We came yesterday.", "fa": "ما دیروز اومدیم.", "faAccept": ["ما دیروز آمدیم"] },
+        { "id": "u21l2s3", "rom": "Maa shaam khordim.", "en": "We had dinner.", "fa": "ما شام خوردیم." },
+        { "id": "u21l2s4", "rom": "Maa ye film didim.", "en": "We watched a film.", "fa": "ما یه فیلم دیدیم.", "faAccept": ["ما یک فیلم دیدیم"] },
+        { "id": "u21l2s5", "rom": "Maa chi goftim?", "en": "What did we say?", "fa": "ما چی گفتیم؟", "faAccept": ["ما چه گفتیم؟"] },
+        { "id": "u21l2s6", "rom": "Maa kaar kardim.", "en": "We worked.", "fa": "ما کار کردیم." },
+        { "id": "u21l2s7", "rom": "Maa khaane budim.", "en": "We were at home.", "fa": "ما خونه بودیم.", "faAccept": ["ما خانه بودیم"] }
+      ],
+      "contrasts": [
+        { "prompt": "Say \"we went\".", "right": "Maa raftim", "wrong": "Maa raftam", "why": "-im is we. -am is I." }
+      ]
+    },
+    {
+      "id": "u21l3",
+      "title": "They went, they said",
+      "intro": "For they the past takes -an: raftan, umadan, khordan, goftan. Un raft is he went, unaa raftan is they went.",
+      "teach": ["raftan", "umadan", "khordan", "didan", "goftan", "kardan", "budan"],
+      "sentences": [
+        { "id": "u21l3s1", "rom": "Unaa raftan.", "en": "They went.", "fa": "اونا رفتن.", "faAccept": ["آنها رفتند"] },
+        { "id": "u21l3s2", "rom": "Unaa umadan.", "en": "They came.", "fa": "اونا اومدن.", "faAccept": ["آنها آمدند"] },
+        { "id": "u21l3s3", "rom": "Unaa shaam khordan.", "en": "They had dinner.", "fa": "اونا شام خوردن.", "faAccept": ["آنها شام خوردند"] },
+        { "id": "u21l3s4", "rom": "Unaa ye film didan.", "en": "They watched a film.", "fa": "اونا یه فیلم دیدن.", "faAccept": ["آنها یک فیلم دیدند"] },
+        { "id": "u21l3s5", "rom": "Unaa chi goftan?", "en": "What did they say?", "fa": "اونا چی گفتن؟", "faAccept": ["آنها چه گفتند؟"] },
+        { "id": "u21l3s6", "rom": "Unaa kaar kardan.", "en": "They worked.", "fa": "اونا کار کردن.", "faAccept": ["آنها کار کردند"] },
+        { "id": "u21l3s7", "rom": "Unaa khaane budan.", "en": "They were at home.", "fa": "اونا خونه بودن.", "faAccept": ["آنها خانه بودند"] }
+      ],
+      "contrasts": [
+        { "prompt": "Say \"they came\".", "right": "Unaa umadan", "wrong": "Unaa umad", "why": "-an is they. The bare stem is he or she." }
+      ]
+    },
+    {
+      "id": "u21l4",
+      "title": "Telling a story",
+      "intro": "Vaghti is when, avvalin and aakharin are first and last. Yaadam-e is I remember, faraamoosh kardam is I forgot.",
+      "teach": ["vaghti", "avvalin", "aakharin", "ghesse", "ta'rif", "yaadam-e", "faraamoosh"],
+      "sentences": [
+        { "id": "u21l4s1", "rom": "Vaghti umadam, hame khaane budan.", "en": "When I arrived, everyone was at home.", "fa": "وقتی اومدم، همه خونه بودن.", "faAccept": ["وقتی آمدم، همه خانه بودند"] },
+        { "id": "u21l4s2", "rom": "Avvalin rooz khoob bood.", "en": "The first day was good.", "fa": "اولین روز خوب بود." },
+        { "id": "u21l4s3", "rom": "Aakharin rooz kaar daashtam.", "en": "On the last day I had work.", "fa": "آخرین روز کار داشتم." },
+        { "id": "u21l4s4", "rom": "Ghesse khoob bood.", "en": "The story was good.", "fa": "قصه خوب بود." },
+        { "id": "u21l4s5", "rom": "Man ta'rif kardam.", "en": "I told it.", "fa": "من تعریف کردم." },
+        { "id": "u21l4s6", "rom": "Yaadam-e.", "en": "I remember.", "fa": "یادمه.", "faAccept": ["یادم است"] },
+        { "id": "u21l4s7", "rom": "Man faraamoosh kardam.", "en": "I forgot.", "fa": "من فراموش کردم." }
+      ],
+      "contrasts": [
+        { "prompt": "Say \"I forgot\".", "right": "Faraamoosh kardam", "wrong": "Faraamoosh mikonam", "why": "Kardam is the past. Mikonam says I forget." }
+      ]
+    },
+    {
+      "id": "u21l5",
+      "title": "A trip",
+      "intro": "Safar is a trip. You go baa havaapeymaa or baa ghatar, with baa for by. Bilit is a ticket, paasport a passport.",
+      "teach": ["safar", "havaapeymaa", "ghatar", "hotel", "chamedoon", "bilit", "paasport"],
+      "sentences": [
+        { "id": "u21l5s1", "rom": "Man safar raftam.", "en": "I went on a trip.", "fa": "من سفر رفتم." },
+        { "id": "u21l5s2", "rom": "Baa havaapeymaa raftim.", "en": "We went by plane.", "fa": "با هواپیما رفتیم." },
+        { "id": "u21l5s3", "rom": "Baa ghatar umadan.", "en": "They came by train.", "fa": "با قطار اومدن.", "faAccept": ["با قطار آمدند"] },
+        { "id": "u21l5s4", "rom": "Hotel kojaast?", "en": "Where is the hotel?", "fa": "هتل کجاست؟" },
+        { "id": "u21l5s5", "rom": "Chamedoon sangin bood.", "en": "The suitcase was heavy.", "fa": "چمدون سنگین بود.", "faAccept": ["چمدان سنگین بود"] },
+        { "id": "u21l5s6", "rom": "Bilit kharidam.", "en": "I bought a ticket.", "fa": "بلیط خریدم." },
+        { "id": "u21l5s7", "rom": "Paasport daaram.", "en": "I have my passport.", "fa": "پاسپورت دارم." }
+      ],
+      "contrasts": [
+        { "prompt": "Say \"we went by plane\".", "right": "Baa havaapeymaa raftim", "wrong": "Havaapeymaa raftim", "why": "Baa means by or with. Without it the means has no preposition." }
+      ]
+    }
+  ],
+
+  "dialogues": [
+    {
+      "id": "rp-trip",
+      "title": "Tell me about your trip",
+      "scene": "An uncle asks about your recent trip.",
+      "level": "u21l5",
+      "nodes": [
+        { "id": "start", "t": "narr", "text": "Your uncle asks about your recent trip.", "next": "h1" },
+        { "id": "h1", "t": "host", "rom": "Safar raftin?", "en": "Did you go on a trip?", "fa": "سفر رفتین؟", "next": "c1" },
+        {
+          "id": "c1",
+          "t": "choose",
+          "prompt": "Say yes, you went.",
+          "options": [
+            { "rom": "Baleh, safar raftam.", "grade": "best", "say": "Right. Raftam is I went." },
+            { "rom": "Baleh, safar miram.", "grade": "bad", "say": "Miram is I go, or I'm going. It already happened: raftam." },
+            { "rom": "Baleh, safar raftin.", "grade": "bad", "say": "Raftin is you, polite. About yourself: raftam." }
+          ],
+          "next": "h2"
+        },
+        { "id": "h2", "t": "host", "rom": "Baa chi raftin? Havaapeymaa yaa ghatar?", "en": "How did you go? By plane or by train?", "fa": "با چی رفتین؟ هواپیما یا قطار؟", "next": "t1" },
+        {
+          "id": "t1",
+          "t": "type",
+          "prompt": "Say you went by plane.",
+          "target": "Baa havaapeymaa raftam.",
+          "accept": ["Havaapeymaa raftam", "Man baa havaapeymaa raftam"],
+          "en": "I went by plane.",
+          "fa": "با هواپیما رفتم.",
+          "faAccept": ["هواپیما رفتم", "من با هواپیما رفتم"],
+          "hint": "baa + havaapeymaa + raftam",
+          "traps": [{ "wrong": "raftim", "why": "Raftim is we went. About yourself: raftam." }],
+          "next": "h3"
+        },
+        { "id": "h3", "t": "host", "rom": "Hotel kojaa bood?", "en": "Where was the hotel?", "fa": "هتل کجا بود؟", "next": "c2" },
+        {
+          "id": "c2",
+          "t": "choose",
+          "prompt": "Say it was close.",
+          "options": [
+            { "rom": "Nazdik bood.", "grade": "best", "say": "Right. Bood is it was." },
+            { "rom": "Nazdik budam.", "grade": "bad", "say": "Budam is I was. You mean the hotel: bood." },
+            { "rom": "Nazdik hast.", "grade": "bad", "say": "Hast is present. The hotel was close: bood." }
+          ],
+          "next": "end"
+        },
+        { "id": "end", "t": "end", "text": "You told him how you went, and where you stayed. The whole trip in two answers." }
+      ]
+    },
+    {
+      "id": "rp-dinner-story",
+      "title": "How was the dinner?",
+      "scene": "The next day, an aunt asks about last night's dinner at a cousin's.",
+      "level": "u21l4",
+      "nodes": [
+        { "id": "start", "t": "narr", "text": "The next day, your aunt asks about last night's dinner at your cousin's.", "next": "h1" },
+        { "id": "h1", "t": "host", "rom": "Dishab shaam chetor bood?", "en": "How was dinner last night?", "fa": "دیشب شام چطور بود؟", "next": "c1" },
+        {
+          "id": "c1",
+          "t": "choose",
+          "prompt": "Say it was delicious.",
+          "options": [
+            { "rom": "Kheli khoshmaze bood.", "grade": "best", "say": "Right. Bood is it was." },
+            { "rom": "Kheli khoshmaze budam.", "grade": "bad", "say": "Budam is I was. You mean the dinner: bood." },
+            { "rom": "Kheli khoshmaze-s.", "grade": "bad", "say": "That's present tense. It was last night: bood." }
+          ],
+          "next": "h2"
+        },
+        { "id": "h2", "t": "host", "rom": "Kojaa raftin? Hamsar-e shomaa ham umad?", "en": "Where did you go? Did your spouse come too?", "fa": "کجا رفتین؟ همسر شما هم اومد؟", "next": "t1" },
+        {
+          "id": "t1",
+          "t": "type",
+          "prompt": "Say yes, you both came.",
+          "target": "Baleh, har do umadim.",
+          "accept": ["Har do umadim", "Baleh, maa umadim"],
+          "en": "Yes, we both came.",
+          "fa": "بله، هر دو اومدیم.",
+          "faAccept": ["هر دو اومدیم", "بله، ما اومدیم", "بله، هر دو آمدیم"],
+          "hint": "baleh + har do + umadim",
+          "traps": [{ "wrong": "umadam", "why": "Umadam is I came. For both of you: umadim." }],
+          "next": "h3"
+        },
+        { "id": "h3", "t": "host", "rom": "Che khoob! Bachche-haa chi goftan?", "en": "How lovely! What did the children say?", "fa": "چه خوب! بچه‌ها چی گفتن؟", "next": "c2" },
+        {
+          "id": "c2",
+          "t": "choose",
+          "prompt": "Say they said it was good.",
+          "options": [
+            { "rom": "Goftan khoob bood.", "grade": "best", "say": "Right. Goftan is they said." },
+            { "rom": "Goft khoob bood.", "grade": "bad", "say": "Goft is he or she said. For several children, goftan." },
+            { "rom": "Goftam khoob bood.", "grade": "bad", "say": "Goftam is I said. You're reporting what they said: goftan." }
+          ],
+          "next": "end"
+        },
+        { "id": "end", "t": "end", "text": "You reported a dinner and what everyone said. All six persons are in your past tense now." }
+      ]
+    }
+  ]
+}

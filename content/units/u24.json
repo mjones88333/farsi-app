@@ -1,0 +1,260 @@
+{
+  "id": "u24",
+  "title": "Shopping and gifts",
+  "blurb": "Ask a price, bargain a little, bring a gift without making a fuss, and take one the polite way.",
+  "review": true,
+  "grammar": [
+    {
+      "id": "g-gift-taarof",
+      "title": "The gift ritual",
+      "body": "A visitor brings something, usually flowers or sweets, and a host protests: *Zahmat keshidin!* (You went to trouble) or *Bayad nemikardin!* (You shouldn't have).\n\nThe giver plays it down: *Ghaabel-e shomaa nist* (it's not worthy of you), *Hadiye-ye kuchik-e* (it's a small gift). The host insists they accept: *Ghabul konin*.\n\nThe host takes it, says *Sharmande kardin* (you've embarrassed me with your kindness) and the visit begins. You can say any of these yourself, in either role.\n\nAfter a gift, *Chizi nist* (it's nothing) is a good way to end the exchange."
+    },
+    {
+      "id": "g-shopping",
+      "title": "Shopping questions",
+      "body": "- *Gheymat-e in chande?* How much is this? (The price of this is how much?)\n- *Takhfif daarin?* Do you give a discount?\n- *Mojood-e?* Is it available? *Tamoom shode* means it has run out.\n- *Jam chande?* What is the total?\n- *Ye kilo, lotfan.* A kilo, please. *Do dune* is two pieces.\n\nBargaining is *chaane zadan*, or *chaane mizanam* (I'm haggling). In a bazaar it is expected. In a supermarket it is not.\n\nNames of shops end in *-i* or *-forooshi*: *naanvaayi* (bakery), *mive-forooshi* (fruit shop)."
+    }
+  ],
+  "items": {
+    "forooshgaah": { "rom": "forooshgaah", "en": "store, shop", "fa": "فروشگاه" },
+    "naanvaayi": { "rom": "naanvaayi", "en": "bakery", "fa": "نانوایی", "faAccept": ["نونوایی"] },
+    "mive-forooshi": { "rom": "mive-forooshi", "en": "fruit shop", "fa": "میوه‌فروشی", "faAccept": ["میوه فروشی", "میوهفروشی"] },
+    "shirini-forooshi": { "rom": "shirini-forooshi", "en": "pastry shop", "fa": "شیرینی‌فروشی", "faAccept": ["شیرینی فروشی", "شیرینیفروشی"] },
+    "gol-forooshi": { "rom": "gol-forooshi", "en": "florist", "fa": "گل‌فروشی", "faAccept": ["گل فروشی", "گلفروشی"] },
+    "supermaarket": { "rom": "supermaarket", "en": "supermarket", "fa": "سوپرمارکت" },
+    "ghasaabi": { "rom": "ghasaabi", "en": "butcher's", "fa": "قصابی" },
+
+    "gheymat": { "rom": "gheymat", "en": "price", "fa": "قیمت" },
+    "takhfif": { "rom": "takhfif", "en": "discount", "fa": "تخفیف" },
+    "jam": { "rom": "jam", "en": "total, sum", "fa": "جمع" },
+    "kilo": { "rom": "kilo", "en": "kilo", "fa": "کیلو" },
+    "dune": { "rom": "dune", "en": "piece, item (for counting)", "fa": "دونه", "faAccept": ["دانه"], "note": "Written *daane*, spoken *dune*." },
+    "sabad": { "rom": "sabad", "en": "basket", "fa": "سبد" },
+    "kise": { "rom": "kise", "en": "bag", "fa": "کیسه", "faAccept": ["کیسه"] },
+
+    "chaane": { "rom": "chaane", "en": "bargaining", "fa": "چانه", "note": "*Chaane mizanam* is I'm haggling." },
+    "ghabul": { "rom": "ghabul", "en": "accepted, agreed", "fa": "قبول", "note": "*Ghabul-e?* is is that a deal?" },
+    "haraaj": { "rom": "haraaj", "en": "sale", "fa": "حراج" },
+    "mojood": { "rom": "mojood", "en": "available, in stock", "fa": "موجود" },
+    "tamoom-shode": { "rom": "tamoom shode", "en": "sold out, finished", "fa": "تموم شده", "faAccept": ["تمام شده", "تموم شد"] },
+    "bargasht": { "rom": "bargasht", "en": "return, a return trip", "fa": "برگشت", "note": "*Bargasht nadaare* is no returns." },
+    "rasid": { "rom": "rasid", "en": "receipt", "fa": "رسید" },
+
+    "hadiye": { "rom": "hadiye", "en": "gift", "fa": "هدیه" },
+    "kaado": { "rom": "kaado", "en": "present, gift (everyday)", "fa": "کادو" },
+    "gol": { "rom": "gol", "en": "flower", "fa": "گل" },
+    "shokolaat": { "rom": "shokolaat", "en": "chocolate", "fa": "شکلات" },
+    "aavordam": { "rom": "aavordam", "en": "I brought", "fa": "آوردم" },
+    "tohfe": { "rom": "tohfe", "en": "a special gift, a rarity", "fa": "تحفه" },
+    "ghaabel-e-shomaa-nist": { "rom": "ghaabel-e shomaa nist", "en": "it's not worthy of you", "fa": "قابل شما نیست", "faAccept": ["قابل شما نیس", "قابل شمارو نیست"], "note": "The modest line that goes with a gift." },
+
+    "zahmat-keshidin": { "rom": "zahmat keshidin", "en": "you went to trouble", "fa": "زحمت کشیدین", "faAccept": ["زحمت کشیدید"], "register": "polite" },
+    "lotf-kardin": { "rom": "lotf kardin", "en": "you were kind", "fa": "لطف کردین", "faAccept": ["لطف کردید"], "register": "polite" },
+    "ghabul-konin": { "rom": "ghabul konin", "en": "please accept it", "fa": "قبول کنین", "faAccept": ["قبول کنید"], "register": "polite" },
+    "bayad-nemikardin": { "rom": "bayad nemikardin", "en": "you shouldn't have", "fa": "باید نمیکردین", "faAccept": ["باید نمی‌کردین", "نباید می‌کردید"], "register": "polite", "note": "Literally \"you should not have done it\"." },
+    "chizi-nist": { "rom": "chizi nist", "en": "it's nothing", "fa": "چیزی نیست" },
+    "sharmande-kardin": { "rom": "sharmande kardin", "en": "you've embarrassed me (with your kindness)", "fa": "شرمنده کردین", "faAccept": ["شرمنده کردید"], "register": "polite" },
+    "mehmoon-e-maa": { "rom": "mehmoon-e maa baashin", "en": "be our guest", "fa": "مهمون ما باشین", "faAccept": ["مهمان ما باشید"], "register": "polite", "note": "What a shopkeeper or host says when they refuse your money." }
+  },
+
+  "lessons": [
+    {
+      "id": "u24l1",
+      "title": "Shops",
+      "intro": "A shop's name often ends in -i or -forooshi: naanvaayi is a bakery, mive-forooshi a fruit shop.",
+      "teach": ["forooshgaah", "naanvaayi", "mive-forooshi", "shirini-forooshi", "gol-forooshi", "supermaarket", "ghasaabi"],
+      "sentences": [
+        { "id": "u24l1s1", "rom": "Naanvaayi kojaast?", "en": "Where is the bakery?", "fa": "نانوایی کجاست؟", "faAccept": ["نونوایی کجاست؟"] },
+        { "id": "u24l1s2", "rom": "Mive-forooshi nazdik-e.", "en": "The fruit shop is close.", "fa": "میوه‌فروشی نزدیکه.", "faAccept": ["میوه فروشی نزدیک است"] },
+        { "id": "u24l1s3", "rom": "Shirini-forooshi baaz-e.", "en": "The pastry shop is open.", "fa": "شیرینی‌فروشی بازه.", "faAccept": ["شیرینی فروشی باز است"] },
+        { "id": "u24l1s4", "rom": "Gol-forooshi baste-s.", "en": "The florist is closed.", "fa": "گل‌فروشی بسته‌ست.", "faAccept": ["گل فروشی بسته است"] },
+        { "id": "u24l1s5", "rom": "Ghasaabi door-e.", "en": "The butcher's is far.", "fa": "قصابی دوره.", "faAccept": ["قصابی دور است"] },
+        { "id": "u24l1s6", "rom": "Man miram supermaarket.", "en": "I'm going to the supermarket.", "fa": "من میرم سوپرمارکت.", "faAccept": ["من می‌رم سوپرمارکت"] },
+        { "id": "u24l1s7", "rom": "Forooshgaah kojaast?", "en": "Where is the store?", "fa": "فروشگاه کجاست؟" }
+      ],
+      "contrasts": [
+        { "prompt": "Say \"the bakery is open\".", "right": "Naanvaayi baaz-e", "wrong": "Naanvaayi baste-s", "why": "Baaz is open. Baste is closed." }
+      ]
+    },
+    {
+      "id": "u24l2",
+      "title": "How much is this?",
+      "intro": "Gheymat-e in chande? is how much is this. Takhfif is a discount, jam the total, kilo and dune are the units you buy by.",
+      "teach": ["gheymat", "takhfif", "jam", "kilo", "dune", "sabad", "kise"],
+      "sentences": [
+        { "id": "u24l2s1", "rom": "Gheymat-e in chande?", "en": "How much is this?", "fa": "قیمت این چنده؟", "faAccept": ["قیمت این چند است؟"] },
+        { "id": "u24l2s2", "rom": "Takhfif daarin?", "en": "Do you give a discount?", "fa": "تخفیف دارین؟", "faAccept": ["تخفیف دارید؟"] },
+        { "id": "u24l2s3", "rom": "Jam chande?", "en": "What's the total?", "fa": "جمع چنده؟", "faAccept": ["جمع چند است؟"] },
+        { "id": "u24l2s4", "rom": "Ye kilo, lotfan.", "en": "A kilo, please.", "fa": "یه کیلو، لطفا.", "faAccept": ["یک کیلو، لطفا"] },
+        { "id": "u24l2s5", "rom": "Do dune, lotfan.", "en": "Two, please.", "fa": "دو دونه، لطفا.", "faAccept": ["دو دانه، لطفا"] },
+        { "id": "u24l2s6", "rom": "Sabad kojaast?", "en": "Where is the basket?", "fa": "سبد کجاست؟" },
+        { "id": "u24l2s7", "rom": "Kise daarin?", "en": "Do you have a bag?", "fa": "کیسه دارین؟", "faAccept": ["کیسه دارید؟"] }
+      ],
+      "contrasts": [
+        { "prompt": "Ask the price of something.", "right": "Gheymat-e in chande?", "wrong": "Gheymat-e in kojaast?", "why": "Chand-e? asks how much. Kojaast? asks where." }
+      ]
+    },
+    {
+      "id": "u24l3",
+      "title": "Haggling and stock",
+      "intro": "Chaane mizanam is I'm haggling. Ghabul-e? asks is it a deal. Mojood is in stock, tamoom shode is sold out.",
+      "teach": ["chaane", "ghabul", "haraaj", "mojood", "tamoom-shode", "bargasht", "rasid"],
+      "sentences": [
+        { "id": "u24l3s1", "rom": "Chaane mizanam.", "en": "I'm haggling.", "fa": "چانه میزنم.", "faAccept": ["چانه می‌زنم"] },
+        { "id": "u24l3s2", "rom": "Ghabul-e?", "en": "Is it a deal?", "fa": "قبوله؟", "faAccept": ["قبول است؟"] },
+        { "id": "u24l3s3", "rom": "Haraaj-e.", "en": "It's on sale.", "fa": "حراجه.", "faAccept": ["حراج است"] },
+        { "id": "u24l3s4", "rom": "Mojood-e?", "en": "Is it in stock?", "fa": "موجوده؟", "faAccept": ["موجود است؟"] },
+        { "id": "u24l3s5", "rom": "Tamoom shode.", "en": "It's sold out.", "fa": "تموم شده.", "faAccept": ["تمام شده"] },
+        { "id": "u24l3s6", "rom": "Bargasht nadaare.", "en": "No returns.", "fa": "برگشت نداره.", "faAccept": ["برگشت ندارد"] },
+        { "id": "u24l3s7", "rom": "Rasid daarin?", "en": "Do you have a receipt?", "fa": "رسید دارین؟", "faAccept": ["رسید دارید؟"] }
+      ],
+      "contrasts": [
+        { "prompt": "Say \"it's sold out\".", "right": "Tamoom shode", "wrong": "Mojood-e", "why": "Mojood is in stock. Tamoom shode is sold out." }
+      ]
+    },
+    {
+      "id": "u24l4",
+      "title": "Bringing a gift",
+      "intro": "Hadiye is a gift. A visitor says ghaabel-e shomaa nist and aavordam, I brought. A small gift says a lot.",
+      "teach": ["hadiye", "kaado", "gol", "shokolaat", "aavordam", "tohfe", "ghaabel-e-shomaa-nist"],
+      "sentences": [
+        { "id": "u24l4s1", "rom": "Hadiye aavordam.", "en": "I brought a gift.", "fa": "هدیه آوردم." },
+        { "id": "u24l4s2", "rom": "Ye kaado baraatoon aavordam.", "en": "I brought a present for you.", "fa": "یه کادو براتون آوردم.", "faAccept": ["یک کادو برایتان آوردم"] },
+        { "id": "u24l4s3", "rom": "Gol aavordam.", "en": "I brought flowers.", "fa": "گل آوردم." },
+        { "id": "u24l4s4", "rom": "Shokolaat baraashoon aavordam.", "en": "I brought chocolate for them.", "fa": "شکلات براشون آوردم.", "faAccept": ["شکلات برایشان آوردم"] },
+        { "id": "u24l4s5", "rom": "In tohfe baraatoon.", "en": "This special gift is for you.", "fa": "این تحفه براتون.", "faAccept": ["این تحفه برایتان"] },
+        { "id": "u24l4s6", "rom": "Ghaabel-e shomaa nist.", "en": "It's not worthy of you.", "fa": "قابل شما نیست.", "faAccept": ["قابل شما نیس"] },
+        { "id": "u24l4s7", "rom": "Hadiye-ye kuchik-e.", "en": "It's a small gift.", "fa": "هدیه‌ی کوچیکه.", "faAccept": ["هدیه کوچک است", "هدیه‌ی کوچکه"] }
+      ],
+      "contrasts": [
+        { "prompt": "Say \"I brought flowers\".", "right": "Gol aavordam", "wrong": "Gol miyaaram", "why": "Aavordam is the past, I brought. Miyaaram is I'll bring." }
+      ]
+    },
+    {
+      "id": "u24l5",
+      "title": "The polite protest",
+      "intro": "The host protests, the giver insists, and everyone is embarrassed in the nicest way. Zahmat keshidin, bayad nemikardin, sharmande kardin.",
+      "teach": ["zahmat-keshidin", "lotf-kardin", "ghabul-konin", "bayad-nemikardin", "chizi-nist", "sharmande-kardin", "mehmoon-e-maa"],
+      "sentences": [
+        { "id": "u24l5s1", "rom": "Zahmat keshidin!", "en": "You went to so much trouble!", "fa": "زحمت کشیدین!", "faAccept": ["زحمت کشیدید!"] },
+        { "id": "u24l5s2", "rom": "Lotf kardin.", "en": "You were kind.", "fa": "لطف کردین.", "faAccept": ["لطف کردید"] },
+        { "id": "u24l5s3", "rom": "Ghabul konin.", "en": "Please accept it.", "fa": "قبول کنین.", "faAccept": ["قبول کنید"] },
+        { "id": "u24l5s4", "rom": "Bayad nemikardin.", "en": "You shouldn't have.", "fa": "باید نمیکردین.", "faAccept": ["نباید می‌کردید", "باید نمی‌کردین"] },
+        { "id": "u24l5s5", "rom": "Chizi nist.", "en": "It's nothing.", "fa": "چیزی نیست." },
+        { "id": "u24l5s6", "rom": "Sharmande kardin.", "en": "You've embarrassed me with your kindness.", "fa": "شرمنده کردین.", "faAccept": ["شرمنده کردید"] },
+        { "id": "u24l5s7", "rom": "Mehmoon-e maa baashin.", "en": "Be our guest.", "fa": "مهمون ما باشین.", "faAccept": ["مهمان ما باشید"] }
+      ],
+      "contrasts": [
+        { "prompt": "Tell someone \"you shouldn't have\".", "right": "Bayad nemikardin", "wrong": "Bayad mikardin", "why": "Nemikardin is you wouldn't. Mikardin says you should." }
+      ]
+    }
+  ],
+
+  "dialogues": [
+    {
+      "id": "rp-bring-gift",
+      "title": "Bringing flowers",
+      "scene": "You arrive at the family's door with flowers and a box of sweets.",
+      "level": "u24l5",
+      "nodes": [
+        { "id": "start", "t": "narr", "text": "You arrive at the door with flowers and a box of sweets. Your host opens it.", "next": "c1" },
+        {
+          "id": "c1",
+          "t": "choose",
+          "prompt": "Hand over the gift and play it down.",
+          "options": [
+            { "rom": "Ghaabel-e shomaa nist.", "grade": "best", "say": "Right. It's not worthy of you, the standard modest line." },
+            { "rom": "Gol aavordam.", "grade": "ok", "say": "True, but it doesn't play it down." },
+            { "rom": "Gol-o bedin.", "grade": "bad", "say": "Bedin is give. You're the one handing over the flowers." }
+          ],
+          "next": "h1"
+        },
+        { "id": "h1", "t": "host", "rom": "Aah! Zahmat keshidin! Bayad nemikardin!", "en": "Oh! You shouldn't have gone to the trouble!", "fa": "آه! زحمت کشیدین! باید نمیکردین!", "next": "c2" },
+        {
+          "id": "c2",
+          "t": "choose",
+          "prompt": "Insist that she accept.",
+          "options": [
+            { "rom": "Ghabul konin, lotfan.", "grade": "best", "say": "Right. Please accept it." },
+            { "rom": "Ghabul nakonin.", "grade": "bad", "say": "That says don't accept it. You want her to take it." },
+            { "rom": "Nemishe, bebakhshin.", "grade": "bad", "say": "That says it's not possible. The point is she should take it." }
+          ],
+          "next": "h2"
+        },
+        { "id": "h2", "t": "host", "rom": "Mamnoon! Sharmande kardin. Befarmaayin, biyaayin tu.", "en": "Thank you! You've embarrassed me. Please, come in.", "fa": "ممنون! شرمنده کردین. بفرمایین، بیاین تو.", "next": "t1" },
+        {
+          "id": "t1",
+          "t": "type",
+          "prompt": "Say it's nothing, and thank her.",
+          "target": "Chizi nist. Mersi.",
+          "accept": ["Chizi nist, mersi", "Ghaabel nadaare"],
+          "en": "It's nothing. Thank you.",
+          "fa": "چیزی نیست. مرسی.",
+          "faAccept": ["چیزی نیست، مرسی", "قابل نداره"],
+          "hint": "chizi nist + mersi",
+          "next": "end"
+        },
+        { "id": "end", "t": "end", "text": "She protested, you insisted, she gave in. That's exactly how a gift is meant to be handed over." }
+      ]
+    },
+    {
+      "id": "rp-fruit-shop",
+      "title": "At the fruit shop",
+      "scene": "A seller greets you at the fruit shop. You want apples.",
+      "level": "u24l3",
+      "nodes": [
+        { "id": "start", "t": "narr", "text": "At the fruit shop, a seller greets you from behind the stall.", "next": "h1" },
+        { "id": "h1", "t": "host", "rom": "Salaam! Befarmaayin.", "en": "Hello! Please, go ahead.", "fa": "سلام! بفرمایین.", "next": "c1" },
+        {
+          "id": "c1",
+          "t": "choose",
+          "prompt": "Ask the price of apples.",
+          "options": [
+            { "rom": "Gheymat-e sib chande?", "grade": "best", "say": "Right. The price of apples, how much." },
+            { "rom": "Sib daarin?", "grade": "ok", "say": "Fine, but it asks if they have them. You can see they do." },
+            { "rom": "Gheymat-e sib kojaast?", "grade": "bad", "say": "Kojaast is where. For how much, chand-e." }
+          ],
+          "next": "h2"
+        },
+        { "id": "h2", "t": "host", "rom": "Kilo-ye hasht hezaar toomaan.", "en": "Eight thousand tomans a kilo.", "fa": "کیلوی هشت هزار تومان.", "next": "t1" },
+        {
+          "id": "t1",
+          "t": "type",
+          "prompt": "Say two kilos, please.",
+          "target": "Do kilo, lotfan.",
+          "accept": ["Do kilo", "Man do kilo mikhaam"],
+          "en": "Two kilos, please.",
+          "fa": "دو کیلو، لطفا.",
+          "faAccept": ["دو کیلو", "من دو کیلو میخوام"],
+          "hint": "do + kilo + lotfan",
+          "next": "h3"
+        },
+        { "id": "h3", "t": "host", "rom": "Ye kam takhfif midam.", "en": "I'll give you a small discount.", "fa": "یه کم تخفیف میدم.", "next": "c2" },
+        {
+          "id": "c2",
+          "t": "choose",
+          "prompt": "Thank him and ask for the total.",
+          "options": [
+            { "rom": "Mersi, jam chande?", "grade": "best", "say": "Right. Thanks, and the total." },
+            { "rom": "Mersi, jam kojaast?", "grade": "bad", "say": "Kojaast is where. For how much, chand-e." },
+            { "rom": "Mersi, kilo chande?", "grade": "bad", "say": "You already know the price per kilo. Ask for the total: jam." }
+          ],
+          "next": "h4"
+        },
+        { "id": "h4", "t": "host", "rom": "Sizdah hezaar toomaan.", "en": "Thirteen thousand tomans.", "fa": "سیزده هزار تومان.", "next": "c3" },
+        {
+          "id": "c3",
+          "t": "choose",
+          "prompt": "Say you have cash and hand it over.",
+          "options": [
+            { "rom": "Naghd daaram. Befarmaayin.", "grade": "best", "say": "Right. I have cash. Here you are." },
+            { "rom": "Kart daaram. Befarmaayin.", "grade": "ok", "say": "Fine if he takes cards. Many small stalls don't." },
+            { "rom": "Naghd nemikhaam.", "grade": "bad", "say": "That says you don't want cash. You're paying." }
+          ],
+          "next": "end"
+        },
+        { "id": "end", "t": "end", "text": "You asked the price, ordered, thanked, and paid. Done in a few lines." }
+      ]
+    }
+  ]
+}

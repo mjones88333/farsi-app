@@ -1,0 +1,265 @@
+{
+  "id": "u20",
+  "title": "Past tense, part 1",
+  "blurb": "Say what you did yesterday, last year and last night, and ask the same of someone else. I and you only, with the most useful verbs.",
+  "review": true,
+  "grammar": [
+    {
+      "id": "g-past-endings",
+      "title": "The past: stem plus an ending",
+      "body": "The past has no mi-. It is the past stem and a personal ending. For I, you (informal) and you (polite) the endings are the same as in the present: *-am, -i, -in*.\n\n*raft-* (went): *raftam, rafti, raftin*\n*khord-* (ate): *khordam, khordi, khordin*\n*bud-* (was): *budam, budi, budin*\n*umad-* (came): *umadam, umadi, umadin*\n\nPut *na-* in front for the negative: *naraftam* (I didn't go), *nakhordam* (I didn't eat). Notice it is *na-*, not *ne-* as in the present.\n\nThe past stem is not always the present stem. *miram* and *raftam* share nothing, so each verb has two forms to learn."
+    },
+    {
+      "id": "g-past-time-words",
+      "title": "When it happened",
+      "body": "*Dirooz* (yesterday), *pariruz* (the day before yesterday), *dishab* (last night), *hafte-ye gozashte* (last week), *paarsaal* (last year) point the verb to the past.\n\nCompare *dishab* (last night) with *emshab* (tonight). A tiny change of letters, a completely different time.\n\nThe verb \"to be\" in the past is *budam, budi, budin*. It replaces *hastam* for anything that was true then: *Dirooz khaane budam.* I was at home yesterday."
+    }
+  ],
+  "items": {
+    "budam": { "rom": "budam", "en": "I was", "fa": "بودم" },
+    "budi": { "rom": "budi", "en": "you were (informal)", "fa": "بودی", "register": "informal" },
+    "budin": { "rom": "budin", "en": "you were (polite)", "fa": "بودین", "faAccept": ["بودید"], "register": "polite" },
+    "daashtam": { "rom": "daashtam", "en": "I had", "fa": "داشتم" },
+    "daashti": { "rom": "daashti", "en": "you had (informal)", "fa": "داشتی", "register": "informal" },
+    "daashtin": { "rom": "daashtin", "en": "you had (polite)", "fa": "داشتین", "faAccept": ["داشتید"], "register": "polite" },
+    "nabudam": { "rom": "nabudam", "en": "I wasn't", "fa": "نبودم" },
+
+    "raftam": { "rom": "raftam", "en": "I went", "fa": "رفتم" },
+    "rafti": { "rom": "rafti", "en": "you went (informal)", "fa": "رفتی", "register": "informal" },
+    "raftin": { "rom": "raftin", "en": "you went (polite)", "fa": "رفتین", "faAccept": ["رفتید"], "register": "polite" },
+    "umadam": { "rom": "umadam", "en": "I came", "fa": "اومدم", "faAccept": ["آمدم"], "note": "Written *aamadam*, spoken *umadam*." },
+    "umadi": { "rom": "umadi", "en": "you came (informal)", "fa": "اومدی", "faAccept": ["آمدی"], "register": "informal" },
+    "umadin": { "rom": "umadin", "en": "you came (polite)", "fa": "اومدین", "faAccept": ["آمدین", "آمدید"], "register": "polite" },
+    "naraftam": { "rom": "naraftam", "en": "I didn't go", "fa": "نرفتم" },
+
+    "khordam": { "rom": "khordam", "en": "I ate, I drank", "fa": "خوردم" },
+    "khordin": { "rom": "khordin", "en": "you ate (polite)", "fa": "خوردین", "faAccept": ["خوردید"], "register": "polite" },
+    "didam": { "rom": "didam", "en": "I saw", "fa": "دیدم" },
+    "didin": { "rom": "didin", "en": "you saw (polite)", "fa": "دیدین", "faAccept": ["دیدید"], "register": "polite" },
+    "goftam": { "rom": "goftam", "en": "I said", "fa": "گفتم" },
+    "goftin": { "rom": "goftin", "en": "you said (polite)", "fa": "گفتین", "faAccept": ["گفتید"], "register": "polite" },
+    "kardam": { "rom": "kardam", "en": "I did, I made", "fa": "کردم" },
+
+    "kardin": { "rom": "kardin", "en": "you did (polite)", "fa": "کردین", "faAccept": ["کردید"], "register": "polite" },
+    "dadam": { "rom": "dadam", "en": "I gave", "fa": "دادم" },
+    "gereftam": { "rom": "gereftam", "en": "I took, I got", "fa": "گرفتم" },
+    "kharidam": { "rom": "kharidam", "en": "I bought", "fa": "خریدم", "note": "One vowel from *khordam* (I ate)." },
+    "khaabidam": { "rom": "khaabidam", "en": "I slept", "fa": "خوابیدم" },
+    "khoondam": { "rom": "khoondam", "en": "I read, I sang", "fa": "خوندم", "faAccept": ["خواندم"], "note": "Written *khaandam*, spoken *khoondam*." },
+    "neveshtam": { "rom": "neveshtam", "en": "I wrote", "fa": "نوشتم" },
+
+    "pariruz": { "rom": "pariruz", "en": "the day before yesterday", "fa": "پریروز" },
+    "dishab": { "rom": "dishab", "en": "last night", "fa": "دیشب" },
+    "emshab": { "rom": "emshab", "en": "tonight", "fa": "امشب" },
+    "emsaal": { "rom": "emsaal", "en": "this year", "fa": "امسال" },
+    "paarsaal": { "rom": "paarsaal", "en": "last year", "fa": "پارسال" },
+    "gozashte": { "rom": "gozashte", "en": "last, past", "fa": "گذشته", "note": "*Hafte-ye gozashte* is last week." },
+    "ghablan": { "rom": "ghablan", "en": "before, previously", "fa": "قبلا", "faAccept": ["قبلاً"] }
+  },
+
+  "lessons": [
+    {
+      "id": "u20l1",
+      "title": "I was, I had",
+      "intro": "The past of to be is budam, budi, budin. The past of to have is daashtam, daashti, daashtin. They take the same endings as the present: -am, -i, -in.",
+      "teach": ["budam", "budi", "budin", "daashtam", "daashti", "daashtin", "nabudam"],
+      "sentences": [
+        { "id": "u20l1s1", "rom": "Dirooz khaane budam.", "en": "I was at home yesterday.", "fa": "دیروز خونه بودم.", "faAccept": ["دیروز خانه بودم"] },
+        { "id": "u20l1s2", "rom": "Shomaa dirooz khaane budin?", "en": "Were you at home yesterday?", "fa": "شما دیروز خونه بودین؟", "faAccept": ["شما دیروز خانه بودید؟"] },
+        { "id": "u20l1s3", "rom": "To dirooz khaane budi?", "en": "Were you at home yesterday? (informal)", "fa": "تو دیروز خونه بودی؟", "faAccept": ["تو دیروز خانه بودی؟"] },
+        { "id": "u20l1s4", "rom": "Man kaar daashtam.", "en": "I had work.", "fa": "من کار داشتم." },
+        { "id": "u20l1s5", "rom": "Shomaa vaght daashtin?", "en": "Did you have time?", "fa": "شما وقت داشتین؟", "faAccept": ["شما وقت داشتید؟"] },
+        { "id": "u20l1s6", "rom": "To vaght daashti?", "en": "Did you have time? (informal)", "fa": "تو وقت داشتی؟" },
+        { "id": "u20l1s7", "rom": "Man unjaa nabudam.", "en": "I wasn't there.", "fa": "من اونجا نبودم.", "faAccept": ["من آنجا نبودم"] }
+      ],
+      "contrasts": [
+        { "prompt": "Say \"I was at home yesterday\".", "right": "Dirooz khaane budam", "wrong": "Dirooz khaane hastam", "why": "Hastam is I am. Yesterday takes budam." }
+      ]
+    },
+    {
+      "id": "u20l2",
+      "title": "I went, I came",
+      "intro": "Raftam is I went, umadam is I came. They are not built from miram and miyaam, so learn the past as its own word.",
+      "teach": ["raftam", "rafti", "raftin", "umadam", "umadi", "umadin", "naraftam"],
+      "sentences": [
+        { "id": "u20l2s1", "rom": "Dirooz raftam bazaar.", "en": "Yesterday I went to the bazaar.", "fa": "دیروز رفتم بازار.", "faAccept": ["دیروز به بازار رفتم"] },
+        { "id": "u20l2s2", "rom": "Shomaa kojaa raftin?", "en": "Where did you go?", "fa": "شما کجا رفتین؟", "faAccept": ["شما کجا رفتید؟"] },
+        { "id": "u20l2s3", "rom": "To kojaa rafti?", "en": "Where did you go? (informal)", "fa": "تو کجا رفتی؟" },
+        { "id": "u20l2s4", "rom": "Man dirooz umadam.", "en": "I came yesterday.", "fa": "من دیروز اومدم.", "faAccept": ["من دیروز آمدم"] },
+        { "id": "u20l2s5", "rom": "Shomaa key umadin?", "en": "When did you come?", "fa": "شما کی اومدین؟", "faAccept": ["شما کی آمدید؟"] },
+        { "id": "u20l2s6", "rom": "To key umadi?", "en": "When did you come? (informal)", "fa": "تو کی اومدی؟", "faAccept": ["تو کی آمدی؟"] },
+        { "id": "u20l2s7", "rom": "Man naraftam.", "en": "I didn't go.", "fa": "من نرفتم." }
+      ],
+      "contrasts": [
+        { "prompt": "Say \"I went to the bazaar\".", "right": "Raftam bazaar", "wrong": "Miram bazaar", "why": "Miram is I go, or I'm going. Raftam is I went." }
+      ]
+    },
+    {
+      "id": "u20l3",
+      "title": "I ate, I saw, I said",
+      "intro": "Khordam (ate), didam (saw), goftam (said), kardam (did). The polite you is the same stem with -in: khordin, didin, goftin.",
+      "teach": ["khordam", "khordin", "didam", "didin", "goftam", "goftin", "kardam"],
+      "sentences": [
+        { "id": "u20l3s1", "rom": "Man shaam khordam.", "en": "I had dinner.", "fa": "من شام خوردم." },
+        { "id": "u20l3s2", "rom": "Shomaa shaam khordin?", "en": "Did you have dinner?", "fa": "شما شام خوردین؟", "faAccept": ["شما شام خوردید؟"] },
+        { "id": "u20l3s3", "rom": "Man ye film didam.", "en": "I watched a film.", "fa": "من یه فیلم دیدم.", "faAccept": ["من یک فیلم دیدم"] },
+        { "id": "u20l3s4", "rom": "Shomaa ye film didin?", "en": "Did you see a film?", "fa": "شما یه فیلم دیدین؟", "faAccept": ["شما یک فیلم دیدید؟"] },
+        { "id": "u20l3s5", "rom": "Man goftam.", "en": "I said it.", "fa": "من گفتم." },
+        { "id": "u20l3s6", "rom": "Shomaa chi goftin?", "en": "What did you say?", "fa": "شما چی گفتین؟", "faAccept": ["شما چه گفتید؟"] },
+        { "id": "u20l3s7", "rom": "Man kaar kardam.", "en": "I worked.", "fa": "من کار کردم." }
+      ],
+      "contrasts": [
+        { "prompt": "Ask an elder \"what did you say?\".", "right": "Shomaa chi goftin?", "wrong": "Shomaa chi gofti?", "why": "Shomaa takes -in. The -i ending goes with to." }
+      ]
+    },
+    {
+      "id": "u20l4",
+      "title": "I gave, I bought, I slept",
+      "intro": "More everyday past verbs: dadam, gereftam, kharidam, khaabidam, khoondam, neveshtam. Kharidam (bought) and khordam (ate) are one vowel apart.",
+      "teach": ["kardin", "dadam", "gereftam", "kharidam", "khaabidam", "khoondam", "neveshtam"],
+      "sentences": [
+        { "id": "u20l4s1", "rom": "Shomaa chikaar kardin?", "en": "What did you do?", "fa": "شما چیکار کردین؟", "faAccept": ["شما چکار کردید؟"] },
+        { "id": "u20l4s2", "rom": "Shirini dadam.", "en": "I gave the sweets.", "fa": "شیرینی دادم." },
+        { "id": "u20l4s3", "rom": "Man ghahve gereftam.", "en": "I got a coffee.", "fa": "من قهوه گرفتم." },
+        { "id": "u20l4s4", "rom": "Man shirini kharidam.", "en": "I bought sweets.", "fa": "من شیرینی خریدم." },
+        { "id": "u20l4s5", "rom": "Man dirooz khaabidam.", "en": "I slept yesterday.", "fa": "من دیروز خوابیدم." },
+        { "id": "u20l4s6", "rom": "Man ketaab khoondam.", "en": "I read a book.", "fa": "من کتاب خوندم.", "faAccept": ["من کتاب خواندم"] },
+        { "id": "u20l4s7", "rom": "Man payaam neveshtam.", "en": "I wrote a message.", "fa": "من پیام نوشتم." }
+      ],
+      "contrasts": [
+        { "prompt": "Say \"I bought sweets\".", "right": "Shirini kharidam", "wrong": "Shirini khordam", "why": "Kharidam is bought. Khordam is ate. One vowel apart." }
+      ]
+    },
+    {
+      "id": "u20l5",
+      "title": "Yesterday, last year, last night",
+      "intro": "Time words point the verb to the past: dirooz, pariruz, dishab, paarsaal. Compare dishab (last night) with emshab (tonight).",
+      "teach": ["pariruz", "dishab", "emshab", "emsaal", "paarsaal", "gozashte", "ghablan"],
+      "sentences": [
+        { "id": "u20l5s1", "rom": "Pariruz khaane budam.", "en": "The day before yesterday I was at home.", "fa": "پریروز خونه بودم.", "faAccept": ["پریروز خانه بودم"] },
+        { "id": "u20l5s2", "rom": "Dishab khoob khaabidam.", "en": "I slept well last night.", "fa": "دیشب خوب خوابیدم." },
+        { "id": "u20l5s3", "rom": "Emshab miyaam.", "en": "I'll come tonight.", "fa": "امشب میام.", "faAccept": ["امشب می‌ام"] },
+        { "id": "u20l5s4", "rom": "Emsaal Iraan raftam.", "en": "This year I went to Iran.", "fa": "امسال ایران رفتم." },
+        { "id": "u20l5s5", "rom": "Paarsaal Aamrikaa budam.", "en": "Last year I was in America.", "fa": "پارسال آمریکا بودم.", "faAccept": ["پارسال امریکا بودم"] },
+        { "id": "u20l5s6", "rom": "Hafte-ye gozashte kaar daashtam.", "en": "Last week I had work.", "fa": "هفته‌ی گذشته کار داشتم.", "faAccept": ["هفته گذشته کار داشتم"] },
+        { "id": "u20l5s7", "rom": "Ghablan unjaa raftam.", "en": "I've been there before.", "fa": "قبلا اونجا رفتم.", "faAccept": ["قبلاً آنجا رفتم"] }
+      ],
+      "contrasts": [
+        { "prompt": "Say \"last night\".", "right": "dishab", "wrong": "emshab", "why": "Dishab is last night. Emshab is tonight." }
+      ]
+    }
+  ],
+
+  "dialogues": [
+    {
+      "id": "rp-yesterday",
+      "title": "What did you do yesterday?",
+      "scene": "Over tea, an aunt asks about your weekend.",
+      "level": "u20l5",
+      "nodes": [
+        { "id": "start", "t": "narr", "text": "Over tea, your aunt asks about your weekend.", "next": "h1" },
+        { "id": "h1", "t": "host", "rom": "Dirooz chikaar kardin?", "en": "What did you do yesterday?", "fa": "دیروز چیکار کردین؟", "next": "t1" },
+        {
+          "id": "t1",
+          "t": "type",
+          "prompt": "Say yesterday you were at home.",
+          "target": "Dirooz khaane budam.",
+          "accept": ["Man dirooz khaane budam", "Khaane budam"],
+          "en": "Yesterday I was at home.",
+          "fa": "دیروز خونه بودم.",
+          "faAccept": ["من دیروز خونه بودم", "خونه بودم", "دیروز خانه بودم"],
+          "hint": "dirooz + khaane + budam",
+          "traps": [{ "wrong": "hastam", "why": "Hastam is I am now. Yesterday takes budam." }],
+          "next": "h2"
+        },
+        { "id": "h2", "t": "host", "rom": "Kaar daashtin?", "en": "Did you have work?", "fa": "کار داشتین؟", "next": "c1" },
+        {
+          "id": "c1",
+          "t": "choose",
+          "prompt": "Say yes, you had things to do.",
+          "options": [
+            { "rom": "Baleh, kaar daashtam.", "grade": "best", "say": "Right. Daashtam is I had." },
+            { "rom": "Baleh, kaar daashtin.", "grade": "bad", "say": "Daashtin is you, polite. About yourself: daashtam." },
+            { "rom": "Baleh, kaar daaram.", "grade": "bad", "say": "Daaram is I have, now. Yesterday: daashtam." }
+          ],
+          "next": "h3"
+        },
+        { "id": "h3", "t": "host", "rom": "Shaam chi khordin?", "en": "What did you have for dinner?", "fa": "شام چی خوردین؟", "next": "t2" },
+        {
+          "id": "t2",
+          "t": "type",
+          "prompt": "Say you had rice.",
+          "target": "Polo khordam.",
+          "accept": ["Man polo khordam", "Shaam polo khordam"],
+          "en": "I had rice.",
+          "fa": "پلو خوردم.",
+          "faAccept": ["من پلو خوردم", "شام پلو خوردم"],
+          "hint": "polo + khordam",
+          "traps": [{ "wrong": "mikhoram", "why": "Mikhoram is I eat. Last night's dinner: khordam." }],
+          "next": "h4"
+        },
+        { "id": "h4", "t": "host", "rom": "Khoob! Emshab miyaayin?", "en": "Good! Are you coming tonight?", "fa": "خوب! امشب میاین؟", "next": "c2" },
+        {
+          "id": "c2",
+          "t": "choose",
+          "prompt": "Say yes, you'll come tonight.",
+          "options": [
+            { "rom": "Baleh, emshab miyaam.", "grade": "best", "say": "Right. Emshab is tonight." },
+            { "rom": "Baleh, dishab miyaam.", "grade": "bad", "say": "Dishab is last night. Tonight is emshab." },
+            { "rom": "Baleh, emshab umadam.", "grade": "bad", "say": "Umadam is I came, past. Tonight hasn't happened yet: miyaam." }
+          ],
+          "next": "end"
+        },
+        { "id": "end", "t": "end", "text": "You told her where you were, what you ate, and when you'd be back." }
+      ]
+    },
+    {
+      "id": "rp-last-year",
+      "title": "Where were you last year?",
+      "scene": "A cousin asks about your travels.",
+      "level": "u20l5",
+      "nodes": [
+        { "id": "start", "t": "narr", "text": "A cousin sits next to you and asks about your travels.", "next": "h1" },
+        { "id": "h1", "t": "host", "rom": "Paarsaal kojaa budin?", "en": "Where were you last year?", "fa": "پارسال کجا بودین؟", "next": "c1" },
+        {
+          "id": "c1",
+          "t": "choose",
+          "prompt": "Say you were in America.",
+          "options": [
+            { "rom": "Paarsaal Aamrikaa budam.", "grade": "best", "say": "Right. Paarsaal is last year, budam is I was." },
+            { "rom": "Paarsaal Aamrikaa hastam.", "grade": "bad", "say": "Hastam is I am. Last year: budam." },
+            { "rom": "Emsaal Aamrikaa budam.", "grade": "bad", "say": "Emsaal is this year. Last year is paarsaal." }
+          ],
+          "next": "h2"
+        },
+        { "id": "h2", "t": "host", "rom": "Aali! Emsaal Iraan umadin?", "en": "Excellent! Did you come to Iran this year?", "fa": "عالی! امسال ایران اومدین؟", "next": "t1" },
+        {
+          "id": "t1",
+          "t": "type",
+          "prompt": "Say yes, you came to Iran this year.",
+          "target": "Baleh, emsaal Iraan umadam.",
+          "accept": ["Emsaal Iraan umadam", "Aare, emsaal umadam"],
+          "en": "Yes, I came to Iran this year.",
+          "fa": "بله، امسال ایران اومدم.",
+          "faAccept": ["امسال ایران اومدم", "آره، امسال اومدم", "بله، امسال ایران آمدم"],
+          "hint": "baleh + emsaal + Iraan + umadam",
+          "traps": [{ "wrong": "miyaam", "why": "Miyaam is I come. You already came: umadam." }],
+          "next": "h3"
+        },
+        { "id": "h3", "t": "host", "rom": "Che khoob! Dobaare miyaayin?", "en": "How lovely! Will you come again?", "fa": "چه خوب! دوباره میاین؟", "next": "c2" },
+        {
+          "id": "c2",
+          "t": "choose",
+          "prompt": "Say yes, God willing.",
+          "options": [
+            { "rom": "Baleh, inshaallaah.", "grade": "best", "say": "Right. Yes, God willing." },
+            { "rom": "Baleh, hatman.", "grade": "ok", "say": "Also fine. Yes, definitely." },
+            { "rom": "Baleh, dirooz.", "grade": "bad", "say": "Dirooz is yesterday. That doesn't answer a question about the future." }
+          ],
+          "next": "end"
+        },
+        { "id": "end", "t": "end", "text": "Last year, this year, and next. The three time words that tell your story." }
+      ]
+    }
+  ]
+}

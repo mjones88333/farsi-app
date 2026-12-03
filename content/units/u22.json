@@ -1,0 +1,248 @@
+{
+  "id": "u22",
+  "title": "Objects",
+  "blurb": "Say \"I saw her\", \"give me the book\", \"pass the salt\". The spoken -o and -ro that mark a definite object, and \"for me, for you\".",
+  "review": true,
+  "grammar": [
+    {
+      "id": "g-raa",
+      "title": "The object marker: -o and -ro",
+      "body": "When a thing is specific, \"the tea\" and not just \"tea\", Farsi marks it with *raa*. In speech it is *-o* after a consonant and *-ro* after a vowel, joined to the word with a hyphen.\n\n- *Chaayi-ro khordam.* I drank the tea.\n- *Ketaab-o khoondam.* I read the book.\n- *Aab-o bedin.* Please pass the water.\n\nPeople are always specific, so a person takes it: *Shomaa-ro didam* (I saw you), *Un-o mishnaasam* (I know him or her).\n\nWithout it the noun is general: *Shirini kharidam* is I bought some sweets. *Shirini-ro kharidam* is I bought the sweets."
+    },
+    {
+      "id": "g-for-me",
+      "title": "For me, for you: baraam, baraat",
+      "body": "Add the owner endings to *baraa* (for) and you get *baraam* (for me), *baraat* (for you, informal), *baraash* (for him or her), *baraamoon* (for us), *baraatoon* (for you, polite), *baraashoon* (for them).\n\nPut it before the verb: *Baraatoon chaayi biyaaram.* I'll bring you tea. *Baraam bedin.* Please give it to me.\n\n*Behem* is a short way to say \"to me\": *Behem bedin.*"
+    }
+  ],
+  "items": {
+    "ketaab-o": { "rom": "ketaab-o", "en": "the book (as an object)", "fa": "کتابو", "faAccept": ["کتاب رو", "کتاب را"] },
+    "chaayi-ro": { "rom": "chaayi-ro", "en": "the tea (as an object)", "fa": "چایی رو", "faAccept": ["چاییرو", "چای رو", "چای را", "چایی را"] },
+    "aab-o": { "rom": "aab-o", "en": "the water (as an object)", "fa": "آبو", "faAccept": ["آب رو", "آب را"] },
+    "nun-o": { "rom": "nun-o", "en": "the bread (as an object)", "fa": "نونو", "faAccept": ["نون رو", "نان رو", "نان را"] },
+    "shirini-ro": { "rom": "shirini-ro", "en": "the sweets (as an object)", "fa": "شیرینی رو", "faAccept": ["شیرینیرو", "شیرینی را"] },
+    "mive-ro": { "rom": "mive-ro", "en": "the fruit (as an object)", "fa": "میوه رو", "faAccept": ["میوهرو", "میوه را"] },
+    "gooshi-ro": { "rom": "gooshi-ro", "en": "the phone (as an object)", "fa": "گوشی رو", "faAccept": ["گوشیرو", "گوشی را"] },
+
+    "man-o": { "rom": "man-o", "en": "me (as an object)", "fa": "منو", "faAccept": ["من رو", "مرا"] },
+    "to-ro": { "rom": "to-ro", "en": "you (informal, as an object)", "fa": "تورو", "faAccept": ["تو رو", "ترا", "تو را"], "register": "informal" },
+    "shomaa-ro": { "rom": "shomaa-ro", "en": "you (polite, as an object)", "fa": "شمارو", "faAccept": ["شما رو", "شما را"], "register": "polite" },
+    "un-o": { "rom": "un-o", "en": "him, her (as an object)", "fa": "اونو", "faAccept": ["اون رو", "آن را", "او را"] },
+    "maa-ro": { "rom": "maa-ro", "en": "us (as an object)", "fa": "مارو", "faAccept": ["ما رو", "ما را"] },
+    "unaa-ro": { "rom": "unaa-ro", "en": "them (as an object)", "fa": "اونارو", "faAccept": ["اونا رو", "آنها را"] },
+    "hame-ro": { "rom": "hame-ro", "en": "everyone (as an object)", "fa": "همه رو", "faAccept": ["همرو", "همه را"] },
+
+    "mishnaasam": { "rom": "mishnaasam", "en": "I know (a person)", "fa": "میشناسم", "faAccept": ["می‌شناسم"], "note": "For people and places. For facts, *midoonam*." },
+    "midam": { "rom": "midam", "en": "I give", "fa": "میدم", "faAccept": ["می‌دم", "می‌دهم", "میدهم"] },
+    "bedin": { "rom": "bedin", "en": "give! (polite)", "fa": "بدین", "faAccept": ["بدهید"], "register": "polite", "note": "*Aab-o bedin* is please pass the water." },
+    "begirin": { "rom": "begirin", "en": "take! (polite)", "fa": "بگیرین", "faAccept": ["بگیرید"], "register": "polite" },
+    "bezaarin": { "rom": "bezaarin", "en": "put! (polite)", "fa": "بذارین", "faAccept": ["بگذارید", "بذارید"], "register": "polite" },
+    "biyaarin": { "rom": "biyaarin", "en": "bring! (polite)", "fa": "بیارین", "faAccept": ["بیاورید", "بیارید"], "register": "polite" },
+    "bebarin": { "rom": "bebarin", "en": "take away! (polite)", "fa": "ببرین", "faAccept": ["ببرید"], "register": "polite" },
+
+    "baraam": { "rom": "baraam", "en": "for me", "fa": "برام", "faAccept": ["برایم"] },
+    "baraat": { "rom": "baraat", "en": "for you (informal)", "fa": "برات", "faAccept": ["برایت"], "register": "informal" },
+    "baraash": { "rom": "baraash", "en": "for him, for her", "fa": "براش", "faAccept": ["برایش"] },
+    "baraamoon": { "rom": "baraamoon", "en": "for us", "fa": "برامون", "faAccept": ["برایمان"] },
+    "baraatoon": { "rom": "baraatoon", "en": "for you (polite)", "fa": "براتون", "faAccept": ["برایتان"], "register": "polite" },
+    "baraashoon": { "rom": "baraashoon", "en": "for them", "fa": "براشون", "faAccept": ["برایشان"] },
+    "behem": { "rom": "behem", "en": "to me", "fa": "بهم", "faAccept": ["به من"] },
+
+    "namak": { "rom": "namak", "en": "salt", "fa": "نمک" },
+    "felfel": { "rom": "felfel", "en": "pepper", "fa": "فلفل" },
+    "sabzi": { "rom": "sabzi", "en": "fresh herbs, greens", "fa": "سبزی", "note": "A plate of herbs and radishes served with meals." },
+    "maast": { "rom": "maast", "en": "yogurt", "fa": "ماست" },
+    "torshi": { "rom": "torshi", "en": "pickles", "fa": "ترشی" },
+    "shekar": { "rom": "shekar", "en": "sugar", "fa": "شکر" },
+    "nabaat": { "rom": "nabaat", "en": "rock sugar (for tea)", "fa": "نبات" }
+  },
+
+  "lessons": [
+    {
+      "id": "u22l1",
+      "title": "The tea, the book: -o and -ro",
+      "intro": "A specific thing takes the object marker: -o after a consonant, -ro after a vowel. Chaayi-ro khordam is I drank the tea. Shirini kharidam without it is I bought sweets.",
+      "teach": ["ketaab-o", "chaayi-ro", "aab-o", "nun-o", "shirini-ro", "mive-ro", "gooshi-ro"],
+      "sentences": [
+        { "id": "u22l1s1", "rom": "Chaayi-ro mikhoram.", "en": "I'll drink the tea.", "fa": "چایی رو میخورم.", "faAccept": ["چایی را می‌خورم", "چایی رو می‌خورم"] },
+        { "id": "u22l1s2", "rom": "Ketaab-o khoondam.", "en": "I read the book.", "fa": "کتابو خوندم.", "faAccept": ["کتاب رو خوندم", "کتاب را خواندم"] },
+        { "id": "u22l1s3", "rom": "Aab-o mikhaam.", "en": "I want the water.", "fa": "آبو میخوام.", "faAccept": ["آب رو میخوام", "آب را می‌خواهم"] },
+        { "id": "u22l1s4", "rom": "Nun-o khordam.", "en": "I ate the bread.", "fa": "نونو خوردم.", "faAccept": ["نون رو خوردم", "نان را خوردم"] },
+        { "id": "u22l1s5", "rom": "Shirini-ro kharidam.", "en": "I bought the sweets.", "fa": "شیرینی رو خریدم.", "faAccept": ["شیرینی را خریدم"] },
+        { "id": "u22l1s6", "rom": "Mive-ro dadam.", "en": "I gave the fruit.", "fa": "میوه رو دادم.", "faAccept": ["میوه را دادم"] },
+        { "id": "u22l1s7", "rom": "Gooshi-ro gereftam.", "en": "I took the phone.", "fa": "گوشی رو گرفتم.", "faAccept": ["گوشی را گرفتم"] }
+      ],
+      "contrasts": [
+        { "prompt": "Say \"I bought the sweets\" (those sweets).", "right": "Shirini-ro kharidam", "wrong": "Shirini kharidam", "why": "-ro marks the specific thing. Without it it's just I bought sweets." }
+      ]
+    },
+    {
+      "id": "u22l2",
+      "title": "I saw you, I saw him",
+      "intro": "A person is always specific, so it takes -o or -ro: man-o, shomaa-ro, un-o. Man-o didi? means did you see me?",
+      "teach": ["man-o", "to-ro", "shomaa-ro", "un-o", "maa-ro", "unaa-ro", "hame-ro"],
+      "sentences": [
+        { "id": "u22l2s1", "rom": "Man-o didi?", "en": "Did you see me?", "fa": "منو دیدی؟", "faAccept": ["من رو دیدی؟", "مرا دیدی؟"] },
+        { "id": "u22l2s2", "rom": "Shomaa-ro didam.", "en": "I saw you.", "fa": "شمارو دیدم.", "faAccept": ["شما رو دیدم", "شما را دیدم"] },
+        { "id": "u22l2s3", "rom": "To-ro didam.", "en": "I saw you. (informal)", "fa": "تورو دیدم.", "faAccept": ["تو رو دیدم", "تو را دیدم"] },
+        { "id": "u22l2s4", "rom": "Un-o didam.", "en": "I saw him. / I saw her.", "fa": "اونو دیدم.", "faAccept": ["اون رو دیدم", "او را دیدم"] },
+        { "id": "u22l2s5", "rom": "Maa-ro did.", "en": "He saw us. / She saw us.", "fa": "مارو دید.", "faAccept": ["ما رو دید", "ما را دید"] },
+        { "id": "u22l2s6", "rom": "Unaa-ro didam.", "en": "I saw them.", "fa": "اونارو دیدم.", "faAccept": ["اونا رو دیدم", "آنها را دیدم"] },
+        { "id": "u22l2s7", "rom": "Hame-ro didim.", "en": "We saw everyone.", "fa": "همه رو دیدیم.", "faAccept": ["همه را دیدیم"] }
+      ],
+      "contrasts": [
+        { "prompt": "Say \"I saw you\" to an elder.", "right": "Shomaa-ro didam", "wrong": "Shomaa didam", "why": "A specific person needs -ro, or the sentence doesn't hold together." }
+      ]
+    },
+    {
+      "id": "u22l3",
+      "title": "Give, take, bring, put",
+      "intro": "Commands to shomaa: bedin (give), begirin (take), bezaarin (put), biyaarin (bring), bebarin (take away). With the object marker: aab-o bedin.",
+      "teach": ["mishnaasam", "midam", "bedin", "begirin", "bezaarin", "biyaarin", "bebarin"],
+      "sentences": [
+        { "id": "u22l3s1", "rom": "Man-o mishnaasin?", "en": "Do you know me?", "fa": "منو میشناسین؟", "faAccept": ["من رو می‌شناسید؟"] },
+        { "id": "u22l3s2", "rom": "Shomaa-ro mishnaasam.", "en": "I know you.", "fa": "شمارو میشناسم.", "faAccept": ["شما رو می‌شناسم", "شما را می‌شناسم"] },
+        { "id": "u22l3s3", "rom": "Chaayi-ro midam.", "en": "I'll give you the tea.", "fa": "چایی رو میدم.", "faAccept": ["چایی را می‌دهم", "چایی رو می‌دم"] },
+        { "id": "u22l3s4", "rom": "Aab-o bedin.", "en": "Please pass the water.", "fa": "آبو بدین.", "faAccept": ["آب رو بدین", "آب را بدهید"] },
+        { "id": "u22l3s5", "rom": "Ghahve-ro begirin.", "en": "Please take the coffee.", "fa": "قهوه رو بگیرین.", "faAccept": ["قهوه را بگیرید"] },
+        { "id": "u22l3s6", "rom": "Sofre-ro bezaarin.", "en": "Please put the cloth down.", "fa": "سفره رو بذارین.", "faAccept": ["سفره را بگذارید", "سفره رو بذارید"] },
+        { "id": "u22l3s7", "rom": "Zarf-o bebarin, ketaab-o biyaarin.", "en": "Take the dishes away, bring the book.", "fa": "ظرفو ببرین، کتابو بیارین.", "faAccept": ["ظرف رو ببرین، کتاب رو بیارین", "ظرف را ببرید، کتاب را بیاورید"] }
+      ],
+      "contrasts": [
+        { "prompt": "Ask a guest to bring the book.", "right": "Ketaab-o biyaarin", "wrong": "Ketaab-o miyaarin", "why": "Biyaarin is the command. Miyaarin is you bring." }
+      ]
+    },
+    {
+      "id": "u22l4",
+      "title": "For me, for you, for them",
+      "intro": "Baraam is for me, baraat for you (informal), baraatoon for you (polite). Put it before the verb: baraam bedin.",
+      "teach": ["baraam", "baraat", "baraash", "baraamoon", "baraatoon", "baraashoon", "behem"],
+      "sentences": [
+        { "id": "u22l4s1", "rom": "Baraam bedin.", "en": "Please give it to me.", "fa": "برام بدین.", "faAccept": ["برایم بدهید"] },
+        { "id": "u22l4s2", "rom": "Baraat miyaaram.", "en": "I'll bring it for you.", "fa": "برات میارم.", "faAccept": ["برایت می‌آورم"] },
+        { "id": "u22l4s3", "rom": "Baraash gereftam.", "en": "I got it for him. / I got it for her.", "fa": "براش گرفتم.", "faAccept": ["برایش گرفتم"] },
+        { "id": "u22l4s4", "rom": "Baraamoon chaayi biyaarin.", "en": "Please bring us some tea.", "fa": "برامون چایی بیارین.", "faAccept": ["برایمان چای بیاورید"] },
+        { "id": "u22l4s5", "rom": "Baraatoon shirini kharidam.", "en": "I bought sweets for you.", "fa": "براتون شیرینی خریدم.", "faAccept": ["برایتان شیرینی خریدم"] },
+        { "id": "u22l4s6", "rom": "Baraashoon ghahve dadam.", "en": "I gave them coffee.", "fa": "براشون قهوه دادم.", "faAccept": ["برایشان قهوه دادم"] },
+        { "id": "u22l4s7", "rom": "Behem bedin.", "en": "Please give it to me.", "fa": "بهم بدین.", "faAccept": ["به من بدهید"] }
+      ],
+      "contrasts": [
+        { "prompt": "Ask an elder to bring tea for you.", "right": "Baraam chaayi biyaarin", "wrong": "Baraat chaayi biyaarin", "why": "Baraam is for me. Baraat is for you." }
+      ]
+    },
+    {
+      "id": "u22l5",
+      "title": "Pass the salt",
+      "intro": "Salt, pepper, herbs, yogurt, pickles, sugar. Ask for them with mishe or bedin, and add the marker if you mean the one in front of you.",
+      "teach": ["namak", "felfel", "sabzi", "maast", "torshi", "shekar", "nabaat"],
+      "sentences": [
+        { "id": "u22l5s1", "rom": "Namak mishe?", "en": "Could I have the salt?", "fa": "نمک میشه؟", "faAccept": ["نمک می‌شه؟"] },
+        { "id": "u22l5s2", "rom": "Felfel ham mishe?", "en": "Could I have pepper too?", "fa": "فلفل هم میشه؟", "faAccept": ["فلفل هم می‌شه؟"] },
+        { "id": "u22l5s3", "rom": "Sabzi befarmaayin.", "en": "Please, have some herbs.", "fa": "سبزی بفرمایین.", "faAccept": ["سبزی بفرمایید"] },
+        { "id": "u22l5s4", "rom": "Maast daarin?", "en": "Do you have any yogurt?", "fa": "ماست دارین؟", "faAccept": ["ماست دارید؟"] },
+        { "id": "u22l5s5", "rom": "Torshi khoshmaze-s.", "en": "The pickles are delicious.", "fa": "ترشی خوشمزه‌ست.", "faAccept": ["ترشی خوشمزه است", "ترشی خوشمزه"] },
+        { "id": "u22l5s6", "rom": "Shekar kam, lotfan.", "en": "Little sugar, please.", "fa": "شکر کم، لطفا." },
+        { "id": "u22l5s7", "rom": "Nabaat baraam biyaarin.", "en": "Please bring me some rock sugar.", "fa": "نبات برام بیارین.", "faAccept": ["نبات برایم بیاورید"] }
+      ],
+      "contrasts": [
+        { "prompt": "Say \"little sugar, please\".", "right": "Shekar kam, lotfan", "wrong": "Shekar ziyaad, lotfan", "why": "Kam is little. Ziyaad is a lot." }
+      ]
+    }
+  ],
+
+  "dialogues": [
+    {
+      "id": "rp-pass-the-salt",
+      "title": "Pass the salt",
+      "scene": "At dinner, the salt is at the other end of the table.",
+      "level": "u22l5",
+      "nodes": [
+        { "id": "start", "t": "narr", "text": "At dinner, the salt is at the other end of the table.", "next": "c1" },
+        {
+          "id": "c1",
+          "t": "choose",
+          "prompt": "Ask for the salt, politely.",
+          "options": [
+            { "rom": "Bebakhshin, namak mishe?", "grade": "best", "say": "Right. Excuse me, then the request." },
+            { "rom": "Namak mishe?", "grade": "ok", "say": "Fine, but start with bebakhshin." },
+            { "rom": "Bebakhsh, namak mishe?", "grade": "bad", "say": "Bebakhsh is informal. With your host, bebakhshin." }
+          ],
+          "next": "h1"
+        },
+        { "id": "h1", "t": "host", "rom": "Befarmaayin. Felfel ham mikhaayin?", "en": "Here you are. Do you want pepper too?", "fa": "بفرمایین. فلفل هم میخواین؟", "next": "t1" },
+        {
+          "id": "t1",
+          "t": "type",
+          "prompt": "Say no thanks, and ask them to pass the bread.",
+          "target": "Mersi, nun-o bedin.",
+          "accept": ["Nun-o bedin, lotfan", "Na, mersi, nun-o bedin"],
+          "en": "No thanks, please pass the bread.",
+          "fa": "مرسی، نونو بدین.",
+          "faAccept": ["مرسی، نون رو بدین", "نونو بدین، لطفا", "نه، مرسی، نونو بدین", "مرسی، نان را بدهید"],
+          "hint": "mersi + nun-o + bedin",
+          "next": "h2"
+        },
+        { "id": "h2", "t": "host", "rom": "Befarmaayin. Torshi ham?", "en": "Here. Pickles too?", "fa": "بفرمایین. ترشی هم؟", "next": "c2" },
+        {
+          "id": "c2",
+          "t": "choose",
+          "prompt": "Say thanks, just a little.",
+          "options": [
+            { "rom": "Mersi, kam, lotfan.", "grade": "best", "say": "Right. Thanks, just a little." },
+            { "rom": "Mersi, ye kam.", "grade": "ok", "say": "Fine, but lotfan is a gentler way to ask." },
+            { "rom": "Khodaahaafez.", "grade": "bad", "say": "That's goodbye. You're in the middle of dinner." }
+          ],
+          "next": "end"
+        },
+        { "id": "end", "t": "end", "text": "You asked for the salt and the bread without once pointing. That's the table at its most polite." }
+      ]
+    },
+    {
+      "id": "rp-who-is-that",
+      "title": "Do you know him?",
+      "scene": "At a family party, a relative points at someone across the room.",
+      "level": "u22l4",
+      "nodes": [
+        { "id": "start", "t": "narr", "text": "At a family party, a relative points at a man across the room.", "next": "h1" },
+        { "id": "h1", "t": "host", "rom": "Un-o mishnaasin?", "en": "Do you know him?", "fa": "اونو میشناسین؟", "next": "c1" },
+        {
+          "id": "c1",
+          "t": "choose",
+          "prompt": "Say no, you don't know him.",
+          "options": [
+            { "rom": "Na, un-o nemishnaasam.", "grade": "best", "say": "Right. Un-o, then nemishnaasam." },
+            { "rom": "Na, un-o nemishnaasin.", "grade": "bad", "say": "Nemishnaasin is you. About yourself: nemishnaasam." },
+            { "rom": "Na, man-o nemishnaasam.", "grade": "bad", "say": "Man-o is me. You're talking about him: un-o." }
+          ],
+          "next": "h2"
+        },
+        { "id": "h2", "t": "host", "rom": "Pesar-e amoo-ye man-e. Baraatoon ta'rif mikonam.", "en": "He's my uncle's son. I'll tell you about him.", "fa": "پسر عموی منه. براتون تعریف میکنم.", "next": "t1" },
+        {
+          "id": "t1",
+          "t": "type",
+          "prompt": "Say you saw him yesterday.",
+          "target": "Dirooz un-o didam.",
+          "accept": ["Un-o dirooz didam"],
+          "en": "I saw him yesterday.",
+          "fa": "دیروز اونو دیدم.",
+          "faAccept": ["اونو دیروز دیدم", "دیروز اون رو دیدم", "دیروز او را دیدم"],
+          "hint": "dirooz + un-o + didam",
+          "next": "h3"
+        },
+        { "id": "h3", "t": "host", "rom": "Aahaa! Pas salaam beresoonin.", "en": "I see! Then give him my regards.", "fa": "آها! پس سلام برسونین.", "next": "c2" },
+        {
+          "id": "c2",
+          "t": "choose",
+          "prompt": "Say you will.",
+          "options": [
+            { "rom": "Cheshm, hatman.", "grade": "best", "say": "Right. Of course." },
+            { "rom": "Nemishe, bebakhshin.", "grade": "bad", "say": "That says it's not possible. Passing on regards is easy." },
+            { "rom": "Khaste nabaashin.", "grade": "bad", "say": "That's for someone who has been working. She asked you to pass on regards." }
+          ],
+          "next": "end"
+        },
+        { "id": "end", "t": "end", "text": "You said who you knew, who you had seen, and promised to pass on regards. Objects, all marked." }
+      ]
+    }
+  ]
+}

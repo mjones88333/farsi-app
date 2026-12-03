@@ -1,0 +1,275 @@
+{
+  "id": "u23",
+  "title": "Getting around",
+  "blurb": "Take a taxi, follow directions, ask what a fare costs, and say you're lost without panic.",
+  "review": true,
+  "grammar": [
+    {
+      "id": "g-taxi",
+      "title": "Talking to a taxi driver",
+      "body": "Give the place and add *lotfan*: *Fordgaah, lotfan.* Ask the fare before you start: *Kerayeh chande?* Tell him to go slowly with *aahesteh berin* and where to stop with *hamin-jaa negah daarin*.\n\nMoney is in *toomaan*, and people quote it in thousands: *bist hezaar toomaan* is twenty thousand tomans, written as 200,000 rial. A million is *meelyoon*.\n\nTo bargain, say the price is a bit much: *Ye kam gerun-e, kamtar mishe?* Drivers expect it, with a smile."
+    },
+    {
+      "id": "g-directions",
+      "title": "Following directions",
+      "body": "*Mostaghim* is straight, *raast* is right, *chap* is left. *Bepichin* means turn, from *pichidan*.\n\nYou'll hear a lot of *chaharraah* (crossroads): *Mostaghim berin, ba'd bepichin chap.* Go straight, then turn left.\n\nIf you're lost, say *Gom shodam* (I'm lost, literally I became lost). *Shodam* is the past of *misham* from Unit 13.\n\n*Peyaade* is on foot and *savaar* is riding: *Man peyaade miram.* I'm walking."
+    }
+  ],
+  "items": {
+    "taaksi": { "rom": "taaksi", "en": "taxi", "fa": "تاکسی" },
+    "otobus": { "rom": "otobus", "en": "bus", "fa": "اتوبوس" },
+    "metro": { "rom": "metro", "en": "metro, subway", "fa": "مترو" },
+    "maashin": { "rom": "maashin", "en": "car", "fa": "ماشین" },
+    "istgaah": { "rom": "istgaah", "en": "station, stop", "fa": "ایستگاه" },
+    "khiyaabaan": { "rom": "khiyaabaan", "en": "street, avenue", "fa": "خیابون", "faAccept": ["خیابان"], "note": "Written *khiyaabaan*, spoken *khiyaabun*." },
+    "kooche": { "rom": "kooche", "en": "alley, side street", "fa": "کوچه" },
+
+    "bepichin": { "rom": "bepichin", "en": "turn! (polite)", "fa": "بپیچین", "faAccept": ["بپیچید"], "register": "polite" },
+    "chaharraah": { "rom": "chaharraah", "en": "crossroads", "fa": "چهارراه", "faAccept": ["چهار راه"] },
+    "taraf": { "rom": "taraf", "en": "side, direction", "fa": "طرف", "note": "*Az in taraf* is this way." },
+    "hamin-jaa": { "rom": "hamin-jaa", "en": "right here", "fa": "همین‌جا", "faAccept": ["همینجا", "همین جا"] },
+    "negah-daarin": { "rom": "negah daarin", "en": "stop! (hold it)", "fa": "نگه دارین", "faAccept": ["نگه دارید"], "register": "polite", "note": "What you tell a taxi driver when you want to stop." },
+    "peyaade": { "rom": "peyaade", "en": "on foot", "fa": "پیاده" },
+    "savaar": { "rom": "savaar", "en": "riding, on board", "fa": "سوار", "note": "*Savaar misham* is I get in." },
+
+    "pool": { "rom": "pool", "en": "money", "fa": "پول" },
+    "toomaan": { "rom": "toomaan", "en": "toman (a unit of money)", "fa": "تومان", "faAccept": ["تومن"], "note": "One toman is ten rials. People say prices in tomans." },
+    "kerayeh": { "rom": "kerayeh", "en": "fare, rent", "fa": "کرایه" },
+    "baaghi": { "rom": "baaghi", "en": "change, the rest", "fa": "باقی", "note": "*Baaghi laazem nist* is keep the change." },
+    "naghd": { "rom": "naghd", "en": "cash", "fa": "نقد" },
+    "kart": { "rom": "kart", "en": "card", "fa": "کارت" },
+    "hezaar": { "rom": "hezaar", "en": "thousand", "fa": "هزار" },
+
+    "meelyoon": { "rom": "meelyoon", "en": "million", "fa": "میلیون" },
+    "gerun": { "rom": "gerun", "en": "expensive", "fa": "گرون", "faAccept": ["گران"], "note": "Written *geraan*, spoken *gerun*." },
+    "arzun": { "rom": "arzun", "en": "cheap", "fa": "ارزون", "faAccept": ["ارزان"], "note": "Written *arzaan*, spoken *arzun*." },
+    "tond": { "rom": "tond", "en": "fast", "fa": "تند" },
+    "aahesteh": { "rom": "aahesteh", "en": "slowly", "fa": "آهسته" },
+    "bedoon": { "rom": "bedoon", "en": "without", "fa": "بدون" },
+    "mosaafer": { "rom": "mosaafer", "en": "traveller, passenger", "fa": "مسافر" },
+
+    "masjed": { "rom": "masjed", "en": "mosque", "fa": "مسجد" },
+    "park": { "rom": "park", "en": "park", "fa": "پارک" },
+    "pomp-benzin": { "rom": "pomp-benzin", "en": "petrol station", "fa": "پمپ بنزین", "faAccept": ["پمپ‌بنزین", "پمپبنزین"] },
+    "terminaal": { "rom": "terminaal", "en": "bus terminal", "fa": "ترمینال" },
+    "naghshe": { "rom": "naghshe", "en": "map", "fa": "نقشه" },
+    "adres": { "rom": "adres", "en": "address", "fa": "آدرس" },
+    "gom": { "rom": "gom", "en": "lost", "fa": "گم", "note": "*Gom shodam* is I'm lost." }
+  },
+
+  "lessons": [
+    {
+      "id": "u23l1",
+      "title": "Taxi, bus, metro, car",
+      "intro": "Ways to get around, and places on the road: street, alley, station. Baa means by: baa otobus miram.",
+      "teach": ["taaksi", "otobus", "metro", "maashin", "istgaah", "khiyaabaan", "kooche"],
+      "sentences": [
+        { "id": "u23l1s1", "rom": "Taaksi kojaast?", "en": "Where is the taxi?", "fa": "تاکسی کجاست؟" },
+        { "id": "u23l1s2", "rom": "Man baa otobus miram.", "en": "I'm going by bus.", "fa": "من با اتوبوس میرم.", "faAccept": ["من با اتوبوس می‌رم"] },
+        { "id": "u23l1s3", "rom": "Metro nazdik-e.", "en": "The metro is close.", "fa": "مترو نزدیکه.", "faAccept": ["مترو نزدیک است"] },
+        { "id": "u23l1s4", "rom": "Maashin daarin?", "en": "Do you have a car?", "fa": "ماشین دارین؟", "faAccept": ["ماشین دارید؟"] },
+        { "id": "u23l1s5", "rom": "Istgaah door-e?", "en": "Is the station far?", "fa": "ایستگاه دوره؟", "faAccept": ["ایستگاه دور است؟"] },
+        { "id": "u23l1s6", "rom": "Khiyaabaan baaz-e.", "en": "The street is open.", "fa": "خیابون بازه.", "faAccept": ["خیابان باز است"] },
+        { "id": "u23l1s7", "rom": "Kooche nazdik-e.", "en": "The alley is close.", "fa": "کوچه نزدیکه.", "faAccept": ["کوچه نزدیک است"] }
+      ],
+      "contrasts": [
+        { "prompt": "Say \"I'm going by bus\".", "right": "Baa otobus miram", "wrong": "Otobus miram", "why": "Baa means by. Without it the means has no preposition." }
+      ]
+    },
+    {
+      "id": "u23l2",
+      "title": "Turn left, stop here",
+      "intro": "Bepichin is turn, chaharraah is crossroads. Hamin-jaa negah daarin is what you tell a taxi driver to stop. Peyaade is on foot.",
+      "teach": ["bepichin", "chaharraah", "taraf", "hamin-jaa", "negah-daarin", "peyaade", "savaar"],
+      "sentences": [
+        { "id": "u23l2s1", "rom": "Bepichin chap.", "en": "Turn left.", "fa": "بپیچین چپ.", "faAccept": ["بپیچید چپ"] },
+        { "id": "u23l2s2", "rom": "Chaharraah, ba'd raast.", "en": "At the crossroads, then right.", "fa": "چهارراه، بعد راست.", "faAccept": ["چهار راه، بعد راست"] },
+        { "id": "u23l2s3", "rom": "Az in taraf.", "en": "This way.", "fa": "از این طرف." },
+        { "id": "u23l2s4", "rom": "Hamin-jaa negah daarin.", "en": "Stop right here, please.", "fa": "همین‌جا نگه دارین.", "faAccept": ["همینجا نگه دارید", "همین جا نگه دارید"] },
+        { "id": "u23l2s5", "rom": "Man peyaade miram.", "en": "I'm walking.", "fa": "من پیاده میرم.", "faAccept": ["من پیاده می‌رم"] },
+        { "id": "u23l2s6", "rom": "Man savaar misham.", "en": "I'm getting in.", "fa": "من سوار میشم.", "faAccept": ["من سوار می‌شم"] },
+        { "id": "u23l2s7", "rom": "Mostaghim berin.", "en": "Go straight on.", "fa": "مستقیم برین.", "faAccept": ["مستقیم بروید"] }
+      ],
+      "contrasts": [
+        { "prompt": "Tell the driver to stop here.", "right": "Hamin-jaa negah daarin", "wrong": "Hamin-jaa miyaarin", "why": "Negah daarin is hold it, stop. Miyaarin is you bring." }
+      ]
+    },
+    {
+      "id": "u23l3",
+      "title": "How much is the fare?",
+      "intro": "Prices are in toomaan, said in thousands: dah hezaar toomaan is ten thousand tomans. Kerayeh is a fare, baaghi the change.",
+      "teach": ["pool", "toomaan", "kerayeh", "baaghi", "naghd", "kart", "hezaar"],
+      "sentences": [
+        { "id": "u23l3s1", "rom": "Pool daaram.", "en": "I have money.", "fa": "پول دارم." },
+        { "id": "u23l3s2", "rom": "Chand toomaan?", "en": "How many tomans?", "fa": "چند تومان؟", "faAccept": ["چند تومن؟"] },
+        { "id": "u23l3s3", "rom": "Kerayeh chande?", "en": "How much is the fare?", "fa": "کرایه چنده؟", "faAccept": ["کرایه چند است؟"] },
+        { "id": "u23l3s4", "rom": "Baaghi laazem nist.", "en": "Keep the change.", "fa": "باقی لازم نیست." },
+        { "id": "u23l3s5", "rom": "Naghd daaram.", "en": "I have cash.", "fa": "نقد دارم." },
+        { "id": "u23l3s6", "rom": "Kart daarin?", "en": "Do you take a card? (Do you have a card?)", "fa": "کارت دارین؟", "faAccept": ["کارت دارید؟"] },
+        { "id": "u23l3s7", "rom": "Dah hezaar toomaan.", "en": "Ten thousand tomans.", "fa": "ده هزار تومان.", "faAccept": ["ده هزار تومن"] }
+      ],
+      "contrasts": [
+        { "prompt": "Ask the fare.", "right": "Kerayeh chande?", "wrong": "Kerayeh kojaast?", "why": "Chand-e? asks how much. Kojaast? asks where." }
+      ]
+    },
+    {
+      "id": "u23l4",
+      "title": "Expensive, cheap, fast, slow",
+      "intro": "Gerun is expensive and arzun is cheap. Tell a driver aahesteh berin to go slowly. Meelyoon is a million.",
+      "teach": ["meelyoon", "gerun", "arzun", "tond", "aahesteh", "bedoon", "mosaafer"],
+      "sentences": [
+        { "id": "u23l4s1", "rom": "Do meelyoon toomaan.", "en": "Two million tomans.", "fa": "دو میلیون تومان.", "faAccept": ["دو میلیون تومن"] },
+        { "id": "u23l4s2", "rom": "Gerun-e!", "en": "It's expensive!", "fa": "گرونه!", "faAccept": ["گران است!"] },
+        { "id": "u23l4s3", "rom": "Arzun-e.", "en": "It's cheap.", "fa": "ارزونه.", "faAccept": ["ارزان است"] },
+        { "id": "u23l4s4", "rom": "Tond narin.", "en": "Don't go fast.", "fa": "تند نرین.", "faAccept": ["تند نروید"] },
+        { "id": "u23l4s5", "rom": "Aahesteh berin.", "en": "Go slowly.", "fa": "آهسته برین.", "faAccept": ["آهسته بروید"] },
+        { "id": "u23l4s6", "rom": "Bedoon-e zahmat.", "en": "Without any trouble.", "fa": "بدون زحمت.", "faAccept": ["بدون زحمته"] },
+        { "id": "u23l4s7", "rom": "Mosaafer hastam.", "en": "I'm a traveller.", "fa": "مسافر هستم.", "faAccept": ["مسافرم"] }
+      ],
+      "contrasts": [
+        { "prompt": "Tell the driver to go slowly.", "right": "Aahesteh berin", "wrong": "Tond berin", "why": "Aahesteh is slowly. Tond is fast." }
+      ]
+    },
+    {
+      "id": "u23l5",
+      "title": "I'm lost",
+      "intro": "Landmarks and what to say when you don't know where you are. Gom shodam means I'm lost.",
+      "teach": ["masjed", "park", "pomp-benzin", "terminaal", "naghshe", "adres", "gom"],
+      "sentences": [
+        { "id": "u23l5s1", "rom": "Masjed kojaast?", "en": "Where is the mosque?", "fa": "مسجد کجاست؟" },
+        { "id": "u23l5s2", "rom": "Park nazdik-e.", "en": "The park is close.", "fa": "پارک نزدیکه.", "faAccept": ["پارک نزدیک است"] },
+        { "id": "u23l5s3", "rom": "Pomp-benzin door-e.", "en": "The petrol station is far.", "fa": "پمپ بنزین دوره.", "faAccept": ["پمپ بنزین دور است"] },
+        { "id": "u23l5s4", "rom": "Terminaal kojaast?", "en": "Where is the terminal?", "fa": "ترمینال کجاست؟" },
+        { "id": "u23l5s5", "rom": "Naghshe daarin?", "en": "Do you have a map?", "fa": "نقشه دارین؟", "faAccept": ["نقشه دارید؟"] },
+        { "id": "u23l5s6", "rom": "Adres-e shomaa chiye?", "en": "What is your address?", "fa": "آدرس شما چیه؟", "faAccept": ["آدرس شما چیست؟"] },
+        { "id": "u23l5s7", "rom": "Gom shodam.", "en": "I'm lost.", "fa": "گم شدم." }
+      ],
+      "contrasts": [
+        { "prompt": "Say \"I'm lost\".", "right": "Gom shodam", "wrong": "Gom hastam", "why": "You became lost: shodam, the past of misham." }
+      ]
+    }
+  ],
+
+  "dialogues": [
+    {
+      "id": "rp-taxi",
+      "title": "In a taxi",
+      "scene": "You flag down a taxi outside the station and ask the fare.",
+      "level": "u23l4",
+      "nodes": [
+        { "id": "start", "t": "narr", "text": "You flag down a taxi outside the station. The driver rolls down the window.", "next": "c1" },
+        {
+          "id": "c1",
+          "t": "choose",
+          "prompt": "Greet him and say where you're going.",
+          "options": [
+            { "rom": "Salaam. Fordgaah, lotfan.", "grade": "best", "say": "Right. Greeting, place, lotfan." },
+            { "rom": "Fordgaah.", "grade": "ok", "say": "Understood, but a greeting and lotfan are friendlier." },
+            { "rom": "Khodaahaafez. Fordgaah.", "grade": "bad", "say": "That's goodbye. Greet him with salaam." }
+          ],
+          "next": "h1"
+        },
+        { "id": "h1", "t": "host", "rom": "Salaam. Befarmaayin.", "en": "Hello. Please, get in.", "fa": "سلام. بفرمایین.", "next": "t1" },
+        {
+          "id": "t1",
+          "t": "type",
+          "prompt": "Ask how much the fare is.",
+          "target": "Kerayeh chande?",
+          "accept": ["Kerayeh chande", "Bebakhshin, kerayeh chande?"],
+          "en": "How much is the fare?",
+          "fa": "کرایه چنده؟",
+          "faAccept": ["کرایه چند است؟", "ببخشین، کرایه چنده؟"],
+          "hint": "kerayeh + chand-e",
+          "next": "h2"
+        },
+        { "id": "h2", "t": "host", "rom": "Bist hezaar toomaan.", "en": "Twenty thousand tomans.", "fa": "بیست هزار تومان.", "next": "c2" },
+        {
+          "id": "c2",
+          "t": "choose",
+          "prompt": "Say it's a bit expensive, and ask for less.",
+          "options": [
+            { "rom": "Ye kam gerun-e, kamtar mishe?", "grade": "best", "say": "Right. A bit much, could it be less?" },
+            { "rom": "Gerun-e.", "grade": "ok", "say": "Fine, but it doesn't ask for anything." },
+            { "rom": "Arzun-e, mersi.", "grade": "bad", "say": "Arzun is cheap. You think it's too much: gerun." }
+          ],
+          "next": "h3"
+        },
+        { "id": "h3", "t": "host", "rom": "Baashe, hejdah hezaar toomaan.", "en": "All right, eighteen thousand tomans.", "fa": "باشه، هجده هزار تومان.", "next": "t2" },
+        {
+          "id": "t2",
+          "t": "type",
+          "prompt": "Say all right, and ask him to go slowly.",
+          "target": "Baashe, aahesteh berin.",
+          "accept": ["Baashe, aahesteh", "Aahesteh berin"],
+          "en": "All right. Please go slowly.",
+          "fa": "باشه، آهسته برین.",
+          "faAccept": ["باشه، آهسته بروید", "آهسته برین"],
+          "hint": "baashe + aahesteh + berin",
+          "traps": [{ "wrong": "tond", "why": "Tond is fast. You want it slowly: aahesteh." }],
+          "next": "end"
+        },
+        { "id": "end", "t": "end", "text": "You gave the place, asked the price, bargained a little and asked him to take care. A normal taxi ride." }
+      ]
+    },
+    {
+      "id": "rp-lost",
+      "title": "I'm lost",
+      "scene": "You're lost in an unfamiliar street and ask a shopkeeper.",
+      "level": "u23l5",
+      "nodes": [
+        { "id": "start", "t": "narr", "text": "You're lost in an unfamiliar street. A shopkeeper looks up from his doorway.", "next": "c1" },
+        {
+          "id": "c1",
+          "t": "choose",
+          "prompt": "Excuse yourself and say you're lost.",
+          "options": [
+            { "rom": "Bebakhshin, gom shodam.", "grade": "best", "say": "Right. Excuse me, I'm lost." },
+            { "rom": "Bebakhshin, gom hastam.", "grade": "bad", "say": "Hastam is I am. You became lost: shodam." },
+            { "rom": "Bebakhsh, gom shodam.", "grade": "bad", "say": "Bebakhsh is informal. With a stranger, bebakhshin." }
+          ],
+          "next": "h1"
+        },
+        { "id": "h1", "t": "host", "rom": "Befarmaayin. Kojaa miyaayin?", "en": "Of course. Where are you going?", "fa": "بفرمایین. کجا میرین؟", "next": "t1" },
+        {
+          "id": "t1",
+          "t": "type",
+          "prompt": "Ask where the park is.",
+          "target": "Park kojaast?",
+          "accept": ["Bebakhshin, park kojaast?"],
+          "en": "Where is the park?",
+          "fa": "پارک کجاست؟",
+          "faAccept": ["ببخشین، پارک کجاست؟"],
+          "hint": "park + kojaast",
+          "next": "h2"
+        },
+        { "id": "h2", "t": "host", "rom": "Mostaghim berin, ba'd bepichin chap. Park nazdik-e.", "en": "Go straight, then turn left. The park is close.", "fa": "مستقیم برین، بعد بپیچین چپ. پارک نزدیکه.", "next": "t2" },
+        {
+          "id": "t2",
+          "t": "type",
+          "prompt": "Check: straight, then left?",
+          "target": "Mostaghim, ba'd chap?",
+          "accept": ["Mostaghim ba'd chap"],
+          "en": "Straight on, then left?",
+          "fa": "مستقیم، بعد چپ؟",
+          "faAccept": ["مستقیم بعد چپ"],
+          "hint": "mostaghim + ba'd + chap",
+          "traps": [{ "wrong": "raast", "why": "Raast is right. He said chap, left." }],
+          "next": "h3"
+        },
+        { "id": "h3", "t": "host", "rom": "Aare. Chaharraah, ba'd chap.", "en": "Yes. At the crossroads, then left.", "fa": "آره. چهارراه، بعد چپ.", "next": "c2" },
+        {
+          "id": "c2",
+          "t": "choose",
+          "prompt": "Thank him.",
+          "options": [
+            { "rom": "Mersi, kheli lotf daarin.", "grade": "best", "say": "Right. Thanks, you're very kind." },
+            { "rom": "Ghaabel nadaare.", "grade": "bad", "say": "That's the reply to thanks, not the thanks." },
+            { "rom": "Eshkaal nadaare.", "grade": "bad", "say": "That's the reply to sorry. You should thank him." }
+          ],
+          "next": "end"
+        },
+        { "id": "end", "t": "end", "text": "You said you were lost, asked where, and checked the directions. You'll get there." }
+      ]
+    }
+  ]
+}
