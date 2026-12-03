@@ -1,0 +1,237 @@
+{
+  "id": "u2",
+  "title": "Introducing yourself",
+  "blurb": "Who you are, what you're called, where you're from, and how you're connected to the family.",
+  "grammar": [
+    {
+      "id": "g-to-be",
+      "title": "To be: hastam, hasti, hastin",
+      "body": "Each person has its own form of \"to be\": *man hastam*, *to hasti*, *shomaa hastin*, *un hast*, *maa hastim*, *unaa hastan*.\n\nAfter a noun, spoken *hast* shrinks to *-e*: *Sam-e* (he is Sam), *irooni-e* (she is Iranian).\n\n- *Man aamrikaayi hastam.* I'm American.\n- *Shomaa irooni hastin?* Are you Iranian?\n- *Hamsar-e man irooni-e.* My spouse is Iranian."
+    }
+  ],
+  "items": {
+    "man": { "rom": "man", "en": "I, me", "type": "word", "register": "neutral", "fa": "من", "review": true },
+    "to": { "rom": "to", "en": "you (informal)", "type": "word", "register": "informal", "fa": "تو", "note": "Use *to* with close friends and younger people. With in-laws use *shomaa* until they say otherwise.", "review": true },
+    "shomaa": { "rom": "shomaa", "en": "you (polite, or more than one person)", "type": "word", "register": "polite", "fa": "شما", "note": "Polite *you*, and also the plural. Your default with in-laws.", "review": true },
+    "un": { "rom": "un", "en": "he, she, that", "type": "word", "register": "neutral", "fa": "اون", "note": "Farsi has no he or she. *Un* covers both. Written *aan*, spoken *un*.", "review": true },
+    "maa": { "rom": "maa", "en": "we, us", "type": "word", "register": "neutral", "fa": "ما", "review": true },
+    "unaa": { "rom": "unaa", "en": "they, those", "type": "word", "register": "neutral", "fa": "اونا", "note": "Written *aanhaa*, spoken *unaa*.", "review": true },
+
+    "hastam": { "rom": "hastam", "en": "I am", "type": "word", "register": "neutral", "fa": "هستم", "review": true },
+    "hasti": { "rom": "hasti", "en": "you are (informal)", "type": "word", "register": "informal", "fa": "هستی", "review": true },
+    "hastin": { "rom": "hastin", "en": "you are (polite)", "type": "word", "register": "polite", "fa": "هستین", "note": "Written *hastid*, spoken *hastin*. Goes with *shomaa*.", "review": true },
+    "hast": { "rom": "hast", "en": "he, she, it is", "type": "word", "register": "neutral", "fa": "هست", "note": "Spoken after a noun it shrinks to *-e*: *Sam-e*, *irooni-e*.", "review": true },
+    "hastim": { "rom": "hastim", "en": "we are", "type": "word", "register": "neutral", "fa": "هستیم", "review": true },
+    "hastan": { "rom": "hastan", "en": "they are", "type": "word", "register": "neutral", "fa": "هستن", "note": "Written *hastand*, spoken *hastan*.", "review": true },
+
+    "esm": { "rom": "esm", "en": "name", "type": "word", "register": "neutral", "fa": "اسم", "review": true },
+    "chiye": { "rom": "chiye", "en": "what is it?", "type": "word", "register": "neutral", "fa": "چیه", "note": "Spoken from *chi* (what) plus *-e* (is).", "review": true },
+    "khoshbakhtam": { "rom": "khoshbakhtam", "en": "nice to meet you", "type": "phrase", "register": "polite", "fa": "خوشبختم", "note": "Literally \"I am fortunate\". Say it when you meet someone. They answer *man ham khoshbakhtam*.", "review": true },
+    "ham": { "rom": "ham", "en": "also, too", "type": "word", "register": "neutral", "fa": "هم", "review": true },
+    "esm-e-man": { "rom": "esm-e man", "en": "my name (is)", "type": "phrase", "register": "neutral", "fa": "اسم من", "note": "Name, then the name itself, then *-e* for \"is\": *Esm-e man Sam-e.*", "review": true },
+    "esm-e-shomaa-chiye": { "rom": "esm-e shomaa chiye", "en": "what is your name? (polite)", "type": "phrase", "register": "polite", "fa": "اسم شما چیه", "review": true },
+
+    "kojaa": { "rom": "kojaa", "en": "where", "type": "word", "register": "neutral", "fa": "کجا", "review": true },
+    "ahl-e": { "rom": "ahl-e", "en": "from, a native of", "type": "word", "register": "neutral", "fa": "اهل", "note": "Takes the link *-e* before a place: *ahl-e Tehraan*. Ask where someone is from with *ahl-e kojaa*.", "review": true },
+    "tehraan": { "rom": "Tehraan", "en": "Tehran", "type": "word", "register": "neutral", "fa": "تهران", "note": "Written *Tehraan*. Tehranis say *Tehroon*.", "review": true },
+    "shiraaz": { "rom": "Shiraaz", "en": "Shiraz", "type": "word", "register": "neutral", "fa": "شیراز", "review": true },
+    "esfahaan": { "rom": "Esfahaan", "en": "Isfahan", "type": "word", "register": "neutral", "fa": "اصفهان", "review": true },
+    "tabriz": { "rom": "Tabriz", "en": "Tabriz", "type": "word", "register": "neutral", "fa": "تبریز", "review": true },
+    "mashhad": { "rom": "Mashhad", "en": "Mashhad", "type": "word", "register": "neutral", "fa": "مشهد", "review": true },
+
+    "iraan": { "rom": "Iraan", "en": "Iran", "type": "word", "register": "neutral", "fa": "ایران", "review": true },
+    "irooni": { "rom": "irooni", "en": "Iranian", "type": "word", "register": "neutral", "fa": "ایرانی", "note": "Written *iraani*, spoken *irooni*.", "review": true },
+    "aamrikaa": { "rom": "Aamrikaa", "en": "America", "type": "word", "register": "neutral", "fa": "آمریکا", "review": true },
+    "aamrikaayi": { "rom": "aamrikaayi", "en": "American", "type": "word", "register": "neutral", "fa": "آمریکایی", "note": "Add *-yi* to a country to say someone is from it.", "review": true },
+    "daamaad": { "rom": "daamaad", "en": "son-in-law", "type": "word", "register": "neutral", "fa": "داماد", "note": "Also means a groom.", "review": true },
+    "hamsar": { "rom": "hamsar", "en": "spouse", "type": "word", "register": "polite", "fa": "همسر", "note": "Works for a husband or a wife.", "review": true },
+    "doost": { "rom": "doost", "en": "friend", "type": "word", "register": "neutral", "fa": "دوست", "review": true }
+  },
+
+  "lessons": [
+    {
+      "id": "u2l1",
+      "title": "I, you, he, we, they",
+      "intro": "Farsi has no he or she. *Un* covers both. Use *shomaa* for one person you respect, and for several people. *To* is for close friends.",
+      "teach": ["man", "to", "shomaa", "un", "maa", "unaa"],
+      "sentences": [
+        { "id": "u2l1s1", "rom": "Man khoobam, shomaa chetorin?", "en": "I'm well, and you?", "fa": "من خوبم، شما چطورین؟" },
+        { "id": "u2l1s2", "rom": "To chetori?", "en": "How are you? (informal)", "fa": "تو چطوری؟" },
+        { "id": "u2l1s3", "rom": "Un khoobe.", "en": "He's well. / She's well.", "fa": "اون خوبه." }
+      ],
+      "contrasts": [
+        { "prompt": "Say \"you\" to your mother-in-law.", "right": "shomaa", "wrong": "to", "why": "To is informal. Use shomaa with in-laws until they say otherwise." }
+      ]
+    },
+    {
+      "id": "u2l2",
+      "title": "I am, you are",
+      "intro": "Each person has its own form: man hastam, to hasti, shomaa hastin, un hast, maa hastim, unaa hastan. After a noun, spoken hast shrinks to -e.",
+      "teach": ["hastam", "hasti", "hastin", "hast", "hastim", "hastan"],
+      "sentences": [
+        { "id": "u2l2s1", "rom": "Man hastam.", "en": "I am.", "fa": "من هستم." },
+        { "id": "u2l2s2", "rom": "To hasti.", "en": "You are. (informal)", "fa": "تو هستی." },
+        { "id": "u2l2s3", "rom": "Shomaa hastin.", "en": "You are. (polite)", "fa": "شما هستین." },
+        { "id": "u2l2s4", "rom": "Un hast.", "en": "He is. / She is.", "fa": "اون هست." },
+        { "id": "u2l2s5", "rom": "Maa hastim.", "en": "We are.", "fa": "ما هستیم." },
+        { "id": "u2l2s6", "rom": "Unaa hastan.", "en": "They are.", "fa": "اونا هستن." }
+      ],
+      "contrasts": [
+        { "prompt": "\"You are\" to an elder, polite.", "right": "Shomaa hastin", "wrong": "Shomaa hasti", "why": "Shomaa takes -in. The -i ending goes with to." }
+      ]
+    },
+    {
+      "id": "u2l3",
+      "title": "What is your name?",
+      "intro": "Say your name with esm-e man, then the name, then -e for \"is\". Answer khoshbakhtam with man ham khoshbakhtam.",
+      "teach": ["esm", "chiye", "khoshbakhtam", "ham", "esm-e-man", "esm-e-shomaa-chiye"],
+      "sentences": [
+        { "id": "u2l3s1", "rom": "Esm-e man Sam-e.", "en": "My name is Sam.", "fa": "اسم من سمه." },
+        { "id": "u2l3s2", "rom": "Esm-e shomaa chiye?", "en": "What is your name?", "fa": "اسم شما چیه؟" },
+        { "id": "u2l3s3", "rom": "Khoshbakhtam.", "en": "Nice to meet you.", "fa": "خوشبختم." },
+        { "id": "u2l3s4", "rom": "Man ham khoshbakhtam.", "en": "Nice to meet you too.", "fa": "من هم خوشبختم." }
+      ],
+      "contrasts": [
+        { "prompt": "Ask your father-in-law his name.", "right": "Esm-e shomaa chiye", "wrong": "Esm-e to chiye", "why": "To is informal. Use shomaa with in-laws." }
+      ]
+    },
+    {
+      "id": "u2l4",
+      "title": "Where are you from?",
+      "intro": "Ahl-e means \"a native of\" and takes the link -e before the place. Ask \"Shomaa ahl-e kojaa hastin?\" and answer \"Man ahl-e Tehraan hastam.\"",
+      "teach": ["kojaa", "ahl-e", "tehraan", "shiraaz", "esfahaan", "tabriz", "mashhad"],
+      "sentences": [
+        { "id": "u2l4s1", "rom": "Shomaa ahl-e kojaa hastin?", "en": "Where are you from?", "fa": "شما اهل کجا هستین؟" },
+        { "id": "u2l4s2", "rom": "Man ahl-e Tehraan hastam.", "en": "I'm from Tehran.", "fa": "من اهل تهران هستم." },
+        { "id": "u2l4s3", "rom": "Un ahl-e Shiraaz-e.", "en": "He's from Shiraz. / She's from Shiraz.", "fa": "اون اهل شیرازه." },
+        { "id": "u2l4s4", "rom": "Maa ahl-e Esfahaan hastim.", "en": "We're from Isfahan.", "fa": "ما اهل اصفهان هستیم." },
+        { "id": "u2l4s5", "rom": "Doost-e man ahl-e Tabriz-e.", "en": "My friend is from Tabriz.", "fa": "دوست من اهل تبریزه." },
+        { "id": "u2l4s6", "rom": "Unaa ahl-e Mashhad hastan.", "en": "They're from Mashhad.", "fa": "اونا اهل مشهد هستن." }
+      ],
+      "contrasts": [
+        { "prompt": "Say \"from Tehran\".", "right": "ahl-e Tehraan", "wrong": "ahl Tehraan", "why": "The link -e joins ahl and the place." }
+      ]
+    },
+    {
+      "id": "u2l5",
+      "title": "Who you are to the family",
+      "intro": "Say how you're connected: daamaad (son-in-law), hamsar (spouse), doost (friend). Join the words with the link -e: daamaad-e shomaa.",
+      "teach": ["iraan", "irooni", "aamrikaa", "aamrikaayi", "daamaad", "hamsar", "doost"],
+      "sentences": [
+        { "id": "u2l5s1", "rom": "Shomaa irooni hastin?", "en": "Are you Iranian?", "fa": "شما ایرانی هستین؟" },
+        { "id": "u2l5s2", "rom": "Man aamrikaayi hastam.", "en": "I'm American.", "fa": "من آمریکایی هستم." },
+        { "id": "u2l5s3", "rom": "Man ahl-e Aamrikaa hastam.", "en": "I'm from America.", "fa": "من اهل آمریکا هستم." },
+        { "id": "u2l5s4", "rom": "Hamsar-e man irooni-e.", "en": "My spouse is Iranian.", "fa": "همسر من ایرانیه." },
+        { "id": "u2l5s5", "rom": "Doost-e man ahl-e Iraan-e.", "en": "My friend is from Iran.", "fa": "دوست من اهل ایرانه." },
+        { "id": "u2l5s6", "rom": "Man daamaad-e shomaa hastam.", "en": "I'm your son-in-law.", "fa": "من داماد شما هستم." }
+      ],
+      "contrasts": [
+        { "prompt": "Tell your in-laws who you are.", "right": "Man daamaad-e shomaa hastam", "wrong": "Man daamaad shomaa hastam", "why": "The link -e goes between daamaad and shomaa." }
+      ]
+    }
+  ],
+
+  "dialogues": [
+    {
+      "id": "rp-meeting",
+      "title": "Meeting a relative",
+      "scene": "A family gathering. An older relative you haven't met comes over to say hello.",
+      "level": "u2l3",
+      "nodes": [
+        { "id": "start", "t": "narr", "text": "At a family gathering, an older man comes over to you.", "next": "h1" },
+        { "id": "h1", "t": "host", "rom": "Salaam! Esm-e man Daryoosh-e.", "en": "Hello! My name is Daryoosh.", "fa": "سلام! اسم من داریوشه.", "review": true, "next": "c1" },
+        {
+          "id": "c1",
+          "t": "choose",
+          "prompt": "He's told you his name. Greet him.",
+          "options": [
+            { "rom": "Salaam! Khoshbakhtam.", "grade": "best", "say": "Right. Hello, then nice to meet you." },
+            { "rom": "Khodaahaafez!", "grade": "bad", "say": "That's goodbye. You've only just met." },
+            { "rom": "Esm-e shomaa chiye?", "grade": "bad", "say": "He just told you his name. Greet him first." }
+          ],
+          "next": "h2"
+        },
+        { "id": "h2", "t": "host", "rom": "Man ham khoshbakhtam. Esm-e shomaa chiye?", "en": "Nice to meet you too. What is your name?", "fa": "من هم خوشبختم. اسم شما چیه؟", "review": true, "next": "t1" },
+        {
+          "id": "t1",
+          "t": "type",
+          "prompt": "Tell him your name. Use Sam.",
+          "target": "Esm-e man Sam-e.",
+          "accept": ["Man Sam hastam"],
+          "en": "My name is Sam.",
+          "hint": "esm-e man + the name + -e",
+          "traps": [{ "wrong": "esmeto", "why": "Esm-e to is the informal your. You're saying your name, so esm-e man." }],
+          "next": "h3"
+        },
+        { "id": "h3", "t": "host", "rom": "Shomaa ahl-e kojaa hastin?", "en": "Where are you from?", "fa": "شما اهل کجا هستین؟", "review": true, "next": "c2" },
+        {
+          "id": "c2",
+          "t": "choose",
+          "prompt": "Tell him you're from America.",
+          "options": [
+            { "rom": "Man ahl-e Aamrikaa hastam.", "grade": "best", "say": "Right. Man for yourself, hastam to match." },
+            { "rom": "Shomaa ahl-e Aamrikaa hastam.", "grade": "bad", "say": "Shomaa means you. You're talking about yourself, so man." },
+            { "rom": "Man ahl-e Aamrikaa hastin.", "grade": "bad", "say": "Hastin goes with shomaa. For man, use hastam." }
+          ],
+          "next": "t2"
+        },
+        {
+          "id": "t2",
+          "t": "type",
+          "prompt": "Ask him where he's from. Be polite.",
+          "target": "Shomaa ahl-e kojaa hastin?",
+          "en": "Where are you from?",
+          "hint": "shomaa + ahl-e kojaa + hastin",
+          "next": "h4"
+        },
+        { "id": "h4", "t": "host", "rom": "Man ahl-e Shiraaz hastam.", "en": "I'm from Shiraz.", "fa": "من اهل شیراز هستم.", "review": true, "next": "end" },
+        { "id": "end", "t": "end", "text": "Names and where you're from. That's how most first conversations start." }
+      ]
+    },
+    {
+      "id": "rp-who-are-you",
+      "title": "Who are you to the family?",
+      "scene": "Dinner. An older relative next to you wants to know who you are.",
+      "level": "u2l5",
+      "nodes": [
+        { "id": "start", "t": "narr", "text": "At dinner, an older relative sits next to you.", "next": "h1" },
+        { "id": "h1", "t": "host", "rom": "Shomaa irooni hastin?", "en": "Are you Iranian?", "fa": "شما ایرانی هستین؟", "review": true, "next": "c1" },
+        {
+          "id": "c1",
+          "t": "choose",
+          "prompt": "You're American. Answer.",
+          "options": [
+            { "rom": "Man aamrikaayi hastam.", "grade": "best", "say": "Right." },
+            { "rom": "Man ahl-e Aamrikaa hastam.", "grade": "ok", "say": "Also fine. You can say where you're from instead." },
+            { "rom": "Man irooni hastam.", "grade": "bad", "say": "That says you're Iranian. In this scene you're American." }
+          ],
+          "next": "h2"
+        },
+        { "id": "h2", "t": "host", "rom": "Shomaa doost-e Sara hastin?", "en": "Are you Sara's friend?", "fa": "شما دوست سارا هستین؟", "review": true, "next": "t1" },
+        {
+          "id": "t1",
+          "t": "type",
+          "prompt": "Say no, you're Sara's spouse.",
+          "target": "Na, man hamsar-e Sara hastam.",
+          "en": "No, I'm Sara's spouse.",
+          "hint": "na + man + hamsar-e + Sara + hastam",
+          "traps": [{ "wrong": "hamsarsara", "why": "Missing link. Hamsar-e Sara, with -e between them." }],
+          "next": "h3"
+        },
+        { "id": "h3", "t": "host", "rom": "Aahaa! Khoshbakhtam. Shomaa daamaad-e maa hastin!", "en": "Oh! Nice to meet you. You're our son-in-law!", "fa": "آها! خوشبختم. شما داماد ما هستین!", "review": true, "next": "c2" },
+        {
+          "id": "c2",
+          "t": "choose",
+          "prompt": "Say nice to meet you too.",
+          "options": [
+            { "rom": "Man ham khoshbakhtam.", "grade": "best", "say": "Right. Ham means too." },
+            { "rom": "Shomaa khoshbakhtam.", "grade": "bad", "say": "The -am in khoshbakhtam already means I. Say man ham khoshbakhtam." },
+            { "rom": "Khodaahaafez.", "grade": "bad", "say": "That's goodbye." }
+          ],
+          "next": "end"
+        },
+        { "id": "end", "t": "end", "text": "You told them who you are and how you're connected. That's the answer they were waiting for." }
+      ]
+    }
+  ]
+}

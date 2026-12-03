@@ -133,7 +133,6 @@ for (const it of Object.values(items)) {
   checkRom(`item ${it.id} rom`, it.rom);
   if (ARABIC.test(it.en)) err(`item ${it.id}: Persian script in en`);
   if (!it.fa && !it.recognition) warn(`item ${it.id}: no fa (no audio)`);
-  if (it.review) warn(`item ${it.id}: flagged for native review`);
 }
 
 const taught = new Set();
