@@ -3,7 +3,7 @@ import { evaluate, isCorrect, sameTokens } from './matcher.js';
 import { buildLesson, buildReview, buildCheckpoint, shuffle } from './exercises.js';
 import { speak, ttsAvailable, ttsDetected, forced, setForced, voiceName, diagnostics } from './tts.js';
 
-const APP_BUILD = '2026-12-03-script2';
+const APP_BUILD = '2026-12-03-units-3-8';
 
 let C; // content
 const $app = document.getElementById('app');
@@ -76,8 +76,11 @@ function homeView() {
   view.append(h('div', { class: 'card' }, h('b', {}, 'Today'), h('div', { class: 'small muted' }, xpT >= GOAL_XP ? `Goal reached: ${xpT} XP` : `${xpT} of ${GOAL_XP} XP. One short lesson gets you there.`), h('div', { class: 'goal' }, h('i', { style: `width:${Math.min(100, (xpT / GOAL_XP) * 100)}%` }))));
   const due = store.dueCount();
   if (due) view.append(h('div', { class: 'banner' }, h('div', {}, h('b', {}, `${due} word${due > 1 ? 's' : ''} due for review`), h('span', { class: 'small muted' }, 'Five minutes keeps them from fading.')), h('a', { class: 'btn', href: '#/review' }, 'Review')));
+  const isDone = (l) => (l.checkpoint ? !!store.state().checkpoints[l.id]?.passed : !!store.state().lessons[l.id]);
+  const firstOpen = C.units.find((u) => u.lessons.some((l) => !isDone(l)));
   for (const u of C.units) {
-    const sec = h('section', { class: 'unit' }, h('h3', {}, u.title), h('div', { class: 'muted small' }, u.blurb));
+    const doneN = u.lessons.filter(isDone).length;
+    const sec = h('details', { class: 'unit' + (doneN === u.lessons.length ? ' complete' : ''), open: u === firstOpen || undefined }, h('summary', {}, h('h3', {}, `${u.id.replace(/^u/, '')}. ${u.title}`), h('span', { class: 'small muted' }, `${doneN} of ${u.lessons.length} done`)), h('div', { class: 'muted small' }, u.blurb));
     u.lessons.forEach((l, i) => {
       const cp = l.checkpoint ? store.state().checkpoints[l.id] : null;
       const p = l.checkpoint ? cp : store.state().lessons[l.id];
@@ -516,7 +519,8 @@ function roleplayScreen(rid) {
     const fb = h('div', { class: 'note-line bad', hidden: true });
     const input = h('input', { class: 'field', style: 'margin-top:8px', type: 'text', autocomplete: 'off', autocapitalize: 'none', autocorrect: 'off', spellcheck: 'false', dir: 'auto', placeholder: 'Type in Finglish or Farsi script', 'aria-label': 'Your reply' });
     const check = h('button', { class: 'btn block', type: 'button', style: 'margin-top:10px', disabled: true, onclick: submit }, 'Say it');
-    const hint = h('button', { class: 'link', type: 'button', onclick: () => show(`Hint: ${n.hint || n.target}`) }, 'Hint');
+    // A node with no hint (the checkpoint scenes) offers no Hint button, only Show answer.
+    const hint = n.hint ? h('button', { class: 'link', type: 'button', onclick: () => show(`Hint: ${n.hint}`) }, 'Hint') : '';
     const reveal = h('button', { class: 'link', type: 'button', onclick: () => show(`Answer: ${n.target}`) }, 'Show answer');
     input.addEventListener('input', () => (check.disabled = !input.value.trim()));
     input.addEventListener('keydown', (e) => {

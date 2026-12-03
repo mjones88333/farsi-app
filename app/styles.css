@@ -93,7 +93,13 @@ h2 { font-size: 15px; text-transform: none; margin: 22px 0 8px; color: var(--mut
 .goal > i { display: block; height: 100%; background: var(--accent); border-radius: 99px; }
 
 /* learn path */
-.unit h3 { margin: 18px 0 2px; font-size: 18px; }
+.unit { border-top: 1px solid var(--line, rgba(128,128,128,.25)); padding: 4px 0 8px; }
+.unit summary { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; cursor: pointer; list-style: none; padding: 10px 0 4px; }
+.unit summary::-webkit-details-marker { display: none; }
+.unit summary::after { content: '▾'; opacity: .5; }
+.unit:not([open]) summary::after { content: '▸'; }
+.unit.complete h3 { opacity: .7; }
+.unit h3 { margin: 0; font-size: 18px; flex: 1; }
 .lesson {
   display: flex; align-items: center; gap: 14px; width: 100%; text-align: left; background: var(--card); border: 1px solid var(--line); border-radius: var(--radius);
   padding: 12px 14px; margin-top: 10px; box-shadow: var(--shadow);

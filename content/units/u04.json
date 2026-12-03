@@ -1,0 +1,271 @@
+{
+  "id": "u4",
+  "title": "Numbers and age",
+  "blurb": "Count from 1 to 100, ask how many, say how old someone is, and count the people at the table.",
+  "review": true,
+  "grammar": [
+    {
+      "id": "g-counting",
+      "title": "Counting: ta, and tens first",
+      "body": "*Ta* counts things and people in everyday speech: *do ta baraadar*, two brothers. *Chand ta?* asks how many.\n\nAfter a number the noun stays singular: *se ta khaahar*, never *se ta khaahar-haa*.\n\nFrom 21 up you say the tens first, then *-o* (and), then the ones: *bist-o-yek* is 21, *chehel-o-hasht* is 48.\n\nFor age Farsi says you *have* years: *Man si saal daaram.* Never *hastam*.\n\n- *Shomaa chand saal daarin?* How old are you?\n- *Chand saalesh-e?* How old is he, or she?"
+    },
+    {
+      "id": "g-plural",
+      "title": "More than one: -haa",
+      "body": "Add *-haa* for more than one: *bachche-haa*, *doost-haa*. In fast speech it often shortens to *-aa*, the same way *unaa* comes from *un-haa*.\n\nDon't use it after a number. *Do ta bachche*, not *do ta bachche-haa*.\n\nThe link after a plural ends in a vowel, so it is *-ye*: *doost-haa-ye man* (my friends).\n\nA plural who is a person takes the *-n* verb: *hastan*, *daarin*."
+    }
+  ],
+  "items": {
+    "yek": { "rom": "yek", "en": "one", "fa": "یک", "note": "In a phrase it shrinks to *ye*: *ye baraadar*." },
+    "do": { "rom": "do", "en": "two", "fa": "دو" },
+    "se": { "rom": "se", "en": "three", "fa": "سه" },
+    "chahaar": { "rom": "chahaar", "en": "four", "fa": "چهار", "faAccept": ["چار"] },
+    "panj": { "rom": "panj", "en": "five", "fa": "پنج" },
+    "chand": { "rom": "chand", "en": "how many", "fa": "چند", "note": "Ask *chand ta* for things and people, and *chand saal* for age." },
+    "ta": { "rom": "ta", "en": "(counts things and people)", "fa": "تا", "note": "No English twin. Put it after a number: *do ta*, *se ta*." },
+
+    "shesh": { "rom": "shesh", "en": "six", "fa": "شش" },
+    "haft": { "rom": "haft", "en": "seven", "fa": "هفت" },
+    "hasht": { "rom": "hasht", "en": "eight", "fa": "هشت" },
+    "noh": { "rom": "noh", "en": "nine", "fa": "نُه", "note": "Sounds close to *na* (no). Listen for the *o*." },
+    "dah": { "rom": "dah", "en": "ten", "fa": "ده" },
+    "yaazdah": { "rom": "yaazdah", "en": "eleven", "fa": "یازده" },
+    "davoozdah": { "rom": "davoozdah", "en": "twelve", "fa": "دوازده", "note": "Written *davaazdah*, spoken *davoozdah*." },
+
+    "sizdah": { "rom": "sizdah", "en": "thirteen", "fa": "سیزده" },
+    "chaardah": { "rom": "chaardah", "en": "fourteen", "fa": "چارده", "faAccept": ["چهارده"], "note": "Written *chahaardah*." },
+    "poonzdah": { "rom": "poonzdah", "en": "fifteen", "fa": "پونزده", "faAccept": ["پانزده"], "note": "Written *paanzdah*, spoken *poonzdah*." },
+    "shoonzdah": { "rom": "shoonzdah", "en": "sixteen", "fa": "شونزده", "faAccept": ["شانزده"], "note": "Written *shaanzdah*, spoken *shoonzdah*." },
+    "hefdah": { "rom": "hefdah", "en": "seventeen", "fa": "هفده" },
+    "hejdah": { "rom": "hejdah", "en": "eighteen", "fa": "هجده" },
+    "noozdah": { "rom": "noozdah", "en": "nineteen", "fa": "نوزده" },
+
+    "bist": { "rom": "bist", "en": "twenty", "fa": "بیست" },
+    "si": { "rom": "si", "en": "thirty", "fa": "سی" },
+    "chehel": { "rom": "chehel", "en": "forty", "fa": "چهل" },
+    "panjaah": { "rom": "panjaah", "en": "fifty", "fa": "پنجاه", "note": "Don't mix it up with *poonzdah* (fifteen)." },
+    "shast": { "rom": "shast", "en": "sixty", "fa": "شصت" },
+    "haftaad": { "rom": "haftaad", "en": "seventy", "fa": "هفتاد" },
+    "hashtaad": { "rom": "hashtaad", "en": "eighty", "fa": "هشتاد" },
+
+    "navad": { "rom": "navad", "en": "ninety", "fa": "نود" },
+    "sad": { "rom": "sad", "en": "one hundred", "fa": "صد" },
+    "saal": { "rom": "saal", "en": "year, years old", "fa": "سال", "note": "For age Farsi says you have years: *si saal daaram*." },
+    "sen": { "rom": "sen", "en": "age", "fa": "سن", "note": "*Sen-e shomaa chande?* is a way to ask someone's age. Better to ask about a child than an adult." },
+    "pir": { "rom": "pir", "en": "old (a person)", "fa": "پیر", "note": "Accurate, but it can sound blunt about someone's own elders. Use it about a third person only if the family does." },
+    "javoon": { "rom": "javoon", "en": "young", "fa": "جوون", "faAccept": ["جوان"], "note": "Written *javaan*, spoken *javoon*." },
+
+    "nafar": { "rom": "nafar", "en": "person (counting people)", "fa": "نفر", "note": "*Chahaar nafar* is four people. Use it for headcounts." },
+    "mehmoon": { "rom": "mehmoon", "en": "guest", "fa": "مهمون", "faAccept": ["مهمان"], "note": "Written *mehmaan*, spoken *mehmoon*." },
+    "bachche-haa": { "rom": "bachche-haa", "en": "children, kids", "fa": "بچه‌ها", "faAccept": ["بچه ها", "بچها"] },
+    "doost-haa": { "rom": "doost-haa", "en": "friends", "fa": "دوست‌ها", "faAccept": ["دوست ها", "دوستا"] },
+    "hame": { "rom": "hame", "en": "everyone, all", "fa": "همه" },
+    "miz": { "rom": "miz", "en": "table", "fa": "میز" },
+    "sandali": { "rom": "sandali", "en": "chair", "fa": "صندلی" }
+  },
+
+  "lessons": [
+    {
+      "id": "u4l1",
+      "title": "One to five, and how many",
+      "intro": "Start with yek, do, se, chahaar, panj. Chand ta asks how many, and ta goes after the number: do ta baraadar, two brothers.",
+      "teach": ["yek", "do", "se", "chahaar", "panj", "chand", "ta"],
+      "sentences": [
+        { "id": "u4l1s1", "rom": "Yek, do, se, chahaar, panj.", "en": "One, two, three, four, five.", "fa": "یک، دو، سه، چهار، پنج." },
+        { "id": "u4l1s2", "rom": "Man do ta baraadar daaram.", "en": "I have two brothers.", "fa": "من دو تا برادر دارم.", "faAccept": ["دو تا برادر دارم"] },
+        { "id": "u4l1s3", "rom": "Shomaa chand ta khaahar daarin?", "en": "How many sisters do you have?", "fa": "شما چند تا خواهر دارین؟", "faAccept": ["شما چند تا خواهر دارید"] },
+        { "id": "u4l1s4", "rom": "Man se ta khaahar daaram.", "en": "I have three sisters.", "fa": "من سه تا خواهر دارم.", "faAccept": ["سه تا خواهر دارم"] },
+        { "id": "u4l1s5", "rom": "Man panj ta nave daaram.", "en": "I have five grandchildren.", "fa": "من پنج تا نوه دارم.", "faAccept": ["پنج تا نوه دارم"] },
+        { "id": "u4l1s6", "rom": "Chand ta? Do ta.", "en": "How many? Two.", "fa": "چند تا؟ دو تا." }
+      ],
+      "contrasts": [
+        { "prompt": "Say \"I have two brothers\".", "right": "do ta baraadar daaram", "wrong": "do ta baraadar daarin", "why": "Daarin is you, polite. About yourself it's daaram." }
+      ]
+    },
+    {
+      "id": "u4l2",
+      "title": "Six to twelve",
+      "intro": "Six, seven, eight, nine, ten, then the first two teens. Don't mix up noh (nine) with na (no).",
+      "teach": ["shesh", "haft", "hasht", "noh", "dah", "yaazdah", "davoozdah"],
+      "sentences": [
+        { "id": "u4l2s1", "rom": "Shesh, haft, hasht, noh, dah.", "en": "Six, seven, eight, nine, ten.", "fa": "شش، هفت، هشت، نه، ده." },
+        { "id": "u4l2s2", "rom": "Yaazdah, davoozdah.", "en": "Eleven, twelve.", "fa": "یازده، دوازده." },
+        { "id": "u4l2s3", "rom": "Man haft ta doost daaram.", "en": "I have seven friends.", "fa": "من هفت تا دوست دارم.", "faAccept": ["هفت تا دوست دارم"] },
+        { "id": "u4l2s4", "rom": "Shomaa dah ta nave daarin?", "en": "Do you have ten grandchildren?", "fa": "شما ده تا نوه دارین؟", "faAccept": ["شما ده تا نوه دارید"] },
+        { "id": "u4l2s5", "rom": "Man noh ta khaale daaram.", "en": "I have nine aunts.", "fa": "من نه تا خاله دارم.", "faAccept": ["نه تا خاله دارم"] },
+        { "id": "u4l2s6", "rom": "Man hasht ta pesar-amoo daaram.", "en": "I have eight cousins.", "fa": "من هشت تا پسرعمو دارم.", "faAccept": ["هشت تا پسرعمو دارم"] }
+      ],
+      "contrasts": [
+        { "prompt": "Say \"nine\".", "right": "noh", "wrong": "na", "why": "Na is no. Nine is noh, with an o." }
+      ]
+    },
+    {
+      "id": "u4l3",
+      "title": "Thirteen to nineteen",
+      "intro": "Thirteen to nineteen all end in -dah. In speech some sound different from the written form: poonzdah, shoonzdah.",
+      "teach": ["sizdah", "chaardah", "poonzdah", "shoonzdah", "hefdah", "hejdah", "noozdah"],
+      "sentences": [
+        { "id": "u4l3s1", "rom": "Sizdah, chaardah, poonzdah, shoonzdah.", "en": "Thirteen, fourteen, fifteen, sixteen.", "fa": "سیزده، چارده، پونزده، شونزده.", "faAccept": ["سیزده، چهارده، پانزده، شانزده"] },
+        { "id": "u4l3s2", "rom": "Hefdah, hejdah, noozdah.", "en": "Seventeen, eighteen, nineteen.", "fa": "هفده، هجده، نوزده." },
+        { "id": "u4l3s3", "rom": "Man poonzdah ta pesar-amoo daaram.", "en": "I have fifteen male cousins.", "fa": "من پونزده تا پسرعمو دارم.", "faAccept": ["من پانزده تا پسرعمو دارم", "پونزده تا پسرعمو دارم"] },
+        { "id": "u4l3s4", "rom": "Man hejdah ta dokhtar-khaale daaram.", "en": "I have eighteen female cousins on my mother's side.", "fa": "من هجده تا دخترخاله دارم.", "faAccept": ["هجده تا دخترخاله دارم"] }
+      ],
+      "contrasts": [
+        { "prompt": "Say \"fifteen\".", "right": "poonzdah", "wrong": "panjaah", "why": "Fifteen ends in -zdah. Panjaah is fifty." },
+        { "prompt": "Say \"sixteen\".", "right": "shoonzdah", "wrong": "shast", "why": "Shoonzdah is sixteen. Shast is sixty." }
+      ]
+    },
+    {
+      "id": "u4l4",
+      "title": "Twenty, thirty, and the tens",
+      "intro": "The tens: bist, si, chehel, panjaah, shast, haftaad, hashtaad. For 21 and up say the tens first, then -o, then the ones: bist-o-yek.",
+      "teach": ["bist", "si", "chehel", "panjaah", "shast", "haftaad", "hashtaad"],
+      "sentences": [
+        { "id": "u4l4s1", "rom": "Bist, si, chehel, panjaah.", "en": "Twenty, thirty, forty, fifty.", "fa": "بیست، سی، چهل، پنجاه." },
+        { "id": "u4l4s2", "rom": "Shast, haftaad, hashtaad.", "en": "Sixty, seventy, eighty.", "fa": "شصت، هفتاد، هشتاد." },
+        { "id": "u4l4s3", "rom": "Bist-o-yek.", "en": "Twenty-one.", "fa": "بیست و یک.", "faAccept": ["بیست‌ویک", "بیست و یک"] },
+        { "id": "u4l4s4", "rom": "Si-o-panj.", "en": "Thirty-five.", "fa": "سی و پنج.", "faAccept": ["سی‌وپنج"] },
+        { "id": "u4l4s5", "rom": "Chehel-o-hasht.", "en": "Forty-eight.", "fa": "چهل و هشت.", "faAccept": ["چهل‌وهشت"] }
+      ],
+      "contrasts": [
+        { "prompt": "Say \"twenty-one\".", "right": "bist-o-yek", "wrong": "yek-o-bist", "why": "Tens first, then -o, then the ones." }
+      ]
+    },
+    {
+      "id": "u4l5",
+      "title": "Ninety, a hundred, and age",
+      "intro": "Finish the numbers, then use them. Farsi says you have years: man si saal daaram. Never hastam.",
+      "teach": ["navad", "sad", "saal", "sen", "pir", "javoon"],
+      "sentences": [
+        { "id": "u4l5s1", "rom": "Navad, sad.", "en": "Ninety, one hundred.", "fa": "نود، صد." },
+        { "id": "u4l5s2", "rom": "Shomaa chand saal daarin?", "en": "How old are you?", "fa": "شما چند سال دارین؟", "faAccept": ["شما چند سال دارید"] },
+        { "id": "u4l5s3", "rom": "Man bist-o-haft saal daaram.", "en": "I'm twenty-seven.", "fa": "من بیست و هفت سال دارم.", "faAccept": ["بیست و هفت سال دارم", "من بیست‌وهفت سال دارم"] },
+        { "id": "u4l5s4", "rom": "Sen-e pesar-e shomaa chande?", "en": "How old is your son?", "fa": "سن پسر شما چنده؟", "faAccept": ["سن پسر شما چند است"] },
+        { "id": "u4l5s5", "rom": "Pesaram hasht saalesh-e.", "en": "My son is eight.", "fa": "پسرم هشت سالشه.", "faAccept": ["پسرم هشت سالش است"] },
+        { "id": "u4l5s6", "rom": "Baabaa-bozorg-e man pir-e.", "en": "My grandfather is old.", "fa": "بابابزرگ من پیره." },
+        { "id": "u4l5s7", "rom": "Pesar-amoo-ye man javoon-e.", "en": "My cousin is young.", "fa": "پسرعموی من جوونه.", "faAccept": ["پسرعموی من جوان است"] }
+      ],
+      "contrasts": [
+        { "prompt": "Ask someone's age, politely.", "right": "Shomaa chand saal daarin?", "wrong": "Shomaa chand saal hastin?", "why": "In Farsi you have years: daarin, not hastin." }
+      ]
+    },
+    {
+      "id": "u4l6",
+      "title": "Counting people at the table",
+      "intro": "Chand nafar? asks how many people. Add -haa for more than one, but not after a number: do ta bachche, not do ta bachche-haa.",
+      "teach": ["nafar", "mehmoon", "bachche-haa", "doost-haa", "hame", "miz", "sandali"],
+      "sentences": [
+        { "id": "u4l6s1", "rom": "Shomaa chand nafar hastin?", "en": "How many of you are there?", "fa": "شما چند نفر هستین؟", "faAccept": ["شما چند نفر هستید"] },
+        { "id": "u4l6s2", "rom": "Maa chahaar nafar hastim.", "en": "There are four of us.", "fa": "ما چهار نفر هستیم." },
+        { "id": "u4l6s3", "rom": "Yek miz, shesh ta sandali.", "en": "One table, six chairs.", "fa": "یه میز، شش تا صندلی.", "faAccept": ["یک میز، شش تا صندلی"] },
+        { "id": "u4l6s4", "rom": "Un mehmoon-e man-e.", "en": "He's my guest. / She's my guest.", "fa": "اون مهمون منه." },
+        { "id": "u4l6s5", "rom": "Bachche-haa ahl-e Tehraan hastan.", "en": "The children are from Tehran.", "fa": "بچه‌ها اهل تهران هستن.", "faAccept": ["بچه ها اهل تهران هستن", "بچه‌ها اهل تهران هستند"] },
+        { "id": "u4l6s6", "rom": "Doost-haa-ye man irooni hastan.", "en": "My friends are Iranian.", "fa": "دوست‌های من ایرانی هستن.", "faAccept": ["دوست های من ایرانی هستن", "دوست‌های من ایرانی هستند"] },
+        { "id": "u4l6s7", "rom": "Hame irooni hastan.", "en": "Everyone is Iranian.", "fa": "همه ایرانی هستن.", "faAccept": ["همه ایرانی هستند"] }
+      ],
+      "contrasts": [
+        { "prompt": "Say \"we are four people\".", "right": "Maa chahaar nafar hastim", "wrong": "Maa chahaar nafar hastam", "why": "Hastam is I. For we, hastim." },
+        { "prompt": "Say \"two children\".", "right": "do ta bachche", "wrong": "do ta bachche-haa", "why": "After a number the noun stays singular." }
+      ]
+    }
+  ],
+
+  "dialogues": [
+    {
+      "id": "rp-age",
+      "title": "How old is he?",
+      "scene": "A relative brings her grandson over to meet you.",
+      "level": "u4l5",
+      "nodes": [
+        { "id": "start", "t": "narr", "text": "A relative brings a small boy over and puts a hand on his shoulder.", "next": "h1" },
+        { "id": "h1", "t": "host", "rom": "Un nave-ye man-e. Esm-esh Kian-e.", "en": "That's my grandson. His name is Kian.", "fa": "اون نوه‌ی منه. اسمش کیانه.", "next": "c1" },
+        {
+          "id": "c1",
+          "t": "choose",
+          "prompt": "Ask how old the boy is.",
+          "options": [
+            { "rom": "Chand saalesh-e?", "grade": "best", "say": "Right. Saalesh is his years." },
+            { "rom": "Chand saal daarin?", "grade": "bad", "say": "That asks her age. For the boy: chand saalesh-e." },
+            { "rom": "Chand nafar hastin?", "grade": "bad", "say": "That asks how many people there are. You want his age." }
+          ],
+          "next": "h2"
+        },
+        { "id": "h2", "t": "host", "rom": "Hasht saalesh-e. Shomaa chand saal daarin?", "en": "He's eight. How old are you?", "fa": "هشت سالشه. شما چند سال دارین؟", "next": "t1" },
+        {
+          "id": "t1",
+          "t": "type",
+          "prompt": "Tell her you're thirty-five.",
+          "target": "Man si-o-panj saal daaram.",
+          "accept": ["Si-o-panj saal daaram", "Man si o panj saal daaram"],
+          "en": "I'm thirty-five.",
+          "fa": "من سی و پنج سال دارم.",
+          "faAccept": ["سی و پنج سال دارم", "من سی‌وپنج سال دارم"],
+          "hint": "man + si-o-panj + saal + daaram",
+          "traps": [{ "wrong": "hastam", "why": "In Farsi you have years: daaram. Hastam would mean I am." }],
+          "next": "h3"
+        },
+        { "id": "h3", "t": "host", "rom": "Aahaa. Shomaa bachche daarin?", "en": "Oh. Do you have children?", "fa": "آها. شما بچه دارین؟", "next": "c2" },
+        {
+          "id": "c2",
+          "t": "choose",
+          "prompt": "Say yes, you have two children.",
+          "options": [
+            { "rom": "Baleh, do ta bachche daaram.", "grade": "best", "say": "Right. Do ta, then the singular noun." },
+            { "rom": "Baleh, do ta bachche daarin.", "grade": "bad", "say": "Daarin is you, polite. About yourself it's daaram." },
+            { "rom": "Baleh, do saal daaram.", "grade": "bad", "say": "That says you are two years old. Ta counts things and people; saal is years." }
+          ],
+          "next": "end"
+        },
+        { "id": "end", "t": "end", "text": "Ages and children. Two of the first things a relative will ask you." }
+      ]
+    },
+    {
+      "id": "rp-count-guests",
+      "title": "How many of you?",
+      "scene": "The front door. The host counts who is arriving and where everyone will sit.",
+      "level": "u4l6",
+      "nodes": [
+        { "id": "start", "t": "narr", "text": "You arrive with a few people. The host opens the door and starts counting.", "next": "h1" },
+        { "id": "h1", "t": "host", "rom": "Salaam! Khosh omadin. Shomaa chand nafar hastin?", "en": "Hello! Welcome. How many of you are there?", "fa": "سلام! خوش اومدین. شما چند نفر هستین؟", "next": "c1" },
+        {
+          "id": "c1",
+          "t": "choose",
+          "prompt": "There are four of you. Say so.",
+          "options": [
+            { "rom": "Maa chahaar nafar hastim.", "grade": "best", "say": "Right. Maa takes hastim." },
+            { "rom": "Maa chahaar nafar hastam.", "grade": "bad", "say": "Hastam is I. For we, hastim." },
+            { "rom": "Maa chahaar saal hastim.", "grade": "bad", "say": "Saal is years. People are counted with nafar." }
+          ],
+          "next": "h2"
+        },
+        { "id": "h2", "t": "host", "rom": "Khoob. Yek miz, shesh ta sandali. Bachche-haa ham hastan?", "en": "Good. One table, six chairs. Are the children coming too?", "fa": "خوب. یه میز، شش تا صندلی. بچه‌ها هم هستن؟", "next": "t1" },
+        {
+          "id": "t1",
+          "t": "type",
+          "prompt": "Say yes, two children.",
+          "target": "Baleh, do ta bachche hastan.",
+          "accept": ["Do ta bachche hastan", "Baleh, do ta bachche", "Do ta bachche"],
+          "en": "Yes, two children.",
+          "fa": "بله، دو تا بچه هستن.",
+          "faAccept": ["دو تا بچه هستن", "بله، دو تا بچه", "دو تا بچه", "بله، دو تا بچه هستند"],
+          "hint": "baleh + do ta + bachche + hastan",
+          "traps": [{ "wrong": "bachchehaa", "why": "After a number the noun stays singular: do ta bachche, not bachche-haa." }],
+          "next": "h3"
+        },
+        { "id": "h3", "t": "host", "rom": "Khosh omadin! Befarmaayin.", "en": "Welcome! Please, come in.", "fa": "خوش اومدین! بفرمایین.", "next": "c2" },
+        {
+          "id": "c2",
+          "t": "choose",
+          "prompt": "Thank her for the welcome.",
+          "options": [
+            { "rom": "Mersi, dast-e shomaa dard nakone.", "grade": "best", "say": "Right. A warm thank-you for the welcome." },
+            { "rom": "Khodaahaafez.", "grade": "bad", "say": "That's goodbye. You've only just arrived." },
+            { "rom": "Mersi, sir shodam.", "grade": "bad", "say": "That says you're full. You haven't eaten yet." }
+          ],
+          "next": "end"
+        },
+        { "id": "end", "t": "end", "text": "Counting people and chairs. Hosts do it at every door." }
+      ]
+    }
+  ]
+}

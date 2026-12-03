@@ -1,0 +1,282 @@
+{
+  "id": "u5",
+  "title": "At the table",
+  "blurb": "Ask for food and drink, offer it, turn it down kindly, and survive the second-helping loop.",
+  "review": true,
+  "grammar": [
+    {
+      "id": "g-asking-offering",
+      "title": "Asking and offering: mishe, befarmaayin, bokhorin",
+      "body": "To ask for something, name it and add *mishe?* (is it possible?): *Ye chaayi mishe?* Add *lotfan* (please) if you like.\n\nTo offer something, the host says *befarmaayin* (please, go ahead) or *bokhorin* (please eat).\n\nThe two don't swap. If you say *befarmaayin* to your host you are offering them their own food.\n\nFor how much, *kam* is a little, *ziyaad* is a lot, *bishtar* is more and *kamtar* is less."
+    },
+    {
+      "id": "g-question-words",
+      "title": "Question words stay in the sentence",
+      "body": "Farsi doesn't move the question word to the front. It stays where the answer would be.\n\n- *Shomaa chi daarin?* What do you have?\n- *Shomaa ki hastin?* Who are you?\n- *Chaayi key mishe?* When will the tea be ready?\n- *Kodoom khoshmaze-s?* Which one is delicious?\n- *Chera na?* Why not?\n\n*Ki* (who) and *key* (when) are written the same and sound close. Listen for the vowel."
+    },
+    {
+      "id": "g-second-helping",
+      "title": "The second-helping loop",
+      "body": "A host will offer more food, and offer it again after you say no. A guest usually says no once or twice, then accepts a little. Both sides know the game. It is called *taarof*.\n\nSay *sir shodam* (I'm full) kindly and expect to be asked again. To stop the loop, say *kam, lotfan* (a little, please) and take a small amount.\n\nA host who says *taarof nakonin* is telling you to say what you really want."
+    }
+  ],
+  "items": {
+    "lotfan": { "rom": "lotfan", "en": "please", "fa": "لطفا", "faAccept": ["لطفاً"], "register": "polite", "note": "Use it when you ask. *Befarmaayin* is what the host says." },
+    "mishe": { "rom": "mishe", "en": "is it possible? (can I have...?)", "fa": "میشه", "faAccept": ["می‌شه", "می شه", "می‌شود", "میشود"], "note": "Put the thing first: *ye aab mishe?* Written *mishavad*, spoken *mishe*." },
+    "kam": { "rom": "kam", "en": "little, a little", "fa": "کم" },
+    "ziyaad": { "rom": "ziyaad", "en": "a lot, too much", "fa": "زیاد" },
+    "bishtar": { "rom": "bishtar", "en": "more", "fa": "بیشتر" },
+    "kamtar": { "rom": "kamtar", "en": "less", "fa": "کمتر" },
+    "faghat": { "rom": "faghat", "en": "only, just", "fa": "فقط" },
+
+    "aab": { "rom": "aab", "en": "water", "fa": "آب" },
+    "doogh": { "rom": "doogh", "en": "doogh (salty yogurt drink)", "fa": "دوغ", "note": "A salty, fizzy yogurt drink served with meals." },
+    "nooshaabe": { "rom": "nooshaabe", "en": "soft drink", "fa": "نوشابه" },
+    "shir": { "rom": "shir", "en": "milk", "fa": "شیر" },
+    "ghahve": { "rom": "ghahve", "en": "coffee", "fa": "قهوه" },
+    "sharbat": { "rom": "sharbat", "en": "sweet cordial drink", "fa": "شربت" },
+    "aab-mive": { "rom": "aab-mive", "en": "fruit juice", "fa": "آبمیوه", "faAccept": ["آب میوه"] },
+
+    "polo": { "rom": "polo", "en": "cooked rice", "fa": "پلو", "note": "Rice on the table. Raw rice is *berenj*." },
+    "khoresht": { "rom": "khoresht", "en": "stew", "fa": "خورشت", "faAccept": ["خورش"], "note": "Poured over rice. Written *khoresh*, spoken *khoresht*." },
+    "nun": { "rom": "nun", "en": "bread", "fa": "نون", "faAccept": ["نان"], "note": "Written *naan*, spoken *nun*." },
+    "goosht": { "rom": "goosht", "en": "meat", "fa": "گوشت" },
+    "morgh": { "rom": "morgh", "en": "chicken", "fa": "مرغ" },
+    "mahi": { "rom": "mahi", "en": "fish", "fa": "ماهی" },
+    "salaad": { "rom": "salaad", "en": "salad", "fa": "سالاد" },
+
+    "mive": { "rom": "mive", "en": "fruit", "fa": "میوه" },
+    "sib": { "rom": "sib", "en": "apple", "fa": "سیب" },
+    "porteghaal": { "rom": "porteghaal", "en": "orange", "fa": "پرتقال" },
+    "hendoone": { "rom": "hendoone", "en": "watermelon", "fa": "هندونه", "faAccept": ["هندوانه"], "note": "Written *hendevaane*, spoken *hendoone*." },
+    "angur": { "rom": "angur", "en": "grapes", "fa": "انگور" },
+    "shirini": { "rom": "shirini", "en": "sweets, pastries", "fa": "شیرینی", "note": "A tray of these usually comes out with tea." },
+    "khiyaar": { "rom": "khiyaar", "en": "cucumber", "fa": "خیار", "note": "Often served as fruit, with salt." },
+
+    "bokhorin": { "rom": "bokhorin", "en": "please eat", "fa": "بخورین", "faAccept": ["بخورید"], "register": "polite", "note": "A host's word. Written *bokhorid*, spoken *bokhorin*." },
+    "taarof": { "rom": "taarof", "en": "taarof (ritual politeness)", "fa": "تعارف", "note": "Offering, refusing and offering again. See the Grammar tab." },
+    "nakonin": { "rom": "nakonin", "en": "(please) don't", "fa": "نکنین", "faAccept": ["نکنید"], "register": "polite", "note": "*Taarof nakonin* means don't stand on ceremony." },
+    "khejaalat": { "rom": "khejaalat", "en": "shyness, embarrassment", "fa": "خجالت" },
+    "nakeshin": { "rom": "nakeshin", "en": "(please) don't pull", "fa": "نکشین", "faAccept": ["نکشید"], "register": "polite", "note": "Only in *khejaalat nakeshin*, \"don't be shy\"." },
+    "dobaare": { "rom": "dobaare", "en": "again", "fa": "دوباره" },
+    "lokme": { "rom": "lokme", "en": "a bite, a mouthful", "fa": "لقمه" },
+
+    "chi": { "rom": "chi", "en": "what", "fa": "چی", "faAccept": ["چه"] },
+    "ki": { "rom": "ki", "en": "who", "fa": "کی" },
+    "key": { "rom": "key", "en": "when", "fa": "کی", "note": "Written the same as *ki* (who), and close in sound. Context tells them apart." },
+    "kodoom": { "rom": "kodoom", "en": "which", "fa": "کدوم", "faAccept": ["کدام"], "note": "Written *kodaam*, spoken *kodoom*." },
+    "chera": { "rom": "chera", "en": "why", "fa": "چرا" },
+    "yaa": { "rom": "yaa", "en": "or", "fa": "یا" },
+    "chiz": { "rom": "chiz", "en": "thing", "fa": "چیز" }
+  },
+
+  "lessons": [
+    {
+      "id": "u5l1",
+      "title": "May I have...? A little, a lot",
+      "intro": "Name what you want and add mishe? Add lotfan for please. Then say how much: kam is a little, ziyaad a lot, bishtar more, kamtar less.",
+      "teach": ["lotfan", "mishe", "kam", "ziyaad", "bishtar", "kamtar", "faghat"],
+      "sentences": [
+        { "id": "u5l1s1", "rom": "Ye chaayi mishe?", "en": "Could I have a tea?", "fa": "یه چایی میشه؟", "faAccept": ["یه چای میشه", "یه چای می‌شه", "یه چایی می‌شه"] },
+        { "id": "u5l1s2", "rom": "Chaayi, lotfan.", "en": "Tea, please.", "fa": "چایی، لطفا.", "faAccept": ["چای، لطفا"] },
+        { "id": "u5l1s3", "rom": "Kam, lotfan.", "en": "A little, please.", "fa": "کم، لطفا." },
+        { "id": "u5l1s4", "rom": "Kamtar, lotfan.", "en": "Less, please.", "fa": "کمتر، لطفا." },
+        { "id": "u5l1s5", "rom": "Bishtar, lotfan.", "en": "More, please.", "fa": "بیشتر، لطفا." },
+        { "id": "u5l1s6", "rom": "Faghat chaayi, mersi.", "en": "Just tea, thank you.", "fa": "فقط چایی، مرسی.", "faAccept": ["فقط چای، مرسی"] },
+        { "id": "u5l1s7", "rom": "Kheli ziyaad-e.", "en": "That's a lot.", "fa": "خیلی زیاده." }
+      ],
+      "contrasts": [
+        { "prompt": "Say \"less, please\".", "right": "Kamtar, lotfan", "wrong": "Bishtar, lotfan", "why": "Kam is little, so kamtar is less. Bishtar is more." }
+      ]
+    },
+    {
+      "id": "u5l2",
+      "title": "Things to drink",
+      "intro": "Water, doogh, soft drinks, milk, coffee, a sweet cordial and juice. Ask with the thing first, then mishe.",
+      "teach": ["aab", "doogh", "nooshaabe", "shir", "ghahve", "sharbat", "aab-mive"],
+      "sentences": [
+        { "id": "u5l2s1", "rom": "Ye aab mishe?", "en": "Could I have some water?", "fa": "یه آب میشه؟", "faAccept": ["یه آب می‌شه"] },
+        { "id": "u5l2s2", "rom": "Doogh, lotfan.", "en": "Doogh, please.", "fa": "دوغ، لطفا." },
+        { "id": "u5l2s3", "rom": "Ye nooshaabe mishe?", "en": "Could I have a soft drink?", "fa": "یه نوشابه میشه؟", "faAccept": ["یه نوشابه می‌شه"] },
+        { "id": "u5l2s4", "rom": "Shir ham mishe?", "en": "Could I have milk too?", "fa": "شیر هم میشه؟", "faAccept": ["شیر هم می‌شه"] },
+        { "id": "u5l2s5", "rom": "Ghahve, lotfan.", "en": "Coffee, please.", "fa": "قهوه، لطفا." },
+        { "id": "u5l2s6", "rom": "Sharbat, mersi.", "en": "A cordial, thank you.", "fa": "شربت، مرسی." },
+        { "id": "u5l2s7", "rom": "Ye aab-mive mishe?", "en": "Could I have some juice?", "fa": "یه آبمیوه میشه؟", "faAccept": ["یه آب میوه میشه", "یه آبمیوه می‌شه"] }
+      ],
+      "contrasts": [
+        { "prompt": "Ask for water, please.", "right": "Ye aab, lotfan", "wrong": "Ye aab-mive, lotfan", "why": "Aab is water. Aab-mive is juice." }
+      ]
+    },
+    {
+      "id": "u5l3",
+      "title": "Rice, stew, bread and meat",
+      "intro": "The main table. Praise a dish with khoshmaze-s: polo khoshmaze-s. Say -s, not hastam, because the food is the one that's delicious.",
+      "teach": ["polo", "khoresht", "nun", "goosht", "morgh", "mahi", "salaad"],
+      "sentences": [
+        { "id": "u5l3s1", "rom": "Polo khoshmaze-s.", "en": "The rice is delicious.", "fa": "پلو خوشمزه‌ست.", "faAccept": ["پلو خوشمزه است", "پلو خوشمزه"] },
+        { "id": "u5l3s2", "rom": "Khoresht khoshmaze-s.", "en": "The stew is delicious.", "fa": "خورشت خوشمزه‌ست.", "faAccept": ["خورش خوشمزه است", "خورش خوشمزه‌ست", "خورشت خوشمزه است", "خورشت خوشمزه", "خورش خوشمزه"] },
+        { "id": "u5l3s3", "rom": "Ye kam morgh, lotfan.", "en": "A little chicken, please.", "fa": "یه کم مرغ، لطفا.", "faAccept": ["یک کم مرغ، لطفا"] },
+        { "id": "u5l3s4", "rom": "Mahi khoshmaze-s.", "en": "The fish is delicious.", "fa": "ماهی خوشمزه‌ست.", "faAccept": ["ماهی خوشمزه است", "ماهی خوشمزه"] },
+        { "id": "u5l3s5", "rom": "Nun ham mishe?", "en": "Could I have some bread too?", "fa": "نون هم میشه؟", "faAccept": ["نان هم می‌شه", "نان هم میشه", "نون هم می‌شه"] },
+        { "id": "u5l3s6", "rom": "Salaad ham, lotfan.", "en": "Salad too, please.", "fa": "سالاد هم، لطفا." },
+        { "id": "u5l3s7", "rom": "Goosht kam, lotfan.", "en": "Not much meat, please.", "fa": "گوشت کم، لطفا." }
+      ],
+      "contrasts": [
+        { "prompt": "Say \"the rice is delicious\".", "right": "Polo khoshmaze-s", "wrong": "Polo khoshmaze hastam", "why": "Hastam is I. The food is the one that's delicious: -s." }
+      ]
+    },
+    {
+      "id": "u5l4",
+      "title": "Fruit and sweets",
+      "intro": "Fruit and sweets come out after the meal, with tea. Offer them with befarmaayin and ask for them with mishe.",
+      "teach": ["mive", "sib", "porteghaal", "hendoone", "angur", "shirini", "khiyaar"],
+      "sentences": [
+        { "id": "u5l4s1", "rom": "Mive befarmaayin.", "en": "Please, have some fruit.", "fa": "میوه بفرمایین.", "faAccept": ["میوه بفرمایید"] },
+        { "id": "u5l4s2", "rom": "Ye sib mishe?", "en": "Could I have an apple?", "fa": "یه سیب میشه؟", "faAccept": ["یه سیب می‌شه"] },
+        { "id": "u5l4s3", "rom": "Porteghaal khoshmaze-s.", "en": "The orange is delicious.", "fa": "پرتقال خوشمزه‌ست.", "faAccept": ["پرتقال خوشمزه است", "پرتقال خوشمزه"] },
+        { "id": "u5l4s4", "rom": "Hendoone ham mishe?", "en": "Could I have some watermelon too?", "fa": "هندونه هم میشه؟", "faAccept": ["هندوانه هم می‌شه", "هندوانه هم میشه", "هندونه هم می‌شه"] },
+        { "id": "u5l4s5", "rom": "Angur, lotfan.", "en": "Grapes, please.", "fa": "انگور، لطفا." },
+        { "id": "u5l4s6", "rom": "Shirini befarmaayin.", "en": "Please, have a sweet.", "fa": "شیرینی بفرمایین.", "faAccept": ["شیرینی بفرمایید"] },
+        { "id": "u5l4s7", "rom": "Khiyaar ham khoshmaze-s.", "en": "The cucumber is delicious too.", "fa": "خیار هم خوشمزه‌ست.", "faAccept": ["خیار هم خوشمزه است", "خیار هم خوشمزه"] }
+      ],
+      "contrasts": [
+        { "prompt": "Offer a guest some sweets.", "right": "Shirini befarmaayin", "wrong": "Shirini mishe?", "why": "Mishe? asks for something. To offer, the host says befarmaayin." }
+      ]
+    },
+    {
+      "id": "u5l5",
+      "title": "Please eat more",
+      "intro": "The second-helping loop. Hosts say bokhorin and taarof nakonin. You say sir shodam, then accept a little: faghat ye lokme.",
+      "teach": ["bokhorin", "taarof", "nakonin", "khejaalat", "nakeshin", "dobaare", "lokme"],
+      "sentences": [
+        { "id": "u5l5s1", "rom": "Bokhorin!", "en": "Please eat!", "fa": "بخورین!", "faAccept": ["بخورید!"] },
+        { "id": "u5l5s2", "rom": "Khejaalat nakeshin, bokhorin.", "en": "Don't be shy, please eat.", "fa": "خجالت نکشین، بخورین.", "faAccept": ["خجالت نکشید، بخورید"] },
+        { "id": "u5l5s3", "rom": "Taarof nakonin.", "en": "Don't stand on ceremony.", "fa": "تعارف نکنین.", "faAccept": ["تعارف نکنید"] },
+        { "id": "u5l5s4", "rom": "Ye lokme dobaare bokhorin.", "en": "Have one more bite.", "fa": "یه لقمه دوباره بخورین.", "faAccept": ["یه لقمه دوباره بخورید"] },
+        { "id": "u5l5s5", "rom": "Na, mersi, sir shodam.", "en": "No, thank you, I'm full.", "fa": "نه، مرسی، سیر شدم." },
+        { "id": "u5l5s6", "rom": "Faghat ye lokme.", "en": "Just one bite.", "fa": "فقط یه لقمه." }
+      ],
+      "contrasts": [
+        { "prompt": "Tell a guest \"please eat\".", "right": "Bokhorin", "wrong": "Bokhorim", "why": "Bokhorim is let's eat. To a guest: bokhorin." }
+      ]
+    },
+    {
+      "id": "u5l6",
+      "title": "What, who, when, which, why",
+      "intro": "The question word stays where the answer would go: Shomaa chi daarin? Ki and key are written the same, so listen for the vowel.",
+      "teach": ["chi", "ki", "key", "kodoom", "chera", "yaa", "chiz"],
+      "sentences": [
+        { "id": "u5l6s1", "rom": "Shomaa chi daarin?", "en": "What do you have?", "fa": "شما چی دارین؟", "faAccept": ["شما چه دارید"] },
+        { "id": "u5l6s2", "rom": "Shomaa ki hastin?", "en": "Who are you?", "fa": "شما کی هستین؟", "faAccept": ["شما کی هستید"] },
+        { "id": "u5l6s3", "rom": "Chaayi key mishe?", "en": "When will the tea be ready?", "fa": "چایی کی میشه؟", "faAccept": ["چای کی میشه", "چایی کی می‌شه"] },
+        { "id": "u5l6s4", "rom": "Kodoom khoshmaze-s?", "en": "Which one is delicious?", "fa": "کدوم خوشمزه‌ست؟", "faAccept": ["کدام خوشمزه است", "کدوم خوشمزه است", "کدوم خوشمزه"] },
+        { "id": "u5l6s5", "rom": "Chera na?", "en": "Why not?", "fa": "چرا نه؟" },
+        { "id": "u5l6s6", "rom": "Chaayi yaa ghahve?", "en": "Tea or coffee?", "fa": "چایی یا قهوه؟", "faAccept": ["چای یا قهوه"] },
+        { "id": "u5l6s7", "rom": "Chiz-e dige?", "en": "Anything else?", "fa": "چیز دیگه؟", "faAccept": ["چیز دیگر؟"] }
+      ],
+      "contrasts": [
+        { "prompt": "Ask \"which one?\".", "right": "Kodoom?", "wrong": "Chera?", "why": "Chera is why. Kodoom is which." },
+        { "prompt": "Ask \"when?\".", "right": "Key?", "wrong": "Ki?", "why": "Ki is who. Key is when. They sound alike." }
+      ]
+    }
+  ],
+
+  "dialogues": [
+    {
+      "id": "rp-second-helping",
+      "title": "One more helping",
+      "scene": "You've finished your plate. Your host is already coming back with the serving spoon.",
+      "level": "u5l5",
+      "nodes": [
+        { "id": "start", "t": "narr", "text": "You've finished a full plate. Your host is at your elbow with the serving spoon.", "next": "h1" },
+        { "id": "h1", "t": "host", "rom": "Bokhorin! Khejaalat nakeshin.", "en": "Please eat! Don't be shy.", "fa": "بخورین! خجالت نکشین.", "next": "c1" },
+        {
+          "id": "c1",
+          "t": "choose",
+          "prompt": "You've had enough for now. Say no politely.",
+          "options": [
+            { "rom": "Na, mersi, sir shodam.", "grade": "best", "say": "Right. A kind no. Expect to be asked again." },
+            { "rom": "Kam, lotfan.", "grade": "ok", "say": "Also fine. You're saying yes, but only a little." },
+            { "rom": "Taarof nakonin.", "grade": "bad", "say": "That tells her not to taarof. She's the one offering, not you." }
+          ],
+          "next": "h2"
+        },
+        { "id": "h2", "t": "host", "rom": "Ye lokme dobaare bokhorin! Taarof nakonin.", "en": "Have one more bite! Don't stand on ceremony.", "fa": "یه لقمه دوباره بخورین! تعارف نکنین.", "next": "t1" },
+        {
+          "id": "t1",
+          "t": "type",
+          "prompt": "Say yes to just a small bite.",
+          "target": "Faghat ye lokme, lotfan.",
+          "accept": ["Ye lokme, lotfan", "Faghat ye lokme"],
+          "en": "Just one bite, please.",
+          "fa": "فقط یه لقمه، لطفا.",
+          "faAccept": ["یه لقمه، لطفا", "فقط یه لقمه"],
+          "hint": "faghat + ye lokme + lotfan",
+          "traps": [{ "wrong": "bokhorin", "why": "Bokhorin is what the host says to you. You're asking for a bite." }],
+          "next": "h3"
+        },
+        { "id": "h3", "t": "host", "rom": "Khoob! Khoshmaze-s?", "en": "Good! Is it delicious?", "fa": "خوب! خوشمزه‌ست؟", "next": "c2" },
+        {
+          "id": "c2",
+          "t": "choose",
+          "prompt": "Praise the food.",
+          "options": [
+            { "rom": "Kheli khoshmaze-s, dast-e shomaa dard nakone.", "grade": "best", "say": "Right. Praise the food, then thank the cook." },
+            { "rom": "Kheli khoshmaze-s.", "grade": "ok", "say": "Fine. Add dast-e shomaa dard nakone to thank the cook." },
+            { "rom": "Khoshmaze hastam.", "grade": "bad", "say": "That says you are delicious. The food is khoshmaze-s." }
+          ],
+          "next": "end"
+        },
+        { "id": "end", "t": "end", "text": "You said no kindly, then took a little. That's how the loop ends well." }
+      ]
+    },
+    {
+      "id": "rp-drinks",
+      "title": "Tea or coffee?",
+      "scene": "The family sits you down. Your host asks what you'd like.",
+      "level": "u5l6",
+      "nodes": [
+        { "id": "start", "t": "narr", "text": "You've sat down. Your host leans over to ask what you'd like to drink.", "next": "h1" },
+        { "id": "h1", "t": "host", "rom": "Chaayi yaa ghahve?", "en": "Tea or coffee?", "fa": "چایی یا قهوه؟", "next": "c1" },
+        {
+          "id": "c1",
+          "t": "choose",
+          "prompt": "Ask for tea.",
+          "options": [
+            { "rom": "Chaayi, lotfan.", "grade": "best", "say": "Right. Tea, with lotfan." },
+            { "rom": "Chaayi befarmaayin.", "grade": "bad", "say": "Befarmaayin is what the host says. You'd be offering him his own tea." },
+            { "rom": "Chaayi, sir shodam.", "grade": "bad", "say": "That says you're full. You've only just sat down." }
+          ],
+          "next": "h2"
+        },
+        { "id": "h2", "t": "host", "rom": "Chiz-e dige?", "en": "Anything else?", "fa": "چیز دیگه؟", "next": "t1" },
+        {
+          "id": "t1",
+          "t": "type",
+          "prompt": "Ask for some water.",
+          "target": "Ye aab mishe?",
+          "accept": ["Ye aab, lotfan", "Aab, lotfan", "Ye aab lotfan"],
+          "en": "Could I have some water?",
+          "fa": "یه آب میشه؟",
+          "faAccept": ["یه آب می‌شه", "یه آب، لطفا", "آب، لطفا", "یک آب میشه"],
+          "hint": "ye + aab + mishe",
+          "traps": [{ "wrong": "aabmive", "why": "Aab-mive is juice. Water is just aab." }],
+          "next": "h3"
+        },
+        { "id": "h3", "t": "host", "rom": "Befarmaayin. Shirini ham befarmaayin.", "en": "Here you are. Please have a sweet too.", "fa": "بفرمایین. شیرینی هم بفرمایین.", "next": "c2" },
+        {
+          "id": "c2",
+          "t": "choose",
+          "prompt": "Take just one sweet.",
+          "options": [
+            { "rom": "Mersi, faghat ye shirini.", "grade": "best", "say": "Right. Thanks, and just one." },
+            { "rom": "Mersi, shirini, lotfan.", "grade": "ok", "say": "Fine, though it doesn't say how many." },
+            { "rom": "Khodaahaafez.", "grade": "bad", "say": "That's goodbye. You've only just sat down." }
+          ],
+          "next": "end"
+        },
+        { "id": "end", "t": "end", "text": "You ordered and thanked without a single English word." }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,248 @@
+{
+  "id": "u7",
+  "title": "Yes, no, there is, where",
+  "blurb": "Say what isn't, ask whether something is there, find the bathroom and follow simple directions inside a house.",
+  "review": true,
+  "grammar": [
+    {
+      "id": "g-nist",
+      "title": "Is and isn't: hast and nist",
+      "body": "The opposite of *hastam, hasti, hastin, hast, hastim, hastan* is *nistam, nisti, nistin, nist, nistim, nistan*. Same endings, with *ni-* in front.\n\n- *Man irooni hastam.* / *Man irooni nistam.*\n- *Un khaste-s.* / *Un khaste nist.*\n\nTo say something exists, say its name and *hast*: *Aab hast.* There's water. To say it doesn't: *Aab nist.*\n\n*Hast* is not shortened to *-e* when it means \"there is\". *Aab hast?* asks if there is any water."
+    },
+    {
+      "id": "g-where-is",
+      "title": "Where is it? Kojaast",
+      "body": "*Kojaa* is where. With \"is\" it becomes *kojaast*: *Dastshooyi kojaast?* Where is the bathroom?\n\nReply with the place and *-e*: *Paayin-e.* It's downstairs. After a vowel it becomes *-st*: *unjaast*, it's over there.\n\nThe link joins a thing and its place: *dar-e dastshooyi*, the bathroom door; *jolo-ye khaane*, in front of the house."
+    }
+  ],
+  "items": {
+    "aare": { "rom": "aare", "en": "yes (informal)", "fa": "آره", "faAccept": ["آری"], "register": "informal", "note": "Everyday yes. With elders, *baleh* is more polite." },
+    "nist": { "rom": "nist", "en": "he, she, it isn't", "fa": "نیست" },
+    "nistam": { "rom": "nistam", "en": "I am not", "fa": "نیستم" },
+    "nisti": { "rom": "nisti", "en": "you are not (informal)", "fa": "نیستی", "register": "informal" },
+    "nistin": { "rom": "nistin", "en": "you are not (polite)", "fa": "نیستین", "faAccept": ["نیستید"], "register": "polite", "note": "Written *nistid*, spoken *nistin*." },
+    "nistim": { "rom": "nistim", "en": "we are not", "fa": "نیستیم" },
+    "nistan": { "rom": "nistan", "en": "they are not", "fa": "نیستن", "faAccept": ["نیستند"], "note": "Written *nistand*, spoken *nistan*." },
+
+    "inja": { "rom": "inja", "en": "here", "fa": "اینجا", "note": "Written *injaa*." },
+    "unjaa": { "rom": "unjaa", "en": "there", "fa": "اونجا", "faAccept": ["آنجا"], "note": "Written *aanjaa*, spoken *unjaa*." },
+    "baalaa": { "rom": "baalaa", "en": "up, upstairs", "fa": "بالا" },
+    "paayin": { "rom": "paayin", "en": "down, downstairs", "fa": "پایین" },
+    "nazdik": { "rom": "nazdik", "en": "near, close", "fa": "نزدیک" },
+    "door": { "rom": "door", "en": "far", "fa": "دور" },
+    "tu": { "rom": "tu", "en": "in, inside", "fa": "تو", "note": "Written *dar*, spoken *tu*. Looks the same as *to* (you) in script, so listen for the context." },
+
+    "dastshooyi": { "rom": "dastshooyi", "en": "bathroom, toilet", "fa": "دستشویی", "faAccept": ["دست‌شویی", "دست شویی"], "note": "The everyday word for the toilet. Literally \"hand-washing\"." },
+    "hamoom": { "rom": "hamoom", "en": "bathroom with a shower or bath", "fa": "حموم", "faAccept": ["حمام"], "note": "Written *hammaam*, spoken *hamoom*." },
+    "ashpaz-khaane": { "rom": "ashpaz-khaane", "en": "kitchen", "fa": "آشپزخونه", "faAccept": ["آشپزخانه", "آشپز خونه"], "note": "Written *aashpaz-khaane*, spoken *ashpaz-khoone*." },
+    "otaagh": { "rom": "otaagh", "en": "room", "fa": "اتاق" },
+    "khaane": { "rom": "khaane", "en": "house, home", "fa": "خونه", "faAccept": ["خانه"], "note": "Written *khaane*, spoken *khoone*. Say it either way." },
+    "dar": { "rom": "dar", "en": "door", "fa": "در", "note": "Also the written word for \"in\", which people say as *tu*." },
+    "paziraayi": { "rom": "paziraayi", "en": "living room (where guests sit)", "fa": "پذیرایی", "note": "The main room where guests are received. The sofas around the walls are where you'll sit." },
+
+    "kasi": { "rom": "kasi", "en": "anyone, someone", "fa": "کسی" },
+    "chizi": { "rom": "chizi", "en": "anything, something", "fa": "چیزی" },
+    "hichi": { "rom": "hichi", "en": "nothing", "fa": "هیچی", "faAccept": ["هیچ"], "note": "Always goes with *nist*: *hichi nist*." },
+    "khaali": { "rom": "khaali", "en": "empty, free", "fa": "خالی" },
+    "por": { "rom": "por", "en": "full (of things)", "fa": "پر", "note": "For a room, a glass, a table. For a person who has eaten, *sir*." },
+    "baaz": { "rom": "baaz", "en": "open", "fa": "باز" },
+    "baste": { "rom": "baste", "en": "closed", "fa": "بسته" },
+
+    "raast": { "rom": "raast", "en": "right", "fa": "راست" },
+    "chap": { "rom": "chap", "en": "left", "fa": "چپ" },
+    "mostaghim": { "rom": "mostaghim", "en": "straight on", "fa": "مستقیم" },
+    "kenaar": { "rom": "kenaar", "en": "beside, next to", "fa": "کنار" },
+    "jolo": { "rom": "jolo", "en": "in front", "fa": "جلو" },
+    "posht": { "rom": "posht", "en": "behind", "fa": "پشت" }
+  },
+
+  "lessons": [
+    {
+      "id": "u7l1",
+      "title": "I am not, you are not",
+      "intro": "The opposite of hastam is nistam. Put ni- in front: nistam, nisti, nistin, nist, nistim, nistan. Aare is the everyday yes.",
+      "teach": ["aare", "nist", "nistam", "nisti", "nistin", "nistim", "nistan"],
+      "sentences": [
+        { "id": "u7l1s1", "rom": "Aare, man irooni hastam.", "en": "Yes, I'm Iranian.", "fa": "آره، من ایرانی هستم." },
+        { "id": "u7l1s2", "rom": "Na, man irooni nistam.", "en": "No, I'm not Iranian.", "fa": "نه، من ایرانی نیستم." },
+        { "id": "u7l1s3", "rom": "Shomaa irooni nistin?", "en": "Aren't you Iranian?", "fa": "شما ایرانی نیستین؟", "faAccept": ["شما ایرانی نیستید؟"] },
+        { "id": "u7l1s4", "rom": "Un khaste nist.", "en": "He's not tired. / She's not tired.", "fa": "اون خسته نیست." },
+        { "id": "u7l1s5", "rom": "Maa aamrikaayi nistim.", "en": "We're not American.", "fa": "ما آمریکایی نیستیم.", "faAccept": ["ما امریکایی نیستیم"] },
+        { "id": "u7l1s6", "rom": "Unaa irooni nistan.", "en": "They're not Iranian.", "fa": "اونا ایرانی نیستن.", "faAccept": ["آنها ایرانی نیستند"] },
+        { "id": "u7l1s7", "rom": "To irooni nisti?", "en": "Aren't you Iranian? (informal)", "fa": "تو ایرانی نیستی؟" }
+      ],
+      "contrasts": [
+        { "prompt": "Say \"I'm not Iranian\".", "right": "Man irooni nistam", "wrong": "Man irooni na hastam", "why": "The negative of hastam is nistam. Don't put na in front." },
+        { "prompt": "Ask an elder \"aren't you tired?\".", "right": "Shomaa khaste nistin?", "wrong": "Shomaa khaste nisti?", "why": "Nisti is informal. Nistin goes with shomaa." }
+      ]
+    },
+    {
+      "id": "u7l2",
+      "title": "Here, there, up, down, near, far",
+      "intro": "Inja is here, unjaa is there. Tu means in. Say where something is with the place and -e: paayin-e, door-e.",
+      "teach": ["inja", "unjaa", "baalaa", "paayin", "nazdik", "door", "tu"],
+      "sentences": [
+        { "id": "u7l2s1", "rom": "Inja khoobe.", "en": "It's good here.", "fa": "اینجا خوبه.", "faAccept": ["اینجا خوب است"] },
+        { "id": "u7l2s2", "rom": "Unjaa door-e.", "en": "It's far over there.", "fa": "اونجا دوره.", "faAccept": ["آنجا دور است"] },
+        { "id": "u7l2s3", "rom": "Nazdik-e?", "en": "Is it close?", "fa": "نزدیکه؟", "faAccept": ["نزدیک است؟"] },
+        { "id": "u7l2s4", "rom": "Baalaa yaa paayin?", "en": "Up or down?", "fa": "بالا یا پایین؟" },
+        { "id": "u7l2s5", "rom": "Maa baalaa hastim.", "en": "We're upstairs.", "fa": "ما بالا هستیم." },
+        { "id": "u7l2s6", "rom": "Doost-e man tu Tehraan-e.", "en": "My friend is in Tehran.", "fa": "دوست من تو تهرانه.", "faAccept": ["دوست من در تهران است"] },
+        { "id": "u7l2s7", "rom": "Un door nist.", "en": "It's not far.", "fa": "اون دور نیست." }
+      ],
+      "contrasts": [
+        { "prompt": "Say \"it's far\".", "right": "Door-e", "wrong": "Nazdik-e", "why": "Door is far. Nazdik is close." }
+      ]
+    },
+    {
+      "id": "u7l3",
+      "title": "Rooms in the house",
+      "intro": "Dastshooyi is the everyday word for the toilet. Ask where it is with kojaast: Dastshooyi kojaast?",
+      "teach": ["dastshooyi", "hamoom", "ashpaz-khaane", "otaagh", "khaane", "dar", "paziraayi"],
+      "sentences": [
+        { "id": "u7l3s1", "rom": "Dastshooyi kojaast?", "en": "Where is the bathroom?", "fa": "دستشویی کجاست؟", "faAccept": ["دست‌شویی کجاست؟", "دستشویی کجاست"] },
+        { "id": "u7l3s2", "rom": "Hamoom paayin-e.", "en": "The bathroom is downstairs.", "fa": "حموم پایینه.", "faAccept": ["حمام پایین است"] },
+        { "id": "u7l3s3", "rom": "Ashpaz-khaane nazdik-e.", "en": "The kitchen is close.", "fa": "آشپزخونه نزدیکه.", "faAccept": ["آشپزخانه نزدیک است"] },
+        { "id": "u7l3s4", "rom": "Otaagh-e shomaa kojaast?", "en": "Where is your room?", "fa": "اتاق شما کجاست؟" },
+        { "id": "u7l3s5", "rom": "Khaane-ye shomaa ghashang-e.", "en": "Your house is lovely.", "fa": "خونه‌ی شما قشنگه.", "faAccept": ["خانه شما قشنگ است", "خونه شما قشنگه"] },
+        { "id": "u7l3s6", "rom": "Dar-e dastshooyi unjaast.", "en": "The bathroom door is over there.", "fa": "در دستشویی اونجاست.", "faAccept": ["در دستشویی آنجاست"] },
+        { "id": "u7l3s7", "rom": "Paziraayi-ye shomaa bozorg-e.", "en": "Your living room is big.", "fa": "پذیرایی شما بزرگه.", "faAccept": ["پذیرایی شما بزرگ است"] }
+      ],
+      "contrasts": [
+        { "prompt": "Ask where the bathroom is.", "right": "Dastshooyi kojaast?", "wrong": "Dastshooyi kojaa hastin?", "why": "Hastin goes with you. For a thing, kojaast." }
+      ]
+    },
+    {
+      "id": "u7l4",
+      "title": "Is there? There isn't",
+      "intro": "Kasi is someone, chizi is something. Hichi nist means there is nothing. Baaz is open, baste is closed, por is full, khaali is empty.",
+      "teach": ["kasi", "chizi", "hichi", "khaali", "por", "baaz", "baste"],
+      "sentences": [
+        { "id": "u7l4s1", "rom": "Kasi inja hast?", "en": "Is anyone here?", "fa": "کسی اینجا هست؟" },
+        { "id": "u7l4s2", "rom": "Chizi hast?", "en": "Is there anything?", "fa": "چیزی هست؟" },
+        { "id": "u7l4s3", "rom": "Hichi nist.", "en": "There's nothing.", "fa": "هیچی نیست.", "faAccept": ["هیچ نیست"] },
+        { "id": "u7l4s4", "rom": "Dar baaz-e.", "en": "The door is open.", "fa": "در بازه.", "faAccept": ["در باز است"] },
+        { "id": "u7l4s5", "rom": "Dar baste-s.", "en": "The door is closed.", "fa": "در بسته‌ست.", "faAccept": ["در بسته است", "در بسته"] },
+        { "id": "u7l4s6", "rom": "Dastshooyi khaali-e?", "en": "Is the bathroom free?", "fa": "دستشویی خالیه؟", "faAccept": ["دستشویی خالی است؟"] },
+        { "id": "u7l4s7", "rom": "Miz por-e.", "en": "The table is full.", "fa": "میز پره.", "faAccept": ["میز پر است"] }
+      ],
+      "contrasts": [
+        { "prompt": "Say \"there's nothing\".", "right": "Hichi nist", "wrong": "Hichi hast", "why": "Hichi goes with nist, not hast." }
+      ]
+    },
+    {
+      "id": "u7l5",
+      "title": "Left, right, straight on",
+      "intro": "Directions inside a house: raast, chap, mostaghim. Kenaar is beside, jolo in front, posht behind. Link them with -e: posht-e dar.",
+      "teach": ["raast", "chap", "mostaghim", "kenaar", "jolo", "posht"],
+      "sentences": [
+        { "id": "u7l5s1", "rom": "Dastshooyi raast-e.", "en": "The bathroom is on the right.", "fa": "دستشویی راسته.", "faAccept": ["دستشویی راست است"] },
+        { "id": "u7l5s2", "rom": "Chap, ba'd raast.", "en": "Left, then right.", "fa": "چپ، بعد راست." },
+        { "id": "u7l5s3", "rom": "Mostaghim, lotfan.", "en": "Straight on, please.", "fa": "مستقیم، لطفا." },
+        { "id": "u7l5s4", "rom": "Dastshooyi kenaar-e ashpaz-khaane-s.", "en": "The bathroom is next to the kitchen.", "fa": "دستشویی کنار آشپزخونه‌ست.", "faAccept": ["دستشویی کنار آشپزخانه است", "دستشویی کنار آشپزخونه است"] },
+        { "id": "u7l5s5", "rom": "Jolo-ye khaane.", "en": "In front of the house.", "fa": "جلوی خونه.", "faAccept": ["جلوی خانه"] },
+        { "id": "u7l5s6", "rom": "Posht-e dar.", "en": "Behind the door.", "fa": "پشت در." }
+      ],
+      "contrasts": [
+        { "prompt": "Say \"left\".", "right": "chap", "wrong": "raast", "why": "Chap is left. Raast is right." }
+      ]
+    }
+  ],
+
+  "dialogues": [
+    {
+      "id": "rp-bathroom",
+      "title": "Where is the bathroom?",
+      "scene": "You've been at the table a while and need to find the bathroom.",
+      "level": "u7l5",
+      "nodes": [
+        { "id": "start", "t": "narr", "text": "You've been at the table a while. You need the bathroom and your host is nearby.", "next": "c1" },
+        {
+          "id": "c1",
+          "t": "choose",
+          "prompt": "Ask her where it is, politely.",
+          "options": [
+            { "rom": "Bebakhshin, dastshooyi kojaast?", "grade": "best", "say": "Right. Excuse me, then the question." },
+            { "rom": "Dastshooyi kojaast?", "grade": "ok", "say": "Fine, but start with bebakhshin." },
+            { "rom": "Bebakhsh, dastshooyi kojaast?", "grade": "bad", "say": "Bebakhsh is informal. With your host, bebakhshin." }
+          ],
+          "next": "h1"
+        },
+        { "id": "h1", "t": "host", "rom": "Dastshooyi paayin-e. Mostaghim, ba'd chap.", "en": "The bathroom is downstairs. Straight on, then left.", "fa": "دستشویی پایینه. مستقیم، بعد چپ.", "next": "t1" },
+        {
+          "id": "t1",
+          "t": "type",
+          "prompt": "Check you heard right: straight, then left?",
+          "target": "Mostaghim, ba'd chap?",
+          "accept": ["Mostaghim ba'd chap"],
+          "en": "Straight on, then left?",
+          "fa": "مستقیم، بعد چپ؟",
+          "faAccept": ["مستقیم بعد چپ", "مستقیم، بعد چپ"],
+          "hint": "mostaghim + ba'd + chap",
+          "traps": [{ "wrong": "raast", "why": "Raast is right. She said chap, left." }],
+          "next": "h2"
+        },
+        { "id": "h2", "t": "host", "rom": "Aare. Dar-e dastshooyi kenaar-e ashpaz-khaane-s.", "en": "Yes. The bathroom door is next to the kitchen.", "fa": "آره. در دستشویی کنار آشپزخونه‌ست.", "next": "c2" },
+        {
+          "id": "c2",
+          "t": "choose",
+          "prompt": "Thank her.",
+          "options": [
+            { "rom": "Mersi, mamnoon.", "grade": "best", "say": "Right. Thanks, politely." },
+            { "rom": "Ghaabel nadaare.", "grade": "bad", "say": "That's the reply to thanks, not the thanks." },
+            { "rom": "Khodaahaafez.", "grade": "bad", "say": "You're only going to the bathroom." }
+          ],
+          "next": "end"
+        },
+        { "id": "end", "t": "end", "text": "You asked, checked the directions, and thanked her. That is all of it." }
+      ]
+    },
+    {
+      "id": "rp-is-there",
+      "title": "Is there water?",
+      "scene": "You'd like a glass of water but you can't see one.",
+      "level": "u7l4",
+      "nodes": [
+        { "id": "start", "t": "narr", "text": "You're thirsty. There's no glass in front of you.", "next": "c1" },
+        {
+          "id": "c1",
+          "t": "choose",
+          "prompt": "Ask if there is any water.",
+          "options": [
+            { "rom": "Aab hast?", "grade": "best", "say": "Right. Hast means there is." },
+            { "rom": "Ye aab mishe?", "grade": "ok", "say": "Also polite. It asks for some instead." },
+            { "rom": "Aab hastam?", "grade": "bad", "say": "Hastam means I am. You just asked if you are water." }
+          ],
+          "next": "h1"
+        },
+        { "id": "h1", "t": "host", "rom": "Aare, aab hast, vali inja nist. Tu ashpaz-khaane-s.", "en": "Yes, there's water, but not here. It's in the kitchen.", "fa": "آره، آب هست، ولی اینجا نیست. تو آشپزخونه‌ست.", "next": "t1" },
+        {
+          "id": "t1",
+          "t": "type",
+          "prompt": "Ask if the kitchen is far.",
+          "target": "Ashpaz-khaane door-e?",
+          "accept": ["Door-e?", "Ashpaz-khaane door-e"],
+          "en": "Is the kitchen far?",
+          "fa": "آشپزخونه دوره؟",
+          "faAccept": ["آشپزخانه دور است؟", "دوره؟", "آشپزخونه دور است؟"],
+          "hint": "ashpaz-khaane + door-e",
+          "traps": [{ "wrong": "doornist", "why": "Door nist means it is not far. You're asking if it is far: door-e." }],
+          "next": "h2"
+        },
+        { "id": "h2", "t": "host", "rom": "Na, door nist. Nazdik-e.", "en": "No, it's not far. It's close.", "fa": "نه، دور نیست. نزدیکه.", "next": "c2" },
+        {
+          "id": "c2",
+          "t": "choose",
+          "prompt": "Excuse yourself to go and get it.",
+          "options": [
+            { "rom": "Baa ejaaze. Mersi.", "grade": "best", "say": "Right. With your permission, thank you." },
+            { "rom": "Eshkaal nadaare.", "grade": "bad", "say": "That's the reply to sorry. You're the one leaving the table." },
+            { "rom": "Khodaahaafez.", "grade": "bad", "say": "That's goodbye. You're only going to the kitchen." }
+          ],
+          "next": "end"
+        },
+        { "id": "end", "t": "end", "text": "You asked, checked, and excused yourself. That's a complete polite errand." }
+      ]
+    }
+  ]
+}

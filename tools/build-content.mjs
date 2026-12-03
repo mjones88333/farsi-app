@@ -7,6 +7,7 @@ import path from 'node:path';
 import crypto from 'node:crypto';
 import { fileURLToPath } from 'node:url';
 import { foldKey } from '../app/matcher.js';
+import { expandUnit } from './lib/expand.mjs';
 
 const here = path.dirname(fileURLToPath(import.meta.url));
 const appDir = path.resolve(here, '..');
@@ -90,9 +91,9 @@ const itemOwner = {};
 for (const f of unitFiles) {
   let u;
   try {
-    u = JSON.parse(fs.readFileSync(path.join(UNITS_DIR, f), 'utf8'));
+    u = expandUnit(JSON.parse(fs.readFileSync(path.join(UNITS_DIR, f), 'utf8')));
   } catch (e) {
-    err(`${f}: invalid JSON (${e.message})`);
+    err(`${f}: ${e.message}`);
     continue;
   }
   for (const [id, o] of Object.entries(u.items || {})) {
@@ -155,6 +156,18 @@ const seeTokens = (where, s) => {
   }
 };
 
+{
+  const seenRom = new Map();
+  const seenEn = new Map();
+  for (const it of Object.values(items)) {
+    const r = it.rom.toLowerCase();
+    if (seenRom.has(r)) err(`duplicate word "${it.rom}": items ${seenRom.get(r)} and ${it.id}`);
+    seenRom.set(r, it.id);
+    const e = it.en.toLowerCase();
+    if (seenEn.has(e) && itemOwner[it.id] && itemOwner[seenEn.get(e)]) warn(`same English meaning "${it.en}" on items ${seenEn.get(e)} and ${it.id}: a match or choice could be ambiguous`);
+    seenEn.set(e, it.id);
+  }
+}
 for (const it of Object.values(items)) {
   checkRom(`item ${it.id} rom`, it.rom);
   if (ARABIC.test(it.en)) err(`item ${it.id}: Persian script in en`);
@@ -174,8 +187,12 @@ for (const u of units) {
   const count = (msg) => (u.pilot ? warn(`${u.id} (pilot): ${msg}`) : err(`${u.id}: ${msg}`));
   const real = u.lessons.filter((l) => !l.checkpoint);
   const unitWords = new Set();
+  if (u.checkpointUnit) {
+    if (!u.lessons.some((l) => l.checkpoint)) err(`${u.id}: a checkpoint unit needs a checkpoint lesson`);
+    if (real.length) err(`${u.id}: a checkpoint unit teaches nothing, it only tests (found ${real.length} ordinary lessons)`);
+  }
 
-  if (real.length < MIN.lessonsPerUnit.min || real.length > MIN.lessonsPerUnit.max) count(`${real.length} lessons, expected ${MIN.lessonsPerUnit.min} to ${MIN.lessonsPerUnit.max}`);
+  if (!u.checkpointUnit && (real.length < MIN.lessonsPerUnit.min || real.length > MIN.lessonsPerUnit.max)) count(`${real.length} lessons, expected ${MIN.lessonsPerUnit.min} to ${MIN.lessonsPerUnit.max}`);
 
   for (const l of u.lessons) {
     if (lessonIds.has(l.id)) err(`duplicate lesson id ${l.id}`);
@@ -220,10 +237,11 @@ for (const u of units) {
     }
   }
 
-  if (unitWords.size < MIN.wordsPerUnit.min || unitWords.size > MIN.wordsPerUnit.max) count(`${unitWords.size} words, expected ${MIN.wordsPerUnit.min} to ${MIN.wordsPerUnit.max}`);
+  if (!u.checkpointUnit && (unitWords.size < MIN.wordsPerUnit.min || unitWords.size > MIN.wordsPerUnit.max)) count(`${unitWords.size} words, expected ${MIN.wordsPerUnit.min} to ${MIN.wordsPerUnit.max}`);
 
   const ud = dialogues.filter((d) => d.unitId === u.id);
-  if (ud.length < MIN.dialoguesPerUnit.min) count(`${ud.length} role-plays, min ${MIN.dialoguesPerUnit.min}`);
+  const minScenes = u.checkpointUnit ? 1 : MIN.dialoguesPerUnit.min;
+  if (ud.length < minScenes) count(`${ud.length} role-plays, min ${minScenes}`);
   reportRows.push({ id: u.id, title: u.title, lessons: real.length, words: unitWords.size, dialogues: ud.length, pilot: !!u.pilot });
 }
 

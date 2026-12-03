@@ -1,0 +1,271 @@
+{
+  "id": "u3",
+  "title": "Family members",
+  "blurb": "Who's who in the family: brothers, uncles, grandparents, in-laws, and how to say \"my\", \"your\" and \"their\".",
+  "review": true,
+  "grammar": [
+    {
+      "id": "g-possessives",
+      "title": "My, your, his: -am, -et, -esh",
+      "body": "Farsi puts the owner on the end of the noun. *-am* is my, *-et* is your (informal), *-esh* is his or her, *-emoon* is our, *-etoon* is your (polite, or several people), *-eshoon* is their.\n\n*maadar* gives *maadaram*, *maadaret*, *maadaresh*, *maadaremoon*, *maadaretoon*, *maadareshoon*.\n\nAfter a vowel the ending shortens: *amoo* gives *amoom*, *amoot*, *amoosh*.\n\nYou can always use the longer link instead, *maadar-e man*, *maadar-e shomaa*. Families mostly use the short ending.\n\n- *Maadaram khoobe.* My mother is well.\n- *Maadaretoon chetore?* How is your mother? (polite)\n- *Pedaresh ahl-e Tehraan-e.* His father, or her father, is from Tehran."
+    },
+    {
+      "id": "g-uncles-aunts",
+      "title": "Four words for uncles and aunts",
+      "body": "English has two words. Farsi has four, because it names which side of the family.\n\n- *amoo*: father's brother\n- *amme*: father's sister\n- *daayi*: mother's brother\n- *khaale*: mother's sister\n\nCousins are named for the parent they come through: *pesar-amoo* (uncle's son), *dokhtar-khaale* (aunt's daughter).\n\nAfter a vowel the link is *-ye*: *amoo-ye man*, *khaale-ye man*."
+    }
+  ],
+  "items": {
+    "baraadar": { "rom": "baraadar", "en": "brother", "fa": "برادر" },
+    "khaahar": { "rom": "khaahar", "en": "sister", "fa": "خواهر" },
+    "pesar": { "rom": "pesar", "en": "son, boy", "fa": "پسر" },
+    "dokhtar": { "rom": "dokhtar", "en": "daughter, girl", "fa": "دختر" },
+    "bachche": { "rom": "bachche", "en": "child, kid", "fa": "بچه", "note": "Works for any child. Adults also say it fondly about someone younger." },
+    "nave": { "rom": "nave", "en": "grandchild", "fa": "نوه", "note": "Boy or girl. Farsi doesn't split it." },
+    "famil": { "rom": "famil", "en": "relatives, extended family", "fa": "فامیل", "note": "All your relatives, not just the close ones. Also a surname, so listen for which one is meant." },
+
+    "maadaram": { "rom": "maadaram", "en": "my mother", "fa": "مادرم", "note": "*Maadar* plus *-am*. Every family word takes the same endings." },
+    "maadaret": { "rom": "maadaret", "en": "your mother (informal)", "fa": "مادرت", "register": "informal", "note": "*-et* goes with *to*. Friends and younger people." },
+    "maadaresh": { "rom": "maadaresh", "en": "his mother, her mother", "fa": "مادرش", "note": "*-esh* covers he and she, the same as *un*." },
+    "maadaremoon": { "rom": "maadaremoon", "en": "our mother", "fa": "مادرمون", "note": "Written *maadaremaan*, spoken *maadaremoon*." },
+    "maadaretoon": { "rom": "maadaretoon", "en": "your mother (polite)", "fa": "مادرتون", "register": "polite", "note": "Goes with *shomaa*. Your default with in-laws. Written *maadaretaan*." },
+    "maadareshoon": { "rom": "maadareshoon", "en": "their mother", "fa": "مادرشون", "note": "Written *maadareshaan*, spoken *maadareshoon*." },
+
+    "baabaa-bozorg": { "rom": "baabaa-bozorg", "en": "grandfather", "fa": "بابابزرگ", "note": "Literally \"big dad\". Some families use another word, so follow what your own relatives say." },
+    "maamaan-bozorg": { "rom": "maamaan-bozorg", "en": "grandmother", "fa": "مامان‌بزرگ", "note": "Literally \"big mom\"." },
+    "maadar-zan": { "rom": "maadar-zan", "en": "mother-in-law (a husband's)", "fa": "مادرزن", "note": "A husband's mother-in-law, his wife's mother. A wife says *maadar-shohar* for hers." },
+    "pedar-zan": { "rom": "pedar-zan", "en": "father-in-law (a husband's)", "fa": "پدرزن", "note": "His wife's father." },
+    "shohar": { "rom": "shohar", "en": "husband", "fa": "شوهر" },
+    "zan": { "rom": "zan", "en": "wife, woman", "fa": "زن", "note": "Means both. In polite speech *hamsar* is the safer word for a wife." },
+    "aroos": { "rom": "aroos", "en": "bride, daughter-in-law", "fa": "عروس", "note": "A bride on her wedding day, and later what her husband's parents call her." },
+
+    "amoo": { "rom": "amoo", "en": "uncle (father's brother)", "fa": "عمو", "note": "Children also call any older man they respect *amoo*, so you'll hear it a lot." },
+    "amme": { "rom": "amme", "en": "aunt (father's sister)", "fa": "عمه", "faAccept": ["عمّه"] },
+    "daayi": { "rom": "daayi", "en": "uncle (mother's brother)", "fa": "دایی" },
+    "khaale": { "rom": "khaale", "en": "aunt (mother's sister)", "fa": "خاله", "note": "Also a warm way to address an older woman." },
+    "pesar-amoo": { "rom": "pesar-amoo", "en": "cousin (uncle's son)", "fa": "پسرعمو" },
+    "dokhtar-khaale": { "rom": "dokhtar-khaale", "en": "cousin (aunt's daughter)", "fa": "دخترخاله", "note": "Pick the parent's sibling, then boy or girl: *pesar-daayi*, *dokhtar-amme*, and so on." },
+
+    "daaram": { "rom": "daaram", "en": "I have", "fa": "دارم" },
+    "daarin": { "rom": "daarin", "en": "you have (polite)", "fa": "دارین", "register": "polite", "note": "Written *daarid*, spoken *daarin*. Goes with *shomaa*." },
+    "nadaaram": { "rom": "nadaaram", "en": "I don't have", "fa": "ندارم", "note": "Put *na-* in front to make it negative." },
+    "bozorg": { "rom": "bozorg", "en": "big, older", "fa": "بزرگ", "note": "For people it means older. *Baraadar-e bozorg* is an older brother." },
+    "kuchik": { "rom": "kuchik", "en": "small, younger", "fa": "کوچیک", "faAccept": ["کوچک"], "note": "Written *kuchak*, spoken *kuchik*. For people it means younger." },
+    "kie": { "rom": "kie", "en": "who is it?", "fa": "کیه", "faAccept": ["کیست"], "note": "Spoken from *ki* (who) plus *-e* (is)." },
+    "ye": { "rom": "ye", "en": "a, one", "fa": "یه", "faAccept": ["یک"], "note": "Written *yek*. Spoken *ye* before a noun: *ye baraadar*." }
+  },
+
+  "lessons": [
+    {
+      "id": "u3l1",
+      "title": "Brother, sister, son, daughter",
+      "intro": "Seven words for the closest family. Join two nouns with the link: baraadar-e man (my brother), dokhtar-e shomaa (your daughter).",
+      "teach": ["baraadar", "khaahar", "pesar", "dokhtar", "bachche", "nave", "famil"],
+      "sentences": [
+        { "id": "u3l1s1", "rom": "Un baraadar-e man-e.", "en": "He's my brother.", "fa": "اون برادر منه." },
+        { "id": "u3l1s2", "rom": "Un khaahar-e man-e.", "en": "She's my sister.", "fa": "اون خواهر منه." },
+        { "id": "u3l1s3", "rom": "Pesar-e shomaa khoobe?", "en": "Is your son well?", "fa": "پسر شما خوبه؟" },
+        { "id": "u3l1s4", "rom": "Dokhtar-e shomaa ahl-e Tehraan-e?", "en": "Is your daughter from Tehran?", "fa": "دختر شما اهل تهرانه؟" },
+        { "id": "u3l1s5", "rom": "Haal-e bachche-ye shomaa chetore?", "en": "How is your child?", "fa": "حال بچه‌ی شما چطوره؟", "faAccept": ["حال بچه شما چطوره"] },
+        { "id": "u3l1s6", "rom": "Famil-e man irooni hastan.", "en": "My relatives are Iranian.", "fa": "فامیل من ایرانی هستن.", "faAccept": ["فامیل من ایرونی هستن", "فامیل من ایرانی هستند"] },
+        { "id": "u3l1s7", "rom": "Nave-ye shomaa khoobe?", "en": "Is your grandchild well?", "fa": "نوه‌ی شما خوبه؟", "faAccept": ["نوه شما خوبه"] }
+      ],
+      "contrasts": [
+        { "prompt": "Say \"your daughter\", politely.", "right": "dokhtar-e shomaa", "wrong": "dokhtar shomaa", "why": "The link -e goes between the two nouns." },
+        { "prompt": "After a vowel, say \"your child\".", "right": "bachche-ye shomaa", "wrong": "bachche-e shomaa", "why": "After a vowel the link sounds like -ye." }
+      ]
+    },
+    {
+      "id": "u3l2",
+      "title": "My mother, your mother, their mother",
+      "intro": "Put the owner on the end of the noun: maadar becomes maadaram (my), maadaret (your, informal), maadaresh (his or her). With in-laws use -etoon.",
+      "teach": ["maadaram", "maadaret", "maadaresh", "maadaremoon", "maadaretoon", "maadareshoon"],
+      "sentences": [
+        { "id": "u3l2s1", "rom": "Maadaram khoobe.", "en": "My mother is well.", "fa": "مادرم خوبه." },
+        { "id": "u3l2s2", "rom": "Maadaret chetore?", "en": "How is your mother? (informal)", "fa": "مادرت چطوره؟" },
+        { "id": "u3l2s3", "rom": "Maadaretoon chetore?", "en": "How is your mother? (polite)", "fa": "مادرتون چطوره؟", "faAccept": ["مادرتان چطور است"] },
+        { "id": "u3l2s4", "rom": "Maadaresh ahl-e Tehraan-e.", "en": "His mother is from Tehran. / Her mother is from Tehran.", "fa": "مادرش اهل تهرانه." },
+        { "id": "u3l2s5", "rom": "Maadaremoon ahl-e Tabriz-e.", "en": "Our mother is from Tabriz.", "fa": "مادرمون اهل تبریزه.", "faAccept": ["مادرمان اهل تبریز است"] },
+        { "id": "u3l2s6", "rom": "Maadareshoon irooni-e.", "en": "Their mother is Iranian.", "fa": "مادرشون ایرانیه.", "faAccept": ["مادرشان ایرانی است"] }
+      ],
+      "contrasts": [
+        { "prompt": "Ask your father-in-law how his own mother is.", "right": "Maadaretoon chetore?", "wrong": "Maadaret chetore?", "why": "-et is informal. With in-laws use -etoon." },
+        { "prompt": "Say \"my mother\".", "right": "maadaram", "wrong": "maadaresh", "why": "-am is mine. -esh is his or hers." }
+      ]
+    },
+    {
+      "id": "u3l3",
+      "title": "Grandparents and in-laws",
+      "intro": "The words you'll use most with the family you married into. A husband says maadar-zan and pedar-zan for his wife's parents.",
+      "teach": ["baabaa-bozorg", "maamaan-bozorg", "maadar-zan", "pedar-zan", "shohar", "zan", "aroos"],
+      "sentences": [
+        { "id": "u3l3s1", "rom": "Baabaa-bozorg-e man ahl-e Esfahaan-e.", "en": "My grandfather is from Isfahan.", "fa": "بابابزرگ من اهل اصفهانه.", "faAccept": ["بابابزرگم اهل اصفهانه"] },
+        { "id": "u3l3s2", "rom": "Maamaan-bozorg-e man khoobe.", "en": "My grandmother is well.", "fa": "مامان‌بزرگ من خوبه.", "faAccept": ["مامان بزرگ من خوبه", "مامان بزرگم خوبه"] },
+        { "id": "u3l3s3", "rom": "Maadar-zan-e man ahl-e Shiraaz-e.", "en": "My mother-in-law is from Shiraz.", "fa": "مادرزن من اهل شیرازه.", "faAccept": ["مادرزنم اهل شیرازه"] },
+        { "id": "u3l3s4", "rom": "Pedar-zan-e man khoobe.", "en": "My father-in-law is well.", "fa": "پدرزن من خوبه.", "faAccept": ["پدرزنم خوبه"] },
+        { "id": "u3l3s5", "rom": "Shohar-e Sara ahl-e Tabriz-e.", "en": "Sara's husband is from Tabriz.", "fa": "شوهر سارا اهل تبریزه." },
+        { "id": "u3l3s6", "rom": "Zan-e Sam irooni-e.", "en": "Sam's wife is Iranian.", "fa": "زن سم ایرانیه." },
+        { "id": "u3l3s7", "rom": "Aroos-e maa khoobe.", "en": "Our daughter-in-law is well.", "fa": "عروس ما خوبه." }
+      ],
+      "contrasts": [
+        { "prompt": "Say \"my father-in-law\", as a husband.", "right": "pedar-zanam", "wrong": "pedar-shoharam", "why": "A husband says pedar-zan. Pedar-shohar is a wife's word for her husband's father." }
+      ]
+    },
+    {
+      "id": "u3l4",
+      "title": "Uncles, aunts and cousins",
+      "intro": "Farsi names the side of the family: amoo and amme are your father's brother and sister, daayi and khaale your mother's. After a vowel the link is -ye.",
+      "teach": ["amoo", "amme", "daayi", "khaale", "pesar-amoo", "dokhtar-khaale"],
+      "sentences": [
+        { "id": "u3l4s1", "rom": "Amoo-ye man ahl-e Tehraan-e.", "en": "My uncle is from Tehran.", "fa": "عموی من اهل تهرانه." },
+        { "id": "u3l4s2", "rom": "Amme-ye man khoobe.", "en": "My aunt is well.", "fa": "عمه‌ی من خوبه.", "faAccept": ["عمه من خوبه"] },
+        { "id": "u3l4s3", "rom": "Daayi-ye man ahl-e Esfahaan-e.", "en": "My uncle is from Isfahan.", "fa": "دایی من اهل اصفهانه." },
+        { "id": "u3l4s4", "rom": "Khaale-ye man ahl-e Tabriz-e.", "en": "My aunt is from Tabriz.", "fa": "خاله‌ی من اهل تبریزه.", "faAccept": ["خاله من اهل تبریزه"] },
+        { "id": "u3l4s5", "rom": "Pesar-amoo-ye man doost-e man-e.", "en": "My cousin is my friend.", "fa": "پسرعموی من دوست منه." },
+        { "id": "u3l4s6", "rom": "Dokhtar-khaale-ye man ahl-e Esfahaan-e.", "en": "My cousin is from Isfahan.", "fa": "دخترخاله‌ی من اهل اصفهانه.", "faAccept": ["دختر خاله من اهل اصفهانه"] },
+        { "id": "u3l4s7", "rom": "Haal-e amoo-ye shomaa chetore?", "en": "How is your uncle?", "fa": "حال عموی شما چطوره؟" }
+      ],
+      "contrasts": [
+        { "prompt": "Say \"my mother's sister\".", "right": "khaale-ye man", "wrong": "amme-ye man", "why": "Khaale is the mother's sister. Amme is the father's." }
+      ]
+    },
+    {
+      "id": "u3l5",
+      "title": "Do you have a brother?",
+      "intro": "To have: man daaram, shomaa daarin. Put na- in front for no: nadaaram. Ye means a. Say who is older with bozorg, younger with kuchik.",
+      "teach": ["daaram", "daarin", "nadaaram", "bozorg", "kuchik", "kie", "ye"],
+      "sentences": [
+        { "id": "u3l5s1", "rom": "Man ye baraadar daaram.", "en": "I have a brother.", "fa": "من یه برادر دارم.", "accept": ["Baraadar daaram", "Ye baraadar daaram"], "faAccept": ["برادر دارم", "یه برادر دارم"] },
+        { "id": "u3l5s2", "rom": "Shomaa khaahar daarin?", "en": "Do you have a sister?", "fa": "شما خواهر دارین؟", "faAccept": ["شما خواهر دارید"] },
+        { "id": "u3l5s3", "rom": "Na, khaahar nadaaram.", "en": "No, I don't have a sister.", "fa": "نه، خواهر ندارم.", "accept": ["Khaahar nadaaram"], "faAccept": ["خواهر ندارم"] },
+        { "id": "u3l5s4", "rom": "Baraadar-e bozorg-e man ahl-e Tehraan-e.", "en": "My older brother is from Tehran.", "fa": "برادر بزرگ من اهل تهرانه." },
+        { "id": "u3l5s5", "rom": "Khaahar-e kuchik-e man khoobe.", "en": "My younger sister is well.", "fa": "خواهر کوچیک من خوبه.", "faAccept": ["خواهر کوچک من خوبه"] },
+        { "id": "u3l5s6", "rom": "Un kie?", "en": "Who is that?", "fa": "اون کیه؟" }
+      ],
+      "contrasts": [
+        { "prompt": "Say \"I don't have a sister\".", "right": "Khaahar nadaaram", "wrong": "Khaahar daaram", "why": "Nadaaram has na- in front. Without it you're saying you have one." },
+        { "prompt": "Ask a relative politely if they have a brother.", "right": "Baraadar daarin?", "wrong": "Baraadar daari?", "why": "Daari is informal. Daarin goes with shomaa." }
+      ]
+    }
+  ],
+
+  "dialogues": [
+    {
+      "id": "rp-photo",
+      "title": "The family photo",
+      "scene": "Your mother-in-law shows you a photo album and talks about her children.",
+      "level": "u3l5",
+      "nodes": [
+        { "id": "start", "t": "narr", "text": "Your mother-in-law opens a photo album and points at a young man.", "next": "h1" },
+        { "id": "h1", "t": "host", "rom": "Un pesar-e man-e. Esm-esh Behnaam-e.", "en": "That's my son. His name is Behnaam.", "fa": "اون پسر منه. اسمش بهنامه.", "next": "c1" },
+        {
+          "id": "c1",
+          "t": "choose",
+          "prompt": "Ask politely how her son is.",
+          "options": [
+            { "rom": "Pesar-e shomaa khoobe?", "grade": "best", "say": "Right. Pesar-e shomaa, your son, with the polite shomaa." },
+            { "rom": "Pesar-e man khoobe?", "grade": "bad", "say": "Pesar-e man is my son. She is the one with the son: shomaa." },
+            { "rom": "Pesar-e to khoobe?", "grade": "bad", "say": "To is informal. With your mother-in-law use shomaa." }
+          ],
+          "next": "h2"
+        },
+        { "id": "h2", "t": "host", "rom": "Mersi, khoobe. Ye dokhtar ham daaram. Esm-esh Maryam-e.", "en": "Thank you, he's well. I have a daughter too. Her name is Maryam.", "fa": "مرسی، خوبه. یه دختر هم دارم. اسمش مریمه.", "next": "h3" },
+        { "id": "h3", "t": "host", "rom": "Shomaa baraadar daarin?", "en": "Do you have a brother?", "fa": "شما برادر دارین؟", "next": "t1" },
+        {
+          "id": "t1",
+          "t": "type",
+          "prompt": "Tell her you have a brother.",
+          "target": "Man ye baraadar daaram.",
+          "accept": ["Baraadar daaram", "Ye baraadar daaram", "Man baraadar daaram"],
+          "en": "I have a brother.",
+          "fa": "من یه برادر دارم.",
+          "faAccept": ["برادر دارم", "یه برادر دارم", "من برادر دارم"],
+          "hint": "man + ye + baraadar + daaram",
+          "traps": [
+            { "wrong": "daarin", "why": "Daarin is for you, polite. About yourself it's daaram." },
+            { "wrong": "daari", "why": "Daari is for you, informal. About yourself it's daaram." }
+          ],
+          "next": "h4"
+        },
+        { "id": "h4", "t": "host", "rom": "Aahaa! Baraadar-e shomaa khoobe?", "en": "Oh! Is your brother well?", "fa": "آها! برادر شما خوبه؟", "next": "c2" },
+        {
+          "id": "c2",
+          "t": "choose",
+          "prompt": "Tell her he's well.",
+          "options": [
+            { "rom": "Baleh, khoobe, mersi.", "grade": "best", "say": "Right. He is well: khoobe." },
+            { "rom": "Baleh, khoobam, mersi.", "grade": "bad", "say": "Khoobam means I am well. He's well: khoobe." },
+            { "rom": "Khodaahaafez.", "grade": "bad", "say": "That's goodbye. She just asked about your brother." }
+          ],
+          "next": "end"
+        },
+        { "id": "end", "t": "end", "text": "Asking after someone's children and answering about your own brother is half of any family visit." }
+      ]
+    },
+    {
+      "id": "rp-your-family",
+      "title": "Asking about your family",
+      "scene": "Dinner. A friendly uncle sits next to you and asks about your family.",
+      "level": "u3l5",
+      "nodes": [
+        { "id": "start", "t": "narr", "text": "At dinner, an older uncle turns to you and starts asking about your family.", "next": "h1" },
+        { "id": "h1", "t": "host", "rom": "Shomaa baraadar daarin?", "en": "Do you have a brother?", "fa": "شما برادر دارین؟", "next": "c1" },
+        {
+          "id": "c1",
+          "t": "choose",
+          "prompt": "You have one brother. Say so.",
+          "options": [
+            { "rom": "Baleh, ye baraadar daaram.", "grade": "best", "say": "Right. Daaram, for yourself." },
+            { "rom": "Baleh, ye baraadar daarin.", "grade": "bad", "say": "Daarin is for you, polite. About yourself it's daaram." },
+            { "rom": "Baleh, ye baraadar hastam.", "grade": "bad", "say": "Hastam means I am. To say you have something, daaram." }
+          ],
+          "next": "h2"
+        },
+        { "id": "h2", "t": "host", "rom": "Khaahar ham daarin?", "en": "Do you have a sister too?", "fa": "خواهر هم دارین؟", "next": "t1" },
+        {
+          "id": "t1",
+          "t": "type",
+          "prompt": "Say no, you don't have a sister.",
+          "target": "Na, khaahar nadaaram.",
+          "accept": ["Khaahar nadaaram", "Na, man khaahar nadaaram"],
+          "en": "No, I don't have a sister.",
+          "fa": "نه، خواهر ندارم.",
+          "faAccept": ["خواهر ندارم", "نه، من خواهر ندارم"],
+          "hint": "na + khaahar + nadaaram",
+          "traps": [{ "wrong": "nadaarin", "why": "Nadaarin is you, polite. About yourself it's nadaaram." }],
+          "next": "h3"
+        },
+        { "id": "h3", "t": "host", "rom": "Baraadar-e shomaa bozorg-e?", "en": "Is your brother the older one?", "fa": "برادر شما بزرگه؟", "next": "c2" },
+        {
+          "id": "c2",
+          "t": "choose",
+          "prompt": "He's younger than you. Say so.",
+          "options": [
+            { "rom": "Na, kuchik-e.", "grade": "best", "say": "Right. Kuchik is younger." },
+            { "rom": "Na, bozorg-e.", "grade": "bad", "say": "Bozorg is older. You said he's younger." },
+            { "rom": "Na, kuchik hastam.", "grade": "bad", "say": "Hastam means I am. You mean he is: kuchik-e." }
+          ],
+          "next": "h4"
+        },
+        { "id": "h4", "t": "host", "rom": "Aahaa! Maadaretoon chetore?", "en": "Oh! How is your mother?", "fa": "آها! مادرتون چطوره؟", "next": "t2" },
+        {
+          "id": "t2",
+          "t": "type",
+          "prompt": "Tell him your mother is well, thanks.",
+          "target": "Maadaram khoobe, mersi.",
+          "accept": ["Maadaram khoobe"],
+          "en": "My mother is well, thanks.",
+          "fa": "مادرم خوبه، مرسی.",
+          "faAccept": ["مادرم خوبه", "مادرم خوب است، مرسی"],
+          "hint": "maadar + am, then khoobe",
+          "traps": [
+            { "wrong": "maadaresh", "why": "Maadaresh is his or her mother. Yours is maadaram." },
+            { "wrong": "khoobam", "why": "Khoobam means I am well. Your mother is a she: khoobe." }
+          ],
+          "next": "end"
+        },
+        { "id": "end", "t": "end", "text": "Brothers, sisters, and your mother, all in a few lines. Families ask about these first." }
+      ]
+    }
+  ]
+}

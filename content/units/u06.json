@@ -1,0 +1,285 @@
+{
+  "id": "u6",
+  "title": "Thanks and sorry",
+  "blurb": "Thank a host, apologise for a mistake, pay a compliment, and answer one without bragging.",
+  "review": true,
+  "grammar": [
+    {
+      "id": "g-polite-register",
+      "title": "Polite on the outside, warm on the inside",
+      "body": "Farsi has several ways to say thanks and sorry, and the choice shows how close you are.\n\n- *Mersi* is everyday thanks. *Mamnoon* is a little more formal. *Motshakeram* is the most formal.\n- *Bebakhshin* is sorry or excuse me to an elder. *Bebakhsh* is the same to a friend.\n- The reply to thanks is *ghaabel nadaare* (it's nothing). The reply to sorry is *eshkaal nadaare* (no problem).\n\nWith in-laws, pick the polite form every time until they tell you otherwise."
+    },
+    {
+      "id": "g-compliments",
+      "title": "Taking a compliment",
+      "body": "Don't agree with a compliment. Wave it away: *ekhtiyaar daarin* (you're too kind).\n\nPraise the person's work, not just the thing: *dastpokht-e shomaa aali-e* (your cooking is excellent).\n\nPut the quality after the thing, and add *-e* for \"is\": *dokhtar-e shomaa ghashange* (your daughter is lovely)."
+    }
+  ],
+  "items": {
+    "mamnoon": { "rom": "mamnoon", "en": "thank you (more formal)", "fa": "ممنون", "register": "polite", "note": "Written *mamnoon*. Step up from *mersi*." },
+    "motshakeram": { "rom": "motshakeram", "en": "I'm grateful (formal thanks)", "fa": "متشکرم", "register": "polite", "note": "The most formal thanks. Use it for a big favour." },
+    "lotf": { "rom": "lotf", "en": "kindness", "fa": "لطف", "note": "*Lotf daarin* means you are kind. A good reply to thanks." },
+    "mohabbat": { "rom": "mohabbat", "en": "affection, kindness", "fa": "محبت", "note": "*Mohabbat daarin* is a warm thank-you for a kind act." },
+    "zahmat": { "rom": "zahmat", "en": "trouble, effort", "fa": "زحمت", "note": "Hosts go to *zahmat* for you. *Zahmat nakeshin* means don't go to any trouble." },
+    "sharmande": { "rom": "sharmande", "en": "embarrassed, ashamed", "fa": "شرمنده", "note": "Used for a small apology and for being overwhelmed by kindness. Say *sharmandam*." },
+    "ghaabel-nadaare": { "rom": "ghaabel nadaare", "en": "it's nothing, you're welcome", "fa": "قابل نداره", "faAccept": ["قابل ندارد"], "note": "Literally \"it has no worth\". The standard reply to thanks." },
+
+    "bebakhshin": { "rom": "bebakhshin", "en": "sorry, excuse me (polite)", "fa": "ببخشین", "faAccept": ["ببخشید"], "register": "polite", "note": "Written *bebakhshid*, spoken *bebakhshin*." },
+    "bebakhsh": { "rom": "bebakhsh", "en": "sorry (informal)", "fa": "ببخش", "register": "informal", "note": "To friends and younger people." },
+    "eshtebaah": { "rom": "eshtebaah", "en": "mistake", "fa": "اشتباه" },
+    "ghalat": { "rom": "ghalat", "en": "wrong, fault", "fa": "غلط" },
+    "mota'assefam": { "rom": "mota'assefam", "en": "I'm sorry (for bad news)", "fa": "متاسفم", "faAccept": ["متأسفم"], "register": "polite", "note": "For sad news and regrets, not for a spilled glass." },
+    "ma'zerat-mikhaam": { "rom": "ma'zerat mikhaam", "en": "I apologise", "fa": "معذرت میخوام", "faAccept": ["معذرت می‌خوام", "معذرت می خوام", "معذرت می‌خواهم"], "register": "polite", "note": "A formal apology. *Mikhaam* means I want." },
+    "eshkaal": { "rom": "eshkaal", "en": "problem, objection", "fa": "اشکال", "note": "*Eshkaal nadaare* means no problem." },
+
+    "ghashang": { "rom": "ghashang", "en": "pretty, lovely", "fa": "قشنگ" },
+    "khoshgel": { "rom": "khoshgel", "en": "good-looking", "fa": "خوشگل" },
+    "aali": { "rom": "aali", "en": "excellent", "fa": "عالی" },
+    "baahoosh": { "rom": "baahoosh", "en": "clever", "fa": "باهوش", "note": "A compliment you can give about someone's child." },
+    "mehmoon-navaaz": { "rom": "mehmoon-navaaz", "en": "hospitable", "fa": "مهمون‌نواز", "faAccept": ["مهمان‌نواز", "مهمان نواز", "مهمون نواز"], "note": "Literally \"guest-loving\". High praise for a host." },
+    "dastpokht": { "rom": "dastpokht", "en": "someone's cooking", "fa": "دستپخت", "faAccept": ["دست‌پخت", "دست پخت"], "note": "Their hand at cooking. *Dastpokht-e shomaa aali-e* is the praise every cook wants." },
+    "behtarin": { "rom": "behtarin", "en": "the best", "fa": "بهترین" },
+
+    "lahze": { "rom": "lahze", "en": "moment", "fa": "لحظه", "note": "*Ye lahze* is one moment." },
+    "baa": { "rom": "baa", "en": "with", "fa": "با" },
+    "baraaye": { "rom": "baraaye", "en": "for", "fa": "برای" },
+    "vali": { "rom": "vali", "en": "but", "fa": "ولی" },
+    "in": { "rom": "in", "en": "this", "fa": "این" },
+    "ba'd": { "rom": "ba'd", "en": "later, after", "fa": "بعد" },
+    "hatman": { "rom": "hatman", "en": "definitely, of course", "fa": "حتما", "faAccept": ["حتماً"] },
+
+    "ekhtiyaar": { "rom": "ekhtiyaar", "en": "(you're too kind)", "fa": "اختیار", "note": "*Ekhtiyaar daarin* is the modest reply to a compliment: you're too kind." },
+    "cheshm": { "rom": "cheshm", "en": "of course, right away", "fa": "چشم", "note": "Literally \"eye\". What you say when you're asked to do something." },
+    "nazar": { "rom": "nazar", "en": "opinion, regard", "fa": "نظر", "note": "*Nazar-e shomaa lotf-e* is the reply to a compliment: that's your kindness." },
+    "ejaaze": { "rom": "ejaaze", "en": "permission", "fa": "اجازه", "note": "*Baa ejaaze-ye shomaa* is \"with your permission\", said before you get up or leave." },
+    "khaste": { "rom": "khaste", "en": "tired", "fa": "خسته", "note": "*Khaste nabaashin* (may you not be tired) is what you say to someone who has been working or cooking." },
+    "salaamat": { "rom": "salaamat", "en": "health, well", "fa": "سلامت", "note": "*Salaamat baashin* means stay well, a warm reply to thanks." },
+    "baashin": { "rom": "baashin", "en": "(you) be", "fa": "باشین", "faAccept": ["باشید"], "register": "polite", "note": "Wishes use *baashin*: *salaamat baashin*, *movafagh baashin*." },
+
+    "shab": { "rom": "shab", "en": "night, evening", "fa": "شب" },
+    "sobh": { "rom": "sobh", "en": "morning", "fa": "صبح" },
+    "rooz": { "rom": "rooz", "en": "day", "fa": "روز" },
+    "bekheyr": { "rom": "bekheyr", "en": "good, with goodness", "fa": "بخیر", "note": "The ending of every wish: *shab bekheyr*, *sobh bekheyr*." },
+    "khodaa-negahdaar": { "rom": "khodaa-negahdaar", "en": "goodbye (God keep you)", "fa": "خدانگهدار", "faAccept": ["خدا نگهدار"], "register": "polite", "note": "A formal goodbye. The everyday word is *khodaahaafez*." },
+    "movafagh": { "rom": "movafagh", "en": "successful", "fa": "موفق", "note": "*Movafagh baashin* is good luck." },
+    "mobaarak": { "rom": "mobaarak", "en": "blessed, congratulations", "fa": "مبارک", "note": "Said for a new baby, a new house, a good result." }
+  },
+
+  "lessons": [
+    {
+      "id": "u6l1",
+      "title": "Thank you, you're welcome",
+      "intro": "Mersi is everyday, mamnoon more formal, motshakeram the most formal. The reply is ghaabel nadaare. To a host who is going to trouble, say zahmat nakeshin.",
+      "teach": ["mamnoon", "motshakeram", "lotf", "mohabbat", "zahmat", "sharmande", "ghaabel-nadaare"],
+      "sentences": [
+        { "id": "u6l1s1", "rom": "Mamnoon, kheli lotf daarin.", "en": "Thank you, you're very kind.", "fa": "ممنون، خیلی لطف دارین.", "faAccept": ["ممنون، خیلی لطف دارید"] },
+        { "id": "u6l1s2", "rom": "Motshakeram.", "en": "I'm very grateful.", "fa": "متشکرم." },
+        { "id": "u6l1s3", "rom": "Shomaa kheli mohabbat daarin.", "en": "You're very kind.", "fa": "شما خیلی محبت دارین.", "faAccept": ["شما خیلی محبت دارید"] },
+        { "id": "u6l1s4", "rom": "Zahmat nakeshin.", "en": "Please don't go to any trouble.", "fa": "زحمت نکشین.", "faAccept": ["زحمت نکشید"] },
+        { "id": "u6l1s5", "rom": "Sharmande-am, mersi.", "accept": ["Sharmandam, mersi."], "en": "I'm embarrassed, thank you.", "fa": "شرمندم، مرسی.", "faAccept": ["شرمنده‌م، مرسی", "شرمنده‌ام، مرسی", "شرمنده ام، مرسی"] },
+        { "id": "u6l1s6", "rom": "Ghaabel nadaare.", "en": "It's nothing. You're welcome.", "fa": "قابل نداره.", "faAccept": ["قابل ندارد"] }
+      ],
+      "contrasts": [
+        { "prompt": "Someone thanks you. Reply.", "right": "Ghaabel nadaare", "wrong": "Mamnoon", "why": "Mamnoon is thanks. The reply is ghaabel nadaare." }
+      ]
+    },
+    {
+      "id": "u6l2",
+      "title": "Sorry and excuse me",
+      "intro": "Bebakhshin to an elder, bebakhsh to a friend. Motaassefam is for sad news, not for a spilled glass. The reply is eshkaal nadaare.",
+      "teach": ["bebakhshin", "bebakhsh", "eshtebaah", "ghalat", "mota'assefam", "ma'zerat-mikhaam", "eshkaal"],
+      "sentences": [
+        { "id": "u6l2s1", "rom": "Bebakhshin!", "en": "Sorry! Excuse me!", "fa": "ببخشین!", "faAccept": ["ببخشید!"] },
+        { "id": "u6l2s2", "rom": "Bebakhsh, doost-e man.", "en": "Sorry, my friend.", "fa": "ببخش، دوست من." },
+        { "id": "u6l2s3", "rom": "Eshtebaah-e man-e.", "en": "It's my mistake.", "fa": "اشتباه منه." },
+        { "id": "u6l2s4", "rom": "Ghalat-e man-e.", "en": "It's my fault.", "fa": "غلط منه." },
+        { "id": "u6l2s5", "rom": "Mota'assefam.", "en": "I'm sorry. (for sad news)", "fa": "متاسفم.", "faAccept": ["متأسفم"] },
+        { "id": "u6l2s6", "rom": "Ma'zerat mikhaam.", "en": "I apologise.", "fa": "معذرت میخوام.", "faAccept": ["معذرت می‌خوام", "معذرت می‌خواهم"] },
+        { "id": "u6l2s7", "rom": "Eshkaal nadaare.", "en": "No problem.", "fa": "اشکال نداره.", "faAccept": ["اشکال ندارد"] }
+      ],
+      "contrasts": [
+        { "prompt": "Say sorry to your father-in-law.", "right": "Bebakhshin", "wrong": "Bebakhsh", "why": "Bebakhsh is informal. Use bebakhshin with elders." }
+      ]
+    },
+    {
+      "id": "u6l3",
+      "title": "Compliments",
+      "intro": "Put the quality after the thing and add -e: dokhtar-e shomaa ghashange. Dastpokht, someone's cooking, is the best thing to praise.",
+      "teach": ["ghashang", "khoshgel", "aali", "baahoosh", "mehmoon-navaaz", "dastpokht", "behtarin"],
+      "sentences": [
+        { "id": "u6l3s1", "rom": "Dokhtar-e shomaa kheli ghashang-e.", "en": "Your daughter is very lovely.", "fa": "دختر شما خیلی قشنگه.", "faAccept": ["دختر شما خیلی قشنگ است"] },
+        { "id": "u6l3s2", "rom": "Pesar-e shomaa kheli khoshgel-e.", "en": "Your son is very handsome.", "fa": "پسر شما خیلی خوشگله.", "faAccept": ["پسر شما خیلی خوشگل است"] },
+        { "id": "u6l3s3", "rom": "Bachche-ye shomaa kheli baahoosh-e.", "en": "Your child is very clever.", "fa": "بچه‌ی شما خیلی باهوشه.", "faAccept": ["بچه شما خیلی باهوشه", "بچه‌ی شما خیلی باهوش است"] },
+        { "id": "u6l3s4", "rom": "Dastpokht-e shomaa aali-e.", "en": "Your cooking is excellent.", "fa": "دستپخت شما عالیه.", "faAccept": ["دست‌پخت شما عالیه", "دست پخت شما عالیه", "دستپخت شما عالی است"] },
+        { "id": "u6l3s5", "rom": "Shomaa kheli mehmoon-navaaz hastin.", "en": "You are very hospitable.", "fa": "شما خیلی مهمون‌نواز هستین.", "faAccept": ["شما خیلی مهمان‌نواز هستید", "شما خیلی مهمان نواز هستین", "شما خیلی مهمون نواز هستین"] },
+        { "id": "u6l3s6", "rom": "Dastpokht-e shomaa behtarin-e.", "en": "Your cooking is the best.", "fa": "دستپخت شما بهترینه.", "faAccept": ["دست‌پخت شما بهترینه", "دست پخت شما بهترین است"] }
+      ],
+      "contrasts": [
+        { "prompt": "Praise your host's cooking.", "right": "Dastpokht-e shomaa aali-e", "wrong": "Dastpokht-e man aali-e", "why": "Dastpokht-e man is my cooking. Praise hers: shomaa." }
+      ]
+    },
+    {
+      "id": "u6l4",
+      "title": "Small words that smooth things",
+      "intro": "A few small words make you sound polite: ye lahze (one moment), baraaye (for), vali (but), ba'd (later).",
+      "teach": ["lahze", "baa", "baraaye", "vali", "in", "ba'd", "hatman"],
+      "sentences": [
+        { "id": "u6l4s1", "rom": "Ye lahze, lotfan.", "en": "One moment, please.", "fa": "یه لحظه، لطفا.", "faAccept": ["یک لحظه، لطفا"] },
+        { "id": "u6l4s2", "rom": "Mersi baraaye chaayi.", "en": "Thanks for the tea.", "fa": "مرسی برای چایی.", "faAccept": ["مرسی برای چای"] },
+        { "id": "u6l4s3", "rom": "Chaayi baa shirini.", "en": "Tea with sweets.", "fa": "چایی با شیرینی.", "faAccept": ["چای با شیرینی"] },
+        { "id": "u6l4s4", "rom": "Khoshmaze-s, vali sir shodam.", "en": "It's delicious, but I'm full.", "fa": "خوشمزه‌ست، ولی سیر شدم.", "faAccept": ["خوشمزه است، ولی سیر شدم"] },
+        { "id": "u6l4s5", "rom": "In kheli khoshmaze-s.", "en": "This is very delicious.", "fa": "این خیلی خوشمزه‌ست.", "faAccept": ["این خیلی خوشمزه است"] },
+        { "id": "u6l4s6", "rom": "Ba'd, mersi.", "en": "Later, thanks.", "fa": "بعد، مرسی." },
+        { "id": "u6l4s7", "rom": "Hatman, mersi.", "en": "Of course, thank you.", "fa": "حتما، مرسی.", "faAccept": ["حتماً، مرسی"] }
+      ],
+      "contrasts": [
+        { "prompt": "Say \"thanks for the tea\".", "right": "Mersi baraaye chaayi", "wrong": "Mersi baa chaayi", "why": "Baraaye is for. Baa is with." }
+      ]
+    },
+    {
+      "id": "u6l5",
+      "title": "Replies to kindness",
+      "intro": "Fixed phrases you'll hear every visit. Ekhtiyaar daarin answers a compliment. Cheshm means I'll do it. Baa ejaaze comes before you stand up.",
+      "teach": ["ekhtiyaar", "cheshm", "nazar", "ejaaze", "khaste", "salaamat", "baashin"],
+      "sentences": [
+        { "id": "u6l5s1", "rom": "Ekhtiyaar daarin.", "en": "You're too kind.", "fa": "اختیار دارین.", "faAccept": ["اختیار دارید"] },
+        { "id": "u6l5s2", "rom": "Cheshm, hatman.", "en": "Of course, right away.", "fa": "چشم، حتما.", "faAccept": ["چشم، حتماً"] },
+        { "id": "u6l5s3", "rom": "Nazar-e shomaa lotf-e.", "en": "That's your kindness.", "fa": "نظر شما لطفه.", "faAccept": ["نظر شما لطف است"] },
+        { "id": "u6l5s4", "rom": "Baa ejaaze-ye shomaa.", "en": "With your permission.", "fa": "با اجازه‌ی شما.", "faAccept": ["با اجازه شما"] },
+        { "id": "u6l5s5", "rom": "Khaste nabaashin.", "en": "May you not be tired.", "fa": "خسته نباشین.", "faAccept": ["خسته نباشید"] },
+        { "id": "u6l5s6", "rom": "Salaamat baashin.", "en": "Stay well.", "fa": "سلامت باشین.", "faAccept": ["سلامت باشید"] }
+      ],
+      "contrasts": [
+        { "prompt": "Say \"with your permission\" before you stand.", "right": "Baa ejaaze", "wrong": "Baa lotfan", "why": "Ejaaze is permission. Lotfan is please." }
+      ]
+    },
+    {
+      "id": "u6l6",
+      "title": "Good night, good morning, good luck",
+      "intro": "Wishes end in bekheyr: shab bekheyr, sobh bekheyr, rooz bekheyr. Add -e shomaa to return it: shab-e shomaa bekheyr.",
+      "teach": ["shab", "sobh", "rooz", "bekheyr", "khodaa-negahdaar", "movafagh", "mobaarak"],
+      "sentences": [
+        { "id": "u6l6s1", "rom": "Shab bekheyr.", "en": "Good night.", "fa": "شب بخیر." },
+        { "id": "u6l6s2", "rom": "Sobh bekheyr.", "en": "Good morning.", "fa": "صبح بخیر." },
+        { "id": "u6l6s3", "rom": "Rooz bekheyr.", "en": "Good day.", "fa": "روز بخیر." },
+        { "id": "u6l6s4", "rom": "Shab-e shomaa bekheyr.", "en": "And good night to you.", "fa": "شب شما بخیر." },
+        { "id": "u6l6s5", "rom": "Khodaa-negahdaar.", "en": "Goodbye.", "fa": "خدانگهدار.", "faAccept": ["خدا نگهدار"] },
+        { "id": "u6l6s6", "rom": "Movafagh baashin.", "en": "Good luck.", "fa": "موفق باشین.", "faAccept": ["موفق باشید"] },
+        { "id": "u6l6s7", "rom": "Mobaarak!", "en": "Congratulations!", "fa": "مبارک!" }
+      ],
+      "contrasts": [
+        { "prompt": "Say \"good morning\".", "right": "Sobh bekheyr", "wrong": "Shab bekheyr", "why": "Sobh is morning. Shab is night." }
+      ]
+    }
+  ],
+
+  "dialogues": [
+    {
+      "id": "rp-thank-host",
+      "title": "Thanking the host",
+      "scene": "The meal is over. Your host is being very kind and you're about to leave.",
+      "level": "u6l6",
+      "nodes": [
+        { "id": "start", "t": "narr", "text": "The meal is over. You're pulling on your shoes and your host walks you to the door.", "next": "h1" },
+        { "id": "h1", "t": "host", "rom": "Shomaa kheli mohabbat daarin.", "en": "You are very kind.", "fa": "شما خیلی محبت دارین.", "next": "c1" },
+        {
+          "id": "c1",
+          "t": "choose",
+          "prompt": "Wave the compliment away.",
+          "options": [
+            { "rom": "Ekhtiyaar daarin.", "grade": "best", "say": "Right. You're too kind. The usual modest reply." },
+            { "rom": "Baleh, man kheli mohabbat daaram.", "grade": "bad", "say": "That agrees with the compliment. Wave it away instead." },
+            { "rom": "Shab bekheyr.", "grade": "bad", "say": "Not yet. First answer the compliment." }
+          ],
+          "next": "h2"
+        },
+        { "id": "h2", "t": "host", "rom": "Khoshmaze bood?", "en": "Was it delicious?", "fa": "خوشمزه بود؟", "next": "t1" },
+        {
+          "id": "t1",
+          "t": "type",
+          "prompt": "Praise her cooking.",
+          "target": "Dastpokht-e shomaa aali-e.",
+          "accept": ["Dastpokht-e shomaa kheli aali-e", "Kheli aali-e", "Dastpokht-e shomaa behtarin-e"],
+          "en": "Your cooking is excellent.",
+          "fa": "دستپخت شما عالیه.",
+          "faAccept": ["دستپخت شما خیلی عالیه", "دست‌پخت شما عالیه", "دست پخت شما عالیه", "دستپخت شما عالی است", "دستپخت شما بهترینه"],
+          "hint": "dastpokht-e shomaa + aali-e",
+          "traps": [{ "wrong": "dastpokhtman", "why": "Dastpokht-e man is my cooking. You're praising hers: shomaa." }],
+          "next": "h3"
+        },
+        { "id": "h3", "t": "host", "rom": "Ghaabel nadaare. Zahmat keshidin, mersi.", "en": "It's nothing. Thank you for coming.", "fa": "قابل نداره. زحمت کشیدین، مرسی.", "next": "c2" },
+        {
+          "id": "c2",
+          "t": "choose",
+          "prompt": "Thank her for the whole evening.",
+          "options": [
+            { "rom": "Mersi baraaye hame chiz.", "grade": "best", "say": "Right. Thanks for everything." },
+            { "rom": "Eshkaal nadaare.", "grade": "bad", "say": "That's the reply to sorry. You're the one thanking her." },
+            { "rom": "Bebakhshin.", "grade": "bad", "say": "You've nothing to apologise for. Thank her." }
+          ],
+          "next": "h4"
+        },
+        { "id": "h4", "t": "host", "rom": "Salaamat baashin. Khodaa-negahdaar!", "en": "Stay well. Goodbye!", "fa": "سلامت باشین. خدانگهدار!", "next": "c3" },
+        {
+          "id": "c3",
+          "t": "choose",
+          "prompt": "Wish her good night.",
+          "options": [
+            { "rom": "Shab-e shomaa bekheyr.", "grade": "best", "say": "Right. Good night to you too." },
+            { "rom": "Shab bekheyr.", "grade": "ok", "say": "Also fine. Adding -e shomaa makes it warmer." },
+            { "rom": "Sobh bekheyr.", "grade": "bad", "say": "That's good morning. It's night." }
+          ],
+          "next": "end"
+        },
+        { "id": "end", "t": "end", "text": "You answered a compliment, gave one back, and left warmly. That is how a good visit ends." }
+      ]
+    },
+    {
+      "id": "rp-spilled-glass",
+      "title": "Oops, the glass",
+      "scene": "Dinner. You knock a glass of water over.",
+      "level": "u6l2",
+      "nodes": [
+        { "id": "start", "t": "narr", "text": "You reach for the salt and knock over a glass of water. The host is sitting next to you.", "next": "c1" },
+        {
+          "id": "c1",
+          "t": "choose",
+          "prompt": "Apologise to her.",
+          "options": [
+            { "rom": "Bebakhshin, eshtebaah-e man-e.", "grade": "best", "say": "Right. A polite sorry, and you own the mistake." },
+            { "rom": "Bebakhshin!", "grade": "ok", "say": "Fine. Add eshtebaah-e man-e to own it." },
+            { "rom": "Bebakhsh!", "grade": "bad", "say": "Bebakhsh is informal. With an elder, bebakhshin." }
+          ],
+          "next": "h1"
+        },
+        { "id": "h1", "t": "host", "rom": "Eshkaal nadaare! Ghaabel nadaare.", "en": "No problem! It's nothing.", "fa": "اشکال نداره! قابل نداره.", "next": "t1" },
+        {
+          "id": "t1",
+          "t": "type",
+          "prompt": "Say you're embarrassed and sorry.",
+          "target": "Sharmande-am, bebakhshin.",
+          "accept": ["Sharmandam, bebakhshin", "Bebakhshin, sharmandam", "Sharmande-am, bebakhshin"],
+          "en": "I'm embarrassed, sorry.",
+          "fa": "شرمندم، ببخشین.",
+          "faAccept": ["ببخشین، شرمندم", "شرمنده‌م، ببخشین", "شرمنده‌ام، ببخشید", "شرمندم، ببخشید"],
+          "hint": "sharmandam + bebakhshin",
+          "traps": [{ "wrong": "motaassefam", "why": "Motaassefam is for sad news. For a spilled glass, bebakhshin." }],
+          "next": "h2"
+        },
+        { "id": "h2", "t": "host", "rom": "Zahmat nakeshin. Befarmaayin, chaayi.", "en": "Don't go to any trouble. Please, have some tea.", "fa": "زحمت نکشین. بفرمایین، چایی.", "next": "c2" },
+        {
+          "id": "c2",
+          "t": "choose",
+          "prompt": "Thank her for her patience.",
+          "options": [
+            { "rom": "Mersi, kheli lotf daarin.", "grade": "best", "say": "Right. Thanks, you're very kind." },
+            { "rom": "Mersi, ghaabel nadaare.", "grade": "bad", "say": "Ghaabel nadaare is the reply to thanks, not the thanks." },
+            { "rom": "Eshtebaah-e man-e.", "grade": "bad", "say": "You've already said that. Thank her now." }
+          ],
+          "next": "end"
+        },
+        { "id": "end", "t": "end", "text": "A spill handled gracefully tends to make the evening warmer, not worse." }
+      ]
+    }
+  ]
+}
