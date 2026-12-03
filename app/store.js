@@ -20,6 +20,7 @@ const fresh = () => ({
   items: {},
   lessons: {},
   roleplays: {},
+  checkpoints: {},
   xp: 0,
   streak: { count: 0, last: null },
   days: {},
@@ -43,6 +44,7 @@ export function init(content) {
     S = null;
   }
   if (!S || S.v !== 1) S = fresh();
+  S.checkpoints ||= {}; // saved before checkpoints existed
   for (const it of Object.values(C.items)) {
     if (!S.items[it.id] && it.seed && it.source === 'vault') S.items[it.id] = seedState(it.seed);
   }
@@ -131,6 +133,11 @@ export function completeLesson(id, score) {
   S.lessons[id] = { done: p.done + 1, best: Math.max(p.best, score), last: Date.now() };
   save();
 }
+export function completeCheckpoint(id, score, passed) {
+  const p = S.checkpoints[id] || { tries: 0, best: 0, passed: false };
+  S.checkpoints[id] = { tries: p.tries + 1, best: Math.max(p.best, score), passed: p.passed || passed, last: Date.now() };
+  save();
+}
 export function completeRoleplay(id, score) {
   const p = S.roleplays[id] || { done: 0, best: 0 };
   S.roleplays[id] = { done: p.done + 1, best: Math.max(p.best, score), last: Date.now() };
@@ -186,5 +193,6 @@ export function exportData() {
 export function importData(obj) {
   if (!obj || obj.app !== 'farsi-app' || !obj.state || obj.state.v !== 1) throw new Error('Not a Farsi app progress file.');
   S = obj.state;
+  S.checkpoints ||= {};
   saveNow();
 }

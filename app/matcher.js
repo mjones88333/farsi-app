@@ -98,4 +98,7 @@ export function sameTokens(a, b) {
   return a.length === b.length && a.every((t, i) => exactKey(t) === exactKey(b[i]));
 }
 
+/** Spelling-insensitive key for one word. Words with the same key but different spelling are inconsistencies. */
+export const foldKey = (word) => keys(word).all;
+
 export const _test = { keys, lev };

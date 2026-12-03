@@ -94,6 +94,20 @@ export function buildLesson(lesson, C, { tts }) {
   return steps;
 }
 
+/**
+ * Checkpoint: a fixed-size quiz drawn from everything in the covered units. No cards, no hints.
+ * A mix of typing and multiple choice, plus up to two "which is right" pairs from the lessons.
+ */
+export function buildCheckpoint(lesson, C) {
+  const cp = lesson.checkpoint;
+  const covered = C.units.filter((u) => cp.covers.includes(u.id)).flatMap((u) => u.lessons.filter((l) => !l.checkpoint));
+  const items = [...new Set(covered.flatMap((l) => l.teach || []))].map((id) => C.items[id]).filter(Boolean);
+  const contrasts = pick(covered.flatMap((l) => l.contrasts || []), 2);
+  const nItems = Math.max(1, cp.size - contrasts.length);
+  const steps = pick(items, nItems).map((it, i) => (!it.recognition && it.rom.length > 3 && i % 3 === 0 ? typeItem(it) : mcStep(it, i % 2 ? 'en2rom' : 'rom2en', items)));
+  return [{ kind: 'note', title: lesson.title, body: lesson.intro || '' }, ...shuffle([...steps, ...contrasts.map(contrastStep)])];
+}
+
 /** Mixed review of due words. Lower boxes get easier exercise types. */
 export function buildReview(C, { tts, limit = 10 }) {
   const ids = store.dueIds(limit);

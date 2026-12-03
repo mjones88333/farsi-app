@@ -1,0 +1,23 @@
+{
+  "_readme": "Rules the build enforces on every unit. Edit minimums here, not in the script. A unit marked pilot:true gets warnings instead of errors for the count rules.",
+
+  "romanization": {
+    "long a": "aa",
+    "short a": "a",
+    "throat sounds": "kh and gh",
+    "other digraphs": "sh, ch, zh",
+    "glottal stop": "'",
+    "spoken forms": "Write what people say (khoshmaze-s, mikhaam), and note the written form in the word's spoken field."
+  },
+
+  "minimums": {
+    "lessonsPerUnit": { "min": 5, "max": 6 },
+    "newWordsPerLesson": { "max": 7 },
+    "wordsPerUnit": { "min": 30, "max": 42 },
+    "sentencesPerLesson": { "min": 2 },
+    "dialoguesPerUnit": { "min": 2 },
+    "wrongBranchPerDialogue": { "min": 1 }
+  },
+
+  "allowVariants": []
+}

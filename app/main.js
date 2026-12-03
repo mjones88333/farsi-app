@@ -1,9 +1,9 @@
 import * as store from './store.js';
 import { evaluate, isCorrect, sameTokens } from './matcher.js';
-import { buildLesson, buildReview, shuffle } from './exercises.js';
+import { buildLesson, buildReview, buildCheckpoint, shuffle } from './exercises.js';
 import { speak, ttsAvailable, ttsDetected, forced, setForced, voiceName, diagnostics } from './tts.js';
 
-const APP_BUILD = '2026-12-03-audio-diag';
+const APP_BUILD = '2026-12-03-tooling';
 
 let C; // content
 const $app = document.getElementById('app');
@@ -79,13 +79,18 @@ function homeView() {
   for (const u of C.units) {
     const sec = h('section', { class: 'unit' }, h('h3', {}, u.title), h('div', { class: 'muted small' }, u.blurb));
     u.lessons.forEach((l, i) => {
-      const p = store.state().lessons[l.id];
+      const cp = l.checkpoint ? store.state().checkpoints[l.id] : null;
+      const p = l.checkpoint ? cp : store.state().lessons[l.id];
+      const passed = l.checkpoint ? !!cp?.passed : !!p;
+      const sub = l.checkpoint
+        ? `Checkpoint: ${l.checkpoint.size} questions, pass at ${Math.round((l.checkpoint.pass || 0.8) * 100)}%` + (cp ? `. ${cp.passed ? 'Passed' : 'Not passed yet'}, best ${Math.round(cp.best * 100)}%` : '')
+        : `${l.teach.length} words` + (p ? `, done ${p.done}x, best ${Math.round(p.best * 100)}%` : '');
       sec.append(
         h(
           'button',
-          { class: 'lesson' + (p ? ' done' : ''), onclick: () => go('#/lesson/' + l.id) },
-          h('span', { class: 'dot' }, p ? '✓' : String(i + 1)),
-          h('span', {}, h('b', {}, l.title), h('span', { class: 'small muted' }, `${l.teach.length} words` + (p ? `, done ${p.done}x, best ${Math.round(p.best * 100)}%` : ''))),
+          { class: 'lesson' + (passed ? ' done' : ''), onclick: () => go('#/lesson/' + l.id) },
+          h('span', { class: 'dot' }, passed ? '✓' : l.checkpoint ? '★' : String(i + 1)),
+          h('span', {}, h('b', {}, l.title), h('span', { class: 'small muted' }, sub)),
         ),
       );
     });
@@ -119,7 +124,7 @@ function practiceView() {
 // ---------- Session runner (lessons + review) ----------
 const RENDER = {};
 
-function runSession({ steps, kind, id, exit, done }) {
+function runSession({ steps, kind, id, exit, done, checkpoint }) {
   let queue = steps.slice();
   let i = 0, first = 0, rightFirst = 0, xp = 0, answered = false;
   const fill = h('i');
@@ -198,11 +203,24 @@ function runSession({ steps, kind, id, exit, done }) {
     const acc = first ? rightFirst / first : 1;
     store.addXP(10);
     xp += 10;
-    if (kind === 'lesson') store.completeLesson(id, acc);
+    const need = checkpoint ? checkpoint.pass || 0.8 : 0;
+    const passed = acc >= need;
+    if (checkpoint) store.completeCheckpoint(id, acc, passed);
+    else if (kind === 'lesson') store.completeLesson(id, acc);
     fill.style.width = '100%';
     flagBtn.remove();
+    const title = checkpoint ? (passed ? 'Checkpoint passed' : 'Not passed yet') : kind === 'lesson' ? 'Lesson complete' : 'Review done';
     body.replaceChildren(
-      h('div', { class: 'endcard' }, h('div', { class: 'q' }, kind === 'lesson' ? 'Lesson complete' : 'Review done'), h('div', { class: 'score' }, `${Math.round(acc * 100)}%`), h('p', {}, `${rightFirst} of ${first} right on the first try.`), h('p', { class: 'muted' }, `+${xp} XP`), acc < 0.7 ? h('p', { class: 'muted small' }, 'The ones you missed will come back in review.') : null),
+      h(
+        'div',
+        { class: 'endcard' },
+        h('div', { class: 'q' }, title),
+        h('div', { class: 'score' }, `${Math.round(acc * 100)}%`),
+        h('p', {}, `${rightFirst} of ${first} right on the first try.`),
+        checkpoint && !passed ? h('p', {}, `You need ${Math.round(need * 100)}%. Redo the lessons you missed, then try again.`) : null,
+        h('p', { class: 'muted' }, `+${xp} XP`),
+        !checkpoint && acc < 0.7 ? h('p', { class: 'muted small' }, 'The ones you missed will come back in review.') : null,
+      ),
     );
     foot.className = 'sfoot';
     const b = h('button', { class: 'btn block', id: 'primary', type: 'button', onclick: done }, 'Done');
@@ -395,7 +413,8 @@ function lessonScreen(lid) {
   const lesson = C.units.flatMap((u) => u.lessons).find((l) => l.id === lid);
   if (!lesson) return go('#/');
   // Listen-and-pick exercises need a voice we can confirm, so they ignore the forced mode.
-  runSession({ steps: buildLesson(lesson, C, { tts: ttsDetected() }), kind: 'lesson', id: lid, exit: () => go('#/'), done: () => go('#/') });
+  const steps = lesson.checkpoint ? buildCheckpoint(lesson, C) : buildLesson(lesson, C, { tts: ttsDetected() });
+  runSession({ steps, kind: 'lesson', id: lid, checkpoint: lesson.checkpoint, exit: () => go('#/'), done: () => go('#/') });
 }
 function reviewScreen() {
   const steps = buildReview(C, { tts: ttsDetected() });
@@ -576,7 +595,7 @@ function md(src) {
 }
 
 function notesView(tab = 'words') {
-  const tabs = [['words', 'Words'], ['mistakes', 'Mistakes'], C.culture.length ? ['culture', 'Culture'] : null, ['settings', 'Settings']].filter(Boolean);
+  const tabs = [['words', 'Words'], ['mistakes', 'Mistakes'], C.grammar.length ? ['grammar', 'Grammar'] : null, C.culture.length ? ['culture', 'Culture'] : null, ['settings', 'Settings']].filter(Boolean);
   const view = h('div', {}, h('div', { class: 'tabs' }, tabs.map(([k, l]) => h('a', { href: '#/notes/' + k, class: k === tab ? 'on' : '' }, l))));
   const st = store.state();
   if (tab === 'words') {
@@ -598,6 +617,12 @@ function notesView(tab = 'words') {
       C.vaultMistakes.slice().reverse().forEach((m) => t.append(h('tr', {}, h('td', {}, m.said), h('td', {}, h('b', {}, m.correct)), h('td', {}, m.why))));
       view.append(h('div', { class: 'card' }, t));
     }
+  } else if (tab === 'grammar') {
+    C.grammar.forEach((g) => {
+      const d = h('div', { class: 'card prose' });
+      d.innerHTML = `<h3 style="margin-top:0">${esc(g.title)}</h3>` + md(g.body);
+      view.append(d);
+    });
   } else if (tab === 'culture') {
     C.culture.forEach((c) => {
       const d = h('div', { class: 'card prose' });

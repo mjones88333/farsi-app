@@ -2,34 +2,45 @@
 
 An offline, installable web app (PWA) built from the Learn Farsi vault. Lessons, spaced-repetition review and scripted role-plays run on the phone with no Claude and no internet.
 
-## Run it
+Live at https://mjones88333.github.io/farsi-app/. Open it in Chrome on Android and choose Install.
+
+## Commands
 
 ```bash
-cd farsi-app
-node tools/build-content.mjs   # vault + content/course.json -> app/content.json (lints too)
-node tools/serve.mjs           # http://localhost:5173
-node --test tests/matcher.test.mjs   # matcher tests
+node tools/build-content.mjs                 # vault + content/units/*.json -> app/content.json, with lint
+node tools/build-content.mjs --full          # private build with the Mistake Log and culture notes. Never commit it.
+node tools/serve.mjs                         # http://localhost:5173
+node tools/review-sheet.mjs [unit]           # printable sheet for a native speaker -> review/<unit>.html
+node tools/import-progress.mjs <export.json> # dry run: what an app export would change in the vault
+node tools/import-progress.mjs <export.json> --write
+node --test tests/*.test.mjs
 ```
 
-To put it on the phone, host the `app/` folder anywhere over HTTPS (GitHub Pages works), open it in Chrome on Android, and choose Install. After the first load it works offline.
+## Where things live
+
+- `content/units/uNN.json`: one file per unit. It holds the unit's lessons, sentences, role-plays, grammar notes and the word overlay (Persian script for audio, accepted spellings, traps).
+- `content/glossary.json`: the minimums the build enforces and the list of allowed spelling variants.
+- `Learn Farsi/Vocabulary/*.md`: each word's romanization, meaning, register, status and correct uses. The app seeds spaced repetition from these.
+- Anything not taken from the vault gets `"review": true` so a native speaker checks it first.
+
+## What the build enforces
+
+Per unit: 5 or 6 lessons, no more than 7 new words per lesson, 30 to 42 words, at least 2 sentences per lesson, at least 2 role-plays, each role-play with a wrong branch. The same word spelled two ways across units fails the build. A unit marked `"pilot": true` gets warnings instead of errors for the count rules.
+
+It also warns when a taught word never appears in a sentence or role-play.
 
 ## Public build vs full build
 
-`node tools/build-content.mjs` makes the **public** build, safe to host and commit. It leaves out the Mistake Log, the Culture notes and tutor remarks about the learner that sit in vault word notes (lines like "He said -e").
+The default build is **public**, safe to host and commit. It leaves out the Mistake Log, the Culture notes and tutor remarks about the learner that sit in vault word notes (lines like "He said -e"). `--full` adds them back for private use.
 
-`node tools/build-content.mjs --full` adds those back for private local use. Never commit a full build.
+## Checkpoints
 
-## How content flows
-
-- `Learn Farsi/Vocabulary/*.md` supplies each word: romanization, meaning, register, status, correct uses. The app seeds spaced repetition from these.
-- `content/course.json` is the hand-written layer: lessons, sentences, contrasts, role-plays, accepted spellings, traps from the Mistake Log, and Persian script used only for audio. Script is never displayed.
-- Anything not taken from the vault gets `"review": true` so a native speaker can check it. The build prints the count.
-- Rebuild after each tutoring session so new words appear in the app.
+A lesson with a `checkpoint` field is a quiz drawn from the covered units: `{ "covers": ["u1"], "size": 12, "pass": 0.8 }`. First-try accuracy decides the pass. A passed checkpoint stays passed.
 
 ## Progress back to the vault
 
-Settings, Export progress saves `farsi-progress-DATE.json`. Its `summaryMd` field is a readable table of word status and mistakes for the tutor to read at the start of a session.
+In the app: Notes, Settings, Export progress. Then `import-progress.mjs` on the file. It raises word status and correct uses (never lowers them, and reports where the app disagrees), and adds typed, tile and role-play mistakes to the Mistake Log. It skips rows already there. Run it without `--write` first.
 
 ## Audio
 
-Uses the device's Persian text-to-speech voice when one exists. Android has no built-in Persian voice, and Google's engine doesn't offer one, so on most phones the speaker buttons stay hidden. The only system option is the third-party eSpeak NG engine, which sounds robotic. Recorded voices are the better route and are not built yet.
+Android has no built-in Persian voice. Install the eSpeak NG engine, set it as the phone's speech engine, then turn on the toggle under Notes, Settings. The Voice diagnostics panel there shows what Chrome sees. The toggle makes eSpeak the voice for the whole phone, so switch the engine back to Google when you're done studying.

@@ -1,0 +1,836 @@
+{
+  "id": "u1",
+  "title": "The first hour at the in-laws'",
+  "blurb": "Greetings, tea, dinner and the family. Every phrase is one you'll use the first time you visit.",
+  "pilot": true,
+  "grammar": [
+    {
+      "id": "g-to-shomaa",
+      "title": "To and shomaa",
+      "body": "Farsi has two words for \"you\". *to* is informal. *shomaa* is polite, and it is also the plural.\n\nWith your in-laws, use *shomaa* until they tell you otherwise.\n\n- *Haal-e shomaa chetore?* (polite) and *Haal-e to chetore?* (informal)\n- *Shomaa chetorin?* (polite) and *To chetori?* (informal)\n- *Dast-e shomaa dard nakone* (polite) and *dastet dard nakone* (informal)"
+    },
+    {
+      "id": "g-chetore-chetorin",
+      "title": "Chetore and chetorin",
+      "body": "*Chetorin* asks how a person is, politely. A thing, like the family, takes *chetore*.\n\nThe answer follows the same split. A person says *khoobam*. A thing is *khoobe*.\n\n- *Shomaa chetorin?* then *Khoobam, mersi.*\n- *Haal-e khaanevaade-ye shomaa chetore?* then *Khoobe, mersi.*\n\nThe link between two nouns is *-e* after a consonant and *-ye* after a vowel: *haal-e*, *khaanevaade-ye*."
+    }
+  ],
+  "items": {
+    "salaam": {
+      "fa": "سلام"
+    },
+    "khoobam": {
+      "fa": "خوبم"
+    },
+    "mersi": {
+      "fa": "مرسی"
+    },
+    "shomaa-chetorin": {
+      "fa": "شما چطورین"
+    },
+    "haal-e-shomaa-chetore": {
+      "fa": "حال شما چطوره"
+    },
+    "khosh-omadin": {
+      "fa": "خوش اومدین"
+    },
+    "khodaahaafez": {
+      "fa": "خداحافظ"
+    },
+    "befarmaayin": {
+      "fa": "بفرمایین",
+      "recognition": true
+    },
+    "chaayi": {
+      "fa": "چایی"
+    },
+    "baleh": {
+      "fa": "بله"
+    },
+    "na": {
+      "fa": "نه"
+    },
+    "khoshmaze": {
+      "fa": "خوشمزه",
+      "accept": [
+        "khoshmaze-s"
+      ]
+    },
+    "dige": {
+      "fa": "دیگه"
+    },
+    "khahesh-mikonam": {
+      "fa": "خواهش می‌کنم",
+      "recognition": true
+    },
+    "nooshe-jaan": {
+      "fa": "نوش جان",
+      "recognition": true
+    },
+    "sir-shodam": {
+      "fa": "سیر شدم"
+    },
+    "dast-e-shomaa-dard-nakone": {
+      "fa": "دست شما درد نکنه",
+      "traps": [
+        {
+          "wrong": "dars",
+          "why": "Dard is pain. Dars is lesson. May your hand not hurt."
+        }
+      ]
+    },
+    "boshghaab": {
+      "fa": "بشقاب",
+      "recognition": true
+    },
+    "kheli": {
+      "fa": "خیلی"
+    },
+    "khaanevaade": {
+      "fa": "خانواده"
+    },
+    "pedar": {
+      "fa": "پدر",
+      "recognition": true
+    },
+    "maadar": {
+      "fa": "مادر",
+      "recognition": true
+    },
+    "haal-e-khaanevaade-chetore": {
+      "fa": "حال خانواده شما چطوره",
+      "traps": [
+        {
+          "wrong": "khaanevaadeshomaa",
+          "why": "Missing link. After a vowel the link is -ye: khaanevaade-ye shomaa."
+        },
+        {
+          "wrong": "shomaachetorin",
+          "why": "Chetorin asks how a person is. The family is a thing: chetore."
+        }
+      ]
+    },
+    "baabaa": {
+      "rom": "baabaa",
+      "en": "dad (everyday)",
+      "type": "word",
+      "register": "warm",
+      "fa": "بابا",
+      "note": "Pedar is the textbook word. At home people say baabaa. Ask your spouse what your in-laws use; Mashhadi families may differ.",
+      "review": true
+    },
+    "maamaan": {
+      "rom": "maamaan",
+      "en": "mom (everyday)",
+      "type": "word",
+      "register": "warm",
+      "fa": "مامان",
+      "note": "Maadar is the textbook word. At home people say maamaan. Ask your spouse what your in-laws use; Mashhadi families may differ.",
+      "review": true
+    },
+    "khoobe": {
+      "rom": "khoobe",
+      "en": "(it / they) are well",
+      "type": "word",
+      "register": "neutral",
+      "fa": "خوبه",
+      "note": "The answer to chetore. Khoobam is for a person (I'm well). A thing, like the family, takes khoobe."
+    }
+  },
+  "lessons": [
+    {
+      "id": "u1l1",
+      "title": "Greetings and goodbyes",
+      "intro": "Use shomaa (polite you) with your in-laws until they say otherwise. Say kh from the throat, like softly clearing it. Hold the long aa a beat longer.",
+      "teach": [
+        "salaam",
+        "haal-e-shomaa-chetore",
+        "khoobam",
+        "mersi",
+        "shomaa-chetorin",
+        "khosh-omadin",
+        "khodaahaafez"
+      ],
+      "sentences": [
+        {
+          "id": "u1l1s1",
+          "rom": "Salaam, khoobam, mersi.",
+          "en": "Hello, I'm well, thank you.",
+          "fa": "سلام، خوبم، مرسی."
+        },
+        {
+          "id": "u1l1s2",
+          "rom": "Haal-e shomaa chetore?",
+          "en": "How are you? (polite)",
+          "fa": "حال شما چطوره؟"
+        },
+        {
+          "id": "u1l1s3",
+          "rom": "Salaam! Khoobam, mersi. Shomaa chetorin?",
+          "en": "Hello! I'm well, thank you. And you?",
+          "fa": "سلام! خوبم، مرسی. شما چطورین؟"
+        }
+      ],
+      "contrasts": [
+        {
+          "prompt": "How do you greet your father-in-law at the door?",
+          "right": "Salaam!",
+          "wrong": "Khodaahaafez!",
+          "why": "Khodaahaafez is goodbye."
+        }
+      ]
+    },
+    {
+      "id": "u1l2",
+      "title": "Tea and first taarof",
+      "intro": "Tea runs a loop. Refuse once, the host insists, then accept. Saying yes at the first offer reads as eager.",
+      "teach": [
+        "befarmaayin",
+        "chaayi",
+        "baleh",
+        "na",
+        "khoshmaze",
+        "dige",
+        "khahesh-mikonam"
+      ],
+      "sentences": [
+        {
+          "id": "u1l2s1",
+          "rom": "Chaayi mikhorin?",
+          "en": "Will you have tea?",
+          "fa": "چایی می‌خورین؟",
+          "recognition": true
+        },
+        {
+          "id": "u1l2s2",
+          "rom": "Na, mersi.",
+          "en": "No, thank you.",
+          "fa": "نه، مرسی."
+        },
+        {
+          "id": "u1l2s3",
+          "rom": "Baleh, mersi.",
+          "en": "Yes, thank you.",
+          "fa": "بله، مرسی."
+        },
+        {
+          "id": "u1l2s4",
+          "rom": "Chaayi khoshmaze-s!",
+          "en": "The tea is delicious!",
+          "fa": "چایی خوشمزه‌ست!",
+          "accept": [
+            "chaayi khoshmaze"
+          ]
+        },
+        {
+          "id": "u1l2s5",
+          "rom": "Chaayi-ye dige mikhorin?",
+          "en": "Would you like another tea?",
+          "fa": "چایی دیگه می‌خورین؟",
+          "recognition": true
+        }
+      ],
+      "contrasts": [
+        {
+          "prompt": "Say it the way people speak: the tea is delicious.",
+          "right": "Chaayi khoshmaze-s",
+          "wrong": "Chaayi khoshmaaze-e",
+          "why": "Short a in khoshmaze. After a vowel the spoken ending is -s, not -e."
+        }
+      ]
+    },
+    {
+      "id": "u1l3",
+      "title": "Dinner and thanking the cook",
+      "intro": "One sir shodam is only your first refusal. If you mean it, say it again and thank the cook.",
+      "teach": [
+        "nooshe-jaan",
+        "sir-shodam",
+        "dast-e-shomaa-dard-nakone",
+        "boshghaab",
+        "kheli",
+        "khoshmaze"
+      ],
+      "sentences": [
+        {
+          "id": "u1l3s1",
+          "rom": "Mersi, sir shodam.",
+          "en": "Thank you, I'm full.",
+          "fa": "مرسی، سیر شدم."
+        },
+        {
+          "id": "u1l3s2",
+          "rom": "Kheli khoshmaze-s!",
+          "en": "It's really delicious!",
+          "fa": "خیلی خوشمزه‌ست!",
+          "accept": [
+            "kheli khoshmaze"
+          ]
+        },
+        {
+          "id": "u1l3s3",
+          "rom": "Dast-e shomaa dard nakone.",
+          "en": "Thank you for your effort. (said to the cook)",
+          "fa": "دست شما درد نکنه.",
+          "traps": [
+            {
+              "wrong": "dars",
+              "why": "Dard is pain. Dars is lesson. May your hand not hurt."
+            }
+          ]
+        },
+        {
+          "id": "u1l3s4",
+          "rom": "Mersi, sir shodam. Dast-e shomaa dard nakone.",
+          "en": "Thank you, I'm full. Thank you for your effort.",
+          "fa": "مرسی، سیر شدم. دست شما درد نکنه.",
+          "traps": [
+            {
+              "wrong": "dars",
+              "why": "Dard is pain. Dars is lesson. May your hand not hurt."
+            }
+          ]
+        }
+      ],
+      "contrasts": [
+        {
+          "prompt": "Thank the cook.",
+          "right": "Dast-e shomaa dard nakone",
+          "wrong": "Dast-e shomaa dars nakone",
+          "why": "Dard is pain. Dars is lesson."
+        },
+        {
+          "prompt": "Say you're full, politely.",
+          "right": "Mersi, sir shodam",
+          "wrong": "Sir shodam",
+          "why": "A bare sir shodam can sound abrupt. Lead with mersi."
+        }
+      ]
+    },
+    {
+      "id": "u1l4",
+      "title": "Asking after the family",
+      "intro": "Chetorin asks how a person is. A thing, like the family, takes chetore. The link is -e after a consonant and -ye after a vowel: haal-e, khaanevaade-ye.",
+      "teach": [
+        "kheli",
+        "khaanevaade",
+        "pedar",
+        "maadar",
+        "baabaa",
+        "maamaan",
+        "khoobe",
+        "haal-e-khaanevaade-chetore"
+      ],
+      "sentences": [
+        {
+          "id": "u1l4s1",
+          "rom": "Haal-e khaanevaade-ye shomaa chetore?",
+          "en": "How is your family?",
+          "fa": "حال خانواده شما چطوره؟",
+          "traps": [
+            {
+              "wrong": "khaanevaadeshomaa",
+              "why": "Missing link. After a vowel the link is -ye: khaanevaade-ye shomaa."
+            },
+            {
+              "wrong": "shomaachetorin",
+              "why": "Chetorin asks how a person is. The family is a thing: chetore."
+            }
+          ]
+        },
+        {
+          "id": "u1l4s2",
+          "rom": "Khoobe, mersi.",
+          "en": "They're well, thank you.",
+          "fa": "خوبه، مرسی."
+        }
+      ],
+      "contrasts": [
+        {
+          "prompt": "Ask how the family is.",
+          "right": "Haal-e khaanevaade-ye shomaa chetore",
+          "wrong": "Haal-e khaanevaade-ye shomaa chetorin",
+          "why": "Chetorin asks how a person is. The family is a thing: chetore."
+        },
+        {
+          "prompt": "Which has the link?",
+          "right": "khaanevaade-ye shomaa",
+          "wrong": "khaanevaade shomaa",
+          "why": "After a vowel, the link sounds like -ye."
+        }
+      ]
+    },
+    {
+      "id": "u1check",
+      "title": "Unit 1 check",
+      "checkpoint": {
+        "covers": [
+          "u1"
+        ],
+        "size": 12,
+        "pass": 0.8
+      },
+      "intro": "Twelve questions from everything in Unit 1. You need 80% to pass. Miss one and it comes back at the end of the check."
+    }
+  ],
+  "dialogues": [
+    {
+      "id": "rp-arrival",
+      "title": "Arriving at the door",
+      "scene": "You've arrived at your in-laws'. Your father-in-law opens the door.",
+      "level": "u1l1",
+      "nodes": [
+        {
+          "id": "start",
+          "t": "narr",
+          "text": "Your father-in-law opens the door.",
+          "next": "h1"
+        },
+        {
+          "id": "h1",
+          "t": "host",
+          "rom": "Salaam! Khosh omadin!",
+          "en": "Hello! Welcome!",
+          "fa": "سلام! خوش اومدین!",
+          "next": "c1"
+        },
+        {
+          "id": "c1",
+          "t": "choose",
+          "prompt": "Greet him.",
+          "options": [
+            {
+              "rom": "Salaam!",
+              "grade": "best",
+              "say": "Right. A plain salaam is a warm opening."
+            },
+            {
+              "rom": "Khodaahaafez!",
+              "grade": "bad",
+              "say": "That's goodbye. You just got here."
+            },
+            {
+              "rom": "Na, mersi.",
+              "grade": "bad",
+              "say": "He hasn't offered anything yet. Start with salaam."
+            }
+          ],
+          "next": "h2"
+        },
+        {
+          "id": "h2",
+          "t": "host",
+          "rom": "Haal-e shomaa chetore?",
+          "en": "How are you?",
+          "fa": "حال شما چطوره؟",
+          "next": "t1"
+        },
+        {
+          "id": "t1",
+          "t": "type",
+          "prompt": "Say you're well, thank you, and ask how he is.",
+          "target": "Khoobam, mersi. Shomaa chetorin?",
+          "en": "I'm well, thank you. And you?",
+          "hint": "Khoobam, mersi. + the polite question back.",
+          "traps": [
+            {
+              "wrong": "shomachetore",
+              "why": "To ask a person back, use chetorin."
+            }
+          ],
+          "next": "h3"
+        },
+        {
+          "id": "h3",
+          "t": "host",
+          "rom": "Khoobam, mersi. Befarmaayin!",
+          "en": "I'm well, thank you. Come in!",
+          "fa": "خوبم، مرسی. بفرمایین!",
+          "review": true,
+          "next": "n2"
+        },
+        {
+          "id": "n2",
+          "t": "narr",
+          "text": "An hour later it's time to go.",
+          "next": "c2"
+        },
+        {
+          "id": "c2",
+          "t": "choose",
+          "prompt": "Say goodbye.",
+          "options": [
+            {
+              "rom": "Khodaahaafez!",
+              "grade": "best",
+              "say": "Right."
+            },
+            {
+              "rom": "Salaam!",
+              "grade": "bad",
+              "say": "Salaam is hello."
+            },
+            {
+              "rom": "Khosh omadin!",
+              "grade": "bad",
+              "say": "That's what the host says to a guest arriving. You're the guest."
+            }
+          ],
+          "next": "end"
+        },
+        {
+          "id": "end",
+          "t": "end",
+          "text": "Greeted and said goodbye. That's the frame for every visit."
+        }
+      ]
+    },
+    {
+      "id": "rp-tea",
+      "title": "Tea at the in-laws'",
+      "scene": "Your mother-in-law brings out a tray of tea. This is the first taarof loop: refuse once, then accept.",
+      "level": "u1l2",
+      "nodes": [
+        {
+          "id": "start",
+          "t": "narr",
+          "text": "You're sitting in the living room. Your mother-in-law comes in with a tray.",
+          "next": "h1"
+        },
+        {
+          "id": "h1",
+          "t": "host",
+          "rom": "Chaayi mikhorin?",
+          "en": "Will you have tea?",
+          "fa": "چایی می‌خورین؟",
+          "next": "c1"
+        },
+        {
+          "id": "c1",
+          "t": "choose",
+          "prompt": "First offer. What do you say?",
+          "options": [
+            {
+              "rom": "Na, mersi.",
+              "grade": "best",
+              "say": "Right. Refuse once. She expects it and will insist."
+            },
+            {
+              "rom": "Baleh, mersi.",
+              "grade": "bad",
+              "say": "Not rude, but it reads as eager. Refuse once, let her insist, then accept."
+            },
+            {
+              "rom": "Khodaahaafez.",
+              "grade": "bad",
+              "say": "That's goodbye."
+            }
+          ],
+          "next": "h2"
+        },
+        {
+          "id": "h2",
+          "t": "host",
+          "rom": "Khahesh mikonam, befarmaayin!",
+          "en": "Please, I insist. Go ahead!",
+          "fa": "خواهش می‌کنم، بفرمایین!",
+          "next": "c2"
+        },
+        {
+          "id": "c2",
+          "t": "choose",
+          "prompt": "She insists. Now?",
+          "options": [
+            {
+              "rom": "Baleh, mersi.",
+              "grade": "best",
+              "say": "Right. The second insist is your cue to accept."
+            },
+            {
+              "rom": "Na, mersi.",
+              "grade": "bad",
+              "say": "Refusing a second insist can come across as cold. For tea, accept now."
+            }
+          ],
+          "next": "h3"
+        },
+        {
+          "id": "h3",
+          "t": "host",
+          "rom": "Befarmaayin, chaayi!",
+          "en": "Here you go, tea!",
+          "fa": "بفرمایین، چایی!",
+          "next": "t1"
+        },
+        {
+          "id": "t1",
+          "t": "type",
+          "prompt": "Take a sip. Tell her the tea is delicious.",
+          "target": "Chaayi khoshmaze-s!",
+          "accept": [
+            "Chaayi khoshmaze",
+            "Kheli khoshmaze-s",
+            "Kheli khoshmaze"
+          ],
+          "en": "The tea is delicious!",
+          "hint": "chaayi + khoshmaze. Spoken ending: -s.",
+          "next": "h4"
+        },
+        {
+          "id": "h4",
+          "t": "host",
+          "rom": "Ghaabel nadaare.",
+          "en": "It's nothing special. (She downplays it. That's taarof too.)",
+          "fa": "قابل نداره.",
+          "next": "h5"
+        },
+        {
+          "id": "h5",
+          "t": "host",
+          "rom": "Chaayi-ye dige mikhorin?",
+          "en": "Would you like another tea?",
+          "fa": "چایی دیگه می‌خورین؟",
+          "next": "c3"
+        },
+        {
+          "id": "c3",
+          "t": "choose",
+          "prompt": "The second cup runs the same loop. Start it.",
+          "options": [
+            {
+              "rom": "Na, mersi.",
+              "grade": "best",
+              "say": "Right. Refuse once first."
+            },
+            {
+              "rom": "Baleh, mersi.",
+              "grade": "bad",
+              "say": "Too fast. Same loop as the first cup: refuse once."
+            }
+          ],
+          "next": "h6"
+        },
+        {
+          "id": "h6",
+          "t": "host",
+          "rom": "Khahesh mikonam, befarmaayin!",
+          "en": "Please, I insist. Go ahead!",
+          "fa": "خواهش می‌کنم، بفرمایین!",
+          "next": "c4"
+        },
+        {
+          "id": "c4",
+          "t": "choose",
+          "prompt": "She insists again.",
+          "options": [
+            {
+              "rom": "Baleh, mersi.",
+              "grade": "best",
+              "say": "Right."
+            },
+            {
+              "rom": "Na, mersi.",
+              "grade": "bad",
+              "say": "She's insisted. Accept."
+            }
+          ],
+          "next": "end"
+        },
+        {
+          "id": "end",
+          "t": "end",
+          "text": "Two cups, two loops. Refuse once, accept on the insist."
+        }
+      ]
+    },
+    {
+      "id": "rp-dinner",
+      "title": "Dinner and a second plate",
+      "scene": "Dinner at the in-laws'. You're full. A guest who means no holds firm and thanks the cook.",
+      "level": "u1l3",
+      "nodes": [
+        {
+          "id": "start",
+          "t": "narr",
+          "text": "Your mother-in-law puts the first plate in front of you.",
+          "next": "h1"
+        },
+        {
+          "id": "h1",
+          "t": "host",
+          "rom": "Befarmaayin, nooshe jaan!",
+          "en": "Please, go ahead. Bon appétit!",
+          "fa": "بفرمایین، نوش جان!",
+          "review": true,
+          "next": "c1"
+        },
+        {
+          "id": "c1",
+          "t": "choose",
+          "prompt": "You take a bite. Compliment the food.",
+          "options": [
+            {
+              "rom": "Kheli khoshmaze-s!",
+              "grade": "best",
+              "say": "Right. Kheli means very, and the spoken ending is -s."
+            },
+            {
+              "rom": "Kheli khoshmaze!",
+              "grade": "ok",
+              "say": "Fine. In speech people say khoshmaze-s."
+            },
+            {
+              "rom": "Mersi, sir shodam.",
+              "grade": "bad",
+              "say": "You've only just started eating. Save that for later."
+            }
+          ],
+          "next": "h2"
+        },
+        {
+          "id": "h2",
+          "t": "host",
+          "rom": "Ghaabel nadaare.",
+          "en": "It's nothing special. (She downplays it. That's taarof.)",
+          "fa": "قابل نداره.",
+          "next": "n2"
+        },
+        {
+          "id": "n2",
+          "t": "narr",
+          "text": "You finish the plate. You're full. She reaches for the serving dish.",
+          "next": "h3"
+        },
+        {
+          "id": "h3",
+          "t": "host",
+          "rom": "Befarmaayin, dige!",
+          "en": "Go on, have more!",
+          "fa": "بفرمایین، دیگه!",
+          "review": true,
+          "next": "c2"
+        },
+        {
+          "id": "c2",
+          "t": "choose",
+          "prompt": "You're full. First refusal.",
+          "options": [
+            {
+              "rom": "Mersi, sir shodam.",
+              "grade": "best",
+              "say": "Right. Lead with mersi so it doesn't sound abrupt."
+            },
+            {
+              "rom": "Sir shodam.",
+              "grade": "bad",
+              "say": "A bare sir shodam can sound abrupt. Add mersi in front."
+            },
+            {
+              "rom": "Baleh, mersi.",
+              "grade": "bad",
+              "say": "That means yes, and you'd get a second plate. You're full here."
+            }
+          ],
+          "next": "h4"
+        },
+        {
+          "id": "h4",
+          "t": "host",
+          "rom": "Khahesh mikonam, befarmaayin!",
+          "en": "Please, I insist. Go on!",
+          "fa": "خواهش می‌کنم، بفرمایین!",
+          "next": "t1"
+        },
+        {
+          "id": "t1",
+          "t": "type",
+          "prompt": "She insists. Hold firm and thank the cook.",
+          "target": "Mersi, sir shodam. Dast-e shomaa dard nakone.",
+          "en": "Thank you, I'm full. Thank you for your effort.",
+          "hint": "Mersi, sir shodam. + the cook phrase.",
+          "traps": [
+            {
+              "wrong": "dars",
+              "why": "Dard is pain. Dars is lesson. May your hand not hurt."
+            }
+          ],
+          "next": "end"
+        },
+        {
+          "id": "end",
+          "t": "end",
+          "text": "One refusal, one insist, one firm no with thanks. That's how it goes."
+        }
+      ]
+    },
+    {
+      "id": "rp-family",
+      "title": "Asking after the family",
+      "scene": "After dinner, sitting with your father-in-law. Ask about his family, then answer when he asks about yours.",
+      "level": "u1l4",
+      "nodes": [
+        {
+          "id": "start",
+          "t": "narr",
+          "text": "Dinner's done. You're sitting with your father-in-law.",
+          "next": "t1"
+        },
+        {
+          "id": "t1",
+          "t": "type",
+          "prompt": "Ask how his family is (polite).",
+          "target": "Haal-e khaanevaade-ye shomaa chetore?",
+          "en": "How is your family?",
+          "hint": "haal-e + khaanevaade-ye + shomaa + chetore",
+          "traps": [
+            {
+              "wrong": "khaanevaadeshomaa",
+              "why": "Missing link. After a vowel the link is -ye: khaanevaade-ye shomaa."
+            },
+            {
+              "wrong": "shomaachetorin",
+              "why": "Chetorin asks how a person is. The family is a thing: chetore."
+            }
+          ],
+          "next": "h1"
+        },
+        {
+          "id": "h1",
+          "t": "host",
+          "rom": "Khoobe, mersi.",
+          "en": "They're well, thank you.",
+          "fa": "خوبه، مرسی.",
+          "next": "h2"
+        },
+        {
+          "id": "h2",
+          "t": "host",
+          "rom": "Haal-e khaanevaade-ye shomaa chetore?",
+          "en": "How is your family?",
+          "fa": "حال خانواده شما چطوره؟",
+          "next": "t2"
+        },
+        {
+          "id": "t2",
+          "t": "type",
+          "prompt": "Answer: they're well, thank you.",
+          "target": "Khoobe, mersi.",
+          "en": "They're well, thank you.",
+          "hint": "The family is a thing, so not khoobam.",
+          "traps": [
+            {
+              "wrong": "khoobam",
+              "why": "Khoobam means I'm well. The family is a thing: khoobe."
+            }
+          ],
+          "next": "end"
+        },
+        {
+          "id": "end",
+          "t": "end",
+          "text": "Asked, answered, and used chetore and khoobe for the family."
+        }
+      ]
+    }
+  ]
+}
