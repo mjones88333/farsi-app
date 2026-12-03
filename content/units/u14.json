@@ -1,0 +1,248 @@
+{
+  "id": "u14",
+  "title": "Home",
+  "blurb": "Rooms, furniture, the things on the table, and the warm phrases a host uses to make you at home. Plus describing things with the link.",
+  "review": true,
+  "grammar": [
+    {
+      "id": "g-ezafe-adjective",
+      "title": "The big house or the house is big",
+      "body": "The link -e (-ye after a vowel) joins a noun to an adjective that follows it, and the whole thing means \"the new house\":\n\n- *khaane-ye jadid* (the new house)\n- *mobl-e ghadimi* (the old sofa)\n\nAn adjective after a noun with no link, and with the spoken -e on the end, is a sentence:\n\n- *khaane jadid-e* (the house is new)\n- *otaagh sard-e* (the room is cold)\n\nSo *khaane-ye jadid* and *khaane jadid-e* are different. The link is on the noun in the first and the -e is on the adjective in the second.\n\nThe adjective always comes second: *otaagh-e bozorg*, never *bozorg otaagh*."
+    },
+    {
+      "id": "g-hospitality-phrases",
+      "title": "How a host makes you at home",
+      "body": "Hosts say *khaane-ye khodetoon-e* (it's your own house) and *raahat baashin* (make yourself comfortable) on the way in. They mean it as a welcome, not a literal gift.\n\n*Ghadam-ranje kardin* thanks you for going to the trouble of visiting. The honest reply is *ekhtiyaar daarin* or *lotf daarin*.\n\n*Khodemooni* describes a person or a place that is relaxed and friendly, with no airs."
+    }
+  ],
+  "items": {
+    "otaagh-e-khaab": { "rom": "otaagh-e khaab", "en": "bedroom", "fa": "اتاق خواب", "faAccept": ["اتاق‌خواب"] },
+    "hayaat": { "rom": "hayaat", "en": "yard, courtyard", "fa": "حیاط" },
+    "balkon": { "rom": "balkon", "en": "balcony", "fa": "بالکن" },
+    "pelle": { "rom": "pelle", "en": "stairs, a step", "fa": "پله" },
+    "panjare": { "rom": "panjare", "en": "window", "fa": "پنجره" },
+    "divaar": { "rom": "divaar", "en": "wall", "fa": "دیوار" },
+    "kaf": { "rom": "kaf", "en": "floor", "fa": "کف", "note": "Also the sole, as in *kaf-e paa* (sole of the foot)." },
+
+    "mobl": { "rom": "mobl", "en": "sofa, living-room furniture", "fa": "مبل" },
+    "farsh": { "rom": "farsh", "en": "carpet", "fa": "فرش", "note": "Carpets cover most floors. You often sit on one." },
+    "kafsh": { "rom": "kafsh", "en": "shoes", "fa": "کفش" },
+    "kolid": { "rom": "kolid", "en": "key", "fa": "کلید" },
+    "yakhchaal": { "rom": "yakhchaal", "en": "refrigerator", "fa": "یخچال" },
+    "telvizyon": { "rom": "telvizyon", "en": "television", "fa": "تلویزیون" },
+    "cheraagh": { "rom": "cheraagh", "en": "light, lamp", "fa": "چراغ" },
+
+    "sofre": { "rom": "sofre", "en": "dining cloth, the spread meal", "fa": "سفره", "note": "A cloth laid on the table or the floor, and by extension the meal. *Sofre andaakhtan* is to lay it." },
+    "ghaashogh": { "rom": "ghaashogh", "en": "spoon", "fa": "قاشق" },
+    "chengaal": { "rom": "chengaal", "en": "fork", "fa": "چنگال" },
+    "kard": { "rom": "kard", "en": "knife", "fa": "کارد" },
+    "livaan": { "rom": "livaan", "en": "glass (for water)", "fa": "لیوان" },
+    "estekaan": { "rom": "estekaan", "en": "small tea glass", "fa": "استکان" },
+    "dastmaal": { "rom": "dastmaal", "en": "napkin, handkerchief", "fa": "دستمال" },
+
+    "khodemooni": { "rom": "khodemooni", "en": "friendly, relaxed, informal", "fa": "خودمونی", "note": "From *khodemoon*, ours. Easy, warm, no airs." },
+    "ghadam": { "rom": "ghadam", "en": "step, footstep", "fa": "قدم", "note": "*Ghadam-ranje* is a host's thanks for your visit, literally \"you took a step of trouble\"." },
+    "ranje": { "rom": "ranje", "en": "weary, troubled (from ranj, hardship)", "fa": "رنجه" },
+    "khoshhaal": { "rom": "khoshhaal", "en": "glad, happy", "fa": "خوشحال", "note": "*Kheli khoshhaal-am* is I'm very glad." },
+    "shaad": { "rom": "shaad", "en": "happy, joyful", "fa": "شاد", "note": "*Shaad baashin* is a warm wish: be happy." },
+    "khaane-ye-khodetoon-e": { "rom": "khaane-ye khodetoon-e", "en": "it's your own house", "fa": "خونه‌ی خودتونه", "faAccept": ["خونه خودتونه", "خانه خودتان است", "خانه‌ی خودتان است"], "register": "polite", "note": "The warm formula a host says at the door." },
+    "jaa": { "rom": "jaa", "en": "place, room, space", "fa": "جا", "note": "*Jaa daarin?* is is there room?" },
+
+    "jadid": { "rom": "jadid", "en": "new", "fa": "جدید" },
+    "ghadimi": { "rom": "ghadimi", "en": "old (a thing)", "fa": "قدیمی", "note": "For things. For people it's *pir*." },
+    "sard": { "rom": "sard", "en": "cold", "fa": "سرد" },
+    "garm": { "rom": "garm", "en": "hot, warm", "fa": "گرم" },
+    "vasi": { "rom": "vasi", "en": "spacious", "fa": "وسیع", "note": "Written *vasi'*." },
+    "sangin": { "rom": "sangin", "en": "heavy", "fa": "سنگین" },
+    "sabok": { "rom": "sabok", "en": "light (not heavy)", "fa": "سبک" }
+  },
+
+  "lessons": [
+    {
+      "id": "u14l1",
+      "title": "Rooms and parts of the house",
+      "intro": "Bedroom, yard, balcony, stairs, window, wall, floor. Describe them with the spoken -e: panjare baaz-e, the window is open.",
+      "teach": ["otaagh-e-khaab", "hayaat", "balkon", "pelle", "panjare", "divaar", "kaf"],
+      "sentences": [
+        { "id": "u14l1s1", "rom": "Otaagh-e khaab paayin-e.", "en": "The bedroom is downstairs.", "fa": "اتاق خواب پایینه.", "faAccept": ["اتاق خواب پایین است"] },
+        { "id": "u14l1s2", "rom": "Hayaat ghashang-e.", "en": "The yard is lovely.", "fa": "حیاط قشنگه.", "faAccept": ["حیاط قشنگ است"] },
+        { "id": "u14l1s3", "rom": "Balkon nazdik-e.", "en": "The balcony is close.", "fa": "بالکن نزدیکه.", "faAccept": ["بالکن نزدیک است"] },
+        { "id": "u14l1s4", "rom": "Pelle kojaast?", "en": "Where are the stairs?", "fa": "پله کجاست؟", "faAccept": ["پله‌ها کجاست؟"] },
+        { "id": "u14l1s5", "rom": "Panjare baaz-e.", "en": "The window is open.", "fa": "پنجره بازه.", "faAccept": ["پنجره باز است"] },
+        { "id": "u14l1s6", "rom": "Divaar tamiz-e.", "en": "The wall is clean.", "fa": "دیوار تمیزه.", "faAccept": ["دیوار تمیز است"] },
+        { "id": "u14l1s7", "rom": "Kaf kasif-e.", "en": "The floor is dirty.", "fa": "کف کثیفه.", "faAccept": ["کف کثیف است"] }
+      ],
+      "contrasts": [
+        { "prompt": "Say \"the window is open\".", "right": "Panjare baaz-e", "wrong": "Panjare baste-s", "why": "Baaz is open. Baste is closed." }
+      ]
+    },
+    {
+      "id": "u14l2",
+      "title": "Furniture and things around the house",
+      "intro": "Sofa, carpet, shoes, key, fridge, TV, light. Kafsh kojaast? is a useful one the first time you leave.",
+      "teach": ["mobl", "farsh", "kafsh", "kolid", "yakhchaal", "telvizyon", "cheraagh"],
+      "sentences": [
+        { "id": "u14l2s1", "rom": "Mobl raahat-e.", "en": "The sofa is comfortable.", "fa": "مبل راحته.", "faAccept": ["مبل راحت است"] },
+        { "id": "u14l2s2", "rom": "Farsh ghashang-e.", "en": "The carpet is lovely.", "fa": "فرش قشنگه.", "faAccept": ["فرش قشنگ است"] },
+        { "id": "u14l2s3", "rom": "Kafsh kojaast?", "en": "Where are the shoes?", "fa": "کفش کجاست؟", "faAccept": ["کفشها کجاست؟"] },
+        { "id": "u14l2s4", "rom": "Kolid kojaast?", "en": "Where is the key?", "fa": "کلید کجاست؟" },
+        { "id": "u14l2s5", "rom": "Yakhchaal tu ashpaz-khaane-s.", "en": "The fridge is in the kitchen.", "fa": "یخچال تو آشپزخونه‌ست.", "faAccept": ["یخچال در آشپزخانه است", "یخچال تو آشپزخونه است"] },
+        { "id": "u14l2s6", "rom": "Telvizyon roshan-e.", "en": "The television is on.", "fa": "تلویزیون روشنه.", "faAccept": ["تلویزیون روشن است"] },
+        { "id": "u14l2s7", "rom": "Cheraagh khaamoosh-e.", "en": "The light is off.", "fa": "چراغ خاموشه.", "faAccept": ["چراغ خاموش است"] }
+      ],
+      "contrasts": [
+        { "prompt": "Say \"the light is on\".", "right": "Cheraagh roshan-e", "wrong": "Cheraagh khaamoosh-e", "why": "Roshan is on. Khaamoosh is off." }
+      ]
+    },
+    {
+      "id": "u14l3",
+      "title": "At the sofre: spoon, fork, glass",
+      "intro": "The sofre is the spread meal. Ask for what you need with mishe: ye ghaashogh mishe? Say the container first, then what's in it: ye livaan aab.",
+      "teach": ["sofre", "ghaashogh", "chengaal", "kard", "livaan", "estekaan", "dastmaal"],
+      "sentences": [
+        { "id": "u14l3s1", "rom": "Sofre ghashang-e.", "en": "The table is beautifully laid.", "fa": "سفره قشنگه.", "faAccept": ["سفره قشنگ است"] },
+        { "id": "u14l3s2", "rom": "Ye ghaashogh mishe?", "en": "Could I have a spoon?", "fa": "یه قاشق میشه؟", "faAccept": ["یه قاشق می‌شه", "یک قاشق می‌شود"] },
+        { "id": "u14l3s3", "rom": "Chengaal, lotfan.", "en": "A fork, please.", "fa": "چنگال، لطفا." },
+        { "id": "u14l3s4", "rom": "Kard nemikhaam.", "en": "I don't need a knife.", "fa": "کارد نمیخوام.", "faAccept": ["کارد نمی‌خوام", "کارد نمی‌خواهم"] },
+        { "id": "u14l3s5", "rom": "Ye livaan aab mishe?", "en": "Could I have a glass of water?", "fa": "یه لیوان آب میشه؟", "faAccept": ["یه لیوان آب می‌شه", "یک لیوان آب می‌شود"] },
+        { "id": "u14l3s6", "rom": "Ye estekaan chaayi.", "en": "A glass of tea.", "fa": "یه استکان چایی.", "faAccept": ["یک استکان چای", "یه استکان چای"] },
+        { "id": "u14l3s7", "rom": "Dastmaal kojaast?", "en": "Where are the napkins?", "fa": "دستمال کجاست؟" }
+      ],
+      "contrasts": [
+        { "prompt": "Ask for a glass of water.", "right": "Ye livaan aab mishe?", "wrong": "Ye aab livaan mishe?", "why": "The container comes first: livaan, then aab." }
+      ]
+    },
+    {
+      "id": "u14l4",
+      "title": "Make yourself at home",
+      "intro": "A host says khaane-ye khodetoon-e and raahat baashin. Ghadam-ranje kardin thanks you for visiting. Khodemooni means relaxed and friendly.",
+      "teach": ["khodemooni", "ghadam", "ranje", "khoshhaal", "shaad", "khaane-ye-khodetoon-e", "jaa"],
+      "sentences": [
+        { "id": "u14l4s1", "rom": "Raahat baashin. Khaane-ye khodetoon-e.", "en": "Make yourself comfortable. It's your own house.", "fa": "راحت باشین. خونه‌ی خودتونه.", "faAccept": ["راحت باشید. خانه خودتان است"] },
+        { "id": "u14l4s2", "rom": "Khodemooni baashin.", "en": "Relax, be yourself.", "fa": "خودمونی باشین.", "faAccept": ["خودمونی باشید"] },
+        { "id": "u14l4s3", "rom": "Ghadam-ranje kardin.", "en": "Thank you for coming. (You honoured us.)", "fa": "قدم‌رنجه کردین.", "faAccept": ["قدم رنجه کردین", "قدم رنجه کردید"] },
+        { "id": "u14l4s4", "rom": "Kheli khoshhaal-am.", "en": "I'm very glad.", "fa": "خیلی خوشحالم." },
+        { "id": "u14l4s5", "rom": "Shaad baashin.", "en": "Be happy.", "fa": "شاد باشین.", "faAccept": ["شاد باشید"] },
+        { "id": "u14l4s6", "rom": "Jaa daarin?", "en": "Is there room?", "fa": "جا دارین؟", "faAccept": ["جا دارید؟"] },
+        { "id": "u14l4s7", "rom": "Jaa baraaye shomaa hast.", "en": "There is room for you.", "fa": "جا برای شما هست." }
+      ],
+      "contrasts": [
+        { "prompt": "Welcome a guest the warm way.", "right": "Khaane-ye khodetoon-e", "wrong": "Khaane-ye man-e", "why": "Khodetoon is your own. It says the house is theirs too." }
+      ]
+    },
+    {
+      "id": "u14l5",
+      "title": "New, old, cold, hot, heavy",
+      "intro": "The link joins a noun and its adjective: khaane-ye jadid is the new house. Drop the link and add -e and it's a sentence: khaane jadid-e is the house is new.",
+      "teach": ["jadid", "ghadimi", "sard", "garm", "vasi", "sangin", "sabok"],
+      "sentences": [
+        { "id": "u14l5s1", "rom": "Khaane-ye jadid ghashang-e.", "en": "The new house is lovely.", "fa": "خونه‌ی جدید قشنگه.", "faAccept": ["خانه جدید قشنگ است", "خونه جدید قشنگه"] },
+        { "id": "u14l5s2", "rom": "Mobl-e ghadimi raahat-e.", "en": "The old sofa is comfortable.", "fa": "مبل قدیمی راحته.", "faAccept": ["مبل قدیمی راحت است"] },
+        { "id": "u14l5s3", "rom": "Otaagh sard-e.", "en": "The room is cold.", "fa": "اتاق سرده.", "faAccept": ["اتاق سرد است"] },
+        { "id": "u14l5s4", "rom": "Otaagh garm-e.", "en": "The room is warm.", "fa": "اتاق گرمه.", "faAccept": ["اتاق گرم است"] },
+        { "id": "u14l5s5", "rom": "Hayaat-e vasi ghashang-e.", "en": "The spacious yard is lovely.", "fa": "حیاط وسیع قشنگه.", "faAccept": ["حیاط وسیع قشنگ است"] },
+        { "id": "u14l5s6", "rom": "Jaaroo sabok-e.", "en": "The broom is light.", "fa": "جارو سبکه.", "faAccept": ["جارو سبک است"] },
+        { "id": "u14l5s7", "rom": "Mobl sangin-e.", "en": "The sofa is heavy.", "fa": "مبل سنگینه.", "faAccept": ["مبل سنگین است"] }
+      ],
+      "contrasts": [
+        { "prompt": "Say \"the new house\" as a noun phrase.", "right": "khaane-ye jadid", "wrong": "khaane jadid-e", "why": "The link before the adjective makes a noun phrase. -e after it makes a sentence: the house is new." }
+      ]
+    }
+  ],
+
+  "dialogues": [
+    {
+      "id": "rp-house-tour",
+      "title": "A tour of the house",
+      "scene": "Your hosts welcome you into their home and show you around.",
+      "level": "u14l4",
+      "nodes": [
+        { "id": "start", "t": "narr", "text": "At the door, your host welcomes you in and starts showing you around.", "next": "h1" },
+        { "id": "h1", "t": "host", "rom": "Befarmaayin. Khaane-ye khodetoon-e.", "en": "Please, come in. It's your own house.", "fa": "بفرمایین. خونه‌ی خودتونه.", "next": "c1" },
+        {
+          "id": "c1",
+          "t": "choose",
+          "prompt": "Answer the warm welcome.",
+          "options": [
+            { "rom": "Mersi, kheli lotf daarin.", "grade": "best", "say": "Right. Thanks, you're very kind." },
+            { "rom": "Baleh, khaane-ye man-e.", "grade": "bad", "say": "That claims the house as yours. The phrase is a courtesy, not a gift." },
+            { "rom": "Khodaahaafez.", "grade": "bad", "say": "That's goodbye. You've only just arrived." }
+          ],
+          "next": "h2"
+        },
+        { "id": "h2", "t": "host", "rom": "Paziraayi unjaast. Otaagh-e khaab paayin-e.", "en": "The living room is over there. The bedroom is downstairs.", "fa": "پذیرایی اونجاست. اتاق خواب پایینه.", "next": "t1" },
+        {
+          "id": "t1",
+          "t": "type",
+          "prompt": "Ask where the bathroom is.",
+          "target": "Dastshooyi kojaast?",
+          "accept": ["Bebakhshin, dastshooyi kojaast?"],
+          "en": "Where is the bathroom?",
+          "fa": "دستشویی کجاست؟",
+          "faAccept": ["دست‌شویی کجاست؟", "ببخشین، دستشویی کجاست؟"],
+          "hint": "dastshooyi + kojaast",
+          "next": "h3"
+        },
+        { "id": "h3", "t": "host", "rom": "Raast-e, kenaar-e ashpaz-khaane.", "en": "On the right, next to the kitchen.", "fa": "راسته، کنار آشپزخونه.", "next": "c2" },
+        {
+          "id": "c2",
+          "t": "choose",
+          "prompt": "Compliment the house.",
+          "options": [
+            { "rom": "Khaane-ye shomaa kheli ghashang-e.", "grade": "best", "say": "Right. Your house is very lovely." },
+            { "rom": "Khaane-ye jadid ghashang-e.", "grade": "ok", "say": "Fine, but she hasn't said it's new." },
+            { "rom": "Khaane-ye shomaa kheli kasif-e.", "grade": "bad", "say": "Kasif is dirty. You wanted ghashang, lovely." }
+          ],
+          "next": "end"
+        },
+        { "id": "end", "t": "end", "text": "You were welcomed, asked where things are, and paid the house a compliment. A good start to any visit." }
+      ]
+    },
+    {
+      "id": "rp-at-the-sofre",
+      "title": "At the sofre",
+      "scene": "Dinner is laid out. You don't have a spoon.",
+      "level": "u14l3",
+      "nodes": [
+        { "id": "start", "t": "narr", "text": "Dinner is laid out on the sofre. You've been given a plate but no spoon.", "next": "c1" },
+        {
+          "id": "c1",
+          "t": "choose",
+          "prompt": "Ask for a spoon, politely.",
+          "options": [
+            { "rom": "Bebakhshin, ye ghaashogh mishe?", "grade": "best", "say": "Right. Excuse me, then the request." },
+            { "rom": "Ye ghaashogh mishe?", "grade": "ok", "say": "Fine, but start with bebakhshin." },
+            { "rom": "Bebakhsh, ye ghaashogh mishe?", "grade": "bad", "say": "Bebakhsh is informal. With your host, bebakhshin." }
+          ],
+          "next": "h1"
+        },
+        { "id": "h1", "t": "host", "rom": "Befarmaayin. Chengaal ham mikhaayin?", "en": "Here you are. Do you want a fork too?", "fa": "بفرمایین. چنگال هم میخواین؟", "next": "t1" },
+        {
+          "id": "t1",
+          "t": "type",
+          "prompt": "Say no, a spoon is enough.",
+          "target": "Na, ghaashogh kaafi-e.",
+          "accept": ["Na, kaafi-e", "Ghaashogh kaafi-e"],
+          "en": "No, a spoon is enough.",
+          "fa": "نه، قاشق کافیه.",
+          "faAccept": ["قاشق کافیه", "نه، قاشق کافی است"],
+          "hint": "na + ghaashogh + kaafi-e",
+          "next": "h2"
+        },
+        { "id": "h2", "t": "host", "rom": "Baashe. Aab mikhaayin? Livaan yaa estekaan?", "en": "All right. Would you like water? A glass or a tea glass?", "fa": "باشه. آب میخواین؟ لیوان یا استکان؟", "next": "c2" },
+        {
+          "id": "c2",
+          "t": "choose",
+          "prompt": "Ask for a glass of water.",
+          "options": [
+            { "rom": "Ye livaan aab, lotfan.", "grade": "best", "say": "Right. The container first, then the water." },
+            { "rom": "Ye estekaan aab, lotfan.", "grade": "ok", "say": "Understood, though an estekaan is the small tea glass." },
+            { "rom": "Ye aab livaan, lotfan.", "grade": "bad", "say": "The container comes first: ye livaan aab." }
+          ],
+          "next": "end"
+        },
+        { "id": "end", "t": "end", "text": "You asked for what you needed and turned down what you didn't. A neat dinner." }
+      ]
+    }
+  ]
+}

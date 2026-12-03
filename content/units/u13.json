@@ -1,0 +1,251 @@
+{
+  "id": "u13",
+  "title": "Daily routine",
+  "blurb": "Describe your day, say how often you do things, and put events in order.",
+  "review": true,
+  "grammar": [
+    {
+      "id": "g-compound-verbs",
+      "title": "Compound verbs: bidaar misham, shoroo mikonam",
+      "body": "A lot of everyday verbs are two words: a noun or adjective plus a small verb. The small verb carries the ending.\n\n- *bidaar misham* (I wake up, literally I become awake)\n- *shoroo mikonam* (I start, literally I do a start)\n- *dush migiram* (I take a shower)\n- *estraahat mikonam* (I rest)\n\n*Misham* is the I form of *shodan* (to become): *misham, mishi, mishin, mishe, misheem, mishan*. The same verb makes *tamoom mishe* (it finishes) and *nemishe* (it's not possible).\n\nBe careful with *bidaar hastam*. That's \"I am awake\", a state. *Bidaar misham* is the act of waking up."
+    },
+    {
+      "id": "g-frequency",
+      "title": "How often: hamishe, gaahi, hich vaght",
+      "body": "A frequency word goes before the verb, right after the subject: *Man hamishe chaayi mikhoram.* I always drink tea.\n\nFrom most to least: *hamishe* (always), *mamoolan* (usually), *aghlab* (often), *gaahi* or *bazi vaghtaa* (sometimes), *hich vaght* (never).\n\n*Hich vaght* needs a negative verb: *Hich vaght ghahve nemikhoram.* I never drink coffee. Farsi says \"never I don't\", not \"never I do\"."
+    }
+  ],
+  "items": {
+    "bidaar": { "rom": "bidaar", "en": "awake", "fa": "بیدار" },
+    "misham": { "rom": "misham", "en": "I become", "fa": "میشم", "faAccept": ["می‌شم", "می‌شوم", "میشوم"], "note": "*Bidaar misham* is I wake up." },
+    "shoroo": { "rom": "shoroo", "en": "beginning, start", "fa": "شروع", "note": "*Shoroo mikonam* is I begin." },
+    "tamoom": { "rom": "tamoom", "en": "finished, over", "fa": "تموم", "faAccept": ["تمام"], "note": "Written *tamaam*, spoken *tamoom*." },
+    "dush": { "rom": "dush", "en": "shower", "fa": "دوش", "note": "*Dush migiram* is I take a shower." },
+    "lebaas": { "rom": "lebaas", "en": "clothes", "fa": "لباس" },
+    "mipoosham": { "rom": "mipoosham", "en": "I wear, I put on", "fa": "میپوشم", "faAccept": ["می‌پوشم"] },
+
+    "varzesh": { "rom": "varzesh", "en": "exercise, sport", "fa": "ورزش" },
+    "ketaab": { "rom": "ketaab", "en": "book", "fa": "کتاب" },
+    "film": { "rom": "film", "en": "film, movie", "fa": "فیلم" },
+    "rooznaame": { "rom": "rooznaame", "en": "newspaper", "fa": "روزنامه" },
+    "piyaade-ravi": { "rom": "piyaade-ravi", "en": "walking, a walk", "fa": "پیاده‌روی", "faAccept": ["پیاده روی", "پیادهروی"] },
+    "khaab": { "rom": "khaab", "en": "sleep, dream", "fa": "خواب", "note": "*Khaab-am miyaad* is I'm sleepy, literally my sleep comes." },
+    "estraahat": { "rom": "estraahat", "en": "rest", "fa": "استراحت" },
+
+    "hamishe": { "rom": "hamishe", "en": "always", "fa": "همیشه" },
+    "mamoolan": { "rom": "mamoolan", "en": "usually", "fa": "معمولا", "faAccept": ["معمولاً"] },
+    "aghlab": { "rom": "aghlab", "en": "often", "fa": "اغلب" },
+    "gaahi": { "rom": "gaahi", "en": "sometimes", "fa": "گاهی" },
+    "hich-vaght": { "rom": "hich vaght", "en": "never", "fa": "هیچ وقت", "faAccept": ["هیچوقت", "هیچ‌وقت"], "note": "Always with a negative verb: *hich vaght nemikhoram*." },
+    "ye-baar": { "rom": "ye baar", "en": "once", "fa": "یه بار", "faAccept": ["یک بار"] },
+    "bazi-vaghtaa": { "rom": "bazi vaghtaa", "en": "sometimes (spoken)", "fa": "بعضی وقتا", "faAccept": ["بعضی وقت‌ها", "بعضی وقتها", "بعضی اوقات"], "note": "Written *ba'zi vaght-haa*, spoken *bazi vaghtaa*." },
+
+    "roshan": { "rom": "roshan", "en": "on, bright", "fa": "روشن" },
+    "khaamoosh": { "rom": "khaamoosh", "en": "off, quiet", "fa": "خاموش" },
+    "tamiz": { "rom": "tamiz", "en": "clean", "fa": "تمیز" },
+    "kasif": { "rom": "kasif", "en": "dirty", "fa": "کثیف" },
+    "zarf": { "rom": "zarf", "en": "dishes", "fa": "ظرف", "note": "*Zarf mishooram* is I wash the dishes." },
+    "mishooram": { "rom": "mishooram", "en": "I wash", "fa": "میشورم", "faAccept": ["می‌شورم"] },
+    "jaaroo": { "rom": "jaaroo", "en": "broom, sweeping", "fa": "جارو", "note": "*Jaaroo mikonam* is I sweep." },
+
+    "avval": { "rom": "avval", "en": "first, at first", "fa": "اول", "faAccept": ["اوّل"], "note": "Written *avval*, often said *aval*." },
+    "sepas": { "rom": "sepas", "en": "then, after that", "fa": "سپس" },
+    "aakhar": { "rom": "aakhar", "en": "end, last", "fa": "آخر", "note": "*Aakhar-e hafte* is the weekend." },
+    "hamash": { "rom": "hamash", "en": "all of it, all the time", "fa": "همش", "faAccept": ["همه‌اش", "همه اش", "همهاش"], "note": "Written *hame-ash*, spoken *hamash*. *Hamash kaar mikonam* is I'm always working." },
+    "moratab": { "rom": "moratab", "en": "regularly, in order", "fa": "مرتب" },
+    "az": { "rom": "az", "en": "from, since", "fa": "از" },
+    "ke": { "rom": "ke", "en": "that (joining words)", "fa": "که", "note": "*Midoonam ke...* is I know that..." }
+  },
+
+  "lessons": [
+    {
+      "id": "u13l1",
+      "title": "Waking up and getting ready",
+      "intro": "Bidaar misham is I wake up, from misham, I become. Shoroo mikonam is I start. Tamoom mishe is it finishes.",
+      "teach": ["bidaar", "misham", "shoroo", "tamoom", "dush", "lebaas", "mipoosham"],
+      "sentences": [
+        { "id": "u13l1s1", "rom": "Sobh bidaar misham.", "en": "I wake up in the morning.", "fa": "صبح بیدار میشم.", "faAccept": ["صبح بیدار می‌شم", "صبح بیدار می‌شوم"] },
+        { "id": "u13l1s2", "rom": "Shomaa key bidaar mishin?", "en": "When do you wake up?", "fa": "شما کی بیدار میشین؟", "faAccept": ["شما کی بیدار می‌شید؟"] },
+        { "id": "u13l1s3", "rom": "Man shoroo mikonam.", "en": "I'm starting.", "fa": "من شروع میکنم.", "faAccept": ["من شروع می‌کنم"] },
+        { "id": "u13l1s4", "rom": "Kaar tamoom mishe.", "en": "The work finishes.", "fa": "کار تموم میشه.", "faAccept": ["کار تمام می‌شود"] },
+        { "id": "u13l1s5", "rom": "Man dush migiram.", "en": "I take a shower.", "fa": "من دوش میگیرم.", "faAccept": ["من دوش می‌گیرم"] },
+        { "id": "u13l1s6", "rom": "Man lebaas mipoosham.", "en": "I get dressed.", "fa": "من لباس میپوشم.", "faAccept": ["من لباس می‌پوشم"] },
+        { "id": "u13l1s7", "rom": "Bidaar nistam.", "en": "I'm not awake.", "fa": "بیدار نیستم." }
+      ],
+      "contrasts": [
+        { "prompt": "Say \"I wake up at seven\".", "right": "Saat haft bidaar misham", "wrong": "Saat haft bidaar hastam", "why": "Bidaar hastam is I am awake, a state. Bidaar misham is I wake up." }
+      ]
+    },
+    {
+      "id": "u13l2",
+      "title": "After work: rest, reading, a walk",
+      "intro": "What fills the rest of the day: exercise, books, films, the newspaper, a walk. Khaab-am miyaad is I'm sleepy, literally my sleep comes.",
+      "teach": ["varzesh", "ketaab", "film", "rooznaame", "piyaade-ravi", "khaab", "estraahat"],
+      "sentences": [
+        { "id": "u13l2s1", "rom": "Man har rooz varzesh mikonam.", "en": "I exercise every day.", "fa": "من هر روز ورزش میکنم.", "faAccept": ["من هر روز ورزش می‌کنم"] },
+        { "id": "u13l2s2", "rom": "Shomaa ketaab mikhoonin?", "en": "Do you read books?", "fa": "شما کتاب میخونین؟", "faAccept": ["شما کتاب می‌خوانید؟"] },
+        { "id": "u13l2s3", "rom": "Man film mibinam.", "en": "I watch films.", "fa": "من فیلم میبینم.", "faAccept": ["من فیلم می‌بینم"] },
+        { "id": "u13l2s4", "rom": "Baabaa-bozorgam rooznaame mikhoone.", "en": "My grandfather reads the newspaper.", "fa": "بابابزرگم روزنامه میخونه.", "faAccept": ["بابابزرگم روزنامه می‌خونه"] },
+        { "id": "u13l2s5", "rom": "Piyaade-ravi khoobe.", "en": "Walking is good.", "fa": "پیاده‌روی خوبه.", "faAccept": ["پیاده روی خوبه", "پیاده‌روی خوب است"] },
+        { "id": "u13l2s6", "rom": "Khaab-am miyaad.", "en": "I'm sleepy.", "fa": "خوابم میاد.", "faAccept": ["خوابم می‌اد"] },
+        { "id": "u13l2s7", "rom": "Man ye kam estraahat mikonam.", "en": "I'll rest a little.", "fa": "من یه کم استراحت میکنم.", "faAccept": ["من یه کم استراحت می‌کنم"] }
+      ],
+      "contrasts": [
+        { "prompt": "Say \"I'm sleepy\".", "right": "Khaab-am miyaad", "wrong": "Khaab-am miram", "why": "Sleep comes to you: miyaad. Miram would mean I go." }
+      ]
+    },
+    {
+      "id": "u13l3",
+      "title": "Always, often, never",
+      "intro": "Put the frequency word right after the subject. Hich vaght needs a negative verb: hich vaght nemikhoram.",
+      "teach": ["hamishe", "mamoolan", "aghlab", "gaahi", "hich-vaght", "ye-baar", "bazi-vaghtaa"],
+      "sentences": [
+        { "id": "u13l3s1", "rom": "Man hamishe sobh bidaar misham.", "en": "I always wake up in the morning.", "fa": "من همیشه صبح بیدار میشم.", "faAccept": ["من همیشه صبح بیدار می‌شم"] },
+        { "id": "u13l3s2", "rom": "Mamoolan chaayi mikhoram.", "en": "I usually have tea.", "fa": "معمولا چایی میخورم.", "faAccept": ["معمولاً چای می‌خورم"] },
+        { "id": "u13l3s3", "rom": "Aghlab shab film mibinam.", "en": "I often watch a film at night.", "fa": "اغلب شب فیلم میبینم.", "faAccept": ["اغلب شب فیلم می‌بینم"] },
+        { "id": "u13l3s4", "rom": "Gaahi varzesh mikonam.", "en": "Sometimes I exercise.", "fa": "گاهی ورزش میکنم.", "faAccept": ["گاهی ورزش می‌کنم"] },
+        { "id": "u13l3s5", "rom": "Hich vaght ghahve nemikhoram.", "en": "I never drink coffee.", "fa": "هیچ وقت قهوه نمیخورم.", "faAccept": ["هیچوقت قهوه نمی‌خورم"] },
+        { "id": "u13l3s6", "rom": "Faghat ye baar.", "en": "Only once.", "fa": "فقط یه بار.", "faAccept": ["فقط یک بار"] },
+        { "id": "u13l3s7", "rom": "Bazi vaghtaa shirini mikhoram.", "en": "Sometimes I eat sweets.", "fa": "بعضی وقتا شیرینی میخورم.", "faAccept": ["بعضی وقت‌ها شیرینی می‌خورم"] }
+      ],
+      "contrasts": [
+        { "prompt": "Say \"I never drink coffee\".", "right": "Hich vaght ghahve nemikhoram", "wrong": "Hich vaght ghahve mikhoram", "why": "Hich vaght needs a negative verb: nemikhoram." }
+      ]
+    },
+    {
+      "id": "u13l4",
+      "title": "Tidy, dirty, on, off",
+      "intro": "The words for chores and switches. Zarf mishooram is I wash the dishes. Roshan is on, khaamoosh is off.",
+      "teach": ["roshan", "khaamoosh", "tamiz", "kasif", "zarf", "mishooram", "jaaroo"],
+      "sentences": [
+        { "id": "u13l4s1", "rom": "Khaane tamiz-e.", "en": "The house is clean.", "fa": "خونه تمیزه.", "faAccept": ["خانه تمیز است"] },
+        { "id": "u13l4s2", "rom": "Miz kasif-e.", "en": "The table is dirty.", "fa": "میز کثیفه.", "faAccept": ["میز کثیف است"] },
+        { "id": "u13l4s3", "rom": "Man zarf mishooram.", "en": "I'm washing the dishes.", "fa": "من ظرف میشورم.", "faAccept": ["من ظرف می‌شورم"] },
+        { "id": "u13l4s4", "rom": "Man jaaroo mikonam.", "en": "I'll sweep.", "fa": "من جارو میکنم.", "faAccept": ["من جارو می‌کنم"] },
+        { "id": "u13l4s5", "rom": "Roshan-e?", "en": "Is it on?", "fa": "روشنه؟", "faAccept": ["روشن است؟"] },
+        { "id": "u13l4s6", "rom": "Khaamoosh-e.", "en": "It's off.", "fa": "خاموشه.", "faAccept": ["خاموش است"] }
+      ],
+      "contrasts": [
+        { "prompt": "Say \"the table is dirty\".", "right": "Miz kasif-e", "wrong": "Miz tamiz-e", "why": "Kasif is dirty. Tamiz is clean." }
+      ]
+    },
+    {
+      "id": "u13l5",
+      "title": "First, then, all day",
+      "intro": "Put events in order with avval, ba'd, sepas, aakhar. Az is from, ke joins two ideas: midoonam ke... (I know that...).",
+      "teach": ["avval", "sepas", "aakhar", "hamash", "moratab", "az", "ke"],
+      "sentences": [
+        { "id": "u13l5s1", "rom": "Avval chaayi, ba'd sobhaane.", "en": "First tea, then breakfast.", "fa": "اول چایی، بعد صبحانه.", "faAccept": ["اول چای، بعد صبحانه"] },
+        { "id": "u13l5s2", "rom": "Sepas kaar shoroo mishe.", "en": "Then work begins.", "fa": "سپس کار شروع میشه.", "faAccept": ["سپس کار شروع می‌شود"] },
+        { "id": "u13l5s3", "rom": "Aakhar-e hafte khaane hastam.", "en": "At the weekend I'm at home.", "fa": "آخر هفته خونه هستم.", "faAccept": ["آخر هفته خانه هستم"] },
+        { "id": "u13l5s4", "rom": "Hamash kaar mikonam.", "en": "I'm working all the time.", "fa": "همش کار میکنم.", "faAccept": ["همش کار می‌کنم", "همه اش کار می‌کنم"] },
+        { "id": "u13l5s5", "rom": "Moratab varzesh mikonam.", "en": "I exercise regularly.", "fa": "مرتب ورزش میکنم.", "faAccept": ["مرتب ورزش می‌کنم"] },
+        { "id": "u13l5s6", "rom": "Az sobh kaar mikonam.", "en": "I've been working since morning.", "fa": "از صبح کار میکنم.", "faAccept": ["از صبح کار می‌کنم"] },
+        { "id": "u13l5s7", "rom": "Man midoonam ke shomaa khaste hastin.", "en": "I know that you're tired.", "fa": "من میدونم که شما خسته هستین.", "faAccept": ["من می‌دانم که شما خسته هستید"] }
+      ],
+      "contrasts": [
+        { "prompt": "Say \"first tea, then breakfast\".", "right": "Avval chaayi, ba'd sobhaane", "wrong": "Ba'd chaayi, avval sobhaane", "why": "Avval is first. Ba'd is then." }
+      ]
+    }
+  ],
+
+  "dialogues": [
+    {
+      "id": "rp-your-day",
+      "title": "How do you spend your day?",
+      "scene": "Your father-in-law is curious about what a normal day looks like for you.",
+      "level": "u13l5",
+      "nodes": [
+        { "id": "start", "t": "narr", "text": "Over tea, your father-in-law asks about an ordinary day.", "next": "h1" },
+        { "id": "h1", "t": "host", "rom": "Shomaa sobh key bidaar mishin?", "en": "When do you wake up in the morning?", "fa": "شما صبح کی بیدار میشین؟", "next": "t1" },
+        {
+          "id": "t1",
+          "t": "type",
+          "prompt": "Say you wake up at seven.",
+          "target": "Saat haft bidaar misham.",
+          "accept": ["Man saat haft bidaar misham", "Haft bidaar misham"],
+          "en": "I wake up at seven.",
+          "fa": "ساعت هفت بیدار میشم.",
+          "faAccept": ["من ساعت هفت بیدار میشم", "ساعت هفت بیدار می‌شم", "ساعت هفت بیدار می‌شوم"],
+          "hint": "saat + haft + bidaar misham",
+          "traps": [{ "wrong": "bidaarhastam", "why": "Bidaar hastam is I am awake. To say you wake up: bidaar misham." }],
+          "next": "h2"
+        },
+        { "id": "h2", "t": "host", "rom": "Khoob. Avval chikaar mikonin?", "en": "Good. What do you do first?", "fa": "خوب. اول چیکار میکنین؟", "next": "c1" },
+        {
+          "id": "c1",
+          "t": "choose",
+          "prompt": "Say first you have tea.",
+          "options": [
+            { "rom": "Avval chaayi mikhoram.", "grade": "best", "say": "Right. Avval is first." },
+            { "rom": "Avval chaayi mikhorin.", "grade": "bad", "say": "Mikhorin is you. About yourself, mikhoram." },
+            { "rom": "Aakhar chaayi mikhoram.", "grade": "bad", "say": "Aakhar is last. You want avval, first." }
+          ],
+          "next": "h3"
+        },
+        { "id": "h3", "t": "host", "rom": "Varzesh ham mikonin?", "en": "Do you exercise too?", "fa": "ورزش هم میکنین؟", "next": "t2" },
+        {
+          "id": "t2",
+          "t": "type",
+          "prompt": "Say sometimes you exercise.",
+          "target": "Gaahi varzesh mikonam.",
+          "accept": ["Baleh, gaahi varzesh mikonam", "Bazi vaghtaa varzesh mikonam"],
+          "en": "Sometimes I exercise.",
+          "fa": "گاهی ورزش میکنم.",
+          "faAccept": ["بله، گاهی ورزش میکنم", "بعضی وقتا ورزش میکنم", "گاهی ورزش می‌کنم"],
+          "hint": "gaahi + varzesh + mikonam",
+          "next": "h4"
+        },
+        { "id": "h4", "t": "host", "rom": "Aali! Hamishe moratab varzesh bokonin.", "en": "Excellent! Always exercise regularly.", "fa": "عالی! همیشه مرتب ورزش بکنین.", "next": "end" },
+        { "id": "end", "t": "end", "text": "You described the start of your day and how often you exercise. A normal family conversation." }
+      ]
+    },
+    {
+      "id": "rp-after-dinner",
+      "title": "After dinner: the dishes",
+      "scene": "The meal is over and the table is piled with dishes.",
+      "level": "u13l4",
+      "nodes": [
+        { "id": "start", "t": "narr", "text": "The meal is over. The table is piled with plates and your host starts clearing them.", "next": "h1" },
+        { "id": "h1", "t": "host", "rom": "Zarf kasif-e. Man mishooram.", "en": "The dishes are dirty. I'll wash them.", "fa": "ظرف کثیفه. من میشورم.", "next": "c1" },
+        {
+          "id": "c1",
+          "t": "choose",
+          "prompt": "Offer to wash them yourself.",
+          "options": [
+            { "rom": "Man zarf mishooram.", "grade": "best", "say": "Right. Mishooram is I wash." },
+            { "rom": "Man zarf mishooran.", "grade": "bad", "say": "Mishooran is they wash. About yourself, mishooram." },
+            { "rom": "Man zarf mikhoram.", "grade": "bad", "say": "Mikhoram is I eat. You'd be eating the dishes." }
+          ],
+          "next": "h2"
+        },
+        { "id": "h2", "t": "host", "rom": "Nakonin! Laazem nist.", "en": "Don't! There's no need.", "fa": "نکنین! لازم نیست.", "next": "t1" },
+        {
+          "id": "t1",
+          "t": "type",
+          "prompt": "Say then you'll sweep.",
+          "target": "Pas man jaaroo mikonam.",
+          "accept": ["Man jaaroo mikonam", "Jaaroo mikonam"],
+          "en": "Then I'll sweep.",
+          "fa": "پس من جارو میکنم.",
+          "faAccept": ["من جارو میکنم", "جارو میکنم", "پس من جارو می‌کنم"],
+          "hint": "pas + man + jaaroo mikonam",
+          "next": "h3"
+        },
+        { "id": "h3", "t": "host", "rom": "Baashe, mersi. Khaane tamiz-e!", "en": "All right, thank you. The house is clean!", "fa": "باشه، مرسی. خونه تمیزه!", "next": "c2" },
+        {
+          "id": "c2",
+          "t": "choose",
+          "prompt": "Answer her thanks.",
+          "options": [
+            { "rom": "Ghaabel nadaare.", "grade": "best", "say": "Right. It's nothing." },
+            { "rom": "Mohem nist.", "grade": "ok", "say": "Fine. It doesn't matter." },
+            { "rom": "Bebakhshin.", "grade": "bad", "say": "You've nothing to apologise for. She thanked you." }
+          ],
+          "next": "end"
+        },
+        { "id": "end", "t": "end", "text": "You offered, she refused, you found something else to do. The ritual worked." }
+      ]
+    }
+  ]
+}

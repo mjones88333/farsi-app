@@ -1,0 +1,255 @@
+{
+  "id": "u10",
+  "title": "Present tense, part 1",
+  "blurb": "Say what you eat, want, go to and know, and ask the same of someone else. I and you only, with the most useful verbs.",
+  "review": true,
+  "grammar": [
+    {
+      "id": "g-present-mi",
+      "title": "The present tense: mi- plus an ending",
+      "body": "Spoken Farsi builds the present with *mi-*, a stem, and a personal ending. The endings for I, you (informal) and you (polite) are *-am*, *-i*, *-in*.\n\n*mikhor-* (eat): *mikhoram, mikhori, mikhorin*\n*mikhaa-* (want): *mikhaam, mikhaay, mikhaayin*\n*mir-* (go): *miram, miri, mirin*\n*miyaa-* (come): *miyaam, miyaay, miyaayin*\n\nA vowel stem shows *-y* before *-i* and *-in*: *miyaay, miyaayin*.\n\nThe same form says \"I eat\" and \"I am eating\". Tomorrow works too: *Fardaa miyaam* is \"I'll come tomorrow\"."
+    },
+    {
+      "id": "g-ne-verbs",
+      "title": "Making a verb negative: ne-",
+      "body": "Put *ne-* in front of *mi-*: *mikhaam* becomes *nemikhaam*, *miram* becomes *nemiram*, *mifahmam* becomes *nemifahmam*.\n\nThis is different from *hastam* and *nistam*, which have their own negatives. Every other verb takes *ne-*.\n\n- *Man nemikhaam.* I don't want any.\n- *Nemidoonam.* I don't know.\n- *Nemifahmam.* I don't understand.\n\nThe last two will save you more than any others."
+    }
+  ],
+  "items": {
+    "mikhoram": { "rom": "mikhoram", "en": "I eat, I drink", "fa": "میخورم", "faAccept": ["می‌خورم"], "note": "Also used for drinking tea, as English \"have\"." },
+    "mikhori": { "rom": "mikhori", "en": "you eat (informal)", "fa": "میخوری", "faAccept": ["می‌خوری"], "register": "informal" },
+    "mikhorin": { "rom": "mikhorin", "en": "you eat (polite)", "fa": "میخورین", "faAccept": ["می‌خورین", "می‌خورید"], "register": "polite", "note": "Written *mikhorid*, spoken *mikhorin*." },
+    "mikhaam": { "rom": "mikhaam", "en": "I want", "fa": "میخوام", "faAccept": ["می‌خوام", "میخواهم", "می‌خواهم"], "note": "Written *mikhaaham*, spoken *mikhaam*." },
+    "mikhaay": { "rom": "mikhaay", "en": "you want (informal)", "fa": "میخوای", "faAccept": ["می‌خوای", "میخواهی", "می‌خواهی"], "register": "informal" },
+    "mikhaayin": { "rom": "mikhaayin", "en": "you want (polite)", "fa": "میخواین", "faAccept": ["می‌خواین", "میخواهید", "می‌خواهید"], "register": "polite" },
+    "nemikhaam": { "rom": "nemikhaam", "en": "I don't want", "fa": "نمیخوام", "faAccept": ["نمی‌خوام", "نمیخواهم", "نمی‌خواهم"], "note": "A polite no to an offer: *nemikhaam, mersi*." },
+
+    "miram": { "rom": "miram", "en": "I go", "fa": "میرم", "faAccept": ["می‌رم", "میروم", "می‌روم"] },
+    "miri": { "rom": "miri", "en": "you go (informal)", "fa": "میری", "faAccept": ["می‌ری"], "register": "informal" },
+    "mirin": { "rom": "mirin", "en": "you go (polite)", "fa": "میرین", "faAccept": ["می‌رین", "میروید", "می‌روید"], "register": "polite" },
+    "miyaam": { "rom": "miyaam", "en": "I come", "fa": "میام", "faAccept": ["می‌ام", "می‌آیم", "میآیم"], "note": "Written *miyaayam*, spoken *miyaam*." },
+    "miyaay": { "rom": "miyaay", "en": "you come (informal)", "fa": "میای", "faAccept": ["می‌ای", "می‌آیی"], "register": "informal" },
+    "miyaayin": { "rom": "miyaayin", "en": "you come (polite)", "fa": "میاین", "faAccept": ["می‌این", "می‌آیید", "میآیید"], "register": "polite" },
+    "nemiram": { "rom": "nemiram", "en": "I don't go", "fa": "نمیرم", "faAccept": ["نمی‌رم", "نمی‌روم"] },
+
+    "midoonam": { "rom": "midoonam", "en": "I know", "fa": "میدونم", "faAccept": ["می‌دونم", "میدانم", "می‌دانم"], "note": "Written *midaanam*, spoken *midoonam*." },
+    "nemidoonam": { "rom": "nemidoonam", "en": "I don't know", "fa": "نمیدونم", "faAccept": ["نمی‌دونم", "نمیدانم", "نمی‌دانم"], "note": "The most useful sentence in a new language." },
+    "mibinam": { "rom": "mibinam", "en": "I see", "fa": "میبینم", "faAccept": ["می‌بینم"] },
+    "migam": { "rom": "migam", "en": "I say", "fa": "میگم", "faAccept": ["می‌گم", "میگویم", "می‌گویم"] },
+    "mikonam": { "rom": "mikonam", "en": "I do, I make", "fa": "میکنم", "faAccept": ["می‌کنم"] },
+    "mifahmam": { "rom": "mifahmam", "en": "I understand", "fa": "میفهمم", "faAccept": ["می‌فهمم"] },
+    "nemifahmam": { "rom": "nemifahmam", "en": "I don't understand", "fa": "نمیفهمم", "faAccept": ["نمی‌فهمم"] },
+
+    "bazaar": { "rom": "bazaar", "en": "bazaar, market", "fa": "بازار" },
+    "maghaaze": { "rom": "maghaaze", "en": "shop", "fa": "مغازه" },
+    "fordgaah": { "rom": "fordgaah", "en": "airport", "fa": "فرودگاه" },
+    "kaar": { "rom": "kaar", "en": "work, a job to do", "fa": "کار", "note": "*Kaar daaram* means I have things to do." },
+    "baagh": { "rom": "baagh", "en": "garden, orchard", "fa": "باغ" },
+    "daaroo-khaane": { "rom": "daaroo-khaane", "en": "pharmacy", "fa": "داروخونه", "faAccept": ["داروخانه", "دارو خونه"], "note": "Written *daaroo-khaane*, spoken *daaroo-khoone*." },
+    "shahr": { "rom": "shahr", "en": "city, town", "fa": "شهر" },
+
+    "mikhaabam": { "rom": "mikhaabam", "en": "I sleep", "fa": "میخوابم", "faAccept": ["می‌خوابم"] },
+    "mikharam": { "rom": "mikharam", "en": "I buy", "fa": "میخرم", "faAccept": ["می‌خرم"] },
+    "mikhoonam": { "rom": "mikhoonam", "en": "I read, I sing", "fa": "میخونم", "faAccept": ["می‌خونم", "میخوانم", "می‌خوانم"], "note": "Written *mikhaanam*. Context tells you whether it's reading or singing." },
+    "minevisam": { "rom": "minevisam", "en": "I write", "fa": "مینویسم", "faAccept": ["می‌نویسم"] },
+    "mipazam": { "rom": "mipazam", "en": "I cook", "fa": "میپزم", "faAccept": ["می‌پزم"] },
+    "minshinam": { "rom": "minshinam", "en": "I sit", "fa": "میشینم", "faAccept": ["می‌شینم", "می‌نشینم", "مینشینم"], "note": "To invite a guest to sit, a host says *benshinin*." },
+    "mikhandam": { "rom": "mikhandam", "en": "I laugh", "fa": "میخندم", "faAccept": ["می‌خندم"] }
+  },
+
+  "lessons": [
+    {
+      "id": "u10l1",
+      "title": "I eat, I want",
+      "intro": "Mi- plus a stem plus an ending: mikhoram (I eat), mikhaam (I want). Informal you ends in -i, polite you in -in. Put ne- in front for no: nemikhaam.",
+      "teach": ["mikhoram", "mikhori", "mikhorin", "mikhaam", "mikhaay", "mikhaayin", "nemikhaam"],
+      "sentences": [
+        { "id": "u10l1s1", "rom": "Man chaayi mikhoram.", "en": "I'm having tea.", "fa": "من چایی میخورم.", "faAccept": ["من چای می‌خورم", "چایی می‌خورم"] },
+        { "id": "u10l1s2", "rom": "Shomaa chaayi mikhorin?", "en": "Are you having tea?", "fa": "شما چایی میخورین؟", "faAccept": ["شما چایی می‌خورید؟"] },
+        { "id": "u10l1s3", "rom": "To chi mikhori?", "en": "What are you eating? (informal)", "fa": "تو چی میخوری؟", "faAccept": ["تو چه می‌خوری؟"] },
+        { "id": "u10l1s4", "rom": "Man ye chaayi mikhaam.", "en": "I'd like a tea.", "fa": "من یه چایی میخوام.", "faAccept": ["یه چایی می‌خوام", "من یه چای می‌خوام"] },
+        { "id": "u10l1s5", "rom": "Shomaa chi mikhaayin?", "en": "What would you like?", "fa": "شما چی میخواین؟", "faAccept": ["شما چه می‌خواهید؟"] },
+        { "id": "u10l1s6", "rom": "To ham mikhaay?", "en": "Do you want some too? (informal)", "fa": "تو هم میخوای؟", "faAccept": ["تو هم می‌خوای؟"] },
+        { "id": "u10l1s7", "rom": "Man nemikhaam, mersi.", "en": "I don't want any, thanks.", "fa": "من نمیخوام، مرسی.", "faAccept": ["نمی‌خوام، مرسی"] }
+      ],
+      "contrasts": [
+        { "prompt": "Ask an elder what they'd like.", "right": "Shomaa chi mikhaayin?", "wrong": "Shomaa chi mikhaay?", "why": "Shomaa takes -in. The -y ending goes with to." },
+        { "prompt": "Say \"I don't want any\".", "right": "nemikhaam", "wrong": "mikhaam na", "why": "Ne- goes in front of the verb." }
+      ]
+    },
+    {
+      "id": "u10l2",
+      "title": "I go, I come",
+      "intro": "Miram, miri, mirin for go. Miyaam, miyaay, miyaayin for come. The stem ending in a vowel adds -y: miyaay.",
+      "teach": ["miram", "miri", "mirin", "miyaam", "miyaay", "miyaayin", "nemiram"],
+      "sentences": [
+        { "id": "u10l2s1", "rom": "Man miram.", "en": "I'm going.", "fa": "من میرم.", "faAccept": ["من می‌رم"] },
+        { "id": "u10l2s2", "rom": "Shomaa kojaa mirin?", "en": "Where are you going?", "fa": "شما کجا میرین؟", "faAccept": ["شما کجا می‌روید؟"] },
+        { "id": "u10l2s3", "rom": "To kojaa miri?", "en": "Where are you going? (informal)", "fa": "تو کجا میری؟", "faAccept": ["تو کجا می‌ری؟"] },
+        { "id": "u10l2s4", "rom": "Fardaa miyaam.", "en": "I'll come tomorrow.", "fa": "فردا میام.", "faAccept": ["فردا می‌ام"] },
+        { "id": "u10l2s5", "rom": "Shomaa miyaayin?", "en": "Are you coming?", "fa": "شما میاین؟", "faAccept": ["شما می‌آیید؟"] },
+        { "id": "u10l2s6", "rom": "To miyaay?", "en": "Are you coming? (informal)", "fa": "تو میای؟", "faAccept": ["تو می‌ای؟"] },
+        { "id": "u10l2s7", "rom": "Man emrooz nemiram.", "en": "I'm not going today.", "fa": "من امروز نمیرم.", "faAccept": ["من امروز نمی‌رم"] }
+      ],
+      "contrasts": [
+        { "prompt": "Say \"I'll come tomorrow\".", "right": "Fardaa miyaam", "wrong": "Fardaa miram", "why": "Miram is go. Miyaam is come." }
+      ]
+    },
+    {
+      "id": "u10l3",
+      "title": "I know, I don't know, I understand",
+      "intro": "Midoonam is I know, mifahmam is I understand. Nemidoonam and nemifahmam are the two sentences that will save you the most.",
+      "teach": ["midoonam", "nemidoonam", "mibinam", "migam", "mikonam", "mifahmam", "nemifahmam"],
+      "sentences": [
+        { "id": "u10l3s1", "rom": "Man midoonam.", "en": "I know.", "fa": "من میدونم.", "faAccept": ["من می‌دونم", "من میدانم"] },
+        { "id": "u10l3s2", "rom": "Nemidoonam.", "en": "I don't know.", "fa": "نمیدونم.", "faAccept": ["نمی‌دونم", "نمیدانم"] },
+        { "id": "u10l3s3", "rom": "Man mibinam.", "en": "I see.", "fa": "من میبینم.", "faAccept": ["من می‌بینم"] },
+        { "id": "u10l3s4", "rom": "Man chi migam?", "en": "What do I say?", "fa": "من چی میگم؟", "faAccept": ["من چی می‌گم"] },
+        { "id": "u10l3s5", "rom": "Man chi mikonam?", "en": "What do I do?", "fa": "من چی میکنم؟", "faAccept": ["من چی می‌کنم"] },
+        { "id": "u10l3s6", "rom": "Nemifahmam.", "en": "I don't understand.", "fa": "نمیفهمم.", "faAccept": ["نمی‌فهمم"] },
+        { "id": "u10l3s7", "rom": "Man mifahmam, shomaa mifahmin?", "en": "I understand. Do you?", "fa": "من میفهمم، شما میفهمین؟", "faAccept": ["من می‌فهمم، شما می‌فهمید؟"] }
+      ],
+      "contrasts": [
+        { "prompt": "Say \"I don't understand\".", "right": "Nemifahmam", "wrong": "Mifahmam nist", "why": "Verbs take ne- in front. Nist is only for to be." }
+      ]
+    },
+    {
+      "id": "u10l4",
+      "title": "Where you go",
+      "intro": "Name the place after the verb: miram bazaar. Kaar daaram is a handy way to say you have things to do.",
+      "teach": ["bazaar", "maghaaze", "fordgaah", "kaar", "baagh", "daaroo-khaane", "shahr"],
+      "sentences": [
+        { "id": "u10l4s1", "rom": "Man miram bazaar.", "en": "I'm going to the bazaar.", "fa": "من میرم بازار.", "faAccept": ["من می‌رم بازار", "من به بازار میرم"] },
+        { "id": "u10l4s2", "rom": "Shomaa kojaa mirin? Maghaaze?", "en": "Where are you going? To the shop?", "fa": "شما کجا میرین؟ مغازه؟", "faAccept": ["شما کجا می‌رین؟ مغازه؟"] },
+        { "id": "u10l4s3", "rom": "Fardaa fordgaah miram.", "en": "Tomorrow I'm going to the airport.", "fa": "فردا فرودگاه میرم.", "faAccept": ["فردا فرودگاه می‌رم"] },
+        { "id": "u10l4s4", "rom": "Man kaar daaram.", "en": "I have things to do.", "fa": "من کار دارم." },
+        { "id": "u10l4s5", "rom": "Baagh nazdik-e.", "en": "The garden is close.", "fa": "باغ نزدیکه.", "faAccept": ["باغ نزدیک است"] },
+        { "id": "u10l4s6", "rom": "Daaroo-khaane kojaast?", "en": "Where is the pharmacy?", "fa": "داروخونه کجاست؟", "faAccept": ["داروخانه کجاست؟"] },
+        { "id": "u10l4s7", "rom": "Man tu shahr hastam.", "en": "I'm in the city.", "fa": "من تو شهر هستم.", "faAccept": ["من در شهر هستم"] }
+      ],
+      "contrasts": [
+        { "prompt": "Say \"I'm going to the bazaar\".", "right": "Man miram bazaar", "wrong": "Man miyaam bazaar", "why": "Miram is go. Miyaam is come." }
+      ]
+    },
+    {
+      "id": "u10l5",
+      "title": "More things you do",
+      "intro": "Seven more verbs in the I form: sleep, buy, read, write, cook, sit, laugh. Swap the ending to -i or -in and you can ask the same of someone else.",
+      "teach": ["mikhaabam", "mikharam", "mikhoonam", "minevisam", "mipazam", "minshinam", "mikhandam"],
+      "sentences": [
+        { "id": "u10l5s1", "rom": "Man mikhaabam.", "en": "I'm going to sleep.", "fa": "من میخوابم.", "faAccept": ["من می‌خوابم"] },
+        { "id": "u10l5s2", "rom": "Man shirini mikharam.", "en": "I'm buying sweets.", "fa": "من شیرینی میخرم.", "faAccept": ["من شیرینی می‌خرم"] },
+        { "id": "u10l5s3", "rom": "Man mikhoonam.", "en": "I read. / I sing.", "fa": "من میخونم.", "faAccept": ["من می‌خونم", "من میخوانم"] },
+        { "id": "u10l5s4", "rom": "Man minevisam.", "en": "I write.", "fa": "من مینویسم.", "faAccept": ["من می‌نویسم"] },
+        { "id": "u10l5s5", "rom": "Man polo mipazam.", "en": "I'm cooking rice.", "fa": "من پلو میپزم.", "faAccept": ["من پلو می‌پزم"] },
+        { "id": "u10l5s6", "rom": "Man mikhandam.", "en": "I laugh.", "fa": "من میخندم.", "faAccept": ["من می‌خندم"] },
+        { "id": "u10l5s7", "rom": "Man inja minshinam.", "en": "I'll sit here.", "fa": "من اینجا میشینم.", "faAccept": ["من اینجا می‌شینم", "من اینجا می‌نشینم"] }
+      ],
+      "contrasts": [
+        { "prompt": "Say \"I sit here\".", "right": "inja minshinam", "wrong": "inja mikhaabam", "why": "Mikhaabam is I sleep. Minshinam is I sit." }
+      ]
+    }
+  ],
+
+  "dialogues": [
+    {
+      "id": "rp-what-do-you-want",
+      "title": "What would you like?",
+      "scene": "Your host asks what you'd like, then asks about tomorrow.",
+      "level": "u10l2",
+      "nodes": [
+        { "id": "start", "t": "narr", "text": "You've just sat down. Your host leans over.", "next": "h1" },
+        { "id": "h1", "t": "host", "rom": "Shomaa chi mikhorin? Chaayi? Ghahve?", "en": "What would you like to have? Tea? Coffee?", "fa": "شما چی میخورین؟ چایی؟ قهوه؟", "next": "c1" },
+        {
+          "id": "c1",
+          "t": "choose",
+          "prompt": "Say you'd like tea.",
+          "options": [
+            { "rom": "Ye chaayi mikhaam, lotfan.", "grade": "best", "say": "Right. Mikhaam is I want." },
+            { "rom": "Chaayi mikhoram.", "grade": "ok", "say": "Also fine. I'll have tea." },
+            { "rom": "Chaayi mikhorin.", "grade": "bad", "say": "Mikhorin is you, polite. You're talking about yourself: mikhoram." },
+            { "rom": "Chaayi miram.", "grade": "bad", "say": "Miram is I go. Chaayi mikhoram is I have tea." }
+          ],
+          "next": "h2"
+        },
+        { "id": "h2", "t": "host", "rom": "Shirini ham mikhorin?", "en": "Would you like a sweet too?", "fa": "شیرینی هم میخورین؟", "next": "t1" },
+        {
+          "id": "t1",
+          "t": "type",
+          "prompt": "Say no thanks, you don't want any.",
+          "target": "Na, mersi, nemikhaam.",
+          "accept": ["Mersi, nemikhaam", "Nemikhaam, mersi"],
+          "en": "No thanks, I don't want any.",
+          "fa": "نه، مرسی، نمیخوام.",
+          "faAccept": ["نه، مرسی، نمی‌خوام", "مرسی، نمیخوام", "نمیخوام، مرسی"],
+          "hint": "na + mersi + nemikhaam",
+          "traps": [{ "wrong": "nemikhaay", "why": "Nemikhaay is you don't want. For yourself: nemikhaam." }],
+          "next": "h3"
+        },
+        { "id": "h3", "t": "host", "rom": "Baashe. Fardaa miyaayin?", "en": "All right. Will you come tomorrow?", "fa": "باشه. فردا میاین؟", "next": "c2" },
+        {
+          "id": "c2",
+          "t": "choose",
+          "prompt": "Say yes, you'll come.",
+          "options": [
+            { "rom": "Baleh, fardaa miyaam.", "grade": "best", "say": "Right. Miyaam is I come." },
+            { "rom": "Baleh, fardaa miram.", "grade": "bad", "say": "Miram is I go. She is asking if you will come to her place: miyaam." },
+            { "rom": "Baleh, fardaa miyaay.", "grade": "bad", "say": "Miyaay is you, informal. For yourself: miyaam." }
+          ],
+          "next": "end"
+        },
+        { "id": "end", "t": "end", "text": "You said what you want, what you don't, and that you'll come back. That's the present tense doing its job." }
+      ]
+    },
+    {
+      "id": "rp-where-going",
+      "title": "Where are you going tomorrow?",
+      "scene": "A relative asks about your plans for tomorrow.",
+      "level": "u10l4",
+      "nodes": [
+        { "id": "start", "t": "narr", "text": "A relative stops you as you're leaving.", "next": "h1" },
+        { "id": "h1", "t": "host", "rom": "Fardaa kojaa mirin?", "en": "Where are you going tomorrow?", "fa": "فردا کجا میرین؟", "next": "t1" },
+        {
+          "id": "t1",
+          "t": "type",
+          "prompt": "Say you're going to the bazaar.",
+          "target": "Fardaa miram bazaar.",
+          "accept": ["Fardaa be bazaar miram", "Miram bazaar", "Man fardaa miram bazaar"],
+          "en": "Tomorrow I'm going to the bazaar.",
+          "fa": "فردا میرم بازار.",
+          "faAccept": ["فردا به بازار میرم", "میرم بازار", "من فردا میرم بازار", "فردا می‌رم بازار"],
+          "hint": "fardaa + miram + bazaar",
+          "traps": [{ "wrong": "miyaam", "why": "Miyaam is I come. You're going there: miram." }],
+          "next": "h2"
+        },
+        { "id": "h2", "t": "host", "rom": "Man ham miyaam. Shomaa chi mikharin?", "en": "I'll come too. What are you going to buy?", "fa": "من هم میام. شما چی میخرین؟", "next": "c1" },
+        {
+          "id": "c1",
+          "t": "choose",
+          "prompt": "Say you're buying sweets.",
+          "options": [
+            { "rom": "Shirini mikharam.", "grade": "best", "say": "Right. Mikharam is I buy." },
+            { "rom": "Shirini mikharin.", "grade": "bad", "say": "Mikharin is you, polite. You mean yourself: mikharam." },
+            { "rom": "Shirini mikhoram.", "grade": "bad", "say": "Mikhoram is I eat. Mikharam is I buy. One vowel apart." }
+          ],
+          "next": "h3"
+        },
+        { "id": "h3", "t": "host", "rom": "Khoob! Saat chand miyaayin?", "en": "Good! What time are you coming?", "fa": "خوب! ساعت چند میاین؟", "next": "t2" },
+        {
+          "id": "t2",
+          "t": "type",
+          "prompt": "Say you'll come at ten.",
+          "target": "Saat dah miyaam.",
+          "accept": ["Man saat dah miyaam", "Dah miyaam"],
+          "en": "I'll come at ten.",
+          "fa": "ساعت ده میام.",
+          "faAccept": ["من ساعت ده میام", "ساعت ده می‌ام", "ده میام"],
+          "hint": "saat + dah + miyaam",
+          "traps": [{ "wrong": "miram", "why": "Miram is I go. She is waiting for you to come to her: miyaam." }],
+          "next": "end"
+        },
+        { "id": "end", "t": "end", "text": "Where you go, what you buy, and when you come. A full set of plans in the present tense." }
+      ]
+    }
+  ]
+}

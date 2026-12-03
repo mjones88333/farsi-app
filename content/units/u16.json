@@ -1,0 +1,251 @@
+{
+  "id": "u16",
+  "title": "Work and study",
+  "blurb": "Say what you do, ask what others do, and talk about school, work and the people you work with.",
+  "review": true,
+  "grammar": [
+    {
+      "id": "g-jobs-be",
+      "title": "A job takes \"to be\"",
+      "body": "In Farsi a job is something you are, not something you have. Use *hastam, hasti, hastin* and the spoken *-e* after a noun.\n\n- *Man doktor hastam.* I'm a doctor.\n- *Hamsar-e man mohandes-e.* My spouse is an engineer.\n- *Baraadar-e man ranande-s.* My brother is a driver. (After a word ending in *-e*, *-s*.)\n\nThe mistake to avoid is *daaram* (I have). *Man doktor daaram* means I have a doctor.\n\nTo be a student or retired you do the same: *daaneshjoo hastam*, *baazneshaste-s*."
+    },
+    {
+      "id": "g-asking-jobs",
+      "title": "Asking what someone does",
+      "body": "The polite way to ask is *Shoghl-e shomaa chiye?* (What is your job?) or *Shomaa chikaar mikonin?* (What do you do?).\n\nThe place goes after the verb or before it, with *tu* for in: *Man tu sherkat kaar mikonam.* I work at a company.\n\nTo say you study, use *dars mikhoonam* (I study). To say you're in school or university, *tahsil mikonam*.\n\n*Reshte* is your field of study: *Reshte-ye shomaa chiye?*"
+    }
+  ],
+  "items": {
+    "doktor": { "rom": "doktor", "en": "doctor", "fa": "دکتر" },
+    "mohandes": { "rom": "mohandes", "en": "engineer", "fa": "مهندس" },
+    "moallem": { "rom": "moallem", "en": "teacher", "fa": "معلم" },
+    "ostaad": { "rom": "ostaad", "en": "professor, master", "fa": "استاد", "note": "Also a respectful title for any master of a craft." },
+    "parastaar": { "rom": "parastaar", "en": "nurse", "fa": "پرستار" },
+    "ranande": { "rom": "ranande", "en": "driver", "fa": "راننده" },
+    "ashpaz": { "rom": "ashpaz", "en": "cook, chef", "fa": "آشپز" },
+
+    "daaneshjoo": { "rom": "daaneshjoo", "en": "university student", "fa": "دانشجو" },
+    "daanesh-aamooz": { "rom": "daanesh-aamooz", "en": "school pupil", "fa": "دانش‌آموز", "faAccept": ["دانش آموز", "دانشآموز"] },
+    "kaarmand": { "rom": "kaarmand", "en": "employee, clerk", "fa": "کارمند" },
+    "forooshande": { "rom": "forooshande", "en": "seller, shop assistant", "fa": "فروشنده" },
+    "kaaregar": { "rom": "kaaregar", "en": "worker, labourer", "fa": "کارگر" },
+    "baazneshaste": { "rom": "baazneshaste", "en": "retired", "fa": "بازنشسته" },
+    "nevisande": { "rom": "nevisande", "en": "writer", "fa": "نویسنده" },
+
+    "edaare": { "rom": "edaare", "en": "office (a government or company office)", "fa": "اداره" },
+    "sherkat": { "rom": "sherkat", "en": "company", "fa": "شرکت" },
+    "daaneshgaah": { "rom": "daaneshgaah", "en": "university", "fa": "دانشگاه" },
+    "madrese": { "rom": "madrese", "en": "school", "fa": "مدرسه" },
+    "bank": { "rom": "bank", "en": "bank", "fa": "بانک" },
+    "kaarkhaane": { "rom": "kaarkhaane", "en": "factory", "fa": "کارخونه", "faAccept": ["کارخانه"], "note": "Written *kaarkhaane*, spoken *kaarkhoone*." },
+    "kelaas": { "rom": "kelaas", "en": "class, classroom", "fa": "کلاس" },
+
+    "shoghl": { "rom": "shoghl", "en": "job, occupation", "fa": "شغل" },
+    "reshte": { "rom": "reshte", "en": "field of study", "fa": "رشته" },
+    "dars": { "rom": "dars", "en": "lesson, subject", "fa": "درس", "note": "Don't mix it up with *dard* (pain). One letter apart in sound." },
+    "emtehaan": { "rom": "emtehaan", "en": "exam", "fa": "امتحان" },
+    "tahsil": { "rom": "tahsil", "en": "education, studies", "fa": "تحصیل", "note": "*Tahsil mikonam* is I'm studying at school or university." },
+    "lisaans": { "rom": "lisaans", "en": "bachelor's degree", "fa": "لیسانس" },
+    "tajrobe": { "rom": "tajrobe", "en": "experience", "fa": "تجربه" },
+
+    "jalase": { "rom": "jalase", "en": "meeting", "fa": "جلسه" },
+    "proje": { "rom": "proje", "en": "project", "fa": "پروژه" },
+    "ta'tili": { "rom": "ta'tili", "en": "holiday, closed day", "fa": "تعطیلی", "faAccept": ["تعطیل"], "note": "*Ta'tili-e* says it's a day off." },
+    "moraakhasi": { "rom": "moraakhasi", "en": "leave, time off", "fa": "مرخصی" },
+    "hamkaar": { "rom": "hamkaar", "en": "colleague", "fa": "همکار" },
+    "raees": { "rom": "raees", "en": "boss, head", "fa": "رئیس", "faAccept": ["رییس"] },
+    "sakht": { "rom": "sakht", "en": "hard, difficult", "fa": "سخت" }
+  },
+
+  "lessons": [
+    {
+      "id": "u16l1",
+      "title": "What do you do? Doctors, teachers, drivers",
+      "intro": "A job takes hastam, not daaram: Man doktor hastam. For another person, add -e (or -s after a vowel): hamsar-e man mohandes-e.",
+      "teach": ["doktor", "mohandes", "moallem", "ostaad", "parastaar", "ranande", "ashpaz"],
+      "sentences": [
+        { "id": "u16l1s1", "rom": "Man doktor hastam.", "en": "I'm a doctor.", "fa": "من دکتر هستم.", "faAccept": ["من دکترم"] },
+        { "id": "u16l1s2", "rom": "Hamsar-e man mohandes-e.", "en": "My spouse is an engineer.", "fa": "همسر من مهندسه.", "faAccept": ["همسر من مهندس است"] },
+        { "id": "u16l1s3", "rom": "Pedar-e man moallem-e.", "en": "My father is a teacher.", "fa": "پدر من معلمه.", "faAccept": ["پدر من معلم است"] },
+        { "id": "u16l1s4", "rom": "Un ostaad-e.", "en": "He's a professor. / She's a professor.", "fa": "اون استاده.", "faAccept": ["او استاد است", "اون استاد است"] },
+        { "id": "u16l1s5", "rom": "Maadar-e shomaa parastaar-e?", "en": "Is your mother a nurse?", "fa": "مادر شما پرستاره؟", "faAccept": ["مادر شما پرستار است؟"] },
+        { "id": "u16l1s6", "rom": "Baraadar-e man ranande-s.", "en": "My brother is a driver.", "fa": "برادر من راننده‌ست.", "faAccept": ["برادر من راننده است", "برادر من رانندست"] },
+        { "id": "u16l1s7", "rom": "Shomaa ashpaz hastin?", "en": "Are you a cook?", "fa": "شما آشپز هستین؟", "faAccept": ["شما آشپز هستید؟"] }
+      ],
+      "contrasts": [
+        { "prompt": "Say \"I'm a doctor\".", "right": "Man doktor hastam", "wrong": "Man doktor daaram", "why": "A job is something you are: hastam. Daaram would mean I have a doctor." }
+      ]
+    },
+    {
+      "id": "u16l2",
+      "title": "Students, employees, retired",
+      "intro": "Daaneshjoo is a university student, daanesh-aamooz a school pupil. Baazneshaste means retired.",
+      "teach": ["daaneshjoo", "daanesh-aamooz", "kaarmand", "forooshande", "kaaregar", "baazneshaste", "nevisande"],
+      "sentences": [
+        { "id": "u16l2s1", "rom": "Man daaneshjoo hastam.", "en": "I'm a student.", "fa": "من دانشجو هستم.", "faAccept": ["من دانشجوام", "من دانشجو هستم"] },
+        { "id": "u16l2s2", "rom": "Pesar-e man daanesh-aamooz-e.", "en": "My son is a school pupil.", "fa": "پسر من دانش‌آموزه.", "faAccept": ["پسر من دانش‌آموز است", "پسر من دانش آموزه"] },
+        { "id": "u16l2s3", "rom": "Un kaarmand-e.", "en": "He's an employee. / She's an employee.", "fa": "اون کارمنده.", "faAccept": ["او کارمند است"] },
+        { "id": "u16l2s4", "rom": "Pedar-e shomaa forooshande-s?", "en": "Is your father a shop assistant?", "fa": "پدر شما فروشنده‌ست؟", "faAccept": ["پدر شما فروشنده است؟"] },
+        { "id": "u16l2s5", "rom": "Baraadar-e hamsar-e man kaaregar-e.", "en": "My spouse's brother is a worker.", "fa": "برادر همسر من کارگره.", "faAccept": ["برادر همسر من کارگر است"] },
+        { "id": "u16l2s6", "rom": "Baabaa-bozorg-e man baazneshaste-s.", "en": "My grandfather is retired.", "fa": "بابابزرگ من بازنشسته‌ست.", "faAccept": ["بابابزرگ من بازنشسته است"] },
+        { "id": "u16l2s7", "rom": "Maadar-e man nevisande-s.", "en": "My mother is a writer.", "fa": "مادر من نویسنده‌ست.", "faAccept": ["مادر من نویسنده است"] }
+      ],
+      "contrasts": [
+        { "prompt": "Say \"he's retired\".", "right": "Un baazneshaste-s", "wrong": "Un baazneshaste nist", "why": "Nist is the negative. That would say he is not retired." }
+      ]
+    },
+    {
+      "id": "u16l3",
+      "title": "Where you work and study",
+      "intro": "Edaare is an office, sherkat a company, daaneshgaah a university. Use tu for in: tu sherkat kaar mikonam.",
+      "teach": ["edaare", "sherkat", "daaneshgaah", "madrese", "bank", "kaarkhaane", "kelaas"],
+      "sentences": [
+        { "id": "u16l3s1", "rom": "Man tu edaare hastam.", "en": "I'm at the office.", "fa": "من تو اداره هستم.", "faAccept": ["من در اداره هستم"] },
+        { "id": "u16l3s2", "rom": "Un tu sherkat kaar mikone.", "en": "He works at a company. / She works at a company.", "fa": "اون تو شرکت کار میکنه.", "faAccept": ["او در شرکت کار می‌کند"] },
+        { "id": "u16l3s3", "rom": "Man daaneshgaah miram.", "en": "I go to university.", "fa": "من دانشگاه میرم.", "faAccept": ["من دانشگاه می‌رم", "من به دانشگاه می‌روم"] },
+        { "id": "u16l3s4", "rom": "Madrese nazdik-e.", "en": "The school is close.", "fa": "مدرسه نزدیکه.", "faAccept": ["مدرسه نزدیک است"] },
+        { "id": "u16l3s5", "rom": "Bank kojaast?", "en": "Where is the bank?", "fa": "بانک کجاست؟" },
+        { "id": "u16l3s6", "rom": "Kaarkhaane door-e.", "en": "The factory is far.", "fa": "کارخونه دوره.", "faAccept": ["کارخانه دور است"] },
+        { "id": "u16l3s7", "rom": "Kelaas saat chand-e?", "en": "What time is the class?", "fa": "کلاس ساعت چنده؟", "faAccept": ["کلاس ساعت چند است؟"] }
+      ],
+      "contrasts": [
+        { "prompt": "Say \"I work at a company\".", "right": "Tu sherkat kaar mikonam", "wrong": "Sherkat kaar mikonam", "why": "Tu means in. Without it the place has no preposition." }
+      ]
+    },
+    {
+      "id": "u16l4",
+      "title": "Job, subject, exam",
+      "intro": "Shoghl is a job, reshte a field of study. Dars mikhoonam is I study. Don't mix up dars (lesson) with dard (pain).",
+      "teach": ["shoghl", "reshte", "dars", "emtehaan", "tahsil", "lisaans", "tajrobe"],
+      "sentences": [
+        { "id": "u16l4s1", "rom": "Shoghl-e shomaa chiye?", "en": "What is your job?", "fa": "شغل شما چیه؟", "faAccept": ["شغل شما چیست؟"] },
+        { "id": "u16l4s2", "rom": "Reshte-ye shomaa chiye?", "en": "What is your field of study?", "fa": "رشته‌ی شما چیه؟", "faAccept": ["رشته شما چیه؟", "رشته شما چیست؟"] },
+        { "id": "u16l4s3", "rom": "Man dars mikhoonam.", "en": "I'm studying.", "fa": "من درس میخونم.", "faAccept": ["من درس می‌خونم", "من درس می‌خوانم"] },
+        { "id": "u16l4s4", "rom": "Emtehaan daaram.", "en": "I have an exam.", "fa": "امتحان دارم." },
+        { "id": "u16l4s5", "rom": "Man tahsil mikonam.", "en": "I'm studying (at school or university).", "fa": "من تحصیل میکنم.", "faAccept": ["من تحصیل می‌کنم"] },
+        { "id": "u16l4s6", "rom": "Man lisaans daaram.", "en": "I have a bachelor's degree.", "fa": "من لیسانس دارم." },
+        { "id": "u16l4s7", "rom": "Tajrobe daaram.", "en": "I have experience.", "fa": "تجربه دارم." }
+      ],
+      "contrasts": [
+        { "prompt": "Ask politely what someone does for a living.", "right": "Shoghl-e shomaa chiye?", "wrong": "Shoghl-e to chiye?", "why": "To is informal. Use shomaa with someone older." }
+      ]
+    },
+    {
+      "id": "u16l5",
+      "title": "Life at work",
+      "intro": "Meetings, projects, days off, colleagues and the boss. Sakht means hard: kaar sakht-e.",
+      "teach": ["jalase", "proje", "ta'tili", "moraakhasi", "hamkaar", "raees", "sakht"],
+      "sentences": [
+        { "id": "u16l5s1", "rom": "Jalase daaram.", "en": "I have a meeting.", "fa": "جلسه دارم." },
+        { "id": "u16l5s2", "rom": "Proje sakht-e.", "en": "The project is hard.", "fa": "پروژه سخته.", "faAccept": ["پروژه سخت است"] },
+        { "id": "u16l5s3", "rom": "Fardaa ta'tili-e.", "en": "Tomorrow is a day off.", "fa": "فردا تعطیله.", "faAccept": ["فردا تعطیلیه", "فردا تعطیل است"] },
+        { "id": "u16l5s4", "rom": "Moraakhasi daaram.", "en": "I have leave.", "fa": "مرخصی دارم." },
+        { "id": "u16l5s5", "rom": "Hamkaar-e man khoobe.", "en": "My colleague is good.", "fa": "همکار من خوبه.", "faAccept": ["همکار من خوب است"] },
+        { "id": "u16l5s6", "rom": "Raees-e man mehmoon-navaaz-e.", "en": "My boss is hospitable.", "fa": "رئیس من مهمون‌نوازه.", "faAccept": ["رییس من مهمان‌نواز است", "رئیس من مهمون نوازه"] },
+        { "id": "u16l5s7", "rom": "Kaar sakht-e, vali khoobe.", "en": "The work is hard, but good.", "fa": "کار سخته، ولی خوبه.", "faAccept": ["کار سخت است، ولی خوب است"] }
+      ],
+      "contrasts": [
+        { "prompt": "Say \"tomorrow is a day off\".", "right": "Fardaa ta'tili-e", "wrong": "Dirooz ta'tili-e", "why": "Fardaa is tomorrow. Dirooz is yesterday." }
+      ]
+    }
+  ],
+
+  "dialogues": [
+    {
+      "id": "rp-what-do-you-do",
+      "title": "What do you do?",
+      "scene": "At dinner, an uncle asks about your job and your spouse's.",
+      "level": "u16l4",
+      "nodes": [
+        { "id": "start", "t": "narr", "text": "At dinner, an older uncle turns to you with a friendly look.", "next": "h1" },
+        { "id": "h1", "t": "host", "rom": "Shoghl-e shomaa chiye?", "en": "What is your job?", "fa": "شغل شما چیه؟", "next": "c1" },
+        {
+          "id": "c1",
+          "t": "choose",
+          "prompt": "Say you're an engineer.",
+          "options": [
+            { "rom": "Man mohandes hastam.", "grade": "best", "say": "Right. A job takes hastam." },
+            { "rom": "Man mohandes daaram.", "grade": "bad", "say": "Daaram is I have. A job is something you are: hastam." },
+            { "rom": "Man mohandes-e.", "grade": "bad", "say": "-e is he, she or it. For I, hastam." }
+          ],
+          "next": "h2"
+        },
+        { "id": "h2", "t": "host", "rom": "Aali! Kojaa kaar mikonin?", "en": "Excellent! Where do you work?", "fa": "عالی! کجا کار میکنین؟", "next": "t1" },
+        {
+          "id": "t1",
+          "t": "type",
+          "prompt": "Say you work at a company.",
+          "target": "Tu sherkat kaar mikonam.",
+          "accept": ["Man tu sherkat kaar mikonam", "Sherkat kaar mikonam"],
+          "en": "I work at a company.",
+          "fa": "تو شرکت کار میکنم.",
+          "faAccept": ["من تو شرکت کار میکنم", "تو شرکت کار می‌کنم", "من در شرکت کار می‌کنم"],
+          "hint": "tu + sherkat + kaar mikonam",
+          "traps": [{ "wrong": "mikonin", "why": "Mikonin is you, polite. About yourself: mikonam." }],
+          "next": "h3"
+        },
+        { "id": "h3", "t": "host", "rom": "Hamsar-e shomaa chikaar mikone?", "en": "What does your spouse do?", "fa": "همسر شما چیکار میکنه؟", "next": "c2" },
+        {
+          "id": "c2",
+          "t": "choose",
+          "prompt": "Say your spouse is a teacher.",
+          "options": [
+            { "rom": "Hamsaram moallem-e.", "grade": "best", "say": "Right. Hamsaram, my spouse, then -e." },
+            { "rom": "Hamsaram moallem hastin.", "grade": "bad", "say": "Hastin is you, polite. For one other person, -e." },
+            { "rom": "Hamsaram moallem hastam.", "grade": "bad", "say": "Hastam is I am. Your spouse is -e." }
+          ],
+          "next": "end"
+        },
+        { "id": "end", "t": "end", "text": "Your job, where you work, and your spouse's job. The three questions you will be asked first." }
+      ]
+    },
+    {
+      "id": "rp-are-you-a-student",
+      "title": "Are you a student?",
+      "scene": "A relative is working out where you are in life.",
+      "level": "u16l4",
+      "nodes": [
+        { "id": "start", "t": "narr", "text": "A relative is trying to work out where you are in life.", "next": "h1" },
+        { "id": "h1", "t": "host", "rom": "Shomaa daaneshjoo hastin?", "en": "Are you a student?", "fa": "شما دانشجو هستین؟", "next": "c1" },
+        {
+          "id": "c1",
+          "t": "choose",
+          "prompt": "Say no, you're not a student.",
+          "options": [
+            { "rom": "Na, daaneshjoo nistam.", "grade": "best", "say": "Right. Nistam is I am not." },
+            { "rom": "Na, daaneshjoo hastam.", "grade": "bad", "say": "That says I am a student. You said no, so nistam." },
+            { "rom": "Baleh, daaneshjoo nistam.", "grade": "bad", "say": "Baleh is yes. The answer and the verb don't agree." }
+          ],
+          "next": "h2"
+        },
+        { "id": "h2", "t": "host", "rom": "Aahaa. Lisaans daarin?", "en": "I see. Do you have a bachelor's degree?", "fa": "آها. لیسانس دارین؟", "next": "t1" },
+        {
+          "id": "t1",
+          "t": "type",
+          "prompt": "Say yes, you have a bachelor's degree.",
+          "target": "Baleh, lisaans daaram.",
+          "accept": ["Lisaans daaram", "Aare, lisaans daaram"],
+          "en": "Yes, I have a bachelor's degree.",
+          "fa": "بله، لیسانس دارم.",
+          "faAccept": ["لیسانس دارم", "آره، لیسانس دارم"],
+          "hint": "baleh + lisaans + daaram",
+          "traps": [{ "wrong": "daarin", "why": "Daarin is you, polite. About yourself: daaram." }],
+          "next": "h3"
+        },
+        { "id": "h3", "t": "host", "rom": "Khoob! Emrooz kaar daarin?", "en": "Good! Do you have work today?", "fa": "خوب! امروز کار دارین؟", "next": "c2" },
+        {
+          "id": "c2",
+          "t": "choose",
+          "prompt": "Say yes, you have a meeting.",
+          "options": [
+            { "rom": "Baleh, jalase daaram.", "grade": "best", "say": "Right. Jalase daaram, I have a meeting." },
+            { "rom": "Baleh, jalase daarin.", "grade": "bad", "say": "Daarin is you, polite. About yourself: daaram." },
+            { "rom": "Na, ta'tili-e.", "grade": "ok", "say": "A fine answer if it were true. In this scene you have a meeting." }
+          ],
+          "next": "end"
+        },
+        { "id": "end", "t": "end", "text": "Study, degree and a meeting. A small conversation, and each answer needed a different verb." }
+      ]
+    }
+  ]
+}

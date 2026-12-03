@@ -1,0 +1,240 @@
+{
+  "id": "u15",
+  "title": "Want, can, must",
+  "blurb": "Say what you want to do, what you can and can't, what you must, and how to ask permission.",
+  "review": true,
+  "grammar": [
+    {
+      "id": "g-subjunctive",
+      "title": "After want, can, must: be- plus the stem",
+      "body": "When one verb follows *mikhaam* (I want), *mitoonam* (I can) or *bayad* (I must), the second verb drops *mi-* and takes *be-*:\n\n- *Mikhaam beram.* I want to go. (not *mikhaam miram*)\n- *Mitoonam biyaam.* I can come.\n- *Bayad bekhoram.* I must eat.\n\nThe endings are the same as the present: *beram, beri, berin, bere, berim, beran*. A verb that starts with a vowel sound has *bi-*: *biyaam*. *Bo-* shows up before *kh*: *bokhorim*.\n\nThe same form after *mishe* asks permission: *Mishe benshinam?* May I sit?\n\nCompound verbs like *kaar mikonam* skip the *be-*: *bayad kaar konam*."
+    },
+    {
+      "id": "g-bayad-momken",
+      "title": "Must, mustn't, may: bayad, nabayad, momken-e",
+      "body": "*Bayad* is must and *nabayad* is must not. Both stay the same for every person. Only the second verb changes.\n\n- *Man bayad beram.* I must go.\n- *Shomaa nabayad bokhorin.* You mustn't eat it.\n\n*Momken-e* asks if something is possible, and *mamnoo-e* says it's forbidden. *Mojaaz-e* says it's allowed.\n\n*Majboor* means forced: *Majboor-am beram.* I have to go (I'm forced to)."
+    }
+  ],
+  "items": {
+    "mitoonam": { "rom": "mitoonam", "en": "I can", "fa": "میتونم", "faAccept": ["می‌تونم", "می‌توانم", "میتوانم"], "note": "Written *mitavaanam*, spoken *mitoonam*." },
+    "mitooni": { "rom": "mitooni", "en": "you can (informal)", "fa": "میتونی", "faAccept": ["می‌تونی", "می‌توانی", "میتوانی"], "register": "informal" },
+    "mitoonin": { "rom": "mitoonin", "en": "you can (polite)", "fa": "میتونین", "faAccept": ["می‌تونین", "می‌توانید", "میتوانید"], "register": "polite" },
+    "mitoone": { "rom": "mitoone", "en": "he, she can", "fa": "میتونه", "faAccept": ["می‌تونه", "می‌تواند", "میتواند"] },
+    "mitoonim": { "rom": "mitoonim", "en": "we can", "fa": "میتونیم", "faAccept": ["می‌تونیم", "می‌توانیم", "میتوانیم"] },
+    "mitoonan": { "rom": "mitoonan", "en": "they can", "fa": "میتونن", "faAccept": ["می‌تونن", "می‌توانند", "میتوانند"] },
+    "nemitoonam": { "rom": "nemitoonam", "en": "I can't", "fa": "نمیتونم", "faAccept": ["نمی‌تونم", "نمی‌توانم", "نمیتوانم"], "note": "A polite way to refuse: *nemitoonam, bebakhshin*." },
+
+    "beram": { "rom": "beram", "en": "(that) I go, to go", "fa": "برم", "faAccept": ["بروم"], "note": "The form after *mikhaam* or *bayad*: *mikhaam beram*." },
+    "bekhoram": { "rom": "bekhoram", "en": "(that) I eat, to eat", "fa": "بخورم" },
+    "biyaam": { "rom": "biyaam", "en": "(that) I come, to come", "fa": "بیام", "faAccept": ["بیایم"] },
+    "bekonam": { "rom": "bekonam", "en": "(that) I do, to do", "fa": "بکنم" },
+    "bedam": { "rom": "bedam", "en": "(that) I give, to give", "fa": "بدم", "faAccept": ["بدهم"] },
+    "bebinam": { "rom": "bebinam", "en": "(that) I see, to see", "fa": "ببینم" },
+    "bemoonam": { "rom": "bemoonam", "en": "(that) I stay, to stay", "fa": "بمونم", "faAccept": ["بمانم"] },
+
+    "bayad": { "rom": "bayad", "en": "must, have to", "fa": "باید", "note": "The same for everyone. Only the second verb changes." },
+    "nabayad": { "rom": "nabayad", "en": "must not", "fa": "نباید" },
+    "majboor": { "rom": "majboor", "en": "forced, obliged", "fa": "مجبور", "note": "*Majboor-am* is I have no choice." },
+    "momken": { "rom": "momken", "en": "possible", "fa": "ممکن", "note": "*Momken-e?* is a formal way of asking for something." },
+    "mojaaz": { "rom": "mojaaz", "en": "allowed", "fa": "مجاز" },
+    "hagh": { "rom": "hagh", "en": "right (as in being right)", "fa": "حق", "note": "*Shomaa hagh daarin* is you're right." },
+    "mamnoo": { "rom": "mamnoo", "en": "forbidden", "fa": "ممنوع", "note": "Written *mamnoo'*." },
+
+    "bere": { "rom": "bere", "en": "(that) he, she goes", "fa": "بره", "faAccept": ["برود"] },
+    "biyaad": { "rom": "biyaad", "en": "(that) he, she comes", "fa": "بیاد" },
+    "berim": { "rom": "berim", "en": "let's go, (that) we go", "fa": "بریم", "faAccept": ["برویم"] },
+    "bokhorim": { "rom": "bokhorim", "en": "let's eat, (that) we eat", "fa": "بخوریم" },
+    "biyaaym": { "rom": "biyaaym", "en": "(that) we come", "fa": "بیاییم", "faAccept": ["بیائیم"] },
+    "beran": { "rom": "beran", "en": "(that) they go", "fa": "برن", "faAccept": ["بروند"] },
+    "biyaan": { "rom": "biyaan", "en": "(that) they come", "fa": "بیان", "faAccept": ["بیایند"] },
+
+    "begiram": { "rom": "begiram", "en": "(that) I take, may I take", "fa": "بگیرم" },
+    "bezaaram": { "rom": "bezaaram", "en": "(that) I put, may I put", "fa": "بذارم", "faAccept": ["بگذارم"] },
+    "bebaram": { "rom": "bebaram", "en": "(that) I take away, may I take away", "fa": "ببرم" },
+    "begam": { "rom": "begam", "en": "(that) I say, may I say", "fa": "بگم", "faAccept": ["بگویم"] },
+    "mozaahem": { "rom": "mozaahem", "en": "disturbing, in the way", "fa": "مزاحم", "note": "*Mozaahem nistam?* is am I disturbing you?" },
+    "benshinam": { "rom": "benshinam", "en": "(that) I sit, may I sit", "fa": "بشینم", "faAccept": ["بنشینم"] },
+    "bekhaabam": { "rom": "bekhaabam", "en": "(that) I sleep, may I sleep", "fa": "بخوابم" }
+  },
+
+  "lessons": [
+    {
+      "id": "u15l1",
+      "title": "I can, I can't",
+      "intro": "Mitoonam is I can. The endings are the same as every other verb. Nemitoonam, bebakhshin is a kind way to say you can't.",
+      "teach": ["mitoonam", "mitooni", "mitoonin", "mitoone", "mitoonim", "mitoonan", "nemitoonam"],
+      "sentences": [
+        { "id": "u15l1s1", "rom": "Shomaa mitoonin?", "en": "Can you?", "fa": "شما میتونین؟", "faAccept": ["شما می‌توانید؟"] },
+        { "id": "u15l1s2", "rom": "Baleh, man mitoonam.", "en": "Yes, I can.", "fa": "بله، من میتونم.", "faAccept": ["بله، من می‌توانم"] },
+        { "id": "u15l1s3", "rom": "Nemitoonam, bebakhshin.", "en": "I can't, sorry.", "fa": "نمیتونم، ببخشین.", "faAccept": ["نمی‌تونم، ببخشید"] },
+        { "id": "u15l1s4", "rom": "To mitooni?", "en": "Can you? (informal)", "fa": "تو میتونی؟", "faAccept": ["تو می‌توانی؟"] },
+        { "id": "u15l1s5", "rom": "Un mitoone.", "en": "He can. / She can.", "fa": "اون میتونه.", "faAccept": ["او می‌تواند"] },
+        { "id": "u15l1s6", "rom": "Maa mitoonim.", "en": "We can.", "fa": "ما میتونیم.", "faAccept": ["ما می‌توانیم"] },
+        { "id": "u15l1s7", "rom": "Unaa mitoonan.", "en": "They can.", "fa": "اونا میتونن.", "faAccept": ["آنها می‌توانند"] }
+      ],
+      "contrasts": [
+        { "prompt": "Say \"I can't, sorry\" to an elder.", "right": "Nemitoonam, bebakhshin", "wrong": "Nemitoonim, bebakhshin", "why": "-im is we. For I, -am." }
+      ]
+    },
+    {
+      "id": "u15l2",
+      "title": "I want to go, I want to eat",
+      "intro": "After mikhaam or mitoonam, the second verb drops mi- and takes be-: mikhaam beram, not mikhaam miram. Before kh it is bo-.",
+      "teach": ["beram", "bekhoram", "biyaam", "bekonam", "bedam", "bebinam", "bemoonam"],
+      "sentences": [
+        { "id": "u15l2s1", "rom": "Man mikhaam beram.", "en": "I want to go.", "fa": "من میخوام برم.", "faAccept": ["من می‌خوام برم", "من می‌خواهم بروم"] },
+        { "id": "u15l2s2", "rom": "Man mikhaam bekhoram.", "en": "I want to eat.", "fa": "من میخوام بخورم.", "faAccept": ["من می‌خوام بخورم", "من می‌خواهم بخورم"] },
+        { "id": "u15l2s3", "rom": "Man mikhaam biyaam.", "en": "I want to come.", "fa": "من میخوام بیام.", "faAccept": ["من می‌خوام بیام", "من می‌خواهم بیایم"] },
+        { "id": "u15l2s4", "rom": "Man mitoonam bekonam.", "en": "I can do it.", "fa": "من میتونم بکنم.", "faAccept": ["من می‌تونم بکنم", "من می‌توانم بکنم"] },
+        { "id": "u15l2s5", "rom": "Man mikhaam shirini bedam.", "en": "I want to give some sweets.", "fa": "من میخوام شیرینی بدم.", "faAccept": ["من می‌خوام شیرینی بدم", "من می‌خواهم شیرینی بدهم"] },
+        { "id": "u15l2s6", "rom": "Man mikhaam bebinam.", "en": "I want to see.", "fa": "من میخوام ببینم.", "faAccept": ["من می‌خوام ببینم", "من می‌خواهم ببینم"] },
+        { "id": "u15l2s7", "rom": "Man mikhaam bemoonam.", "en": "I want to stay.", "fa": "من میخوام بمونم.", "faAccept": ["من می‌خوام بمونم", "من می‌خواهم بمانم"] }
+      ],
+      "contrasts": [
+        { "prompt": "Say \"I want to go\".", "right": "Mikhaam beram", "wrong": "Mikhaam miram", "why": "After mikhaam the second verb uses be-, not mi-." }
+      ]
+    },
+    {
+      "id": "u15l3",
+      "title": "Must, mustn't, may",
+      "intro": "Bayad is must, nabayad is must not. They never change. Only the verb after them does: bayad beram, bayad bekhoram.",
+      "teach": ["bayad", "nabayad", "majboor", "momken", "mojaaz", "hagh", "mamnoo"],
+      "sentences": [
+        { "id": "u15l3s1", "rom": "Man bayad beram.", "en": "I must go.", "fa": "من باید برم.", "faAccept": ["من باید بروم"] },
+        { "id": "u15l3s2", "rom": "Man nabayad bekhoram.", "en": "I mustn't eat it.", "fa": "من نباید بخورم." },
+        { "id": "u15l3s3", "rom": "Man majboor hastam beram.", "en": "I have to go. (I'm obliged)", "fa": "من مجبور هستم برم.", "faAccept": ["من مجبورم برم", "من مجبور هستم بروم"] },
+        { "id": "u15l3s4", "rom": "Momken-e?", "en": "May I? Is it possible?", "fa": "ممکنه؟", "faAccept": ["ممکن است؟"] },
+        { "id": "u15l3s5", "rom": "Momken-e biyaam tu?", "en": "May I come in?", "fa": "ممکنه بیام تو؟", "faAccept": ["ممکن است بیایم تو؟"] },
+        { "id": "u15l3s6", "rom": "Shomaa hagh daarin.", "en": "You're right.", "fa": "شما حق دارین.", "faAccept": ["شما حق دارید"] },
+        { "id": "u15l3s7", "rom": "Inja mamnoo-e, vali unjaa mojaaz-e.", "en": "It's forbidden here, but allowed over there.", "fa": "اینجا ممنوعه، ولی اونجا مجازه.", "faAccept": ["اینجا ممنوع است، ولی آنجا مجاز است"] }
+      ],
+      "contrasts": [
+        { "prompt": "Say \"I must go\".", "right": "Bayad beram", "wrong": "Bayad miram", "why": "After bayad the second verb uses be-, not mi-." }
+      ]
+    },
+    {
+      "id": "u15l4",
+      "title": "He wants to, let's, they want to",
+      "intro": "The same be- form works for he, she, we and they. Berim means let's go. Bokhorim means let's eat.",
+      "teach": ["bere", "biyaad", "berim", "bokhorim", "biyaaym", "beran", "biyaan"],
+      "sentences": [
+        { "id": "u15l4s1", "rom": "Un mikhaad bere.", "en": "He wants to go. / She wants to go.", "fa": "اون میخواد بره.", "faAccept": ["او می‌خواهد برود"] },
+        { "id": "u15l4s2", "rom": "Un mikhaad biyaad.", "en": "He wants to come. / She wants to come.", "fa": "اون میخواد بیاد.", "faAccept": ["او می‌خواهد بیاید"] },
+        { "id": "u15l4s3", "rom": "Berim!", "en": "Let's go!", "fa": "بریم!", "faAccept": ["برویم!"] },
+        { "id": "u15l4s4", "rom": "Bokhorim!", "en": "Let's eat!", "fa": "بخوریم!" },
+        { "id": "u15l4s5", "rom": "Maa mikhaaym biyaaym.", "en": "We want to come.", "fa": "ما میخوایم بیاییم.", "faAccept": ["ما میخوایم بیایم", "ما می‌خواهیم بیاییم"] },
+        { "id": "u15l4s6", "rom": "Unaa mikhaan beran.", "en": "They want to go.", "fa": "اونا میخوان برن.", "faAccept": ["آنها می‌خواهند بروند"] },
+        { "id": "u15l4s7", "rom": "Unaa mikhaan biyaan.", "en": "They want to come.", "fa": "اونا میخوان بیان.", "faAccept": ["آنها می‌خواهند بیایند"] }
+      ],
+      "contrasts": [
+        { "prompt": "Say \"let's go\".", "right": "Berim", "wrong": "Berin", "why": "Berim is let's go. Berin is you go, or go!" }
+      ]
+    },
+    {
+      "id": "u15l5",
+      "title": "May I?",
+      "intro": "Ask permission with mishe plus the be- form: Mishe benshinam? May I sit? Mozaahem nistam? asks if you're disturbing someone.",
+      "teach": ["begiram", "bezaaram", "bebaram", "begam", "mozaahem", "benshinam", "bekhaabam"],
+      "sentences": [
+        { "id": "u15l5s1", "rom": "Mishe begiram?", "en": "May I take it?", "fa": "میشه بگیرم؟", "faAccept": ["می‌شه بگیرم؟"] },
+        { "id": "u15l5s2", "rom": "Mishe bezaaram?", "en": "May I put it down?", "fa": "میشه بذارم؟", "faAccept": ["می‌شه بذارم؟", "می‌شود بگذارم؟"] },
+        { "id": "u15l5s3", "rom": "Mishe bebaram?", "en": "May I take it away?", "fa": "میشه ببرم؟", "faAccept": ["می‌شه ببرم؟"] },
+        { "id": "u15l5s4", "rom": "Mishe begam?", "en": "May I say something?", "fa": "میشه بگم؟", "faAccept": ["می‌شه بگم؟"] },
+        { "id": "u15l5s5", "rom": "Mozaahem nistam?", "en": "Am I disturbing you?", "fa": "مزاحم نیستم؟" },
+        { "id": "u15l5s6", "rom": "Mishe benshinam?", "en": "May I sit?", "fa": "میشه بشینم؟", "faAccept": ["می‌شه بشینم؟", "می‌شود بنشینم؟"] },
+        { "id": "u15l5s7", "rom": "Mishe bekhaabam?", "en": "May I lie down?", "fa": "میشه بخوابم؟", "faAccept": ["می‌شه بخوابم؟"] }
+      ],
+      "contrasts": [
+        { "prompt": "Ask \"may I sit?\".", "right": "Mishe benshinam?", "wrong": "Mishe minshinam?", "why": "After mishe the verb uses be-, not mi-." }
+      ]
+    }
+  ],
+
+  "dialogues": [
+    {
+      "id": "rp-may-i",
+      "title": "May I...?",
+      "scene": "You arrive at the family home and settle in, asking permission as you go.",
+      "level": "u15l5",
+      "nodes": [
+        { "id": "start", "t": "narr", "text": "You've just arrived. You'd like to sit down.", "next": "c1" },
+        {
+          "id": "c1",
+          "t": "choose",
+          "prompt": "Ask if you may sit.",
+          "options": [
+            { "rom": "Bebakhshin, mishe benshinam?", "grade": "best", "say": "Right. Excuse me, then the request, with be-." },
+            { "rom": "Mishe benshinam?", "grade": "ok", "say": "Fine, but start with bebakhshin." },
+            { "rom": "Bebakhshin, mishe minshinam?", "grade": "bad", "say": "After mishe the verb takes be-, not mi-." }
+          ],
+          "next": "h1"
+        },
+        { "id": "h1", "t": "host", "rom": "Baleh, baleh! Benshinin, raahat baashin.", "en": "Yes, of course! Sit down, make yourself comfortable.", "fa": "بله، بله! بشینین، راحت باشین.", "next": "c2" },
+        {
+          "id": "c2",
+          "t": "choose",
+          "prompt": "Ask if you may take a sweet.",
+          "options": [
+            { "rom": "Mishe ye shirini begiram?", "grade": "best", "say": "Right. Mishe plus begiram, may I take." },
+            { "rom": "Mishe ye shirini migiram?", "grade": "bad", "say": "After mishe the verb takes be-: begiram." },
+            { "rom": "Ye shirini bayad begiram.", "grade": "bad", "say": "That says I must take a sweet. Ask permission with mishe." }
+          ],
+          "next": "n1"
+        },
+        { "id": "n1", "t": "narr", "text": "Two hours later, it's getting late.", "next": "h2" },
+        { "id": "h2", "t": "host", "rom": "Hanuz zood-e! Bemoonin!", "en": "It's still early! Stay!", "fa": "هنوز زوده! بمونین!", "next": "t1" },
+        {
+          "id": "t1",
+          "t": "type",
+          "prompt": "Say you must go.",
+          "target": "Man bayad beram.",
+          "accept": ["Bayad beram", "Man bayad zood beram"],
+          "en": "I must go.",
+          "fa": "من باید برم.",
+          "faAccept": ["باید برم", "من باید بروم"],
+          "hint": "man + bayad + beram",
+          "traps": [{ "wrong": "miram", "why": "After bayad the second verb uses be-: bayad beram, not bayad miram." }],
+          "next": "h3"
+        },
+        { "id": "h3", "t": "host", "rom": "Baashe. Pas hatman dobaare biyaayin!", "en": "All right. Then do come again!", "fa": "باشه. پس حتما دوباره بیاین!", "next": "end" },
+        { "id": "end", "t": "end", "text": "You asked to sit, asked for a sweet, and said you had to go. Three requests, three be- forms." }
+      ]
+    },
+    {
+      "id": "rp-lets-go",
+      "title": "Let's go to the bazaar",
+      "scene": "Your brother-in-law is planning an outing and you can't join in today.",
+      "level": "u15l4",
+      "nodes": [
+        { "id": "start", "t": "narr", "text": "Your brother-in-law is planning an outing to the bazaar.", "next": "h1" },
+        { "id": "h1", "t": "host", "rom": "Maa mikhaaym berim bazaar. Shomaa mitoonin biyaayin?", "en": "We want to go to the bazaar. Can you come?", "fa": "ما میخوایم بریم بازار. شما میتونین بیاین؟", "next": "t1" },
+        {
+          "id": "t1",
+          "t": "type",
+          "prompt": "Say you can't, you have things to do.",
+          "target": "Nemitoonam, kaar daaram.",
+          "accept": ["Man nemitoonam, kaar daaram", "Nemitoonam biyaam, kaar daaram"],
+          "en": "I can't, I have things to do.",
+          "fa": "نمیتونم، کار دارم.",
+          "faAccept": ["نمی‌تونم، کار دارم", "من نمیتونم، کار دارم"],
+          "hint": "nemitoonam + kaar daaram",
+          "traps": [{ "wrong": "nemitoonin", "why": "Nemitoonin is you can't. About yourself: nemitoonam." }],
+          "next": "h2"
+        },
+        { "id": "h2", "t": "host", "rom": "Baashe! Pas fardaa berim?", "en": "All right! Then shall we go tomorrow?", "fa": "باشه! پس فردا بریم؟", "next": "c1" },
+        {
+          "id": "c1",
+          "t": "choose",
+          "prompt": "Say tomorrow works. Let's go.",
+          "options": [
+            { "rom": "Baleh, fardaa mitoonam. Berim!", "grade": "best", "say": "Right. Tomorrow I can. Let's go." },
+            { "rom": "Baleh, fardaa mitoonin. Berim!", "grade": "bad", "say": "Mitoonin is you can. About yourself: mitoonam." },
+            { "rom": "Baleh, dirooz mitoonam. Berim!", "grade": "bad", "say": "Dirooz is yesterday. You mean fardaa, tomorrow." }
+          ],
+          "next": "end"
+        },
+        { "id": "end", "t": "end", "text": "You said no for today and yes for tomorrow. A polite way out and a plan." }
+      ]
+    }
+  ]
+}

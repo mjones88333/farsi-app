@@ -1,0 +1,260 @@
+{
+  "id": "u9",
+  "title": "Time",
+  "blurb": "Tell the time, name the days, say when, and answer an invitation with a time and a yes.",
+  "review": true,
+  "grammar": [
+    {
+      "id": "g-clock",
+      "title": "Telling the time",
+      "body": "Ask with *Saat chand-e?* and answer with *saat* and the number: *Saat se.* (It's three.)\n\nAdd half with *o nim* and a quarter with *o rob*: *saat se o nim* (3:30), *saat chahaar o rob* (4:15).\n\nTo say minutes before the hour, use *be*: *ye rob be panj* (a quarter to five), *panj daghighe be shesh* (five to six).\n\n*Doroost* means exactly: *saat doroost haft* (seven sharp)."
+    },
+    {
+      "id": "g-days-week",
+      "title": "The days of the week",
+      "body": "The week starts on Saturday: *shanbe, yekshanbe, doshanbe, seshanbe, chaharshanbe, panjshanbe, jome*. The names count up from *shanbe*, so *doshanbe* is \"two from Saturday\".\n\nFriday (*jome*) is the day off. Thursday night (*panjshanbe shab*) is when families often get together.\n\nAfter a word that ends in *-e*, the spoken \"is\" becomes *-s*, not *-e*: *Emrooz doshanbe-s.* (Today is Monday.) The same happens in *khoshmaze-s* and *baste-s*."
+    }
+  ],
+  "items": {
+    "saat": { "rom": "saat", "en": "hour, clock, o'clock", "fa": "ساعت", "note": "Also means a watch. *Saat chand-e?* is what time is it." },
+    "daghighe": { "rom": "daghighe", "en": "minute", "fa": "دقیقه" },
+    "nim": { "rom": "nim", "en": "half", "fa": "نیم" },
+    "rob": { "rom": "rob", "en": "quarter", "fa": "ربع" },
+    "be": { "rom": "be", "en": "to (minutes to the hour)", "fa": "به", "note": "*Ye rob be panj* is a quarter to five." },
+    "o": { "rom": "o", "en": "and", "fa": "و", "note": "Written *va*, spoken *o* after a word: *se o nim*." },
+    "doroost": { "rom": "doroost", "en": "exactly, correct", "fa": "درست", "note": "Written *dorost*, spoken *doroost*." },
+
+    "emrooz": { "rom": "emrooz", "en": "today", "fa": "امروز" },
+    "fardaa": { "rom": "fardaa", "en": "tomorrow", "fa": "فردا" },
+    "dirooz": { "rom": "dirooz", "en": "yesterday", "fa": "دیروز" },
+    "alaan": { "rom": "alaan", "en": "now", "fa": "الان" },
+    "zohr": { "rom": "zohr", "en": "noon, midday", "fa": "ظهر" },
+    "asr": { "rom": "asr", "en": "late afternoon", "fa": "عصر", "note": "The time between lunch and sunset, when tea and sweets come out." },
+
+    "shanbe": { "rom": "shanbe", "en": "Saturday", "fa": "شنبه" },
+    "yekshanbe": { "rom": "yekshanbe", "en": "Sunday", "fa": "یکشنبه", "faAccept": ["یک‌شنبه", "یک شنبه"] },
+    "doshanbe": { "rom": "doshanbe", "en": "Monday", "fa": "دوشنبه", "faAccept": ["دو شنبه"] },
+    "seshanbe": { "rom": "seshanbe", "en": "Tuesday", "fa": "سه‌شنبه", "faAccept": ["سه شنبه", "سهشنبه"] },
+    "chaharshanbe": { "rom": "chaharshanbe", "en": "Wednesday", "fa": "چهارشنبه", "faAccept": ["چهار‌شنبه", "چهار شنبه"] },
+    "panjshanbe": { "rom": "panjshanbe", "en": "Thursday", "fa": "پنجشنبه", "faAccept": ["پنج‌شنبه", "پنج شنبه"] },
+    "jome": { "rom": "jome", "en": "Friday", "fa": "جمعه", "note": "The day off. Written *jom'e*, spoken *jome*." },
+
+    "vaght": { "rom": "vaght", "en": "time, free time", "fa": "وقت", "note": "*Vaght daarin?* asks if you are free." },
+    "hafte": { "rom": "hafte", "en": "week", "fa": "هفته", "note": "*Hafte-ye ba'd* is next week." },
+    "maah": { "rom": "maah", "en": "month", "fa": "ماه" },
+    "har": { "rom": "har", "en": "every, each", "fa": "هر" },
+    "pas-fardaa": { "rom": "pas-fardaa", "en": "the day after tomorrow", "fa": "پس‌فردا", "faAccept": ["پس فردا", "پسفردا"] },
+    "zood": { "rom": "zood", "en": "early, soon", "fa": "زود" },
+    "dir": { "rom": "dir", "en": "late", "fa": "دیر" },
+
+    "sobhaane": { "rom": "sobhaane", "en": "breakfast", "fa": "صبحانه" },
+    "naahaar": { "rom": "naahaar", "en": "lunch", "fa": "ناهار" },
+    "shaam": { "rom": "shaam", "en": "dinner", "fa": "شام", "note": "The main social meal. It usually starts late." },
+    "davat": { "rom": "davat", "en": "invitation", "fa": "دعوت", "note": "Written *da'vat*. *Davat hastin* means you're invited." },
+    "mehmooni": { "rom": "mehmooni", "en": "party, gathering", "fa": "مهمونی", "faAccept": ["مهمانی"], "note": "Written *mehmaani*, spoken *mehmooni*." },
+    "gharaar": { "rom": "gharaar", "en": "appointment, plan", "fa": "قرار", "note": "*Gharaar daaram* means I have a prior arrangement." },
+    "baashe": { "rom": "baashe", "en": "okay, fine, all right", "fa": "باشه", "note": "The everyday way to agree." }
+  },
+
+  "lessons": [
+    {
+      "id": "u9l1",
+      "title": "What time is it?",
+      "intro": "Ask Saat chand-e? and answer with saat and the number. Add o nim for half past, o rob for a quarter past, and be for minutes to the hour.",
+      "teach": ["saat", "daghighe", "nim", "rob", "be", "o", "doroost"],
+      "sentences": [
+        { "id": "u9l1s1", "rom": "Saat chand-e?", "en": "What time is it?", "fa": "ساعت چنده؟", "faAccept": ["ساعت چند است؟"] },
+        { "id": "u9l1s2", "rom": "Saat se.", "en": "It's three.", "fa": "ساعت سه." },
+        { "id": "u9l1s3", "rom": "Saat se o nim.", "en": "It's half past three.", "fa": "ساعت سه و نیم." },
+        { "id": "u9l1s4", "rom": "Saat chahaar o rob.", "en": "It's a quarter past four.", "fa": "ساعت چهار و ربع." },
+        { "id": "u9l1s5", "rom": "Ye rob be panj.", "en": "A quarter to five.", "fa": "یه ربع به پنج.", "faAccept": ["یک ربع به پنج"] },
+        { "id": "u9l1s6", "rom": "Panj daghighe be shesh.", "en": "Five to six.", "fa": "پنج دقیقه به شش." },
+        { "id": "u9l1s7", "rom": "Saat doroost haft.", "en": "It's seven sharp.", "fa": "ساعت درست هفت." }
+      ],
+      "contrasts": [
+        { "prompt": "Say \"half past three\".", "right": "saat se o nim", "wrong": "saat nim o se", "why": "The hour comes first, then o nim." }
+      ]
+    },
+    {
+      "id": "u9l2",
+      "title": "Today, tomorrow, yesterday",
+      "intro": "Emrooz, fardaa, dirooz, alaan: the four words you need to place something in time. Zohr is noon and asr is the late afternoon.",
+      "teach": ["emrooz", "fardaa", "dirooz", "alaan", "zohr", "asr"],
+      "sentences": [
+        { "id": "u9l2s1", "rom": "Emrooz khoobe.", "en": "Today is good.", "fa": "امروز خوبه.", "faAccept": ["امروز خوب است"] },
+        { "id": "u9l2s2", "rom": "Fardaa zohr.", "en": "Tomorrow at noon.", "fa": "فردا ظهر." },
+        { "id": "u9l2s3", "rom": "Alaan saat chand-e?", "en": "What time is it now?", "fa": "الان ساعت چنده؟" },
+        { "id": "u9l2s4", "rom": "Fardaa asr khaali hastin?", "en": "Are you free tomorrow late afternoon?", "fa": "فردا عصر خالی هستین؟", "faAccept": ["فردا عصر خالی هستید؟"] },
+        { "id": "u9l2s5", "rom": "Emrooz khaste nistam.", "en": "I'm not tired today.", "fa": "امروز خسته نیستم." },
+        { "id": "u9l2s6", "rom": "Dirooz, emrooz, fardaa.", "en": "Yesterday, today, tomorrow.", "fa": "دیروز، امروز، فردا." },
+        { "id": "u9l2s7", "rom": "Zohr yaa asr?", "en": "Noon or late afternoon?", "fa": "ظهر یا عصر؟" }
+      ],
+      "contrasts": [
+        { "prompt": "Say \"tomorrow\".", "right": "fardaa", "wrong": "dirooz", "why": "Dirooz is yesterday. Fardaa is tomorrow." }
+      ]
+    },
+    {
+      "id": "u9l3",
+      "title": "Days of the week",
+      "intro": "The week starts on Saturday. Shanbe, yekshanbe, doshanbe, seshanbe, chaharshanbe, panjshanbe, then jome, Friday, the day off.",
+      "teach": ["shanbe", "yekshanbe", "doshanbe", "seshanbe", "chaharshanbe", "panjshanbe", "jome"],
+      "sentences": [
+        { "id": "u9l3s1", "rom": "Shanbe, yekshanbe, doshanbe, seshanbe.", "en": "Saturday, Sunday, Monday, Tuesday.", "fa": "شنبه، یکشنبه، دوشنبه، سه‌شنبه.", "faAccept": ["شنبه، یک شنبه، دو شنبه، سه شنبه"] },
+        { "id": "u9l3s2", "rom": "Chaharshanbe, panjshanbe, jome.", "en": "Wednesday, Thursday, Friday.", "fa": "چهارشنبه، پنجشنبه، جمعه.", "faAccept": ["چهار شنبه، پنج شنبه، جمعه"] },
+        { "id": "u9l3s3", "rom": "Emrooz doshanbe-s.", "en": "Today is Monday.", "fa": "امروز دوشنبه‌ست.", "faAccept": ["امروز دوشنبه است", "امروز دوشنبه"] },
+        { "id": "u9l3s4", "rom": "Fardaa seshanbe-s.", "en": "Tomorrow is Tuesday.", "fa": "فردا سه‌شنبه‌ست.", "faAccept": ["فردا سه شنبه است", "فردا سه‌شنبه است", "فردا سه شنبه"] },
+        { "id": "u9l3s5", "rom": "Jome khaane hastin?", "en": "Are you home on Friday?", "fa": "جمعه خونه هستین؟", "faAccept": ["جمعه خانه هستید؟"] },
+        { "id": "u9l3s6", "rom": "Panjshanbe shab khaali hastin?", "en": "Are you free on Thursday night?", "fa": "پنجشنبه شب خالی هستین؟", "faAccept": ["پنج شنبه شب خالی هستید؟"] }
+      ],
+      "contrasts": [
+        { "prompt": "Say \"Friday\".", "right": "jome", "wrong": "panjshanbe", "why": "Panjshanbe is Thursday. Friday is jome." }
+      ]
+    },
+    {
+      "id": "u9l4",
+      "title": "When? Early, late, next week",
+      "intro": "Vaght daarin? asks if you're free. Hafte is week, maah is month. Zood is early, dir is late. Hafte-ye ba'd is next week.",
+      "teach": ["vaght", "hafte", "maah", "har", "pas-fardaa", "zood", "dir"],
+      "sentences": [
+        { "id": "u9l4s1", "rom": "Vaght daarin?", "en": "Are you free? (Do you have time?)", "fa": "وقت دارین؟", "faAccept": ["وقت دارید؟"] },
+        { "id": "u9l4s2", "rom": "Hafte-ye ba'd vaght daaram.", "en": "I'm free next week.", "fa": "هفته‌ی بعد وقت دارم.", "faAccept": ["هفته بعد وقت دارم"] },
+        { "id": "u9l4s3", "rom": "Har rooz khaste hastam.", "en": "I'm tired every day.", "fa": "هر روز خسته هستم.", "faAccept": ["هر روز خسته‌ام"] },
+        { "id": "u9l4s4", "rom": "Maah-e ba'd.", "en": "Next month.", "fa": "ماه بعد.", "faAccept": ["ماه‌ی بعد"] },
+        { "id": "u9l4s5", "rom": "Pas-fardaa khaali hastin?", "en": "Are you free the day after tomorrow?", "fa": "پس‌فردا خالی هستین؟", "faAccept": ["پس فردا خالی هستید؟"] },
+        { "id": "u9l4s6", "rom": "Zood nist.", "en": "It's not early.", "fa": "زود نیست." },
+        { "id": "u9l4s7", "rom": "Alaan dir-e.", "en": "It's late now.", "fa": "الان دیره.", "faAccept": ["الان دیر است"] }
+      ],
+      "contrasts": [
+        { "prompt": "Say \"late\".", "right": "dir", "wrong": "zood", "why": "Zood is early. Dir is late." }
+      ]
+    },
+    {
+      "id": "u9l5",
+      "title": "Meals, invitations and plans",
+      "intro": "Sobhaane, naahaar, shaam. An invitation is davat: shaam davat hastin means you're invited to dinner. Say baashe to agree.",
+      "teach": ["sobhaane", "naahaar", "shaam", "davat", "mehmooni", "gharaar", "baashe"],
+      "sentences": [
+        { "id": "u9l5s1", "rom": "Sobhaane, naahaar, shaam.", "en": "Breakfast, lunch, dinner.", "fa": "صبحانه، ناهار، شام." },
+        { "id": "u9l5s2", "rom": "Shaam saat chand-e?", "en": "What time is dinner?", "fa": "شام ساعت چنده؟" },
+        { "id": "u9l5s3", "rom": "Fardaa shab shaam davat hastin.", "en": "You're invited to dinner tomorrow night.", "fa": "فردا شب شام دعوت هستین.", "faAccept": ["فردا شب شام دعوت هستید"] },
+        { "id": "u9l5s4", "rom": "Mehmooni saat haft o nim.", "en": "The party is at half past seven.", "fa": "مهمونی ساعت هفت و نیم.", "faAccept": ["مهمانی ساعت هفت و نیم"] },
+        { "id": "u9l5s5", "rom": "Man gharaar daaram.", "en": "I have a prior arrangement.", "fa": "من قرار دارم." },
+        { "id": "u9l5s6", "rom": "Baashe, hatman.", "en": "Okay, definitely.", "fa": "باشه، حتما.", "faAccept": ["باشه، حتماً"] },
+        { "id": "u9l5s7", "rom": "Naahaar khaane hastin?", "en": "Are you home for lunch?", "fa": "ناهار خونه هستین؟", "faAccept": ["ناهار خانه هستید؟"] }
+      ],
+      "contrasts": [
+        { "prompt": "Say you already have plans.", "right": "Man gharaar daaram", "wrong": "Man gharaar hastam", "why": "You have an arrangement: daaram, not hastam." }
+      ]
+    }
+  ],
+
+  "dialogues": [
+    {
+      "id": "rp-invitation",
+      "title": "An invitation to dinner",
+      "scene": "Your mother-in-law invites you for dinner tomorrow night.",
+      "level": "u9l5",
+      "nodes": [
+        { "id": "start", "t": "narr", "text": "As you put your shoes on, your mother-in-law stops you at the door.", "next": "h1" },
+        { "id": "h1", "t": "host", "rom": "Fardaa shab shaam davat hastin.", "en": "You're invited to dinner tomorrow night.", "fa": "فردا شب شام دعوت هستین.", "next": "c1" },
+        {
+          "id": "c1",
+          "t": "choose",
+          "prompt": "Accept, and say thanks.",
+          "options": [
+            { "rom": "Baashe, mersi. Hatman.", "grade": "best", "say": "Right. Agreed, thank you, definitely." },
+            { "rom": "Baashe.", "grade": "ok", "say": "Fine, but a thank-you is warmer." },
+            { "rom": "Dirooz shab, baashe.", "grade": "bad", "say": "Dirooz is yesterday. Tomorrow is fardaa." }
+          ],
+          "next": "h2"
+        },
+        { "id": "h2", "t": "host", "rom": "Saat haft o nim. Vaght daarin?", "en": "At half past seven. Are you free?", "fa": "ساعت هفت و نیم. وقت دارین؟", "next": "t1" },
+        {
+          "id": "t1",
+          "t": "type",
+          "prompt": "Say yes, you have time.",
+          "target": "Baleh, vaght daaram.",
+          "accept": ["Aare, vaght daaram", "Vaght daaram"],
+          "en": "Yes, I'm free.",
+          "fa": "بله، وقت دارم.",
+          "faAccept": ["آره، وقت دارم", "وقت دارم"],
+          "hint": "baleh + vaght + daaram",
+          "traps": [{ "wrong": "vaghtdaarin", "why": "Daarin is you, polite. About yourself it's daaram." }],
+          "next": "h3"
+        },
+        { "id": "h3", "t": "host", "rom": "Khoob! Pas saat haft o nim, baashe?", "en": "Good! So half past seven, all right?", "fa": "خوب! پس ساعت هفت و نیم، باشه؟", "next": "c2" },
+        {
+          "id": "c2",
+          "t": "choose",
+          "prompt": "Confirm the time.",
+          "options": [
+            { "rom": "Baashe, saat haft o nim.", "grade": "best", "say": "Right. Half past seven." },
+            { "rom": "Baashe, saat haft o rob.", "grade": "bad", "say": "That's a quarter past seven. She said half past: o nim." },
+            { "rom": "Baashe, saat shesh o nim.", "grade": "bad", "say": "That's half past six. She said haft, seven." }
+          ],
+          "next": "end"
+        },
+        { "id": "end", "t": "end", "text": "You said yes, checked you were free, and repeated the time. That's how you stop a dinner going wrong." }
+      ]
+    },
+    {
+      "id": "rp-what-time",
+      "title": "What time is dinner?",
+      "scene": "You've lost track of time at the in-laws'. You ask the person next to you.",
+      "level": "u9l4",
+      "nodes": [
+        { "id": "start", "t": "narr", "text": "You've lost track of time and you don't have your watch. An older relative is beside you.", "next": "c1" },
+        {
+          "id": "c1",
+          "t": "choose",
+          "prompt": "Ask what time it is, politely.",
+          "options": [
+            { "rom": "Bebakhshin, saat chand-e?", "grade": "best", "say": "Right. Excuse me, then the question." },
+            { "rom": "Saat chand-e?", "grade": "ok", "say": "Fine, but start with bebakhshin." },
+            { "rom": "Saat chand daarin?", "grade": "bad", "say": "That asks how many clocks you have. Use saat chand-e." }
+          ],
+          "next": "h1"
+        },
+        { "id": "h1", "t": "host", "rom": "Saat haft o rob.", "en": "It's a quarter past seven.", "fa": "ساعت هفت و ربع.", "next": "t1" },
+        {
+          "id": "t1",
+          "t": "type",
+          "prompt": "Ask what time dinner is.",
+          "target": "Shaam saat chand-e?",
+          "accept": ["Shaam saat chand-e"],
+          "en": "What time is dinner?",
+          "fa": "شام ساعت چنده؟",
+          "faAccept": ["شام ساعت چند است؟"],
+          "hint": "shaam + saat chand-e",
+          "next": "h2"
+        },
+        { "id": "h2", "t": "host", "rom": "Shaam saat hasht.", "en": "Dinner is at eight.", "fa": "شام ساعت هشت.", "next": "c2" },
+        {
+          "id": "c2",
+          "t": "choose",
+          "prompt": "Say it's still early.",
+          "options": [
+            { "rom": "Zood-e, baashe.", "grade": "best", "say": "Right. It's early, fine." },
+            { "rom": "Dir-e.", "grade": "bad", "say": "That says it's late. It's a quarter past seven and dinner is at eight." },
+            { "rom": "Dirooz-e.", "grade": "bad", "say": "That says it's yesterday. You mean zood, early." }
+          ],
+          "next": "h3"
+        },
+        { "id": "h3", "t": "host", "rom": "Ye chaayi mishe?", "en": "Would you like a tea?", "fa": "یه چایی میشه؟", "next": "t2" },
+        {
+          "id": "t2",
+          "t": "type",
+          "prompt": "Say yes, tea please.",
+          "target": "Baleh, ye chaayi, lotfan.",
+          "accept": ["Ye chaayi, lotfan", "Chaayi, lotfan", "Baleh, chaayi, lotfan"],
+          "en": "Yes, a tea please.",
+          "fa": "بله، یه چایی، لطفا.",
+          "faAccept": ["یه چایی، لطفا", "چایی، لطفا", "بله، چایی، لطفا", "بله، یه چای، لطفا"],
+          "hint": "baleh + ye chaayi + lotfan",
+          "next": "end"
+        },
+        { "id": "end", "t": "end", "text": "You asked the time, worked out dinner was an hour away, and ended up with tea. A good outcome." }
+      ]
+    }
+  ]
+}

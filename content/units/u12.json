@@ -1,0 +1,249 @@
+{
+  "id": "u12",
+  "title": "Saying no politely",
+  "blurb": "Turn down food, help and invitations without offending anyone. Give commands and \"don't\" commands, and see how a host pushes back.",
+  "review": true,
+  "grammar": [
+    {
+      "id": "g-commands",
+      "title": "Commands: be- and na-",
+      "body": "A command to someone you address as *shomaa* is *be-*, the stem and *-in*: *bokhorin* (eat), *berin* (go), *begin* (say), *biyaayin* (come), *benshinin* (sit).\n\nTo say don't, swap *be-* for *na-*: *nakhorin* (don't eat), *narin* (don't go), *nagin* (don't say), *nakonin* (don't do).\n\nCompare three look-alikes: *mikhorin* is you eat, *bokhorin* is eat!, *nakhorin* is don't eat.\n\nCommands are not rude when they are offers. *Biyaayin tu* is \"come in\", and *benshinin* is how a host seats you."
+    },
+    {
+      "id": "g-refusing",
+      "title": "Refusing, kindly",
+      "body": "A plain no can feel cold. The usual pattern is a short thanks, a gentle no, and a reason or an offer for later.\n\n- *Bas-e, mersi.* That's enough, thanks.\n- *Nemishe, bebakhshin.* I can't, sorry.\n- *Vaght-e dige, baashe?* Another time, all right?\n\nExpect the host to push back once or twice: *bemoonin*, *nakonin*, *taarof nakonin*. You can say no again, warmly, and then accept something small. See *The second-helping loop* in the Grammar tab."
+    }
+  ],
+  "items": {
+    "bas": { "rom": "bas", "en": "enough", "fa": "بس", "note": "*Bas-e* is \"that's enough\". It is not rude." },
+    "kaafi": { "rom": "kaafi", "en": "enough, sufficient", "fa": "کافی", "note": "*Kaafi-e, mersi* is a softer version of *bas-e*." },
+    "nemishe": { "rom": "nemishe", "en": "it's not possible, I can't", "fa": "نمیشه", "faAccept": ["نمی‌شه", "نمی‌شود", "نمیشود"], "note": "The opposite of *mishe*." },
+    "shaayad": { "rom": "shaayad", "en": "maybe, perhaps", "fa": "شاید" },
+    "albatte": { "rom": "albatte", "en": "of course, certainly", "fa": "البته" },
+    "vaght-e-dige": { "rom": "vaght-e dige", "en": "another time", "fa": "وقت دیگه", "faAccept": ["وقت دیگر"], "note": "The standard way to postpone." },
+    "mota'assefaane": { "rom": "mota'assefaane", "en": "unfortunately", "fa": "متاسفانه", "faAccept": ["متأسفانه"], "register": "polite" },
+
+    "biyaayin": { "rom": "biyaayin", "en": "come! (polite)", "fa": "بیاین", "faAccept": ["بیایید", "بیائید"], "register": "polite", "note": "*Biyaayin tu* means come in." },
+    "berin": { "rom": "berin", "en": "go! (polite)", "fa": "برین", "faAccept": ["بروید"], "register": "polite" },
+    "begin": { "rom": "begin", "en": "say! (polite)", "fa": "بگین", "faAccept": ["بگویید"], "register": "polite" },
+    "benshinin": { "rom": "benshinin", "en": "sit! (polite)", "fa": "بشینین", "faAccept": ["بنشینید", "بنشینین"], "register": "polite", "note": "A host's command. Written *benshinid*." },
+    "narin": { "rom": "narin", "en": "don't go (polite)", "fa": "نرین", "faAccept": ["نروید"], "register": "polite" },
+    "nagin": { "rom": "nagin", "en": "don't say (polite)", "fa": "نگین", "faAccept": ["نگویید"], "register": "polite" },
+    "nakhorin": { "rom": "nakhorin", "en": "don't eat (polite)", "fa": "نخورین", "faAccept": ["نخورید"], "register": "polite" },
+
+    "laazem": { "rom": "laazem", "en": "necessary", "fa": "لازم", "note": "*Laazem nist* is \"no need\"." },
+    "khodam": { "rom": "khodam", "en": "myself", "fa": "خودم", "note": "*Khodam miram* is I'll go myself." },
+    "khodetoon": { "rom": "khodetoon", "en": "yourself (polite)", "fa": "خودتون", "faAccept": ["خودتان"], "register": "polite", "note": "*Khodetoon befarmaayin* is \"help yourself\"." },
+    "komak": { "rom": "komak", "en": "help", "fa": "کمک", "note": "*Komak mikhaayin?* is do you need a hand." },
+    "raahat": { "rom": "raahat", "en": "comfortable", "fa": "راحت", "note": "*Raahat baashin* is make yourself at home." },
+    "mohem": { "rom": "mohem", "en": "important", "fa": "مهم", "note": "*Mohem nist* is it doesn't matter." },
+    "moshkel": { "rom": "moshkel", "en": "problem, difficulty", "fa": "مشکل", "note": "*Moshkel nist* is no problem." },
+
+    "bemoonin": { "rom": "bemoonin", "en": "stay! (polite)", "fa": "بمونین", "faAccept": ["بمانید"], "register": "polite", "note": "What a host says when you stand up to leave." },
+    "nemimoonam": { "rom": "nemimoonam", "en": "I'm not staying", "fa": "نمیمونم", "faAccept": ["نمی‌مونم", "نمی‌مانم"] },
+    "ghabl": { "rom": "ghabl", "en": "before", "fa": "قبل", "note": "*Ghabl-e shaam* is before dinner." },
+    "raah": { "rom": "raah", "en": "road, way", "fa": "راه", "note": "*Raah door-e* is it's a long way." },
+    "tashrif": { "rom": "tashrif", "en": "honour (of someone's visit)", "fa": "تشریف", "register": "polite", "note": "*Tashrif daarin?* politely asks if someone is in or visiting." },
+    "hamin": { "rom": "hamin", "en": "this very", "fa": "همین", "note": "*Hamin alaan* is right now." },
+    "sabr": { "rom": "sabr", "en": "patience", "fa": "صبر", "note": "*Ye kam sabr* is a little patience." },
+
+    "ghorbunet": { "rom": "ghorbunet", "en": "I'm at your service (warm)", "fa": "قربونت", "faAccept": ["قربانت"], "register": "informal", "note": "Literally \"I'd sacrifice myself for you\". A warm reply from older relatives." },
+    "mokhlesam": { "rom": "mokhlesam", "en": "I'm your devoted friend", "fa": "مخلصم", "register": "polite", "note": "A formal, warm reply to thanks. You'll hear it more than you'll say it." },
+    "chaakeram": { "rom": "chaakeram", "en": "I'm your servant (a polite reply)", "fa": "چاکرم", "register": "polite", "note": "An old-fashioned warm reply. Understand it, don't take it literally." },
+    "gorosne": { "rom": "gorosne", "en": "hungry", "fa": "گرسنه" },
+    "teshne": { "rom": "teshne", "en": "thirsty", "fa": "تشنه" },
+    "khaabaalu": { "rom": "khaabaalu", "en": "sleepy", "fa": "خوابالو" },
+    "bihaal": { "rom": "bihaal", "en": "listless, low on energy", "fa": "بی‌حال", "faAccept": ["بیحال", "بی حال"] }
+  },
+
+  "lessons": [
+    {
+      "id": "u12l1",
+      "title": "That's enough, thank you",
+      "intro": "Bas-e is a polite way to stop being served. Kaafi-e is softer. Nemishe is a gentle I can't. Add a reason or vaght-e dige to leave the door open.",
+      "teach": ["bas", "kaafi", "nemishe", "shaayad", "albatte", "vaght-e-dige", "mota'assefaane"],
+      "sentences": [
+        { "id": "u12l1s1", "rom": "Bas-e, mersi.", "en": "That's enough, thanks.", "fa": "بسه، مرسی.", "faAccept": ["بس است، مرسی"] },
+        { "id": "u12l1s2", "rom": "Kaafi-e, mersi.", "en": "That's plenty, thanks.", "fa": "کافیه، مرسی.", "faAccept": ["کافی است، مرسی"] },
+        { "id": "u12l1s3", "rom": "Nemishe, bebakhshin.", "en": "I can't, sorry.", "fa": "نمیشه، ببخشین.", "faAccept": ["نمی‌شه، ببخشین", "نمی‌شود، ببخشید"] },
+        { "id": "u12l1s4", "rom": "Shaayad ba'd.", "en": "Maybe later.", "fa": "شاید بعد." },
+        { "id": "u12l1s5", "rom": "Albatte, mersi.", "en": "Of course, thank you.", "fa": "البته، مرسی." },
+        { "id": "u12l1s6", "rom": "Vaght-e dige, baashe?", "en": "Another time, all right?", "fa": "وقت دیگه، باشه؟", "faAccept": ["وقت دیگر، باشه؟"] },
+        { "id": "u12l1s7", "rom": "Mota'assefaane, nemishe.", "en": "Unfortunately, I can't.", "fa": "متاسفانه، نمیشه.", "faAccept": ["متأسفانه، نمی‌شه"] }
+      ],
+      "contrasts": [
+        { "prompt": "Decline a second helping gently.", "right": "Bas-e, mersi", "wrong": "Bas nist, mersi", "why": "Bas-e is enough. Bas nist means not enough." }
+      ]
+    },
+    {
+      "id": "u12l2",
+      "title": "Come in, sit down, don't go",
+      "intro": "A command to shomaa is be- plus the stem plus -in. A negative command is na-: bokhorin is eat, nakhorin is don't eat.",
+      "teach": ["biyaayin", "berin", "begin", "benshinin", "narin", "nagin", "nakhorin"],
+      "sentences": [
+        { "id": "u12l2s1", "rom": "Biyaayin tu!", "en": "Come in!", "fa": "بیاین تو!", "faAccept": ["بیایید تو", "بیایید داخل"] },
+        { "id": "u12l2s2", "rom": "Berin baalaa.", "en": "Go upstairs.", "fa": "برین بالا.", "faAccept": ["بروید بالا"] },
+        { "id": "u12l2s3", "rom": "Begin.", "en": "Go on, say it.", "fa": "بگین.", "faAccept": ["بگویید"] },
+        { "id": "u12l2s4", "rom": "Benshinin, lotfan.", "en": "Please, sit down.", "fa": "بشینین، لطفا.", "faAccept": ["بنشینید، لطفا"] },
+        { "id": "u12l2s5", "rom": "Narin!", "en": "Don't go!", "fa": "نرین!", "faAccept": ["نروید!"] },
+        { "id": "u12l2s6", "rom": "Nagin.", "en": "Don't say it.", "fa": "نگین.", "faAccept": ["نگویید"] },
+        { "id": "u12l2s7", "rom": "Nakhorin.", "en": "Don't eat it.", "fa": "نخورین.", "faAccept": ["نخورید"] }
+      ],
+      "contrasts": [
+        { "prompt": "Tell a guest \"come in\".", "right": "Biyaayin", "wrong": "Miyaayin", "why": "Miyaayin is you're coming. Biyaayin is the command." }
+      ]
+    },
+    {
+      "id": "u12l3",
+      "title": "No need, no trouble",
+      "intro": "When someone offers help or goes to trouble, say laazem nist, mohem nist, or moshkel nist. As a host you'll say raahat baashin.",
+      "teach": ["laazem", "khodam", "khodetoon", "komak", "raahat", "mohem", "moshkel"],
+      "sentences": [
+        { "id": "u12l3s1", "rom": "Laazem nist.", "en": "There's no need.", "fa": "لازم نیست." },
+        { "id": "u12l3s2", "rom": "Khodam miram.", "en": "I'll go myself.", "fa": "خودم میرم.", "faAccept": ["خودم می‌رم", "خودم می‌روم"] },
+        { "id": "u12l3s3", "rom": "Khodetoon befarmaayin.", "en": "Please help yourself.", "fa": "خودتون بفرمایین.", "faAccept": ["خودتان بفرمایید"] },
+        { "id": "u12l3s4", "rom": "Komak mikhaayin?", "en": "Do you need a hand?", "fa": "کمک میخواین؟", "faAccept": ["کمک می‌خواین", "کمک می‌خواهید؟"] },
+        { "id": "u12l3s5", "rom": "Raahat baashin.", "en": "Make yourself comfortable.", "fa": "راحت باشین.", "faAccept": ["راحت باشید"] },
+        { "id": "u12l3s6", "rom": "Mohem nist.", "en": "It doesn't matter.", "fa": "مهم نیست." },
+        { "id": "u12l3s7", "rom": "Moshkel nist.", "en": "No problem.", "fa": "مشکل نیست." }
+      ],
+      "contrasts": [
+        { "prompt": "Tell a guest to make themselves at home.", "right": "Raahat baashin", "wrong": "Raahat nabaashin", "why": "Na- makes it negative. That would be don't be comfortable." }
+      ]
+    },
+    {
+      "id": "u12l4",
+      "title": "Stay a little longer",
+      "intro": "A host's bemoonin is the reverse of your nemimoonam. Say thanks and no, with a reason or a time. Hamin alaan is right now.",
+      "teach": ["bemoonin", "nemimoonam", "ghabl", "raah", "tashrif", "hamin", "sabr"],
+      "sentences": [
+        { "id": "u12l4s1", "rom": "Hanuz zood-e! Bemoonin!", "en": "It's still early! Stay!", "fa": "هنوز زوده! بمونین!", "faAccept": ["هنوز زود است! بمانید!"] },
+        { "id": "u12l4s2", "rom": "Nemimoonam, mersi.", "en": "I'm not staying, thank you.", "fa": "نمیمونم، مرسی.", "faAccept": ["نمی‌مونم، مرسی"] },
+        { "id": "u12l4s3", "rom": "Ghabl-e shaam miram.", "en": "I'm leaving before dinner.", "fa": "قبل شام میرم.", "faAccept": ["قبل از شام می‌رم", "قبل شام می‌رم"] },
+        { "id": "u12l4s4", "rom": "Raah door-e.", "en": "It's a long way.", "fa": "راه دوره.", "faAccept": ["راه دور است"] },
+        { "id": "u12l4s5", "rom": "Tashrif daarin?", "en": "Are you in? Are you visiting?", "fa": "تشریف دارین؟", "faAccept": ["تشریف دارید؟"] },
+        { "id": "u12l4s6", "rom": "Hamin alaan miram.", "en": "I'm going right now.", "fa": "همین الان میرم.", "faAccept": ["همین الان می‌رم"] },
+        { "id": "u12l4s7", "rom": "Ye kam sabr, lotfan.", "en": "A little patience, please.", "fa": "یه کم صبر، لطفا.", "faAccept": ["یک کم صبر، لطفا"] }
+      ],
+      "contrasts": [
+        { "prompt": "Say \"I'm not staying\".", "right": "Nemimoonam", "wrong": "Bemoonin", "why": "Bemoonin is the command to stay. Nemimoonam is I'm not staying." }
+      ]
+    },
+    {
+      "id": "u12l5",
+      "title": "Warm replies and small reasons",
+      "intro": "Older relatives answer thanks with ghorbunet or mokhlesam. For a polite reason, name how you feel: gorosne, teshne, khaabaalu, bihaal.",
+      "teach": ["ghorbunet", "mokhlesam", "chaakeram", "gorosne", "teshne", "khaabaalu", "bihaal"],
+      "sentences": [
+        { "id": "u12l5s1", "rom": "Ghorbunet.", "en": "I'm at your service. (warm reply)", "fa": "قربونت.", "faAccept": ["قربانت"] },
+        { "id": "u12l5s2", "rom": "Mokhlesam.", "en": "I'm your devoted friend. (warm reply)", "fa": "مخلصم." },
+        { "id": "u12l5s3", "rom": "Chaakeram.", "en": "I'm your servant. (warm reply)", "fa": "چاکرم." },
+        { "id": "u12l5s4", "rom": "Man gorosne nistam.", "en": "I'm not hungry.", "fa": "من گرسنه نیستم." },
+        { "id": "u12l5s5", "rom": "Man teshne hastam.", "en": "I'm thirsty.", "fa": "من تشنه هستم." },
+        { "id": "u12l5s6", "rom": "Khaabaalu hastam.", "en": "I'm sleepy.", "fa": "خوابالو هستم." },
+        { "id": "u12l5s7", "rom": "Emrooz bihaal hastam.", "en": "I have no energy today.", "fa": "امروز بی‌حال هستم.", "faAccept": ["امروز بیحال هستم", "امروز بی حال هستم"] }
+      ],
+      "contrasts": [
+        { "prompt": "Say \"I'm not hungry\".", "right": "gorosne nistam", "wrong": "gorosne hastam", "why": "Nistam is the negative of hastam." }
+      ]
+    }
+  ],
+
+  "dialogues": [
+    {
+      "id": "rp-time-to-go",
+      "title": "Leaving, but they won't let you",
+      "scene": "It's getting late. You'd like to go home, but your hosts have other ideas.",
+      "level": "u12l4",
+      "nodes": [
+        { "id": "start", "t": "narr", "text": "It's getting late. You stand up and your host puts her hand on your arm.", "next": "h1" },
+        { "id": "h1", "t": "host", "rom": "Hanuz zood-e! Bemoonin!", "en": "It's still early! Stay!", "fa": "هنوز زوده! بمونین!", "next": "c1" },
+        {
+          "id": "c1",
+          "t": "choose",
+          "prompt": "Decline kindly.",
+          "options": [
+            { "rom": "Mersi, kheli lotf daarin, vali nemimoonam.", "grade": "best", "say": "Right. Thanks, you're kind, but I'm not staying." },
+            { "rom": "Nemimoonam, mersi.", "grade": "ok", "say": "Fine. A little short. Add a thank-you and a reason." },
+            { "rom": "Bemoonin!", "grade": "bad", "say": "Bemoonin is her line. You'd be telling her to stay." }
+          ],
+          "next": "h2"
+        },
+        { "id": "h2", "t": "host", "rom": "Shaam bokhorin, ba'd berin.", "en": "Have dinner, then go.", "fa": "شام بخورین، بعد برین.", "next": "t1" },
+        {
+          "id": "t1",
+          "t": "type",
+          "prompt": "Say thanks, another time.",
+          "target": "Mersi, vaght-e dige.",
+          "accept": ["Mersi, vaght-e dige, baashe?", "Vaght-e dige"],
+          "en": "Thank you, another time.",
+          "fa": "مرسی، وقت دیگه.",
+          "faAccept": ["مرسی، وقت دیگر", "وقت دیگه"],
+          "hint": "mersi + vaght-e dige",
+          "next": "h3"
+        },
+        { "id": "h3", "t": "host", "rom": "Baashe. Pas hatman dobaare biyaayin!", "en": "All right. Then do come again!", "fa": "باشه. پس حتما دوباره بیاین!", "next": "c2" },
+        {
+          "id": "c2",
+          "t": "choose",
+          "prompt": "Promise you will.",
+          "options": [
+            { "rom": "Baleh, hatman miyaam.", "grade": "best", "say": "Right. Miyaam is I'll come." },
+            { "rom": "Baleh, hatman biyaayin.", "grade": "bad", "say": "Biyaayin is a command to her. You're the one coming: miyaam." },
+            { "rom": "Baleh, hatman miyaayin.", "grade": "bad", "say": "Miyaayin is you come. About yourself, miyaam." }
+          ],
+          "next": "end"
+        },
+        { "id": "end", "t": "end", "text": "You said no, kept it warm, and left the door open. That's the whole art." }
+      ]
+    },
+    {
+      "id": "rp-let-me-help",
+      "title": "Let me help",
+      "scene": "You stand up to carry the plates and your host waves you down.",
+      "level": "u12l3",
+      "nodes": [
+        { "id": "start", "t": "narr", "text": "The meal is over. You stand up to carry the plates and your host waves you back down.", "next": "h1" },
+        { "id": "h1", "t": "host", "rom": "Nakonin! Laazem nist. Benshinin.", "en": "Don't! No need. Sit down.", "fa": "نکنین! لازم نیست. بشینین.", "next": "c1" },
+        {
+          "id": "c1",
+          "t": "choose",
+          "prompt": "Say it's no problem, you'll do it yourself.",
+          "options": [
+            { "rom": "Moshkel nist, khodam miyaaram.", "grade": "best", "say": "Right. No problem, I'll bring them myself." },
+            { "rom": "Mohem nist.", "grade": "ok", "say": "Fine, though it's a little vague. Say what you'll do." },
+            { "rom": "Khodetoon biyaarin.", "grade": "bad", "say": "That tells her to carry them herself. Too blunt." }
+          ],
+          "next": "h2"
+        },
+        { "id": "h2", "t": "host", "rom": "Nemishe! Shomaa mehmoon hastin. Raahat baashin.", "en": "No! You are a guest. Make yourself comfortable.", "fa": "نمیشه! شما مهمون هستین. راحت باشین.", "next": "t1" },
+        {
+          "id": "t1",
+          "t": "type",
+          "prompt": "Give in, thank her, and say you're comfortable.",
+          "target": "Baashe, mersi, raahat hastam.",
+          "accept": ["Baashe, mersi", "Baashe, mersi, raahat-am"],
+          "en": "All right, thanks, I'm comfortable.",
+          "fa": "باشه، مرسی، راحت هستم.",
+          "faAccept": ["باشه، مرسی", "باشه، مرسی، راحتم"],
+          "hint": "baashe + mersi + raahat hastam",
+          "next": "h3"
+        },
+        { "id": "h3", "t": "host", "rom": "Khoob. Chaayi mikhorin?", "en": "Good. Would you like tea?", "fa": "خوب. چایی میخورین؟", "next": "c2" },
+        {
+          "id": "c2",
+          "t": "choose",
+          "prompt": "Say yes please.",
+          "options": [
+            { "rom": "Baleh, mersi, lotfan.", "grade": "best", "say": "Right. Yes, thanks, please." },
+            { "rom": "Nemishe, bebakhshin.", "grade": "bad", "say": "That says you can't. You do want tea." },
+            { "rom": "Bas-e, mersi.", "grade": "bad", "say": "That says that's enough. You haven't had tea yet." }
+          ],
+          "next": "end"
+        },
+        { "id": "end", "t": "end", "text": "You offered, she said no, and you gave in gracefully. The tea is on the way." }
+      ]
+    }
+  ]
+}

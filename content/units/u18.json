@@ -1,0 +1,261 @@
+{
+  "id": "u18",
+  "title": "Health",
+  "blurb": "Say what hurts, ask after someone who is ill, offer help and say the kind things that families say.",
+  "review": true,
+  "grammar": [
+    {
+      "id": "g-dard-mikone",
+      "title": "Pain: dard daaram and dard mikone",
+      "body": "Farsi has two ways to say something hurts.\n\n- With *daaram*, you have a pain: *Saradard daaram.* I have a headache. *Tab daaram.* I have a fever.\n- With *dard mikone*, a body part aches. The part takes the owner ending: *Sar-am dard mikone.* My head hurts. *Dandoon-am dard mikone.* My tooth hurts.\n\nDon't say *saradard hastam*. That would mean I am a headache.\n\n*Mariz* and *bimaar* mean ill. *Man mariz hastam* is I'm ill."
+    },
+    {
+      "id": "g-wishing-well",
+      "title": "Kind things to say to someone unwell",
+      "body": "- *Khodaa shafaa bede.* May God heal you.\n- *Inshaallaah behtar mishe.* God willing it will get better.\n- *Moraaghebat konin.* Take care.\n- *Negaraan nabaashin.* Don't worry.\n- *Doaa mikonam.* I'll pray for you. It is said with warmth, whether or not you pray.\n\nYou can say *kam-kam behtar mishe* (little by little it gets better) to anyone who is recovering.\n\n*Salaamati* is the toast, \"to your health\", and also the thanks someone gives when you wish them well."
+    }
+  ],
+  "items": {
+    "dard": { "rom": "dard", "en": "pain", "fa": "درد", "note": "Don't mix it up with *dars* (lesson). One letter in sound." },
+    "saradard": { "rom": "saradard", "en": "headache", "fa": "سردرد" },
+    "tab": { "rom": "tab", "en": "fever", "fa": "تب" },
+    "sorfe": { "rom": "sorfe", "en": "cough", "fa": "سرفه" },
+    "sarma-khordegi": { "rom": "sarma-khordegi", "en": "a cold", "fa": "سرماخوردگی", "faAccept": ["سرما خوردگی"] },
+    "mariz": { "rom": "mariz", "en": "ill, unwell", "fa": "مریض" },
+    "bimaar": { "rom": "bimaar", "en": "sick, a patient", "fa": "بیمار" },
+
+    "sar": { "rom": "sar", "en": "head", "fa": "سر" },
+    "dast": { "rom": "dast", "en": "hand, arm", "fa": "دست" },
+    "paa": { "rom": "paa", "en": "foot, leg", "fa": "پا" },
+    "shekam": { "rom": "shekam", "en": "stomach, belly", "fa": "شکم", "note": "Also *meede* for the stomach. *Shekam-dard* is a stomach ache." },
+    "dandoon": { "rom": "dandoon", "en": "tooth", "fa": "دندون", "faAccept": ["دندان"], "note": "Written *dandaan*, spoken *dandoon*." },
+    "gardan": { "rom": "gardan", "en": "neck", "fa": "گردن" },
+    "kamar": { "rom": "kamar", "en": "back, waist", "fa": "کمر" },
+
+    "daaroo": { "rom": "daaroo", "en": "medicine", "fa": "دارو" },
+    "bimarestaan": { "rom": "bimarestaan", "en": "hospital", "fa": "بیمارستان" },
+    "motab": { "rom": "motab", "en": "doctor's surgery, clinic", "fa": "مطب" },
+    "nobat": { "rom": "nobat", "en": "turn, appointment", "fa": "نوبت" },
+    "azmaayesh": { "rom": "azmaayesh", "en": "test (medical)", "fa": "آزمایش" },
+    "ghors": { "rom": "ghors", "en": "pill, tablet", "fa": "قرص" },
+    "foori": { "rom": "foori", "en": "urgent", "fa": "فوری" },
+
+    "behtar": { "rom": "behtar", "en": "better", "fa": "بهتر" },
+    "badtar": { "rom": "badtar", "en": "worse", "fa": "بدتر" },
+    "behbood": { "rom": "behbood", "en": "recovery, improvement", "fa": "بهبود" },
+    "shafaa": { "rom": "shafaa", "en": "healing, cure", "fa": "شفا", "note": "*Khodaa shafaa bede* is the standard wish for someone ill." },
+    "salaamati": { "rom": "salaamati", "en": "health, cheers", "fa": "سلامتی", "note": "A toast and a thank-you for a kind wish." },
+    "ghavi": { "rom": "ghavi", "en": "strong", "fa": "قوی" },
+    "zaeef": { "rom": "zaeef", "en": "weak", "fa": "ضعیف" },
+
+    "doaa": { "rom": "doaa", "en": "prayer, a good wish", "fa": "دعا", "note": "*Doaa mikonam* is I'm praying for you, or wishing you well." },
+    "moraaghebat": { "rom": "moraaghebat", "en": "care, caution", "fa": "مراقبت", "note": "*Moraaghebat konin* is take care." },
+    "negaraan": { "rom": "negaraan", "en": "worried", "fa": "نگران" },
+    "inshaallaah": { "rom": "inshaallaah", "en": "God willing", "fa": "انشاالله", "faAccept": ["ان شاء الله", "ان‌شاءالله", "انشاءالله"], "note": "Said about the future, both sincerely and as a polite hedge." },
+    "sarhaal": { "rom": "sarhaal", "en": "in good spirits, well", "fa": "سرحال" },
+    "saalem": { "rom": "saalem", "en": "healthy, sound", "fa": "سالم" },
+    "kam-kam": { "rom": "kam-kam", "en": "little by little", "fa": "کم‌کم", "faAccept": ["کم کم", "کمکم"] }
+  },
+
+  "lessons": [
+    {
+      "id": "u18l1",
+      "title": "I have a pain, a fever, a cold",
+      "intro": "You have a symptom: daaram. Dard daaram, saradard daaram, tab daaram. Don't say hastam: that would mean I am a headache.",
+      "teach": ["dard", "saradard", "tab", "sorfe", "sarma-khordegi", "mariz", "bimaar"],
+      "sentences": [
+        { "id": "u18l1s1", "rom": "Dard daaram.", "en": "I'm in pain.", "fa": "درد دارم." },
+        { "id": "u18l1s2", "rom": "Saradard daaram.", "en": "I have a headache.", "fa": "سردرد دارم." },
+        { "id": "u18l1s3", "rom": "Tab daaram.", "en": "I have a fever.", "fa": "تب دارم." },
+        { "id": "u18l1s4", "rom": "Sorfe daaram.", "en": "I have a cough.", "fa": "سرفه دارم." },
+        { "id": "u18l1s5", "rom": "Sarma-khordegi daaram.", "en": "I have a cold.", "fa": "سرماخوردگی دارم.", "faAccept": ["سرما خوردگی دارم"] },
+        { "id": "u18l1s6", "rom": "Man mariz hastam.", "en": "I'm ill.", "fa": "من مریض هستم.", "faAccept": ["من مریضم"] },
+        { "id": "u18l1s7", "rom": "Un bimaar-e.", "en": "He's ill. / She's ill.", "fa": "اون بیماره.", "faAccept": ["او بیمار است"] }
+      ],
+      "contrasts": [
+        { "prompt": "Say \"I have a headache\".", "right": "Saradard daaram", "wrong": "Saradard hastam", "why": "You have a symptom: daaram. Hastam would mean I am a headache." }
+      ]
+    },
+    {
+      "id": "u18l2",
+      "title": "My head hurts",
+      "intro": "For a body part, use the owner ending and dard mikone: sar-am dard mikone, my head hurts.",
+      "teach": ["sar", "dast", "paa", "shekam", "dandoon", "gardan", "kamar"],
+      "sentences": [
+        { "id": "u18l2s1", "rom": "Sar-am dard mikone.", "en": "My head hurts.", "fa": "سرم درد میکنه.", "faAccept": ["سرم درد می‌کنه", "سرم درد می‌کند"] },
+        { "id": "u18l2s2", "rom": "Dast-am dard mikone.", "en": "My hand hurts.", "fa": "دستم درد میکنه.", "faAccept": ["دستم درد می‌کنه"] },
+        { "id": "u18l2s3", "rom": "Paa-yam dard mikone.", "en": "My foot hurts.", "fa": "پام درد میکنه.", "faAccept": ["پایم درد می‌کند", "پام درد می‌کنه"] },
+        { "id": "u18l2s4", "rom": "Shekam-am dard mikone.", "en": "My stomach hurts.", "fa": "شکمم درد میکنه.", "faAccept": ["شکمم درد می‌کنه"] },
+        { "id": "u18l2s5", "rom": "Dandoon-am dard mikone.", "en": "My tooth hurts.", "fa": "دندونم درد میکنه.", "faAccept": ["دندانم درد می‌کند", "دندونم درد می‌کنه"] },
+        { "id": "u18l2s6", "rom": "Gardan-am dard mikone.", "en": "My neck hurts.", "fa": "گردنم درد میکنه.", "faAccept": ["گردنم درد می‌کنه"] },
+        { "id": "u18l2s7", "rom": "Kamar-am dard mikone.", "en": "My back hurts.", "fa": "کمرم درد میکنه.", "faAccept": ["کمرم درد می‌کنه"] }
+      ],
+      "contrasts": [
+        { "prompt": "Say \"my back hurts\".", "right": "Kamar-am dard mikone", "wrong": "Kamar-am dard miyaad", "why": "A body part aches with dard mikone, not miyaad." }
+      ]
+    },
+    {
+      "id": "u18l3",
+      "title": "Doctor, hospital, medicine",
+      "intro": "Daaroo is medicine, ghors a pill, nobat an appointment, azmaayesh a test. Foori means urgent.",
+      "teach": ["daaroo", "bimarestaan", "motab", "nobat", "azmaayesh", "ghors", "foori"],
+      "sentences": [
+        { "id": "u18l3s1", "rom": "Daaroo mikhaam.", "en": "I need some medicine.", "fa": "دارو میخوام.", "faAccept": ["دارو می‌خوام", "دارو می‌خواهم"] },
+        { "id": "u18l3s2", "rom": "Bimarestaan nazdik-e?", "en": "Is the hospital close?", "fa": "بیمارستان نزدیکه؟", "faAccept": ["بیمارستان نزدیک است؟"] },
+        { "id": "u18l3s3", "rom": "Motab-e doktor kojaast?", "en": "Where is the doctor's surgery?", "fa": "مطب دکتر کجاست؟" },
+        { "id": "u18l3s4", "rom": "Nobat daaram.", "en": "I have an appointment.", "fa": "نوبت دارم." },
+        { "id": "u18l3s5", "rom": "Fardaa azmaayesh daaram.", "en": "I have a test tomorrow.", "fa": "فردا آزمایش دارم." },
+        { "id": "u18l3s6", "rom": "Ye ghors mikhoram.", "en": "I'm taking a pill.", "fa": "یه قرص میخورم.", "faAccept": ["یه قرص می‌خورم", "یک قرص می‌خورم"] },
+        { "id": "u18l3s7", "rom": "Foori-e!", "en": "It's urgent!", "fa": "فوریه!", "faAccept": ["فوری است!"] }
+      ],
+      "contrasts": [
+        { "prompt": "Say \"it's urgent\".", "right": "Foori-e", "wrong": "Foori nist", "why": "Nist is the negative. That says it's not urgent." }
+      ]
+    },
+    {
+      "id": "u18l4",
+      "title": "Better, worse, strong, weak",
+      "intro": "Behtar is better, badtar worse. Khodaa shafaa bede is the wish for someone ill. Salaamati is the toast to health.",
+      "teach": ["behtar", "badtar", "behbood", "shafaa", "salaamati", "ghavi", "zaeef"],
+      "sentences": [
+        { "id": "u18l4s1", "rom": "Behtar-am.", "en": "I'm better.", "fa": "بهترم.", "faAccept": ["بهتر هستم"] },
+        { "id": "u18l4s2", "rom": "Haal-e man badtar-e.", "en": "I'm doing worse.", "fa": "حال من بدتره.", "faAccept": ["حال من بدتر است"] },
+        { "id": "u18l4s3", "rom": "Behbood-e shomaa kheli khoob-e.", "en": "Your recovery is going very well.", "fa": "بهبود شما خیلی خوبه.", "faAccept": ["بهبود شما خیلی خوب است"] },
+        { "id": "u18l4s4", "rom": "Khodaa shafaa bede.", "en": "May God heal you.", "fa": "خدا شفا بده.", "faAccept": ["خدا شفا بدهد"] },
+        { "id": "u18l4s5", "rom": "Salaamati.", "en": "To your health.", "fa": "سلامتی." },
+        { "id": "u18l4s6", "rom": "Un ghavi-e.", "en": "He's strong. / She's strong.", "fa": "اون قویه.", "faAccept": ["او قوی است"] },
+        { "id": "u18l4s7", "rom": "Un zaeef-e.", "en": "He's weak. / She's weak.", "fa": "اون ضعیفه.", "faAccept": ["او ضعیف است"] }
+      ],
+      "contrasts": [
+        { "prompt": "Say \"I'm better\".", "right": "Behtar-am", "wrong": "Badtar-am", "why": "Behtar is better. Badtar is worse." }
+      ]
+    },
+    {
+      "id": "u18l5",
+      "title": "Kind things to say",
+      "intro": "Doaa mikonam, moraaghebat konin, negaraan nabaashin, inshaallaah. The things families say when someone is unwell.",
+      "teach": ["doaa", "moraaghebat", "negaraan", "inshaallaah", "sarhaal", "saalem", "kam-kam"],
+      "sentences": [
+        { "id": "u18l5s1", "rom": "Doaa mikonam.", "en": "I'm praying for you. (I wish you well.)", "fa": "دعا میکنم.", "faAccept": ["دعا می‌کنم"] },
+        { "id": "u18l5s2", "rom": "Moraaghebat konin.", "en": "Take care.", "fa": "مراقبت کنین.", "faAccept": ["مراقبت کنید"] },
+        { "id": "u18l5s3", "rom": "Negaraan nabaashin.", "en": "Don't worry.", "fa": "نگران نباشین.", "faAccept": ["نگران نباشید"] },
+        { "id": "u18l5s4", "rom": "Inshaallaah behtar mishe.", "en": "God willing it will get better.", "fa": "انشاالله بهتر میشه.", "faAccept": ["ان شاء الله بهتر می‌شه", "انشاءالله بهتر می‌شود"] },
+        { "id": "u18l5s5", "rom": "Kam-kam behtar mishe.", "en": "Little by little it gets better.", "fa": "کم‌کم بهتر میشه.", "faAccept": ["کم کم بهتر می‌شه"] },
+        { "id": "u18l5s6", "rom": "Sarhaal hastam.", "en": "I'm doing well.", "fa": "سرحال هستم.", "faAccept": ["سرحالم"] },
+        { "id": "u18l5s7", "rom": "Saalem hastin?", "en": "Are you well?", "fa": "سالم هستین؟", "faAccept": ["سالم هستید؟"] }
+      ],
+      "contrasts": [
+        { "prompt": "Tell a worried relative not to worry.", "right": "Negaraan nabaashin", "wrong": "Negaraan baashin", "why": "Na- makes it negative. Baashin alone says be worried." }
+      ]
+    }
+  ],
+
+  "dialogues": [
+    {
+      "id": "rp-aunt-unwell",
+      "title": "An aunt who isn't well",
+      "scene": "Your aunt looks tired and keeps touching her forehead.",
+      "level": "u18l5",
+      "nodes": [
+        { "id": "start", "t": "narr", "text": "Your aunt looks tired and keeps touching her forehead.", "next": "c1" },
+        {
+          "id": "c1",
+          "t": "choose",
+          "prompt": "Ask how she is.",
+          "options": [
+            { "rom": "Haal-e shomaa chetore? Khoobin?", "grade": "best", "say": "Right. Haal-e shomaa chetore, then a gentle check." },
+            { "rom": "Khoobin?", "grade": "ok", "say": "Fine, but a fuller question is warmer." },
+            { "rom": "Haal-e man chetore?", "grade": "bad", "say": "That asks how I am. She's the one who looks tired: haal-e shomaa." }
+          ],
+          "next": "h1"
+        },
+        { "id": "h1", "t": "host", "rom": "Khoob nistam. Sar-am dard mikone.", "en": "I'm not well. My head hurts.", "fa": "خوب نیستم. سرم درد میکنه.", "next": "t1" },
+        {
+          "id": "t1",
+          "t": "type",
+          "prompt": "Wish her well: may God heal you.",
+          "target": "Khodaa shafaa bede.",
+          "accept": ["Inshaallaah behtar mishin", "Khodaa shafaa bede, inshaallaah"],
+          "en": "May God heal you.",
+          "fa": "خدا شفا بده.",
+          "faAccept": ["خدا شفا بدهد", "انشاالله بهتر میشین"],
+          "hint": "khodaa + shafaa + bede",
+          "next": "h2"
+        },
+        { "id": "h2", "t": "host", "rom": "Mersi. Tab ham daaram.", "en": "Thank you. I have a fever too.", "fa": "مرسی. تب هم دارم.", "next": "c2" },
+        {
+          "id": "c2",
+          "t": "choose",
+          "prompt": "Offer to get her some medicine.",
+          "options": [
+            { "rom": "Daaroo mikhaayin? Man miram daaroo-khaane.", "grade": "best", "say": "Right. Do you want medicine? I'll go to the pharmacy." },
+            { "rom": "Daaroo mikhaam? Man miyaam daaroo-khaane.", "grade": "bad", "say": "Mikhaam is I want, miyaam is I come. You're offering to go for her: mikhaayin, miram." },
+            { "rom": "Daaroo-khaane miyaaym.", "grade": "bad", "say": "That says we're coming to the pharmacy. You're offering to go." }
+          ],
+          "next": "h3"
+        },
+        { "id": "h3", "t": "host", "rom": "Na, laazem nist. Estraahat mikonam.", "en": "No, there's no need. I'll rest.", "fa": "نه، لازم نیست. استراحت میکنم.", "next": "c3" },
+        {
+          "id": "c3",
+          "t": "choose",
+          "prompt": "Wish her well and say you'll pray for her.",
+          "options": [
+            { "rom": "Moraaghebat konin. Doaa mikonam.", "grade": "best", "say": "Right. Take care. I wish you well." },
+            { "rom": "Moraaghebat nakonin.", "grade": "bad", "say": "Nakonin is don't. That tells her not to take care." },
+            { "rom": "Khodaahaafez, mariz hastam.", "grade": "bad", "say": "That says you're the one who is ill, and it's goodbye." }
+          ],
+          "next": "end"
+        },
+        { "id": "end", "t": "end", "text": "You asked, wished her well, offered help, and let her rest. That is how a family does it." }
+      ]
+    },
+    {
+      "id": "rp-not-feeling-well",
+      "title": "I'm not feeling well",
+      "scene": "At dinner you start feeling unwell and tell your host.",
+      "level": "u18l3",
+      "nodes": [
+        { "id": "start", "t": "narr", "text": "At dinner you start to feel unwell. Your host notices.", "next": "h1" },
+        { "id": "h1", "t": "host", "rom": "Shomaa khoobin?", "en": "Are you all right?", "fa": "شما خوبین؟", "next": "c1" },
+        {
+          "id": "c1",
+          "t": "choose",
+          "prompt": "Say you have a headache.",
+          "options": [
+            { "rom": "Na, saradard daaram.", "grade": "best", "say": "Right. You have a headache: daaram." },
+            { "rom": "Na, saradard hastam.", "grade": "bad", "say": "That says I am a headache. You have one: daaram." },
+            { "rom": "Na, saradard daarin.", "grade": "bad", "say": "Daarin is you. About yourself: daaram." }
+          ],
+          "next": "h2"
+        },
+        { "id": "h2", "t": "host", "rom": "Daaroo mikhaayin?", "en": "Would you like some medicine?", "fa": "دارو میخواین؟", "next": "t1" },
+        {
+          "id": "t1",
+          "t": "type",
+          "prompt": "Say yes, a pill please.",
+          "target": "Baleh, ye ghors mikhaam.",
+          "accept": ["Ye ghors mikhaam", "Baleh, ghors mikhaam"],
+          "en": "Yes, I'd like a pill.",
+          "fa": "بله، یه قرص میخوام.",
+          "faAccept": ["یه قرص میخوام", "بله، قرص میخوام", "بله، یه قرص می‌خوام"],
+          "hint": "baleh + ye ghors + mikhaam",
+          "traps": [{ "wrong": "mikhaayin", "why": "Mikhaayin is you, polite. About yourself: mikhaam." }],
+          "next": "h3"
+        },
+        { "id": "h3", "t": "host", "rom": "Estraahat konin. Negaraan nabaashin.", "en": "Have a rest. Don't worry.", "fa": "استراحت کنین. نگران نباشین.", "next": "c2" },
+        {
+          "id": "c2",
+          "t": "choose",
+          "prompt": "Say you'll rest, and thank her.",
+          "options": [
+            { "rom": "Mersi, estraahat mikonam.", "grade": "best", "say": "Right. Thanks, I'll rest." },
+            { "rom": "Mersi, varzesh mikonam.", "grade": "bad", "say": "Varzesh is exercise. You've got a headache: estraahat." },
+            { "rom": "Mersi, kaar mikonam.", "grade": "bad", "say": "Kaar is work. You've been told to rest." }
+          ],
+          "next": "end"
+        },
+        { "id": "end", "t": "end", "text": "You said what hurt, accepted a pill and agreed to rest. A clear, polite way to feel ill." }
+      ]
+    }
+  ]
+}

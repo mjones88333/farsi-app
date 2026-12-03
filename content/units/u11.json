@@ -1,0 +1,251 @@
+{
+  "id": "u11",
+  "title": "Present tense, part 2",
+  "blurb": "He, she, we and they. Say what other people do and ask what someone is doing right now.",
+  "review": true,
+  "grammar": [
+    {
+      "id": "g-present-all",
+      "title": "All six persons",
+      "body": "The same stem takes six endings. In speech:\n\n- man: *-am* (*mikhoram*)\n- to: *-i* (*mikhori*)\n- un (he, she): *-e*, or *-ad* after a vowel stem (*mikhore*, *mikhaad*)\n- maa: *-im* (*mikhorim*)\n- shomaa: *-in* (*mikhorin*)\n- unaa: *-an* (*mikhoran*)\n\nA vowel stem shows its -y before the ending: *miyaaym* (we come), *miyaan* (they come). He and she are the same word, as they are for *un*.\n\nEach ending matches the one who does it. *Un miyaad* is he comes. *Man miyaam* is I come."
+    },
+    {
+      "id": "g-daare-progressive",
+      "title": "What are you doing right now?",
+      "body": "To say you are in the middle of something, put *daaram* (I am in the process of) before the verb: *Daaram chaayi mikhoram.* I'm having tea right now.\n\nThe helper takes the same endings: *daaram, daari, daarin, daare, daarim, daaran*.\n\nAsk with *chikaar*: *Chikaar mikonin?* What are you doing?\n\nWithout *daaram* the verb is also a plain present or a near future: *Fardaa miyaam.* I'll come tomorrow."
+    }
+  ],
+  "items": {
+    "mikhore": { "rom": "mikhore", "en": "he, she eats", "fa": "میخوره", "faAccept": ["می‌خوره", "میخورد", "می‌خورد"] },
+    "mikhaad": { "rom": "mikhaad", "en": "he, she wants", "fa": "میخواد", "faAccept": ["می‌خواد", "میخواهد", "می‌خواهد"] },
+    "mire": { "rom": "mire", "en": "he, she goes", "fa": "میره", "faAccept": ["می‌ره", "میرود", "می‌رود"] },
+    "miyaad": { "rom": "miyaad", "en": "he, she comes", "fa": "میاد", "faAccept": ["می‌اد", "میآید", "می‌آید"] },
+    "mikone": { "rom": "mikone", "en": "he, she does", "fa": "میکنه", "faAccept": ["می‌کنه", "میکند", "می‌کند"] },
+    "midoone": { "rom": "midoone", "en": "he, she knows", "fa": "میدونه", "faAccept": ["می‌دونه", "میداند", "می‌داند"] },
+    "nemidoone": { "rom": "nemidoone", "en": "he, she doesn't know", "fa": "نمیدونه", "faAccept": ["نمی‌دونه", "نمیداند", "نمی‌داند"] },
+
+    "mikhorim": { "rom": "mikhorim", "en": "we eat", "fa": "میخوریم", "faAccept": ["می‌خوریم"] },
+    "mikhaaym": { "rom": "mikhaaym", "en": "we want", "fa": "میخوایم", "faAccept": ["می‌خوایم", "میخواهیم", "می‌خواهیم"] },
+    "mirim": { "rom": "mirim", "en": "we go", "fa": "میریم", "faAccept": ["می‌ریم", "میرویم", "می‌رویم"] },
+    "miyaaym": { "rom": "miyaaym", "en": "we come", "fa": "میایم", "faAccept": ["می‌ایم", "میآییم", "می‌آییم"] },
+    "mikonim": { "rom": "mikonim", "en": "we do", "fa": "میکنیم", "faAccept": ["می‌کنیم"] },
+    "midoonim": { "rom": "midoonim", "en": "we know", "fa": "میدونیم", "faAccept": ["می‌دونیم", "میدانیم", "می‌دانیم"] },
+    "nemikhaaym": { "rom": "nemikhaaym", "en": "we don't want", "fa": "نمیخوایم", "faAccept": ["نمی‌خوایم", "نمیخواهیم", "نمی‌خواهیم"] },
+
+    "mikhoran": { "rom": "mikhoran", "en": "they eat", "fa": "میخورن", "faAccept": ["می‌خورن", "میخورند", "می‌خورند"] },
+    "mikhaan": { "rom": "mikhaan", "en": "they want", "fa": "میخوان", "faAccept": ["می‌خوان", "میخواهند", "می‌خواهند"] },
+    "miran": { "rom": "miran", "en": "they go", "fa": "میرن", "faAccept": ["می‌رن", "میروند", "می‌روند"] },
+    "miyaan": { "rom": "miyaan", "en": "they come", "fa": "میان", "faAccept": ["می‌ان", "میآیند", "می‌آیند"] },
+    "mikonan": { "rom": "mikonan", "en": "they do", "fa": "میکنن", "faAccept": ["می‌کنن", "میکنند", "می‌کنند"] },
+    "midoonan": { "rom": "midoonan", "en": "they know", "fa": "میدونن", "faAccept": ["می‌دونن", "میدانند", "می‌دانند"] },
+    "nemikhaan": { "rom": "nemikhaan", "en": "they don't want", "fa": "نمیخوان", "faAccept": ["نمی‌خوان", "نمیخواهند", "نمی‌خواهند"] },
+
+    "chikaar": { "rom": "chikaar", "en": "what (to do)", "fa": "چیکار", "faAccept": ["چکار", "چه کار", "چه‌کار"], "note": "Written *che kaar*, spoken *chikaar*." },
+    "daare": { "rom": "daare", "en": "he, she is (doing)", "fa": "داره", "faAccept": ["دارد"], "note": "The helper that says someone is in the middle of an action." },
+    "daarim": { "rom": "daarim", "en": "we are (doing)", "fa": "داریم" },
+    "daaran": { "rom": "daaran", "en": "they are (doing)", "fa": "دارن", "faAccept": ["دارند"] },
+    "mikoni": { "rom": "mikoni", "en": "you do (informal)", "fa": "میکنی", "faAccept": ["می‌کنی"], "register": "informal" },
+    "mikonin": { "rom": "mikonin", "en": "you do (polite)", "fa": "میکنین", "faAccept": ["می‌کنین", "می‌کنید"], "register": "polite" },
+    "hanuz": { "rom": "hanuz", "en": "still, yet", "fa": "هنوز" },
+
+    "mige": { "rom": "mige", "en": "he, she says", "fa": "میگه", "faAccept": ["می‌گه", "میگوید", "می‌گوید"] },
+    "mide": { "rom": "mide", "en": "he, she gives", "fa": "میده", "faAccept": ["می‌ده", "میدهد", "می‌دهد"] },
+    "miyaare": { "rom": "miyaare", "en": "he, she brings", "fa": "میاره", "faAccept": ["می‌اره", "میآورد", "می‌آورد"] },
+    "mibare": { "rom": "mibare", "en": "he, she takes away", "fa": "میبره", "faAccept": ["می‌بره", "میبرد", "می‌برد"] },
+    "mibine": { "rom": "mibine", "en": "he, she sees", "fa": "میبینه", "faAccept": ["می‌بینه", "میبیند", "می‌بیند"] },
+    "migire": { "rom": "migire", "en": "he, she takes, gets", "fa": "میگیره", "faAccept": ["می‌گیره", "میگیرد", "می‌گیرد"] },
+    "mizaare": { "rom": "mizaare", "en": "he, she puts", "fa": "میذاره", "faAccept": ["می‌ذاره", "میگذارد", "می‌گذارد"] }
+  },
+
+  "lessons": [
+    {
+      "id": "u11l1",
+      "title": "He, she does",
+      "intro": "For he and she the ending is -e: mikhore, mire, mikone. After a vowel stem it is -ad: mikhaad, miyaad. Un covers both he and she.",
+      "teach": ["mikhore", "mikhaad", "mire", "miyaad", "mikone", "midoone", "nemidoone"],
+      "sentences": [
+        { "id": "u11l1s1", "rom": "Un chaayi mikhore.", "en": "He has tea. / She has tea.", "fa": "اون چایی میخوره.", "faAccept": ["اون چای می‌خوره"] },
+        { "id": "u11l1s2", "rom": "Un chi mikhaad?", "en": "What does he want? / What does she want?", "fa": "اون چی میخواد؟", "faAccept": ["اون چه می‌خواهد؟"] },
+        { "id": "u11l1s3", "rom": "Un mire bazaar.", "en": "He's going to the bazaar. / She's going to the bazaar.", "fa": "اون میره بازار.", "faAccept": ["اون می‌ره بازار"] },
+        { "id": "u11l1s4", "rom": "Un fardaa miyaad.", "en": "He's coming tomorrow. / She's coming tomorrow.", "fa": "اون فردا میاد.", "faAccept": ["اون فردا می‌اد"] },
+        { "id": "u11l1s5", "rom": "Pesar-e man kaar mikone.", "en": "My son works.", "fa": "پسر من کار میکنه.", "faAccept": ["پسر من کار می‌کنه"] },
+        { "id": "u11l1s6", "rom": "Un midoone.", "en": "He knows. / She knows.", "fa": "اون میدونه.", "faAccept": ["اون می‌دونه"] },
+        { "id": "u11l1s7", "rom": "Un nemidoone.", "en": "He doesn't know. / She doesn't know.", "fa": "اون نمیدونه.", "faAccept": ["اون نمی‌دونه"] }
+      ],
+      "contrasts": [
+        { "prompt": "Say \"he's coming tomorrow\".", "right": "Un fardaa miyaad", "wrong": "Un fardaa miyaam", "why": "-am is I. For he or she, -ad after a vowel stem." }
+      ]
+    },
+    {
+      "id": "u11l2",
+      "title": "We do",
+      "intro": "For we, the ending is -im: mikhorim, mirim, mikonim. With a vowel stem, add -y: miyaaym.",
+      "teach": ["mikhorim", "mikhaaym", "mirim", "miyaaym", "mikonim", "midoonim", "nemikhaaym"],
+      "sentences": [
+        { "id": "u11l2s1", "rom": "Maa chaayi mikhorim.", "en": "We're having tea.", "fa": "ما چایی میخوریم.", "faAccept": ["ما چای می‌خوریم"] },
+        { "id": "u11l2s2", "rom": "Maa chi mikhaaym?", "en": "What do we want?", "fa": "ما چی میخوایم؟", "faAccept": ["ما چه می‌خواهیم؟"] },
+        { "id": "u11l2s3", "rom": "Maa fardaa mirim.", "en": "We're going tomorrow.", "fa": "ما فردا میریم.", "faAccept": ["ما فردا می‌ریم"] },
+        { "id": "u11l2s4", "rom": "Maa miyaaym.", "en": "We're coming.", "fa": "ما میایم.", "faAccept": ["ما می‌ایم"] },
+        { "id": "u11l2s5", "rom": "Maa kaar mikonim.", "en": "We work.", "fa": "ما کار میکنیم.", "faAccept": ["ما کار می‌کنیم"] },
+        { "id": "u11l2s6", "rom": "Maa midoonim.", "en": "We know.", "fa": "ما میدونیم.", "faAccept": ["ما می‌دونیم"] },
+        { "id": "u11l2s7", "rom": "Maa nemikhaaym.", "en": "We don't want any.", "fa": "ما نمیخوایم.", "faAccept": ["ما نمی‌خوایم"] }
+      ],
+      "contrasts": [
+        { "prompt": "Say \"we're going\".", "right": "Maa mirim", "wrong": "Maa miram", "why": "-im is we. -am is I." }
+      ]
+    },
+    {
+      "id": "u11l3",
+      "title": "They do",
+      "intro": "For they, the ending is -an: mikhoran, miran, mikonan. With a vowel stem, miyaan. Unaa miyaan is they come.",
+      "teach": ["mikhoran", "mikhaan", "miran", "miyaan", "mikonan", "midoonan", "nemikhaan"],
+      "sentences": [
+        { "id": "u11l3s1", "rom": "Unaa chaayi mikhoran.", "en": "They're having tea.", "fa": "اونا چایی میخورن.", "faAccept": ["آنها چای می‌خورند"] },
+        { "id": "u11l3s2", "rom": "Unaa chi mikhaan?", "en": "What do they want?", "fa": "اونا چی میخوان؟", "faAccept": ["آنها چه می‌خواهند؟"] },
+        { "id": "u11l3s3", "rom": "Unaa fardaa miran.", "en": "They're going tomorrow.", "fa": "اونا فردا میرن.", "faAccept": ["آنها فردا می‌روند"] },
+        { "id": "u11l3s4", "rom": "Unaa miyaan.", "en": "They're coming.", "fa": "اونا میان.", "faAccept": ["آنها می‌آیند"] },
+        { "id": "u11l3s5", "rom": "Unaa kaar mikonan.", "en": "They work.", "fa": "اونا کار میکنن.", "faAccept": ["آنها کار می‌کنند"] },
+        { "id": "u11l3s6", "rom": "Unaa midoonan.", "en": "They know.", "fa": "اونا میدونن.", "faAccept": ["آنها می‌دانند"] },
+        { "id": "u11l3s7", "rom": "Unaa nemikhaan.", "en": "They don't want any.", "fa": "اونا نمیخوان.", "faAccept": ["آنها نمی‌خواهند"] }
+      ],
+      "contrasts": [
+        { "prompt": "Say \"they're coming\".", "right": "Unaa miyaan", "wrong": "Unaa miyaad", "why": "-an is they. -ad is he or she." }
+      ]
+    },
+    {
+      "id": "u11l4",
+      "title": "What are you doing?",
+      "intro": "Daaram plus a verb says you're in the middle of something. Chikaar mikonin? is the question. Hanuz means still.",
+      "teach": ["chikaar", "daare", "daarim", "daaran", "mikoni", "mikonin", "hanuz"],
+      "sentences": [
+        { "id": "u11l4s1", "rom": "Chikaar mikonin?", "en": "What are you doing?", "fa": "چیکار میکنین؟", "faAccept": ["چکار می‌کنید؟", "چه کار می‌کنید؟"] },
+        { "id": "u11l4s2", "rom": "Chikaar mikoni?", "en": "What are you doing? (informal)", "fa": "چیکار میکنی؟", "faAccept": ["چکار می‌کنی؟", "چه کار می‌کنی؟"] },
+        { "id": "u11l4s3", "rom": "Daaram chaayi mikhoram.", "en": "I'm having tea right now.", "fa": "دارم چایی میخورم.", "faAccept": ["دارم چای می‌خورم"] },
+        { "id": "u11l4s4", "rom": "Un daare mikhaabe.", "en": "He's sleeping. / She's sleeping.", "fa": "اون داره میخوابه.", "faAccept": ["او دارد می‌خوابد"] },
+        { "id": "u11l4s5", "rom": "Maa daarim miyaaym.", "en": "We're on our way.", "fa": "ما داریم میایم.", "faAccept": ["ما داریم می‌آییم"] },
+        { "id": "u11l4s6", "rom": "Unaa daaran shaam mikhoran.", "en": "They're having dinner.", "fa": "اونا دارن شام میخورن.", "faAccept": ["آنها دارند شام می‌خورند"] },
+        { "id": "u11l4s7", "rom": "Hanuz kaar mikonin?", "en": "Are you still working?", "fa": "هنوز کار میکنین؟", "faAccept": ["هنوز کار می‌کنید؟"] }
+      ],
+      "contrasts": [
+        { "prompt": "Say \"I'm having tea right now\".", "right": "Daaram chaayi mikhoram", "wrong": "Daare chaayi mikhoram", "why": "Daaram goes with I. Daare is he or she." }
+      ]
+    },
+    {
+      "id": "u11l5",
+      "title": "He says, she gives, they bring",
+      "intro": "Seven more verbs in the he-she form: says, gives, brings, takes away, sees, takes, puts. Swap the ending and you have the other persons.",
+      "teach": ["mige", "mide", "miyaare", "mibare", "mibine", "migire", "mizaare"],
+      "sentences": [
+        { "id": "u11l5s1", "rom": "Un mige.", "en": "He says. / She says.", "fa": "اون میگه.", "faAccept": ["او می‌گوید"] },
+        { "id": "u11l5s2", "rom": "Maadar-zanam chaayi mide.", "en": "My mother-in-law is giving out tea.", "fa": "مادرزنم چایی میده.", "faAccept": ["مادرزنم چای می‌ده"] },
+        { "id": "u11l5s3", "rom": "Un shirini miyaare.", "en": "He's bringing sweets. / She's bringing sweets.", "fa": "اون شیرینی میاره.", "faAccept": ["او شیرینی می‌آورد"] },
+        { "id": "u11l5s4", "rom": "Un ghahve mibare.", "en": "He's taking the coffee away. / She's taking the coffee away.", "fa": "اون قهوه میبره.", "faAccept": ["او قهوه می‌برد"] },
+        { "id": "u11l5s5", "rom": "Un mibine.", "en": "He sees. / She sees.", "fa": "اون میبینه.", "faAccept": ["او می‌بیند"] },
+        { "id": "u11l5s6", "rom": "Un ghahve migire.", "en": "He's getting coffee. / She's getting coffee.", "fa": "اون قهوه میگیره.", "faAccept": ["او قهوه می‌گیرد"] },
+        { "id": "u11l5s7", "rom": "Un chaayi mizaare.", "en": "He's putting the tea out. / She's putting the tea out.", "fa": "اون چایی میذاره.", "faAccept": ["او چای می‌گذارد"] }
+      ],
+      "contrasts": [
+        { "prompt": "Say \"she brings sweets\".", "right": "shirini miyaare", "wrong": "shirini mibare", "why": "Miyaare is brings here. Mibare is takes away." }
+      ]
+    }
+  ],
+
+  "dialogues": [
+    {
+      "id": "rp-in-the-kitchen",
+      "title": "What's happening in the kitchen?",
+      "scene": "You arrive early. The kitchen is busy and you ask what everyone is up to.",
+      "level": "u11l4",
+      "nodes": [
+        { "id": "start", "t": "narr", "text": "You arrive early. Your host is at the stove and the kitchen smells wonderful.", "next": "h1" },
+        { "id": "h1", "t": "host", "rom": "Salaam! Befarmaayin.", "en": "Hello! Please, come in.", "fa": "سلام! بفرمایین.", "next": "c1" },
+        {
+          "id": "c1",
+          "t": "choose",
+          "prompt": "Ask what she's doing.",
+          "options": [
+            { "rom": "Chikaar mikonin?", "grade": "best", "say": "Right. Chikaar mikonin is what are you doing, polite." },
+            { "rom": "Chikaar mikoni?", "grade": "bad", "say": "Mikoni is informal. With your host: mikonin." },
+            { "rom": "Chikaar mikonam?", "grade": "bad", "say": "Mikonam is I do. You're asking her: mikonin." }
+          ],
+          "next": "h2"
+        },
+        { "id": "h2", "t": "host", "rom": "Daaram shaam mipazam. Un daare mikhaabe.", "en": "I'm cooking dinner. He's asleep.", "fa": "دارم شام میپزم. اون داره میخوابه.", "next": "t1" },
+        {
+          "id": "t1",
+          "t": "type",
+          "prompt": "Ask if she's still cooking.",
+          "target": "Hanuz shaam mipazin?",
+          "accept": ["Hanuz mipazin?", "Hanuz mipazin"],
+          "en": "Are you still cooking dinner?",
+          "fa": "هنوز شام میپزین؟",
+          "faAccept": ["هنوز میپزین؟", "هنوز شام می‌پزید؟", "هنوز می‌پزین؟"],
+          "hint": "hanuz + shaam + mipazin",
+          "traps": [{ "wrong": "mipazam", "why": "Mipazam is I cook. You're asking her: mipazin." }],
+          "next": "h3"
+        },
+        { "id": "h3", "t": "host", "rom": "Aare, hanuz daaram mipazam. Unaa daaran miyaan.", "en": "Yes, I'm still cooking. They're on their way.", "fa": "آره، هنوز دارم میپزم. اونا دارن میان.", "next": "c2" },
+        {
+          "id": "c2",
+          "t": "choose",
+          "prompt": "Say you'll sit here.",
+          "options": [
+            { "rom": "Maa inja minshinim.", "grade": "best", "say": "Right. Minshinim is we sit." },
+            { "rom": "Maa inja minshinam.", "grade": "bad", "say": "Minshinam is I sit. For we, -im." },
+            { "rom": "Maa inja minshinan.", "grade": "bad", "say": "Minshinan is they sit. For we, -im." }
+          ],
+          "next": "end"
+        },
+        { "id": "end", "t": "end", "text": "You asked what she was doing, checked she was still at it, and sat down. The verbs did the rest." }
+      ]
+    },
+    {
+      "id": "rp-family-doings",
+      "title": "Who does what in your family?",
+      "scene": "A relative asks about the people in your family.",
+      "level": "u11l3",
+      "nodes": [
+        { "id": "start", "t": "narr", "text": "A relative asks about the people in your family, one at a time.", "next": "h1" },
+        { "id": "h1", "t": "host", "rom": "Maadar-e shomaa chikaar mikone?", "en": "What does your mother do?", "fa": "مادر شما چیکار میکنه؟", "next": "c1" },
+        {
+          "id": "c1",
+          "t": "choose",
+          "prompt": "Say she works.",
+          "options": [
+            { "rom": "Un kaar mikone.", "grade": "best", "say": "Right. Mikone is he or she does." },
+            { "rom": "Un kaar mikonam.", "grade": "bad", "say": "Mikonam is I do. For she, -e." },
+            { "rom": "Un kaar mikonan.", "grade": "bad", "say": "Mikonan is they do. For one person, -e." }
+          ],
+          "next": "h2"
+        },
+        { "id": "h2", "t": "host", "rom": "Aahaa. Baraadar-e shomaa chi mikhaad?", "en": "I see. And what does your brother want?", "fa": "آها. برادر شما چی میخواد؟", "next": "t1" },
+        {
+          "id": "t1",
+          "t": "type",
+          "prompt": "Say he wants a tea.",
+          "target": "Un ye chaayi mikhaad.",
+          "accept": ["Ye chaayi mikhaad", "Baraadaram ye chaayi mikhaad"],
+          "en": "He wants a tea.",
+          "fa": "اون یه چایی میخواد.",
+          "faAccept": ["یه چایی میخواد", "اون یه چای می‌خواد", "او یک چای می‌خواهد"],
+          "hint": "un + ye chaayi + mikhaad",
+          "traps": [{ "wrong": "mikhaam", "why": "Mikhaam is I want. He wants: mikhaad." }],
+          "next": "h3"
+        },
+        { "id": "h3", "t": "host", "rom": "Khoob! Famil-e shomaa fardaa miyaan?", "en": "Good! Are your relatives coming tomorrow?", "fa": "خوب! فامیل شما فردا میان؟", "next": "c2" },
+        {
+          "id": "c2",
+          "t": "choose",
+          "prompt": "Say yes, they're all coming.",
+          "options": [
+            { "rom": "Unaa hame fardaa miyaan.", "grade": "best", "say": "Right. Unaa miyaan is they come." },
+            { "rom": "Unaa hame fardaa miyaad.", "grade": "bad", "say": "Miyaad is he or she. For they, -an." },
+            { "rom": "Unaa hame fardaa miyaaym.", "grade": "bad", "say": "Miyaaym is we come. For they, -an." }
+          ],
+          "next": "end"
+        },
+        { "id": "end", "t": "end", "text": "You talked about your mother, your brother and the rest of the family, each with its own verb ending." }
+      ]
+    }
+  ]
+}

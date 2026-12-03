@@ -1,0 +1,250 @@
+{
+  "id": "u17",
+  "title": "Phone calls, part 1",
+  "blurb": "Answer the phone, say you can't hear, ask for someone, and call your mother-in-law without freezing.",
+  "review": true,
+  "grammar": [
+    {
+      "id": "g-phone-openers",
+      "title": "How a phone call starts",
+      "body": "You answer with *alo?* or *alo, befarmaayin* (hello, go ahead). The caller says *salaam* and then who they are or who they want.\n\nTo ask for someone: *Maamaan jaan hast?* (Is Mom there?). Add *jaan* (dear) to family names as a warm title. Strangers get *aaghaa* (Mr) or *khaanom* (Ms) in front of the name: *khaanom-e Sara*.\n\nThe answer is usually *hast* or *nist* (he's not here), and often the reason: *birun-e* (out), *mashghul-e* (busy), *pish-e baabaa-bozorg-e* (with Grandad), *khaabide-s* (asleep).\n\nWhen you're calling, say sorry for the interruption: *Bebakhshin, mozaahem shodam.*"
+    },
+    {
+      "id": "g-mizanam",
+      "title": "Calling is hitting a ring: zang mizanam",
+      "body": "To call, Farsi says you strike a ring: *zang mizanam*. It's a compound verb, so the small verb carries the ending: *mizanam, mizani, mizanin, mizane*.\n\nTo ask permission: *Mishe zang bezanam?* May I call? (be- after *mishe*, as in Unit 15).\n\nTo say you'll call later: *Ba'dan zang mizanam.* To pass on regards: *Salaam beresoonin.*\n\nBad line: *Sedaa nemiyaad* (the sound doesn't come) or *nemishnavam* (I can't hear)."
+    }
+  ],
+  "items": {
+    "alo": { "rom": "alo", "en": "hello (on the phone)", "fa": "الو" },
+    "gooshi": { "rom": "gooshi", "en": "phone, receiver", "fa": "گوشی", "note": "Literally \"the earpiece\". Also means a mobile phone." },
+    "telefon": { "rom": "telefon", "en": "telephone, landline", "fa": "تلفن" },
+    "mobaayl": { "rom": "mobaayl", "en": "mobile phone", "fa": "موبایل" },
+    "shomaare": { "rom": "shomaare", "en": "number", "fa": "شماره" },
+    "zang": { "rom": "zang", "en": "ring, a phone call", "fa": "زنگ" },
+    "mizanam": { "rom": "mizanam", "en": "I strike, I call", "fa": "میزنم", "faAccept": ["می‌زنم"], "note": "*Zang mizanam* is I call." },
+
+    "sedaa": { "rom": "sedaa", "en": "sound, voice", "fa": "صدا", "note": "*Sedaa nemiyaad* is I can't hear you." },
+    "mishnavam": { "rom": "mishnavam", "en": "I hear", "fa": "میشنوم", "faAccept": ["می‌شنوم", "می‌شنوم"] },
+    "nemishnavam": { "rom": "nemishnavam", "en": "I can't hear", "fa": "نمیشنوم", "faAccept": ["نمی‌شنوم"] },
+    "khat": { "rom": "khat", "en": "line", "fa": "خط", "note": "*Khat ghat-e* is the line is cut off." },
+    "ghat": { "rom": "ghat", "en": "cut, disconnected", "fa": "قطع", "note": "Written *ghat'*." },
+    "shaarj": { "rom": "shaarj", "en": "charge, battery", "fa": "شارژ" },
+    "javaab": { "rom": "javaab", "en": "answer", "fa": "جواب", "note": "*Javaab nemide* is he or she isn't answering." },
+
+    "aaghaa": { "rom": "aaghaa", "en": "Mr, sir", "fa": "آقا" },
+    "khaanom": { "rom": "khaanom", "en": "Ms, madam", "fa": "خانم", "note": "Written *khaanom*, a polite title for a woman." },
+    "jaan": { "rom": "jaan", "en": "dear (added to a name)", "fa": "جان", "note": "*Maamaan jaan* is a warm way to say Mom. Everyone is *jaan*." },
+    "birun": { "rom": "birun", "en": "outside, out", "fa": "بیرون", "note": "*Birun-e* is he or she is out." },
+    "mashghul": { "rom": "mashghul", "en": "busy", "fa": "مشغول" },
+    "pish": { "rom": "pish", "en": "with, at (someone's place)", "fa": "پیش", "note": "*Pish-e baabaa-bozorg* is at Grandad's." },
+    "khaabide": { "rom": "khaabide", "en": "asleep", "fa": "خوابیده" },
+
+    "salaam-beresoonin": { "rom": "salaam beresoonin", "en": "give my regards", "fa": "سلام برسونین", "faAccept": ["سلام برسانید", "سلام برسونید"], "register": "polite", "note": "Say it at the end of a call. Written *beresaanid*, spoken *beresoonin*." },
+    "mozaahem-shodam": { "rom": "mozaahem shodam", "en": "sorry to disturb you", "fa": "مزاحم شدم", "note": "What you say after you've rung someone unexpectedly." },
+    "yaad": { "rom": "yaad", "en": "memory, thought", "fa": "یاد", "note": "*Yaad-e shomaa hastam* is I'm thinking of you." },
+    "deltang": { "rom": "deltang", "en": "missing someone, wistful", "fa": "دلتنگ", "note": "*Deltang-am* is I miss you." },
+    "baa-ham": { "rom": "baa ham", "en": "together", "fa": "با هم", "faAccept": ["باهم"] },
+    "ba'dan": { "rom": "ba'dan", "en": "later", "fa": "بعدا", "faAccept": ["بعداً"] },
+    "dobaare-zang-mizanam": { "rom": "dobaare zang mizanam", "en": "I'll call again", "fa": "دوباره زنگ میزنم", "faAccept": ["دوباره زنگ می‌زنم"] },
+
+    "mipoorsam": { "rom": "mipoorsam", "en": "I ask", "fa": "میپرسم", "faAccept": ["می‌پرسم"] },
+    "bepoorsam": { "rom": "bepoorsam", "en": "(that) I ask, to ask", "fa": "بپرسم" },
+    "bezanam": { "rom": "bezanam", "en": "(that) I strike, may I call", "fa": "بزنم", "note": "*Mishe zang bezanam?* is may I call?" },
+    "payaam": { "rom": "payaam", "en": "message", "fa": "پیام", "note": "*Payaam bezaarin* is leave a message." },
+    "taamaas": { "rom": "taamaas", "en": "contact, a call", "fa": "تماس", "note": "*Taamaas migiram* is I'll get in touch." },
+    "yeki": { "rom": "yeki", "en": "someone, one of them", "fa": "یکی" },
+    "khabar": { "rom": "khabar", "en": "news", "fa": "خبر", "note": "*Che khabar?* is what's the news, a friendly opener." }
+  },
+
+  "lessons": [
+    {
+      "id": "u17l1",
+      "title": "Answering and ringing",
+      "intro": "Alo? is hello on the phone. Zang is a ring, and zang mizanam is I call. Gooshi is the phone, shomaare is a number.",
+      "teach": ["alo", "gooshi", "telefon", "mobaayl", "shomaare", "zang", "mizanam"],
+      "sentences": [
+        { "id": "u17l1s1", "rom": "Alo?", "en": "Hello?", "fa": "الو؟" },
+        { "id": "u17l1s2", "rom": "Alo, befarmaayin.", "en": "Hello, go ahead.", "fa": "الو، بفرمایین.", "faAccept": ["الو، بفرمایید"] },
+        { "id": "u17l1s3", "rom": "Gooshi kojaast?", "en": "Where is the phone?", "fa": "گوشی کجاست؟" },
+        { "id": "u17l1s4", "rom": "Shomaare-ye shomaa chande?", "en": "What is your number?", "fa": "شماره‌ی شما چنده؟", "faAccept": ["شماره شما چنده؟", "شماره شما چند است؟"] },
+        { "id": "u17l1s5", "rom": "Telefon zang mizane.", "en": "The phone is ringing.", "fa": "تلفن زنگ میزنه.", "faAccept": ["تلفن زنگ می‌زنه", "تلفن زنگ می‌زند"] },
+        { "id": "u17l1s6", "rom": "Man zang mizanam.", "en": "I'll call.", "fa": "من زنگ میزنم.", "faAccept": ["من زنگ می‌زنم"] },
+        { "id": "u17l1s7", "rom": "Mobaayl-e man roshan-e.", "en": "My phone is on.", "fa": "موبایل من روشنه.", "faAccept": ["موبایل من روشن است"] }
+      ],
+      "contrasts": [
+        { "prompt": "Say \"I'll call\".", "right": "Zang mizanam", "wrong": "Zang miyaam", "why": "You strike a ring, mizanam. Miyaam would mean I come." }
+      ]
+    },
+    {
+      "id": "u17l2",
+      "title": "I can't hear you",
+      "intro": "Sedaa nemiyaad means I can't hear you, literally the sound doesn't come. Khat ghat-e means the line is cut.",
+      "teach": ["sedaa", "mishnavam", "nemishnavam", "khat", "ghat", "shaarj", "javaab"],
+      "sentences": [
+        { "id": "u17l2s1", "rom": "Sedaa nemiyaad.", "en": "I can't hear you.", "fa": "صدا نمیاد.", "faAccept": ["صدا نمی‌اد", "صدا نمی‌آید"] },
+        { "id": "u17l2s2", "rom": "Man mishnavam.", "en": "I can hear.", "fa": "من میشنوم.", "faAccept": ["من می‌شنوم"] },
+        { "id": "u17l2s3", "rom": "Nemishnavam, bebakhshin.", "en": "I can't hear, sorry.", "fa": "نمیشنوم، ببخشین.", "faAccept": ["نمی‌شنوم، ببخشید"] },
+        { "id": "u17l2s4", "rom": "Khat ghat-e.", "en": "The line is cut off.", "fa": "خط قطعه.", "faAccept": ["خط قطع است"] },
+        { "id": "u17l2s5", "rom": "Shaarj-e gooshi tamoom-e.", "en": "The phone's battery is dead.", "fa": "شارژ گوشی تمومه.", "faAccept": ["شارژ گوشی تمام است"] },
+        { "id": "u17l2s6", "rom": "Javaab nemide.", "en": "He's not answering. / She's not answering.", "fa": "جواب نمیده.", "faAccept": ["جواب نمی‌ده", "جواب نمی‌دهد"] }
+      ],
+      "contrasts": [
+        { "prompt": "Say \"I can't hear you\".", "right": "Sedaa nemiyaad", "wrong": "Sedaa miyaad", "why": "Ne- makes it negative. Sedaa miyaad means I can hear you." }
+      ]
+    },
+    {
+      "id": "u17l3",
+      "title": "Asking for someone",
+      "intro": "Add jaan to family names for warmth: maamaan jaan. For other people, aaghaa or khaanom before the name. The answer is hast, or nist and a reason.",
+      "teach": ["aaghaa", "khaanom", "jaan", "birun", "mashghul", "pish", "khaabide"],
+      "sentences": [
+        { "id": "u17l3s1", "rom": "Aaghaa-ye Sam hast?", "en": "Is Mr Sam there?", "fa": "آقای سم هست؟", "faAccept": ["آقا سم هست؟"] },
+        { "id": "u17l3s2", "rom": "Khaanom-e Sara birun-e.", "en": "Ms Sara is out.", "fa": "خانم سارا بیرونه.", "faAccept": ["خانم سارا بیرون است"] },
+        { "id": "u17l3s3", "rom": "Maamaan jaan hast?", "en": "Is Mom there?", "fa": "مامان جان هست؟" },
+        { "id": "u17l3s4", "rom": "Un mashghul-e.", "en": "He's busy. / She's busy.", "fa": "اون مشغوله.", "faAccept": ["او مشغول است"] },
+        { "id": "u17l3s5", "rom": "Un pish-e baabaa-bozorg-e.", "en": "He's with Grandad. / She's with Grandad.", "fa": "اون پیش بابابزرگه.", "faAccept": ["او پیش بابابزرگ است"] },
+        { "id": "u17l3s6", "rom": "Un khaabide-s.", "en": "He's asleep. / She's asleep.", "fa": "اون خوابیده‌ست.", "faAccept": ["او خوابیده است", "اون خوابیدست"] }
+      ],
+      "contrasts": [
+        { "prompt": "Ask warmly if your mother is there.", "right": "Maamaan jaan hast?", "wrong": "Maamaan hastam?", "why": "Hast is there is. Hastam is I am." }
+      ]
+    },
+    {
+      "id": "u17l4",
+      "title": "Polite endings",
+      "intro": "Before you hang up: apologise for the interruption, pass on regards, say you'll call again. Deltang-am means I miss you.",
+      "teach": ["salaam-beresoonin", "mozaahem-shodam", "yaad", "deltang", "baa-ham", "ba'dan", "dobaare-zang-mizanam"],
+      "sentences": [
+        { "id": "u17l4s1", "rom": "Salaam beresoonin.", "en": "Give my regards.", "fa": "سلام برسونین.", "faAccept": ["سلام برسانید", "سلام برسونید"] },
+        { "id": "u17l4s2", "rom": "Bebakhshin, mozaahem shodam.", "en": "Sorry to disturb you.", "fa": "ببخشین، مزاحم شدم.", "faAccept": ["ببخشید، مزاحم شدم"] },
+        { "id": "u17l4s3", "rom": "Yaad-e shomaa hastam.", "en": "I'm thinking of you.", "fa": "یاد شما هستم." },
+        { "id": "u17l4s4", "rom": "Deltang-am.", "en": "I miss you.", "fa": "دلتنگم.", "faAccept": ["دلتنگ‌م", "دلتنگ هستم"] },
+        { "id": "u17l4s5", "rom": "Baa ham berim.", "en": "Let's go together.", "fa": "با هم بریم.", "faAccept": ["باهم بریم", "با هم برویم"] },
+        { "id": "u17l4s6", "rom": "Ba'dan zang mizanam.", "en": "I'll call later.", "fa": "بعدا زنگ میزنم.", "faAccept": ["بعداً زنگ می‌زنم"] },
+        { "id": "u17l4s7", "rom": "Dobaare zang mizanam.", "en": "I'll call again.", "fa": "دوباره زنگ میزنم.", "faAccept": ["دوباره زنگ می‌زنم"] }
+      ],
+      "contrasts": [
+        { "prompt": "Ask them to pass on your regards.", "right": "Salaam beresoonin", "wrong": "Salaam bedin", "why": "Beresoonin is deliver. Bedin is give." }
+      ]
+    },
+    {
+      "id": "u17l5",
+      "title": "Why you're calling",
+      "intro": "Che khabar? is what's the news. Zang mizanam ke bepoorsam says I'm calling to ask. Mishe zang bezanam? asks if you may call.",
+      "teach": ["mipoorsam", "bepoorsam", "bezanam", "payaam", "taamaas", "yeki", "khabar"],
+      "sentences": [
+        { "id": "u17l5s1", "rom": "Che khabar?", "en": "What's the news?", "fa": "چه خبر؟" },
+        { "id": "u17l5s2", "rom": "Khabar daarin?", "en": "Do you have any news?", "fa": "خبر دارین؟", "faAccept": ["خبر دارید؟"] },
+        { "id": "u17l5s3", "rom": "Zang mizanam ke bepoorsam.", "en": "I'm calling to ask.", "fa": "زنگ میزنم که بپرسم.", "faAccept": ["زنگ می‌زنم که بپرسم"] },
+        { "id": "u17l5s4", "rom": "Man mipoorsam, shomaa midoonin?", "en": "I'm asking, do you know?", "fa": "من میپرسم، شما میدونین؟", "faAccept": ["من می‌پرسم، شما می‌دانید؟"] },
+        { "id": "u17l5s5", "rom": "Mishe zang bezanam?", "en": "May I call?", "fa": "میشه زنگ بزنم؟", "faAccept": ["می‌شه زنگ بزنم؟"] },
+        { "id": "u17l5s6", "rom": "Payaam bezaarin.", "en": "Please leave a message.", "fa": "پیام بذارین.", "faAccept": ["پیام بگذارید"] },
+        { "id": "u17l5s7", "rom": "Yeki hast? Taamaas migiram.", "en": "Is anyone there? I'll get in touch.", "fa": "یکی هست؟ تماس میگیرم.", "faAccept": ["یکی هست؟ تماس می‌گیرم"] }
+      ],
+      "contrasts": [
+        { "prompt": "Ask \"may I call?\".", "right": "Mishe zang bezanam?", "wrong": "Mishe zang mizanam?", "why": "After mishe the verb uses be-: bezanam." }
+      ]
+    }
+  ],
+
+  "dialogues": [
+    {
+      "id": "rp-answering",
+      "title": "Your mother-in-law calls",
+      "scene": "Your phone rings. It's your mother-in-law.",
+      "level": "u17l5",
+      "nodes": [
+        { "id": "start", "t": "narr", "text": "Your phone rings. The screen says it's your mother-in-law.", "next": "h1" },
+        { "id": "h1", "t": "host", "rom": "Alo? Salaam! Haal-e shomaa chetore?", "en": "Hello? Hello! How are you?", "fa": "الو؟ سلام! حال شما چطوره؟", "next": "c1" },
+        {
+          "id": "c1",
+          "t": "choose",
+          "prompt": "Answer politely.",
+          "options": [
+            { "rom": "Salaam! Khoobam, mersi. Shomaa chetorin?", "grade": "best", "say": "Right. Greeting, answer, and the question back." },
+            { "rom": "Alo, kie?", "grade": "bad", "say": "Kie is who is it. She is your mother-in-law and she's said hello. Greet her." },
+            { "rom": "Khodaahaafez.", "grade": "bad", "say": "That's goodbye. She's only just said hello." }
+          ],
+          "next": "h2"
+        },
+        { "id": "h2", "t": "host", "rom": "Khoobam. Zang mizanam ke bepoorsam. Fardaa shaam miyaayin?", "en": "I'm well. I'm calling to ask. Are you coming to dinner tomorrow?", "fa": "خوبم. زنگ میزنم که بپرسم. فردا شام میاین؟", "next": "t1" },
+        {
+          "id": "t1",
+          "t": "type",
+          "prompt": "Say yes, you'll come.",
+          "target": "Baleh, hatman miyaam.",
+          "accept": ["Hatman miyaam", "Baleh, miyaam"],
+          "en": "Yes, I'll definitely come.",
+          "fa": "بله، حتما میام.",
+          "faAccept": ["حتما میام", "بله، میام", "بله، حتماً می‌ام"],
+          "hint": "baleh + hatman + miyaam",
+          "traps": [{ "wrong": "miyaayin", "why": "Miyaayin is you, polite. About yourself: miyaam." }],
+          "next": "h3"
+        },
+        { "id": "h3", "t": "host", "rom": "Aali! Salaam beresoonin be hamsar-e shomaa.", "en": "Excellent! Give my regards to your spouse.", "fa": "عالی! سلام برسونین به همسر شما.", "next": "c2" },
+        {
+          "id": "c2",
+          "t": "choose",
+          "prompt": "Say you will.",
+          "options": [
+            { "rom": "Cheshm, hatman.", "grade": "best", "say": "Right. Cheshm means of course, I'll do that." },
+            { "rom": "Khaste nabaashin.", "grade": "bad", "say": "That's for someone who has been working. She asked you to pass on regards." },
+            { "rom": "Nemishe, bebakhshin.", "grade": "bad", "say": "That says it's not possible. You can easily pass on regards." }
+          ],
+          "next": "h4"
+        },
+        { "id": "h4", "t": "host", "rom": "Khodaahaafez, salaamat baashin.", "en": "Goodbye, stay well.", "fa": "خداحافظ، سلامت باشین.", "next": "end" },
+        { "id": "end", "t": "end", "text": "She called, you answered, you said yes, you sent regards. A complete call." }
+      ]
+    },
+    {
+      "id": "rp-bad-line",
+      "title": "A bad line",
+      "scene": "You call a relative and the line keeps cutting out.",
+      "level": "u17l2",
+      "nodes": [
+        { "id": "start", "t": "narr", "text": "You call a relative. The line crackles and her voice keeps cutting out.", "next": "h1" },
+        { "id": "h1", "t": "host", "rom": "Alo? Alo?", "en": "Hello? Hello?", "fa": "الو؟ الو؟", "next": "c1" },
+        {
+          "id": "c1",
+          "t": "choose",
+          "prompt": "Say you can't hear her.",
+          "options": [
+            { "rom": "Bebakhshin, sedaa nemiyaad.", "grade": "best", "say": "Right. Sorry, the sound isn't coming." },
+            { "rom": "Nemishnavam, bebakhshin.", "grade": "ok", "say": "Also fine. I can't hear." },
+            { "rom": "Bebakhshin, sedaa miyaad.", "grade": "bad", "say": "That says you can hear her. Add ne-: nemiyaad." }
+          ],
+          "next": "h2"
+        },
+        { "id": "h2", "t": "host", "rom": "Alo? Shomaa mishnavin?", "en": "Hello? Can you hear me?", "fa": "الو؟ شما میشنوین؟", "next": "t1" },
+        {
+          "id": "t1",
+          "t": "type",
+          "prompt": "Say yes, you can hear her now.",
+          "target": "Baleh, mishnavam.",
+          "accept": ["Man mishnavam", "Alo, mishnavam"],
+          "en": "Yes, I can hear.",
+          "fa": "بله، میشنوم.",
+          "faAccept": ["من میشنوم", "الو، میشنوم", "بله، می‌شنوم"],
+          "hint": "baleh + mishnavam",
+          "traps": [{ "wrong": "nemishnavam", "why": "Nemishnavam is I can't hear. You can hear now: mishnavam." }],
+          "next": "h3"
+        },
+        { "id": "h3", "t": "host", "rom": "Khat ghat-e. Ba'dan zang mizanam.", "en": "The line is going. I'll call later.", "fa": "خط قطعه. بعدا زنگ میزنم.", "next": "c2" },
+        {
+          "id": "c2",
+          "t": "choose",
+          "prompt": "Say all right, later.",
+          "options": [
+            { "rom": "Baashe, ba'dan.", "grade": "best", "say": "Right. All right, later." },
+            { "rom": "Baashe.", "grade": "ok", "say": "Fine, but ba'dan makes it clear you'll wait." },
+            { "rom": "Nemishe.", "grade": "bad", "say": "That says it's not possible. She is just asking to call later." }
+          ],
+          "next": "end"
+        },
+        { "id": "end", "t": "end", "text": "A bad line, and you kept calm and agreed on a new time. That's the whole skill." }
+      ]
+    }
+  ]
+}

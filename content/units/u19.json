@@ -1,0 +1,173 @@
+{
+  "id": "u19",
+  "title": "Checkpoint 2: a phone call and a day",
+  "blurb": "Units 9 to 18 in one go. A 25-question check, then a phone call and a description of your day, both with no hints.",
+  "checkpointUnit": true,
+  "review": true,
+  "grammar": [],
+  "items": {},
+  "lessons": [
+    {
+      "id": "u19check",
+      "title": "Checkpoint 2: the quiz",
+      "checkpoint": { "covers": ["u9", "u10", "u11", "u12", "u13", "u14", "u15", "u16", "u17", "u18"], "size": 25, "pass": 0.8 },
+      "intro": "Twenty-five questions from everything in Units 9 to 18. You need 80% to pass. Miss one and it comes back at the end of the check. After it, try the two scenes below, which give no hints."
+    }
+  ],
+  "dialogues": [
+    {
+      "id": "rp-call-2",
+      "title": "A two-minute phone call",
+      "scene": "Your mother-in-law rings to invite you for Friday. She has a headache. Nothing is explained.",
+      "level": "u18l5",
+      "nodes": [
+        { "id": "start", "t": "narr", "text": "Your phone rings. It's your mother-in-law.", "next": "h1" },
+        { "id": "h1", "t": "host", "rom": "Alo? Salaam! Haal-e shomaa chetore?", "en": "Hello? Hello! How are you?", "fa": "الو؟ سلام! حال شما چطوره؟", "next": "t1" },
+        {
+          "id": "t1",
+          "t": "type",
+          "prompt": "Greet her, say you're well, ask how she is.",
+          "target": "Salaam, khoobam, mersi. Shomaa chetorin?",
+          "accept": ["Salaam, khoobam. Haal-e shomaa chetore?", "Khoobam, mersi. Shomaa chetorin?", "Salaam, khoobam. Shomaa chetorin?"],
+          "en": "Hello, I'm well, thanks. How are you?",
+          "fa": "سلام، خوبم، مرسی. شما چطورین؟",
+          "faAccept": ["سلام، خوبم. حال شما چطوره؟", "خوبم، مرسی. شما چطورین؟", "سلام، خوبم. شما چطورین؟", "سلام، خوبم، مرسی. شما چطورید؟"],
+          "next": "h2"
+        },
+        { "id": "h2", "t": "host", "rom": "Khoobam, vali saradard daaram.", "en": "I'm well, but I have a headache.", "fa": "خوبم، ولی سردرد دارم.", "next": "c1" },
+        {
+          "id": "c1",
+          "t": "choose",
+          "prompt": "Wish her well and offer medicine.",
+          "options": [
+            { "rom": "Khodaa shafaa bede. Daaroo mikhaayin?", "grade": "best", "say": "Right. A wish, then an offer to her: mikhaayin." },
+            { "rom": "Khodaa shafaa bede.", "grade": "ok", "say": "Fine. You could also offer medicine." },
+            { "rom": "Khodaa shafaa bede. Daaroo mikhaam?", "grade": "bad", "say": "Mikhaam is I want. You're asking her: mikhaayin." }
+          ],
+          "next": "h3"
+        },
+        { "id": "h3", "t": "host", "rom": "Mersi. Jome shaam davat hastin. Vaght daarin?", "en": "Thank you. You're invited to dinner on Friday. Are you free?", "fa": "مرسی. جمعه شام دعوت هستین. وقت دارین؟", "next": "t2" },
+        {
+          "id": "t2",
+          "t": "type",
+          "prompt": "Say yes, you're free.",
+          "target": "Baleh, vaght daaram.",
+          "accept": ["Aare, vaght daaram", "Vaght daaram"],
+          "en": "Yes, I'm free.",
+          "fa": "بله، وقت دارم.",
+          "faAccept": ["آره، وقت دارم", "وقت دارم"],
+          "traps": [{ "wrong": "daarin", "why": "Daarin is you, polite. About yourself: daaram." }],
+          "next": "h4"
+        },
+        { "id": "h4", "t": "host", "rom": "Aali! Saat haft o nim, baashe?", "en": "Excellent! Half past seven, all right?", "fa": "عالی! ساعت هفت و نیم، باشه؟", "next": "c2" },
+        {
+          "id": "c2",
+          "t": "choose",
+          "prompt": "Confirm the time.",
+          "options": [
+            { "rom": "Baashe, saat haft o nim.", "grade": "best", "say": "Right. Half past seven." },
+            { "rom": "Baashe, saat haft o rob.", "grade": "bad", "say": "That's a quarter past seven. She said o nim, half past." },
+            { "rom": "Baashe, saat shesh o nim.", "grade": "bad", "say": "That's half past six. She said haft, seven." }
+          ],
+          "next": "h5"
+        },
+        { "id": "h5", "t": "host", "rom": "Shirini yaa ghahve miyaarin?", "en": "Will you bring sweets or coffee?", "fa": "شیرینی یا قهوه میارین؟", "next": "c3" },
+        {
+          "id": "c3",
+          "t": "choose",
+          "prompt": "Say you'll bring sweets.",
+          "options": [
+            { "rom": "Shirini miyaaram.", "grade": "best", "say": "Right. Miyaaram is I'll bring." },
+            { "rom": "Shirini mikhoram.", "grade": "bad", "say": "Mikhoram is I eat. To bring, miyaaram." },
+            { "rom": "Shirini mibare.", "grade": "bad", "say": "Mibare is he or she takes away. You mean I'll bring: miyaaram." }
+          ],
+          "next": "h6"
+        },
+        { "id": "h6", "t": "host", "rom": "Aali! Salaam beresoonin be hamsar-e shomaa.", "en": "Excellent! Give my regards to your spouse.", "fa": "عالی! سلام برسونین به همسر شما.", "next": "t3" },
+        {
+          "id": "t3",
+          "t": "type",
+          "prompt": "Say you will, and say goodbye.",
+          "target": "Cheshm, khodaahaafez.",
+          "accept": ["Cheshm, salaamat baashin", "Cheshm. Khodaahaafez", "Cheshm, khodaahaafez, salaamat baashin"],
+          "en": "Of course, goodbye.",
+          "fa": "چشم، خداحافظ.",
+          "faAccept": ["چشم، سلامت باشین", "چشم. خداحافظ", "چشم، خداحافظ، سلامت باشین"],
+          "next": "end"
+        },
+        { "id": "end", "t": "end", "text": "A whole phone call: greetings, a wish, an invitation, a time, something to bring, a goodbye." }
+      ]
+    },
+    {
+      "id": "rp-your-day-2",
+      "title": "Describe your day",
+      "scene": "Your uncle wants to hear about a normal day. No hints.",
+      "level": "u18l5",
+      "nodes": [
+        { "id": "start", "t": "narr", "text": "At dinner your uncle asks you to walk him through an ordinary day.", "next": "h1" },
+        { "id": "h1", "t": "host", "rom": "Shomaa sobh key bidaar mishin?", "en": "When do you wake up?", "fa": "شما صبح کی بیدار میشین؟", "next": "t1" },
+        {
+          "id": "t1",
+          "t": "type",
+          "prompt": "Say you wake up at seven.",
+          "target": "Saat haft bidaar misham.",
+          "accept": ["Man saat haft bidaar misham", "Haft bidaar misham"],
+          "en": "I wake up at seven.",
+          "fa": "ساعت هفت بیدار میشم.",
+          "faAccept": ["من ساعت هفت بیدار میشم", "ساعت هفت بیدار می‌شم", "ساعت هفت بیدار می‌شوم"],
+          "traps": [{ "wrong": "bidaarhastam", "why": "Bidaar hastam is I am awake. To say you wake up: bidaar misham." }],
+          "next": "h2"
+        },
+        { "id": "h2", "t": "host", "rom": "Ba'd chikaar mikonin?", "en": "And then what do you do?", "fa": "بعد چیکار میکنین؟", "next": "t2" },
+        {
+          "id": "t2",
+          "t": "type",
+          "prompt": "Say then you go to the office.",
+          "target": "Ba'd miram edaare.",
+          "accept": ["Ba'd miram sherkat", "Miram edaare", "Ba'd edaare miram"],
+          "en": "Then I go to the office.",
+          "fa": "بعد میرم اداره.",
+          "faAccept": ["بعد میرم شرکت", "میرم اداره", "بعد اداره میرم", "بعد می‌رم اداره"],
+          "next": "h3"
+        },
+        { "id": "h3", "t": "host", "rom": "Naahaar kojaa mikhorin?", "en": "Where do you have lunch?", "fa": "ناهار کجا میخورین؟", "next": "t3" },
+        {
+          "id": "t3",
+          "t": "type",
+          "prompt": "Say usually at the office.",
+          "target": "Mamoolan tu edaare mikhoram.",
+          "accept": ["Tu edaare mikhoram", "Mamoolan edaare mikhoram"],
+          "en": "I usually eat at the office.",
+          "fa": "معمولا تو اداره میخورم.",
+          "faAccept": ["تو اداره میخورم", "معمولا اداره میخورم", "معمولاً تو اداره می‌خورم"],
+          "next": "h4"
+        },
+        { "id": "h4", "t": "host", "rom": "Varzesh ham mikonin?", "en": "Do you exercise too?", "fa": "ورزش هم میکنین؟", "next": "c1" },
+        {
+          "id": "c1",
+          "t": "choose",
+          "prompt": "Say you never exercise.",
+          "options": [
+            { "rom": "Hich vaght varzesh nemikonam.", "grade": "best", "say": "Right. Hich vaght needs a negative verb." },
+            { "rom": "Hich vaght varzesh mikonam.", "grade": "bad", "say": "Hich vaght needs ne-: nemikonam. Otherwise it says the opposite." },
+            { "rom": "Hamishe varzesh mikonam.", "grade": "bad", "say": "Hamishe is always. You said never." }
+          ],
+          "next": "h5"
+        },
+        { "id": "h5", "t": "host", "rom": "Shab chikaar mikonin?", "en": "What do you do in the evening?", "fa": "شب چیکار میکنین؟", "next": "t4" },
+        {
+          "id": "t4",
+          "t": "type",
+          "prompt": "Say you often watch a film.",
+          "target": "Aghlab film mibinam.",
+          "accept": ["Man aghlab film mibinam", "Aghlab shab film mibinam"],
+          "en": "I often watch a film.",
+          "fa": "اغلب فیلم میبینم.",
+          "faAccept": ["من اغلب فیلم میبینم", "اغلب فیلم می‌بینم", "اغلب شب فیلم میبینم"],
+          "next": "end"
+        },
+        { "id": "end", "t": "end", "text": "You went from waking up to the evening, with frequency words in the right place. That's a routine." }
+      ]
+    }
+  ]
+}
