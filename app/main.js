@@ -1,7 +1,9 @@
 import * as store from './store.js';
 import { evaluate, isCorrect, sameTokens } from './matcher.js';
 import { buildLesson, buildReview, shuffle } from './exercises.js';
-import { speak, ttsAvailable, ttsDetected, forced, setForced, voiceName } from './tts.js';
+import { speak, ttsAvailable, ttsDetected, forced, setForced, voiceName, diagnostics } from './tts.js';
+
+const APP_BUILD = '2026-12-03-audio-diag';
 
 let C; // content
 const $app = document.getElementById('app');
@@ -620,6 +622,7 @@ function settingsView() {
       h('label', { style: 'display:flex;gap:10px;align-items:flex-start;margin:8px 0' }, h('input', { type: 'checkbox', checked: forced(), style: 'margin-top:4px;width:20px;height:20px', onchange: (e) => { setForced(e.target.checked); route(); } }), h('span', {}, 'Show speaker buttons even if no Persian voice is listed', h('div', { class: 'small muted' }, 'Turn this on after installing a Persian engine such as eSpeak NG and choosing it as your phone’s speech engine.'))),
       ttsAvailable() ? h('button', { class: 'btn ghost block', type: 'button', onclick: () => speak('سلام. حال شما چطوره؟') }, 'Test voice: "salaam, haal-e shomaa chetore?"') : null,
       h('p', { class: 'small muted', style: 'margin:10px 0 0' }, 'Android has no built-in Persian voice. eSpeak NG is a free third-party engine that has one, and it sounds robotic. If the test is silent or reads letters one by one, the engine is not set up for Persian.'),
+      voiceDiagnostics(),
     ),
     h('h2', {}, 'Progress'),
     h(
@@ -637,6 +640,23 @@ function settingsView() {
     h('p', { class: 'small muted' }, `Content ${C.version}, built ${C.built.slice(0, 10)}.`),
   );
   return wrap;
+}
+
+function voiceDiagnostics() {
+  const pre = h('pre', { class: 'small', style: 'white-space:pre-wrap;margin:8px 0 0;overflow-wrap:anywhere' });
+  const fill = () => {
+    const d = diagnostics();
+    pre.textContent = [
+      `App build: ${APP_BUILD}`,
+      `Speech supported: ${d.supported ? 'yes' : 'no'}`,
+      `Voices Chrome lists: ${d.count}`,
+      `Persian voice found: ${d.detected ? 'yes' : 'no'}`,
+      `Force toggle: ${d.forced ? 'on' : 'off'}`,
+      d.voices.length ? '\n' + d.voices.join('\n') : '',
+    ].join('\n');
+  };
+  fill();
+  return h('details', { style: 'margin-top:10px' }, h('summary', { style: 'cursor:pointer;font-weight:600' }, 'Voice diagnostics'), h('button', { class: 'btn ghost', type: 'button', style: 'margin-top:8px;min-height:40px;padding:8px 14px', onclick: () => { fill(); toast('Refreshed'); } }, 'Refresh'), pre);
 }
 
 function doExport() {

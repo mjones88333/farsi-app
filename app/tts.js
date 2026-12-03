@@ -40,6 +40,19 @@ export const ttsDetected = () => !!(voice || pick());
 export const ttsAvailable = () => 'speechSynthesis' in window && (ttsDetected() || forced());
 export const voiceName = () => (ttsDetected() ? `${voice.name} (${voice.lang})` : forced() ? 'system default, asked for fa-IR (not listed by the browser)' : null);
 
+/** What the browser reports, for the Settings diagnostics panel. */
+export function diagnostics() {
+  const supported = 'speechSynthesis' in window;
+  const vs = supported ? speechSynthesis.getVoices() : [];
+  return {
+    supported,
+    forced: forced(),
+    detected: ttsDetected(),
+    count: vs.length,
+    voices: vs.slice(0, 40).map((v) => `${v.name} [${v.lang}]${v.localService ? '' : ' (online)'}`),
+  };
+}
+
 export function speak(text, rate = 0.85) {
   if (!text || !ttsAvailable()) return false;
   speechSynthesis.cancel();
