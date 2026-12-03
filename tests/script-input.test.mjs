@@ -15,6 +15,12 @@ test('script is detected', () => {
   assert.ok(!hasScript('khoobam'));
 });
 
+test('presentation-form letters (from pasted text) are read as plain letters', () => {
+  const salaam = { rom: 'salaam', fa: 'سلام' };
+  assert.ok(hasScript('ﺳﻼﻡ'));
+  assert.equal(evaluate('ﺳﻼﻡ', salaam).result, 'exact');
+});
+
 test('exact script answer, ignoring punctuation and spacing', () => {
   assert.equal(evaluate('خوبم، مرسی.', khoobam).result, 'exact');
   assert.equal(evaluate('خوبم مرسی', khoobam).result, 'exact');

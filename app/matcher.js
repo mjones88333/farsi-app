@@ -52,11 +52,12 @@ function lev(a, b) {
 // ---- Farsi script -----------------------------------------------------------
 // The learner may type the answer in Persian script instead of Finglish. Script is only ever
 // graded, never shown. Spacing, ZWNJ, diacritics and Arabic look-alike letters don't matter.
-const FA = /[؀-ۿݐ-ݿ]/;
+const FA = /[؀-ۿݐ-ݿﭐ-﷿ﹰ-﻿]/; // includes presentation forms from pasted text
 export const hasScript = (s) => FA.test(s);
 
 const faTokens = (s) =>
   s
+    .normalize('NFKC') // presentation forms and ligatures back to plain letters
     .replace(/[ً-ٰٟۖ-ۭـ]/g, '') // diacritics, tatweel
     .replace(/[يى]/g, 'ی') // Arabic yeh -> Persian yeh
     .replace(/ك/g, 'ک') // Arabic kaf -> Persian kaf
