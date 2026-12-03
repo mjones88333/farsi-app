@@ -1,0 +1,251 @@
+{
+  "id": "u28",
+  "title": "Other occasions",
+  "blurb": "Yalda night, Ramadan and the main religious dates, weddings, birthdays and the greetings that go with each.",
+  "review": true,
+  "grammar": [
+    {
+      "id": "g-occasion-greetings",
+      "title": "One greeting per occasion",
+      "body": "Each occasion has its own greeting, and the wrong one stands out.\n\n- *Yaldaatoon mobaarak* is for Yalda night.\n- *Eydetoon mobaarak* is for Nowruz and the Eids.\n- *Aroosi mobaarak* is for a wedding, and *tabrik migam* (I congratulate you) goes with it.\n- *Tavallodetoon mobaarak* is for a birthday.\n- *Mobaarak baashe* is the short congratulation for a baby, a new home, a good result.\n\nAdd *-toon* to be polite and *-et* with friends and younger people, as with *maadaretoon* in Unit 3.\n\nAfter a good gathering, say *khosh gozasht* (we had a lovely time)."
+    },
+    {
+      "id": "g-calendar-holidays",
+      "title": "Yalda, Ramadan and Muharram",
+      "body": "*Yaldaa* is the longest night of the year, around 21 December. Families stay up together with pomegranates (*anaar*), watermelon and nuts, and read poetry, often by *Haafez*. Taking a *faal* means opening his poems at random to read your fortune.\n\n*Ramazaan* is the month of fasting from dawn to sunset. You wake for *sahari* before dawn and break the fast with *eftaar* at sunset. *Eyd-e fetr* marks its end.\n\n*Mohharam* is the first month of the Islamic year. Its tenth day is *Aashoora*, a day of mourning and a public holiday. Treat these dates seriously and follow the family's lead.\n\nThese dates follow the Islamic calendar, so they move each year."
+    }
+  ],
+  "items": {
+    "yaldaa": { "rom": "yaldaa", "en": "Yalda (the longest night)", "fa": "یلدا" },
+    "anaar": { "rom": "anaar", "en": "pomegranate", "fa": "انار" },
+    "haafez": { "rom": "haafez", "en": "Hafez (the poet)", "fa": "حافظ", "note": "A 14th-century poet loved by every Iranian family." },
+    "tolaani": { "rom": "tolaani", "en": "long", "fa": "طولانی", "note": "Written *toolaani*." },
+    "faal": { "rom": "faal", "en": "a fortune, an omen", "fa": "فال", "note": "*Faal migiram* is I take a fortune, by opening the book at random." },
+    "shaaer": { "rom": "shaaer", "en": "poet", "fa": "شاعر" },
+    "sher": { "rom": "sher", "en": "poem, poetry", "fa": "شعر", "note": "Written *she'r*." },
+
+    "ramazaan": { "rom": "ramazaan", "en": "Ramadan", "fa": "رمضان" },
+    "rooze": { "rom": "rooze", "en": "religious fast (as in Ramadan)", "fa": "روزه", "note": "*Rooze migiram* is I'm fasting." },
+    "eftaar": { "rom": "eftaar", "en": "the meal that breaks the fast", "fa": "افطار" },
+    "sahari": { "rom": "sahari", "en": "the pre-dawn meal in Ramadan", "fa": "سحری" },
+    "eyd-e-fetr": { "rom": "eyd-e fetr", "en": "Eid al-Fitr (end of Ramadan)", "fa": "عید فطر" },
+    "mohharam": { "rom": "mohharam", "en": "Muharram (first month of the Islamic year)", "fa": "محرم" },
+    "aashoora": { "rom": "aashoora", "en": "Ashura (tenth of Muharram)", "fa": "عاشورا" },
+
+    "aroosi": { "rom": "aroosi", "en": "wedding", "fa": "عروسی" },
+    "aghd": { "rom": "aghd", "en": "marriage ceremony (the legal contract)", "fa": "عقد" },
+    "jashn": { "rom": "jashn", "en": "celebration, party", "fa": "جشن" },
+    "maraasem": { "rom": "maraasem", "en": "ceremony", "fa": "مراسم" },
+    "tabrik": { "rom": "tabrik", "en": "congratulations", "fa": "تبریک", "note": "*Tabrik migam* is I congratulate you." },
+    "sofre-ye-aghd": { "rom": "sofre-ye aghd", "en": "the aghd spread (the wedding table)", "fa": "سفره عقد", "faAccept": ["سفره‌ی عقد", "سفره ی عقد"], "note": "A beautifully laid table at the wedding contract, with mirror, candles and sweets." },
+    "aarezoo": { "rom": "aarezoo", "en": "wish, hope", "fa": "آرزو", "note": "*Aarezoo mikonam* is I wish." },
+
+    "tavallod": { "rom": "tavallod", "en": "birth, birthday", "fa": "تولد" },
+    "kook": { "rom": "kook", "en": "cake", "fa": "کیک" },
+    "saalgard": { "rom": "saalgard", "en": "anniversary", "fa": "سالگرد" },
+    "ezdevaaj": { "rom": "ezdevaaj", "en": "marriage (the state of)", "fa": "ازدواج" },
+    "nozaad": { "rom": "nozaad", "en": "newborn baby", "fa": "نوزاد" },
+    "tavallodet-mobaarak": { "rom": "tavallodet mobaarak", "en": "happy birthday (informal)", "fa": "تولدت مبارک", "register": "informal", "note": "With elders say *tavallodetoon mobaarak*." },
+    "mobaarak-baashe": { "rom": "mobaarak baashe", "en": "may it be blessed (congratulations)", "fa": "مبارک باشه", "faAccept": ["مبارک باشد"], "note": "Said for a baby, a new home, a new car, a good result." },
+
+    "mehmoondaari": { "rom": "mehmoondaari", "en": "hosting, hospitality", "fa": "مهمون‌داری", "faAccept": ["مهمان‌داری", "مهمان داری", "مهمون داری"] },
+    "dowr-e-ham": { "rom": "dowr-e ham", "en": "all together", "fa": "دور هم", "faAccept": ["دورهم"] },
+    "khosh-gozasht": { "rom": "khosh gozasht", "en": "we had a lovely time", "fa": "خوش گذشت", "faAccept": ["خوش‌گذشت"], "note": "Literally \"it passed pleasantly\". No personal ending." },
+    "khaaterat": { "rom": "khaaterat", "en": "memories", "fa": "خاطرات" },
+    "yaadgaari": { "rom": "yaadgaari", "en": "keepsake, souvenir", "fa": "یادگاری" },
+    "aks": { "rom": "aks", "en": "photograph", "fa": "عکس", "note": "*Aks migirim* is we take a photo." },
+    "khande": { "rom": "khande", "en": "laughter", "fa": "خنده" }
+  },
+
+  "lessons": [
+    {
+      "id": "u28l1",
+      "title": "Yalda night",
+      "intro": "Yalda is the longest night. Families stay up with pomegranates and read poetry. Taking a faal means opening Hafez at random.",
+      "teach": ["yaldaa", "anaar", "haafez", "tolaani", "faal", "shaaer", "sher"],
+      "sentences": [
+        { "id": "u28l1s1", "rom": "Emshab yaldaa-s.", "en": "Tonight is Yalda.", "fa": "امشب یلداست.", "faAccept": ["امشب یلدا است"] },
+        { "id": "u28l1s2", "rom": "Anaar khoshmaze-s.", "en": "The pomegranate is delicious.", "fa": "انار خوشمزه‌ست.", "faAccept": ["انار خوشمزه است"] },
+        { "id": "u28l1s3", "rom": "Haafez mikhoonim.", "en": "We read Hafez.", "fa": "حافظ میخونیم.", "faAccept": ["حافظ می‌خوانیم", "حافظ می‌خونیم"] },
+        { "id": "u28l1s4", "rom": "Shab tolaani-e.", "en": "The night is long.", "fa": "شب طولانیه.", "faAccept": ["شب طولانی است"] },
+        { "id": "u28l1s5", "rom": "Faal migiram.", "en": "I'm taking a fortune.", "fa": "فال میگیرم.", "faAccept": ["فال می‌گیرم"] },
+        { "id": "u28l1s6", "rom": "Shaaer-e man Haafez-e.", "en": "My poet is Hafez.", "fa": "شاعر من حافظه.", "faAccept": ["شاعر من حافظ است"] },
+        { "id": "u28l1s7", "rom": "Sher mikhoonam.", "en": "I read poetry.", "fa": "شعر میخونم.", "faAccept": ["شعر می‌خوانم", "شعر می‌خونم"] }
+      ],
+      "contrasts": [
+        { "prompt": "Say \"we read Hafez\".", "right": "Haafez mikhoonim", "wrong": "Haafez mikhoonam", "why": "-im is we. -am is I." }
+      ]
+    },
+    {
+      "id": "u28l2",
+      "title": "Ramadan, Eid and Muharram",
+      "intro": "Ramazaan is the month of fasting. Sahari is the meal before dawn, eftaar the meal at sunset. These dates move each year with the Islamic calendar.",
+      "teach": ["ramazaan", "rooze", "eftaar", "sahari", "eyd-e-fetr", "mohharam", "aashoora"],
+      "sentences": [
+        { "id": "u28l2s1", "rom": "Ramazaan mobaarak.", "en": "Blessed Ramadan.", "fa": "رمضان مبارک." },
+        { "id": "u28l2s2", "rom": "Rooze migiram.", "en": "I'm fasting.", "fa": "روزه میگیرم.", "faAccept": ["روزه می‌گیرم"] },
+        { "id": "u28l2s3", "rom": "Eftaar saat chand-e?", "en": "What time is eftaar?", "fa": "افطار ساعت چنده؟", "faAccept": ["افطار ساعت چند است؟"] },
+        { "id": "u28l2s4", "rom": "Sahari mikhoram.", "en": "I'll have sahari.", "fa": "سحری میخورم.", "faAccept": ["سحری می‌خورم"] },
+        { "id": "u28l2s5", "rom": "Eyd-e fetr mobaarak.", "en": "Happy Eid al-Fitr.", "fa": "عید فطر مبارک." },
+        { "id": "u28l2s6", "rom": "Mohharam shoroo shod.", "en": "Muharram has begun.", "fa": "محرم شروع شد." },
+        { "id": "u28l2s7", "rom": "Aashoora ta'tili-e.", "en": "Ashura is a public holiday.", "fa": "عاشورا تعطیله.", "faAccept": ["عاشورا تعطیل است"] }
+      ],
+      "contrasts": [
+        { "prompt": "Say \"I'm fasting\".", "right": "Rooze migiram", "wrong": "Rooze mikhoram", "why": "You take a fast: migiram. Mikhoram is I eat." }
+      ]
+    },
+    {
+      "id": "u28l3",
+      "title": "Weddings",
+      "intro": "Aroosi is the wedding, aghd the marriage contract. Tabrik migam is I congratulate you. Aroosi mobaarak is the greeting.",
+      "teach": ["aroosi", "aghd", "jashn", "maraasem", "tabrik", "sofre-ye-aghd", "aarezoo"],
+      "sentences": [
+        { "id": "u28l3s1", "rom": "Aroosi mobaarak!", "en": "Congratulations on the wedding!", "fa": "عروسی مبارک!" },
+        { "id": "u28l3s2", "rom": "Aghd saat chand-e?", "en": "What time is the aghd?", "fa": "عقد ساعت چنده؟", "faAccept": ["عقد ساعت چند است؟"] },
+        { "id": "u28l3s3", "rom": "Jashn ghashang bood.", "en": "The celebration was lovely.", "fa": "جشن قشنگ بود." },
+        { "id": "u28l3s4", "rom": "Maraasem shoroo shod.", "en": "The ceremony has begun.", "fa": "مراسم شروع شد." },
+        { "id": "u28l3s5", "rom": "Tabrik migam.", "en": "I congratulate you.", "fa": "تبریک میگم.", "faAccept": ["تبریک می‌گم", "تبریک می‌گویم"] },
+        { "id": "u28l3s6", "rom": "Sofre-ye aghd ghashang-e.", "en": "The aghd spread is lovely.", "fa": "سفره‌ی عقد قشنگه.", "faAccept": ["سفره عقد قشنگ است"] },
+        { "id": "u28l3s7", "rom": "Aarezoo mikonam khoshbakht baashin.", "en": "I wish you happiness.", "fa": "آرزو میکنم خوشبخت باشین.", "faAccept": ["آرزو می‌کنم خوشبخت باشید"] }
+      ],
+      "contrasts": [
+        { "prompt": "Say \"I congratulate you\".", "right": "Tabrik migam", "wrong": "Tabrik daaram", "why": "You say it: migam. Daaram would mean I have it." }
+      ]
+    },
+    {
+      "id": "u28l4",
+      "title": "Birthdays and babies",
+      "intro": "Tavallodet mobaarak with friends, tavallodetoon mobaarak with elders. Mobaarak baashe is the short congratulation for a baby, a home, a good result.",
+      "teach": ["tavallod", "kook", "saalgard", "ezdevaaj", "nozaad", "tavallodet-mobaarak", "mobaarak-baashe"],
+      "sentences": [
+        { "id": "u28l4s1", "rom": "Tavallodet mobaarak!", "en": "Happy birthday! (informal)", "fa": "تولدت مبارک!" },
+        { "id": "u28l4s2", "rom": "Tavallod-e shomaa key-e?", "en": "When is your birthday?", "fa": "تولد شما کیه؟", "faAccept": ["تولد شما کی است؟"] },
+        { "id": "u28l4s3", "rom": "Kook khoshmaze-s.", "en": "The cake is delicious.", "fa": "کیک خوشمزه‌ست.", "faAccept": ["کیک خوشمزه است"] },
+        { "id": "u28l4s4", "rom": "Saalgard-e ezdevaaj mobaarak.", "en": "Happy wedding anniversary.", "fa": "سالگرد ازدواج مبارک." },
+        { "id": "u28l4s5", "rom": "Nozaad saalem-e.", "en": "The newborn is healthy.", "fa": "نوزاد سالمه.", "faAccept": ["نوزاد سالم است"] },
+        { "id": "u28l4s6", "rom": "Mobaarak baashe!", "en": "Congratulations!", "fa": "مبارک باشه!", "faAccept": ["مبارک باشد!"] },
+        { "id": "u28l4s7", "rom": "Jashn-e tavallod daarim.", "en": "We're having a birthday party.", "fa": "جشن تولد داریم." }
+      ],
+      "contrasts": [
+        { "prompt": "Wish an elder happy birthday.", "right": "Tavallodetoon mobaarak", "wrong": "Tavallodet mobaarak", "why": "-et is informal. With elders, -etoon." }
+      ]
+    },
+    {
+      "id": "u28l5",
+      "title": "After a good gathering",
+      "intro": "Khosh gozasht is we had a lovely time. Dowr-e ham is all together. Aks migirim is we take a photo. Khaaterat are memories.",
+      "teach": ["mehmoondaari", "dowr-e-ham", "khosh-gozasht", "khaaterat", "yaadgaari", "aks", "khande"],
+      "sentences": [
+        { "id": "u28l5s1", "rom": "Khosh gozasht!", "en": "We had a lovely time!", "fa": "خوش گذشت!", "faAccept": ["خوش‌گذشت!"] },
+        { "id": "u28l5s2", "rom": "Mehmoondaari khoob bood.", "en": "The hospitality was wonderful.", "fa": "مهمون‌داری خوب بود.", "faAccept": ["مهمان‌داری خوب بود", "مهمان داری خوب بود"] },
+        { "id": "u28l5s3", "rom": "Dowr-e ham budim.", "en": "We were all together.", "fa": "دور هم بودیم.", "faAccept": ["دورهم بودیم"] },
+        { "id": "u28l5s4", "rom": "Khaaterat khoob daaram.", "en": "I have lovely memories.", "fa": "خاطرات خوب دارم." },
+        { "id": "u28l5s5", "rom": "Yaadgaari baraatoon.", "en": "A keepsake for you.", "fa": "یادگاری براتون.", "faAccept": ["یادگاری برایتان"] },
+        { "id": "u28l5s6", "rom": "Aks migirim.", "en": "We're taking a photo.", "fa": "عکس میگیریم.", "faAccept": ["عکس می‌گیریم"] },
+        { "id": "u28l5s7", "rom": "Kheli khande kardim.", "en": "We laughed a lot.", "fa": "خیلی خنده کردیم." }
+      ],
+      "contrasts": [
+        { "prompt": "Say \"we had a lovely time\".", "right": "Khosh gozasht", "wrong": "Khosh gozashtam", "why": "It passed pleasantly. There's no personal ending." }
+      ]
+    }
+  ],
+
+  "dialogues": [
+    {
+      "id": "rp-yalda-night",
+      "title": "Yalda night",
+      "scene": "It's Yalda night. The family is together with a bowl of pomegranates and a book of Hafez.",
+      "level": "u28l5",
+      "nodes": [
+        { "id": "start", "t": "narr", "text": "It's Yalda night. The family sits together with a bowl of pomegranates and a book of Hafez.", "next": "h1" },
+        { "id": "h1", "t": "host", "rom": "Shab-e yaldaa mobaarak! Anaar bokhorin.", "en": "Happy Yalda night! Please, have some pomegranate.", "fa": "شب یلدا مبارک! انار بخورین.", "next": "c1" },
+        {
+          "id": "c1",
+          "t": "choose",
+          "prompt": "Greet her back.",
+          "options": [
+            { "rom": "Yaldaatoon mobaarak! Mersi.", "grade": "best", "say": "Right. The Yalda greeting, with -toon for politeness." },
+            { "rom": "Mersi.", "grade": "ok", "say": "Fine. Returning the greeting is warmer." },
+            { "rom": "Eydetoon mobaarak.", "grade": "bad", "say": "That's the Nowruz and Eid greeting. For Yalda, yaldaatoon mobaarak." }
+          ],
+          "next": "h2"
+        },
+        { "id": "h2", "t": "host", "rom": "Haafez mikhoonim. Shomaa faal migirin?", "en": "We're reading Hafez. Would you like to take a fortune?", "fa": "حافظ میخونیم. شما فال میگیرین؟", "next": "t1" },
+        {
+          "id": "t1",
+          "t": "type",
+          "prompt": "Say yes, you'll take one.",
+          "target": "Baleh, faal migiram.",
+          "accept": ["Aare, faal migiram", "Faal migiram"],
+          "en": "Yes, I'll take a fortune.",
+          "fa": "بله، فال میگیرم.",
+          "faAccept": ["آره، فال میگیرم", "فال میگیرم", "بله، فال می‌گیرم"],
+          "hint": "baleh + faal + migiram",
+          "traps": [{ "wrong": "migirin", "why": "Migirin is you take. About yourself: migiram." }],
+          "next": "h3"
+        },
+        { "id": "h3", "t": "host", "rom": "Shab tolaani-e. Anaar bishtar befarmaayin.", "en": "The night is long. Have more pomegranate.", "fa": "شب طولانیه. انار بیشتر بفرمایین.", "next": "c2" },
+        {
+          "id": "c2",
+          "t": "choose",
+          "prompt": "Take a little more.",
+          "options": [
+            { "rom": "Mersi, ye kam.", "grade": "best", "say": "Right. Thanks, a little." },
+            { "rom": "Bas-e, mersi.", "grade": "ok", "say": "A polite no, but expect it to be offered again." },
+            { "rom": "Khodaahaafez.", "grade": "bad", "say": "That's goodbye. The night is long, you've only just started." }
+          ],
+          "next": "end"
+        },
+        { "id": "end", "t": "end", "text": "You greeted the night, took a fortune and a little more fruit. A good Yalda." }
+      ]
+    },
+    {
+      "id": "rp-wedding-invite",
+      "title": "A wedding invitation",
+      "scene": "Your cousin is getting married and invites you.",
+      "level": "u28l3",
+      "nodes": [
+        { "id": "start", "t": "narr", "text": "Your cousin comes over, beaming, with an envelope.", "next": "h1" },
+        { "id": "h1", "t": "host", "rom": "Aroosi-ye man jome-s. Davat hastin.", "en": "My wedding is on Friday. You're invited.", "fa": "عروسی من جمعه‌ست. دعوت هستین.", "next": "c1" },
+        {
+          "id": "c1",
+          "t": "choose",
+          "prompt": "Congratulate her.",
+          "options": [
+            { "rom": "Tabrik migam! Aroosi mobaarak!", "grade": "best", "say": "Right. I congratulate you, and the wedding greeting." },
+            { "rom": "Mobaarak baashe!", "grade": "ok", "say": "Fine. A short congratulation works too." },
+            { "rom": "Tavallodet mobaarak!", "grade": "bad", "say": "That's happy birthday. For a wedding, aroosi mobaarak." }
+          ],
+          "next": "h2"
+        },
+        { "id": "h2", "t": "host", "rom": "Mersi! Aghd saat chahaar-e. Mehmooni saat haft.", "en": "Thank you! The aghd is at four. The party is at seven.", "fa": "مرسی! عقد ساعت چهاره. مهمونی ساعت هفت.", "next": "t1" },
+        {
+          "id": "t1",
+          "t": "type",
+          "prompt": "Say you'll come to the party at seven.",
+          "target": "Saat haft miyaam.",
+          "accept": ["Hatman saat haft miyaam", "Man saat haft miyaam"],
+          "en": "I'll come at seven.",
+          "fa": "ساعت هفت میام.",
+          "faAccept": ["حتما ساعت هفت میام", "من ساعت هفت میام", "ساعت هفت می‌ام"],
+          "hint": "saat + haft + miyaam",
+          "traps": [{ "wrong": "miyaayin", "why": "Miyaayin is you, polite. About yourself: miyaam." }],
+          "next": "h3"
+        },
+        { "id": "h3", "t": "host", "rom": "Khoshhaalam! Pas jome.", "en": "I'm so glad! See you Friday, then.", "fa": "خوشحالم! پس جمعه.", "next": "c2" },
+        {
+          "id": "c2",
+          "t": "choose",
+          "prompt": "Say you're looking forward to it.",
+          "options": [
+            { "rom": "Montazer-am. Mobaarak baashe!", "grade": "best", "say": "Right. I'm looking forward to it. Congratulations." },
+            { "rom": "Montazer-in.", "grade": "bad", "say": "Montazer-in is you are waiting. About yourself: montazer-am." },
+            { "rom": "Khodaahaafez.", "grade": "ok", "say": "A polite goodbye, but you could also say you're looking forward to it." }
+          ],
+          "next": "end"
+        },
+        { "id": "end", "t": "end", "text": "You congratulated her, confirmed the time and said you'd be there. The invitation is accepted." }
+      ]
+    }
+  ]
+}

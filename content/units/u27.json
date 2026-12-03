@@ -1,0 +1,249 @@
+{
+  "id": "u27",
+  "title": "Nowruz",
+  "blurb": "The Persian new year: the greetings, the haft-sin table, the visits, the gifts and the special foods.",
+  "review": true,
+  "grammar": [
+    {
+      "id": "g-nowruz-greeting",
+      "title": "Nowruz greetings and the reply",
+      "body": "Nowruz, the Persian new year, begins at the spring equinox, around 20 March. For days afterwards families visit each other.\n\nThe greeting is *Eydetoon mobaarak* (happy new year to you) or *Saal-e now mobaarak*. The usual reply is *Sad saal be in saalhaa* (may we see a hundred more such years).\n\nThe first two weeks are for *eyd-didani*, visiting relatives. The youngest visit the oldest first, and children often receive *eydi*, a small gift of money.\n\nThe thirteenth day is *sizdah-be-dar*, spent outdoors, usually with a picnic."
+    },
+    {
+      "id": "g-haft-sin",
+      "title": "The haft-sin table",
+      "body": "The *sofre-ye haft-sin* is a table set with seven items whose names begin with the letter *sin*. The usual seven are *sabze* (sprouts), *samanu* (a sweet pudding), *senjed* (dried berries), *sir* (garlic), *sib* (apple), *somaagh* (sumac) and *serkeh* (vinegar). A *sekke* (coin) is often added.\n\nOther things sit on the table too: a mirror (*aayene*), candles (*sham*), a hyacinth (*sombol*), painted eggs (*tokhm-morgh-e rangi*) and a goldfish (*mahi-ghermez*).\n\nDon't mix up *sabze* (the sprouts) with *sabzi* (fresh herbs). One letter, two quite different things."
+    }
+  ],
+  "items": {
+    "nowruz": { "rom": "nowruz", "en": "Nowruz, the Persian new year", "fa": "نوروز" },
+    "eyd": { "rom": "eyd", "en": "festival, holiday (especially Nowruz)", "fa": "عید", "note": "People say *eyd* for Nowruz, as in *eydetoon mobaarak*." },
+    "now": { "rom": "now", "en": "new (in \"new year\")", "fa": "نو", "note": "Used in *saal-e now* (new year)." },
+    "eydetoon-mobaarak": { "rom": "eydetoon mobaarak", "en": "happy new year (to you)", "fa": "عیدتون مبارک", "faAccept": ["عیدتان مبارک"], "register": "polite" },
+    "saal-e-now-mobaarak": { "rom": "saal-e now mobaarak", "en": "happy new year", "fa": "سال نو مبارک" },
+    "sad-saal-be-in-saalhaa": { "rom": "sad saal be in saalhaa", "en": "a hundred more years like this (the reply)", "fa": "صد سال به این سال‌ها", "faAccept": ["صد سال به این سالها", "صد سال به این سال ها"], "note": "The standard reply to a new year greeting." },
+    "eyd-didani": { "rom": "eyd-didani", "en": "new year visiting", "fa": "عید دیدنی", "faAccept": ["عیددیدنی"] },
+
+    "sabze": { "rom": "sabze", "en": "sprouts (on the haft-sin table)", "fa": "سبزه", "note": "Not to be mixed up with *sabzi* (fresh herbs)." },
+    "samanu": { "rom": "samanu", "en": "samanu (sweet wheat pudding)", "fa": "سمنو" },
+    "senjed": { "rom": "senjed", "en": "senjed (dried oleaster berries)", "fa": "سنجد" },
+    "sir": { "rom": "sir", "en": "garlic", "fa": "سیر", "note": "Also means \"full\" in *sir shodam*. Context tells you which." },
+    "somaagh": { "rom": "somaagh", "en": "sumac", "fa": "سماق" },
+    "serkeh": { "rom": "serkeh", "en": "vinegar", "fa": "سرکه" },
+    "sekke": { "rom": "sekke", "en": "coin", "fa": "سکه" },
+
+    "aayene": { "rom": "aayene", "en": "mirror", "fa": "آینه" },
+    "sham": { "rom": "sham", "en": "candle", "fa": "شمع", "note": "Written *sham'*." },
+    "sombol": { "rom": "sombol", "en": "hyacinth", "fa": "سنبل" },
+    "tokhm-morgh": { "rom": "tokhm-morgh", "en": "egg", "fa": "تخم مرغ", "faAccept": ["تخم‌مرغ", "تخممرغ"] },
+    "mahi-ghermez": { "rom": "mahi-ghermez", "en": "goldfish", "fa": "ماهی قرمز", "faAccept": ["ماهی‌قرمز", "ماهیقرمز"], "note": "Literally \"red fish\"." },
+    "haft-sin": { "rom": "haft-sin", "en": "haft-sin (the seven-s table)", "fa": "هفت سین", "faAccept": ["هفت‌سین", "هفتسین"] },
+    "rangi": { "rom": "rangi", "en": "coloured", "fa": "رنگی" },
+
+    "eydi": { "rom": "eydi", "en": "new year gift (usually money)", "fa": "عیدی" },
+    "aajil": { "rom": "aajil", "en": "mixed nuts and dried fruit", "fa": "آجیل", "note": "Always on the table at Nowruz." },
+    "kookoo-sabzi": { "rom": "kookoo-sabzi", "en": "herb frittata", "fa": "کوکو سبزی", "faAccept": ["کوکوسبزی", "کوکو‌سبزی"] },
+    "sabzi-polo": { "rom": "sabzi-polo", "en": "herb rice (the Nowruz dish)", "fa": "سبزی پلو", "faAccept": ["سبزی‌پلو", "سبزیپلو"], "note": "Traditionally served with fish on new year's eve." },
+    "saal-tahvil": { "rom": "saal-tahvil", "en": "the moment the new year begins", "fa": "سال تحویل", "faAccept": ["سال‌تحویل"] },
+    "chaharshanbe-suri": { "rom": "chaharshanbe-suri", "en": "the fire festival (last Tuesday evening before Nowruz)", "fa": "چهارشنبه سوری", "faAccept": ["چهارشنبه‌سوری", "چهارشنبهسوری"] },
+    "sizdah-be-dar": { "rom": "sizdah-be-dar", "en": "the 13th day, spent outdoors", "fa": "سیزده به در", "faAccept": ["سیزده‌به‌در", "سیزده بدر", "سیزدهبهدر"] },
+
+    "khaane-tekaani": { "rom": "khaane-tekaani", "en": "spring cleaning", "fa": "خونه تکونی", "faAccept": ["خانه‌تکانی", "خانه تکانی", "خونه‌تکونی"], "note": "The big clean before Nowruz. Written *khaane-tekaani*, spoken *khoone-tekooni*." },
+    "bazdid": { "rom": "bazdid", "en": "visit, a return visit", "fa": "بازدید" },
+    "taaze": { "rom": "taaze", "en": "fresh, new", "fa": "تازه" },
+    "bozorgtar": { "rom": "bozorgtar", "en": "elder, older person", "fa": "بزرگتر", "faAccept": ["بزرگ‌تر", "بزرگ تر"], "note": "The elders are visited first." },
+    "kuchaktar": { "rom": "kuchaktar", "en": "younger person", "fa": "کوچکتر", "faAccept": ["کوچک‌تر", "کوچک تر", "کوچیکتر"] },
+    "omidvaaram": { "rom": "omidvaaram", "en": "I hope", "fa": "امیدوارم" },
+    "baraakat": { "rom": "baraakat", "en": "abundance, blessing", "fa": "برکت" }
+  },
+
+  "lessons": [
+    {
+      "id": "u27l1",
+      "title": "Happy new year",
+      "intro": "Nowruz begins at the spring equinox. The greeting is eydetoon mobaarak, and the reply is sad saal be in saalhaa.",
+      "teach": ["nowruz", "eyd", "now", "eydetoon-mobaarak", "saal-e-now-mobaarak", "sad-saal-be-in-saalhaa", "eyd-didani"],
+      "sentences": [
+        { "id": "u27l1s1", "rom": "Nowruz mobaarak!", "en": "Happy Nowruz!", "fa": "نوروز مبارک!" },
+        { "id": "u27l1s2", "rom": "Eydetoon mobaarak!", "en": "Happy new year to you!", "fa": "عیدتون مبارک!", "faAccept": ["عیدتان مبارک!"] },
+        { "id": "u27l1s3", "rom": "Saal-e now mobaarak!", "en": "Happy new year!", "fa": "سال نو مبارک!" },
+        { "id": "u27l1s4", "rom": "Sad saal be in saalhaa!", "en": "And a hundred more years like this!", "fa": "صد سال به این سال‌ها!", "faAccept": ["صد سال به این سالها"] },
+        { "id": "u27l1s5", "rom": "Eyd khoob-e.", "en": "The new year is good.", "fa": "عید خوبه.", "faAccept": ["عید خوب است"] },
+        { "id": "u27l1s6", "rom": "Eyd-didani miyaaym.", "en": "We're coming for new year visiting.", "fa": "عید دیدنی میایم.", "faAccept": ["عیددیدنی می‌آییم"] }
+      ],
+      "contrasts": [
+        { "prompt": "Answer \"Eydetoon mobaarak\".", "right": "Sad saal be in saalhaa", "wrong": "Ghaabel nadaare", "why": "Ghaabel nadaare answers thanks. The reply to a new year greeting is sad saal be in saalhaa." }
+      ]
+    },
+    {
+      "id": "u27l2",
+      "title": "The haft-sin: the seven s's",
+      "intro": "Seven things beginning with the letter sin: sabze, samanu, senjed, sir, sib, somaagh, serkeh. Sib you already know. Don't mix up sabze (sprouts) with sabzi (herbs).",
+      "teach": ["sabze", "samanu", "senjed", "sir", "somaagh", "serkeh", "sekke"],
+      "sentences": [
+        { "id": "u27l2s1", "rom": "Sabze ghashang-e.", "en": "The sprouts are lovely.", "fa": "سبزه قشنگه.", "faAccept": ["سبزه قشنگ است"] },
+        { "id": "u27l2s2", "rom": "Samanu khoshmaze-s.", "en": "The samanu is delicious.", "fa": "سمنو خوشمزه‌ست.", "faAccept": ["سمنو خوشمزه است"] },
+        { "id": "u27l2s3", "rom": "Senjed daarin?", "en": "Do you have senjed?", "fa": "سنجد دارین؟", "faAccept": ["سنجد دارید؟"] },
+        { "id": "u27l2s4", "rom": "Sir ham hast.", "en": "There's garlic too.", "fa": "سیر هم هست." },
+        { "id": "u27l2s5", "rom": "Somaagh mikhaam.", "en": "I'd like some sumac.", "fa": "سماق میخوام.", "faAccept": ["سماق می‌خواهم"] },
+        { "id": "u27l2s6", "rom": "Serkeh kojaast?", "en": "Where is the vinegar?", "fa": "سرکه کجاست؟" },
+        { "id": "u27l2s7", "rom": "Sekke baraatoon.", "en": "A coin for you.", "fa": "سکه براتون.", "faAccept": ["سکه برایتان"] }
+      ],
+      "contrasts": [
+        { "prompt": "Name the sprouts on the haft-sin table.", "right": "sabze", "wrong": "sabzi", "why": "Sabze is the sprouts. Sabzi is fresh herbs." }
+      ]
+    },
+    {
+      "id": "u27l3",
+      "title": "On the table",
+      "intro": "A mirror, a candle, a hyacinth, painted eggs and a goldfish. The whole table is the sofre-ye haft-sin.",
+      "teach": ["aayene", "sham", "sombol", "tokhm-morgh", "mahi-ghermez", "haft-sin", "rangi"],
+      "sentences": [
+        { "id": "u27l3s1", "rom": "Aayene ghashang-e.", "en": "The mirror is lovely.", "fa": "آینه قشنگه.", "faAccept": ["آینه قشنگ است"] },
+        { "id": "u27l3s2", "rom": "Sham roshan-e.", "en": "The candle is lit.", "fa": "شمع روشنه.", "faAccept": ["شمع روشن است"] },
+        { "id": "u27l3s3", "rom": "Sombol ghashang-e.", "en": "The hyacinth is lovely.", "fa": "سنبل قشنگه.", "faAccept": ["سنبل قشنگ است"] },
+        { "id": "u27l3s4", "rom": "Tokhm-morgh rangi-e.", "en": "The egg is painted.", "fa": "تخم مرغ رنگیه.", "faAccept": ["تخم‌مرغ رنگی است", "تخم مرغ رنگی است"] },
+        { "id": "u27l3s5", "rom": "Mahi-ghermez kojaast?", "en": "Where is the goldfish?", "fa": "ماهی قرمز کجاست؟", "faAccept": ["ماهی‌قرمز کجاست؟"] },
+        { "id": "u27l3s6", "rom": "Haft-sin ghashang-e.", "en": "The haft-sin is lovely.", "fa": "هفت سین قشنگه.", "faAccept": ["هفت‌سین قشنگ است", "هفت سین قشنگ است"] },
+        { "id": "u27l3s7", "rom": "Sofre-ye haft-sin.", "en": "The haft-sin table.", "fa": "سفره‌ی هفت سین.", "faAccept": ["سفره هفت سین", "سفره‌ی هفت‌سین"] }
+      ],
+      "contrasts": [
+        { "prompt": "Say \"the candle is lit\".", "right": "Sham roshan-e", "wrong": "Sham khaamoosh-e", "why": "Roshan is on. Khaamoosh is off." }
+      ]
+    },
+    {
+      "id": "u27l4",
+      "title": "Food, fire and picnics",
+      "intro": "Eydi is the new year gift. Aajil is the bowl of nuts. Kookoo-sabzi and sabzi-polo are the new year dishes. Chaharshanbe-suri is the fire night and sizdah-be-dar the picnic day.",
+      "teach": ["eydi", "aajil", "kookoo-sabzi", "sabzi-polo", "saal-tahvil", "chaharshanbe-suri", "sizdah-be-dar"],
+      "sentences": [
+        { "id": "u27l4s1", "rom": "Eydi dadam.", "en": "I gave eydi.", "fa": "عیدی دادم." },
+        { "id": "u27l4s2", "rom": "Aajil bokhorin.", "en": "Please, have some nuts.", "fa": "آجیل بخورین.", "faAccept": ["آجیل بخورید"] },
+        { "id": "u27l4s3", "rom": "Kookoo-sabzi khoshmaze-s.", "en": "The herb frittata is delicious.", "fa": "کوکو سبزی خوشمزه‌ست.", "faAccept": ["کوکوسبزی خوشمزه است"] },
+        { "id": "u27l4s4", "rom": "Sabzi-polo mikhoram.", "en": "I'll have the herb rice.", "fa": "سبزی پلو میخورم.", "faAccept": ["سبزی‌پلو می‌خورم"] },
+        { "id": "u27l4s5", "rom": "Saal-tahvil saat chand-e?", "en": "What time is the new year?", "fa": "سال تحویل ساعت چنده؟", "faAccept": ["سال‌تحویل ساعت چنده؟"] },
+        { "id": "u27l4s6", "rom": "Chaharshanbe-suri tu hayaat.", "en": "Fire night in the yard.", "fa": "چهارشنبه سوری تو حیاط.", "faAccept": ["چهارشنبه‌سوری تو حیاط"] },
+        { "id": "u27l4s7", "rom": "Sizdah-be-dar shomaal miram.", "en": "On sizdah-be-dar I'm going north.", "fa": "سیزده به در شمال میرم.", "faAccept": ["سیزده‌به‌در شمال می‌رم"] }
+      ],
+      "contrasts": [
+        { "prompt": "Say \"I gave the new year gift\".", "right": "Eydi dadam", "wrong": "Eydi dadin", "why": "Dadam is I gave. Dadin would be you gave." }
+      ]
+    },
+    {
+      "id": "u27l5",
+      "title": "Elders first, and good wishes",
+      "intro": "Khaane-tekaani is the spring clean before Nowruz. Bozorgtar are visited first, kuchaktar get eydi. Omidvaaram is I hope.",
+      "teach": ["khaane-tekaani", "bazdid", "taaze", "bozorgtar", "kuchaktar", "omidvaaram", "baraakat"],
+      "sentences": [
+        { "id": "u27l5s1", "rom": "Khaane-tekaani mikonam.", "en": "I'm spring cleaning.", "fa": "خونه تکونی میکنم.", "faAccept": ["خانه‌تکانی می‌کنم"] },
+        { "id": "u27l5s2", "rom": "Bazdid miram.", "en": "I'm going visiting.", "fa": "بازدید میرم.", "faAccept": ["بازدید می‌رم"] },
+        { "id": "u27l5s3", "rom": "Mive taaze-s.", "en": "The fruit is fresh.", "fa": "میوه تازه‌ست.", "faAccept": ["میوه تازه است"] },
+        { "id": "u27l5s4", "rom": "Bozorgtar avval.", "en": "Elders first.", "fa": "بزرگتر اول.", "faAccept": ["بزرگ‌تر اول"] },
+        { "id": "u27l5s5", "rom": "Kuchaktar eydi migire.", "en": "The younger ones get eydi.", "fa": "کوچکتر عیدی میگیره.", "faAccept": ["کوچک‌تر عیدی می‌گیرد"] },
+        { "id": "u27l5s6", "rom": "Omidvaaram khoob baashin.", "en": "I hope you're well.", "fa": "امیدوارم خوب باشین.", "faAccept": ["امیدوارم خوب باشید"] },
+        { "id": "u27l5s7", "rom": "Khaane baraakat daare.", "en": "The house has abundance.", "fa": "خونه برکت داره.", "faAccept": ["خانه برکت دارد"] }
+      ],
+      "contrasts": [
+        { "prompt": "Say \"I hope you're well\".", "right": "Omidvaaram khoob baashin", "wrong": "Omidvaaram khoob hastin", "why": "After a hope, the verb takes the baashin form, not hastin." }
+      ]
+    }
+  ],
+
+  "dialogues": [
+    {
+      "id": "rp-nowruz-visit",
+      "title": "Visiting an elder at Nowruz",
+      "scene": "It's the first days of Nowruz. You visit an elderly relative.",
+      "level": "u27l5",
+      "nodes": [
+        { "id": "start", "t": "narr", "text": "It's the first days of Nowruz. You visit an elderly relative and she opens the door.", "next": "h1" },
+        { "id": "h1", "t": "host", "rom": "Salaam! Eydetoon mobaarak! Befarmaayin.", "en": "Hello! Happy new year! Please, come in.", "fa": "سلام! عیدتون مبارک! بفرمایین.", "next": "c1" },
+        {
+          "id": "c1",
+          "t": "choose",
+          "prompt": "Answer the greeting.",
+          "options": [
+            { "rom": "Sad saal be in saalhaa! Saal-e now mobaarak.", "grade": "best", "say": "Right. The reply and your own greeting." },
+            { "rom": "Eydetoon mobaarak.", "grade": "ok", "say": "Also fine. The reply is warmer." },
+            { "rom": "Ghaabel nadaare.", "grade": "bad", "say": "That answers thanks. For a new year greeting: sad saal be in saalhaa." }
+          ],
+          "next": "h2"
+        },
+        { "id": "h2", "t": "host", "rom": "Aajil bokhorin. Sofre-ye haft-sin-o didin?", "en": "Please have some nuts. Have you seen the haft-sin table?", "fa": "آجیل بخورین. سفره‌ی هفت سین رو دیدین؟", "next": "t1" },
+        {
+          "id": "t1",
+          "t": "type",
+          "prompt": "Say it's very beautiful.",
+          "target": "Kheli ghashang-e.",
+          "accept": ["Sofre kheli ghashang-e", "Kheli ghashang-e, mersi"],
+          "en": "It's very beautiful.",
+          "fa": "خیلی قشنگه.",
+          "faAccept": ["سفره خیلی قشنگه", "خیلی قشنگ است"],
+          "hint": "kheli + ghashang-e",
+          "next": "h3"
+        },
+        { "id": "h3", "t": "host", "rom": "Mive ham befarmaayin. Taaze-s.", "en": "Have some fruit too. It's fresh.", "fa": "میوه هم بفرمایین. تازه‌ست.", "next": "c2" },
+        {
+          "id": "c2",
+          "t": "choose",
+          "prompt": "Take a little, politely.",
+          "options": [
+            { "rom": "Mersi, kam, lotfan.", "grade": "best", "say": "Right. Thanks, a little." },
+            { "rom": "Mersi, nemikhaam.", "grade": "ok", "say": "A polite no, but it will probably be offered again." },
+            { "rom": "Khodaahaafez.", "grade": "bad", "say": "That's goodbye. You've only just arrived." }
+          ],
+          "next": "end"
+        },
+        { "id": "end", "t": "end", "text": "You greeted, replied, admired the table and took some fruit. A good first visit of the year." }
+      ]
+    },
+    {
+      "id": "rp-eyd-visit",
+      "title": "A new year visit with a child",
+      "scene": "On the third day of Nowruz you arrive for a visit with a small child.",
+      "level": "u27l4",
+      "nodes": [
+        { "id": "start", "t": "narr", "text": "On the third day of Nowruz you arrive for a visit, with a small child holding your hand.", "next": "h1" },
+        { "id": "h1", "t": "host", "rom": "Salaam! Saal-e now mobaarak! Eydi baraash.", "en": "Hello! Happy new year! Here's eydi for her.", "fa": "سلام! سال نو مبارک! عیدی براش.", "next": "c1" },
+        {
+          "id": "c1",
+          "t": "choose",
+          "prompt": "Thank her on the child's behalf.",
+          "options": [
+            { "rom": "Mersi, ghorbunet. Lotf kardin.", "grade": "best", "say": "Right. Thanks, and you were kind." },
+            { "rom": "Mersi.", "grade": "ok", "say": "Fine. Add a warm word." },
+            { "rom": "Eydi nemikhaam.", "grade": "bad", "say": "That says I don't want the gift. It would be rude to refuse." }
+          ],
+          "next": "h2"
+        },
+        { "id": "h2", "t": "host", "rom": "Shomaa khaane-tekaani kardin?", "en": "Did you do your spring cleaning?", "fa": "شما خونه تکونی کردین؟", "next": "t1" },
+        {
+          "id": "t1",
+          "t": "type",
+          "prompt": "Say yes, you both did.",
+          "target": "Baleh, khaane-tekaani kardim.",
+          "accept": ["Khaane-tekaani kardim", "Aare, kardim"],
+          "en": "Yes, we did the spring cleaning.",
+          "fa": "بله، خونه تکونی کردیم.",
+          "faAccept": ["خونه تکونی کردیم", "بله، خانه‌تکانی کردیم"],
+          "hint": "baleh + khaane-tekaani + kardim",
+          "traps": [{ "wrong": "kardam", "why": "Kardam is I did. For both of you: kardim." }],
+          "next": "h3"
+        },
+        { "id": "h3", "t": "host", "rom": "Aali! Omidvaaram saal-e khoobi baashe.", "en": "Excellent! I hope it's a good year.", "fa": "عالی! امیدوارم سال خوبی باشه.", "next": "c2" },
+        {
+          "id": "c2",
+          "t": "choose",
+          "prompt": "Wish her the same.",
+          "options": [
+            { "rom": "Ghorbunet, shomaa ham.", "grade": "best", "say": "Right. Warm thanks, and you too." },
+            { "rom": "Mersi.", "grade": "ok", "say": "Fine, but the wish deserves one in return." },
+            { "rom": "Khodaahaafez.", "grade": "bad", "say": "That's goodbye. She's just wished you well." }
+          ],
+          "next": "end"
+        },
+        { "id": "end", "t": "end", "text": "You got eydi for the child, said you had cleaned, and wished her the same. Exactly the Nowruz script." }
+      ]
+    }
+  ]
+}

@@ -3,7 +3,7 @@ import { evaluate, isCorrect, sameTokens } from './matcher.js';
 import { buildLesson, buildReview, buildCheckpoint, shuffle } from './exercises.js';
 import { speak, ttsAvailable, ttsDetected, forced, setForced, voiceName, diagnostics } from './tts.js';
 
-const APP_BUILD = '2026-12-03-units-20-25';
+const APP_BUILD = '2026-12-03-units-26-29';
 
 let C; // content
 const $app = document.getElementById('app');

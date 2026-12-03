@@ -1,0 +1,252 @@
+{
+  "id": "u26",
+  "title": "Plans",
+  "blurb": "Say what you intend to do next week and next summer, make arrangements, and promise to let someone know.",
+  "review": true,
+  "grammar": [
+    {
+      "id": "g-future-spoken",
+      "title": "The future in speech: just use the present",
+      "body": "Spoken Farsi rarely uses a separate future tense. The present with *mi-* covers it, and a time word shows when.\n\n- *Fardaa miyaam.* I'll come tomorrow.\n- *Hafte-ye aayande bar-migardam.* I'll be back next week.\n- *Saat haft mirasam.* I'll arrive at seven.\n\nTo say you intend to, use *ghasd daaram* and the be- form from Unit 15: *Ghasd daaram beram shomaal.* I intend to go north.\n\nA softer hedge is *ehtemaalan* (probably) or *inshaallaah* (God willing). Both are very common when you aren't sure."
+    },
+    {
+      "id": "g-seasons-times",
+      "title": "Seasons and parts of a season",
+      "body": "The four seasons are *bahaar* (spring), *tabestaan* (summer), *paayiz* (autumn) and *zemestaan* (winter).\n\n*Avaayel* is the early part and *avaakher* is the late part: *avaayel-e bahaar* (early spring), *avaakher-e tabestaan* (late summer).\n\nMany families go north, to *shomaal*, near the Caspian Sea, in summer. *Kooh* (mountains), *daryaa* (sea) and *jangal* (forest) are the usual choices for a trip."
+    }
+  ],
+  "items": {
+    "barnaame": { "rom": "barnaame", "en": "plan, programme", "fa": "برنامه", "note": "*Barnaame daaram* is I have plans." },
+    "ghasd": { "rom": "ghasd", "en": "intention", "fa": "قصد", "note": "*Ghasd daaram beram* is I intend to go." },
+    "aayande": { "rom": "aayande", "en": "next, coming", "fa": "آینده", "note": "*Hafte-ye aayande* is next week." },
+    "tasmim": { "rom": "tasmim", "en": "decision", "fa": "تصمیم", "note": "*Tasmim gereftam* is I decided." },
+    "ehtemaalan": { "rom": "ehtemaalan", "en": "probably", "fa": "احتمالا", "faAccept": ["احتمالاً"] },
+    "be-zoodi": { "rom": "be zoodi", "en": "soon", "fa": "به زودی", "faAccept": ["بزودی"] },
+    "hadaaghal": { "rom": "hadaaghal", "en": "at least", "fa": "حداقل" },
+
+    "piknik": { "rom": "piknik", "en": "picnic", "fa": "پیکنیک", "faAccept": ["پیک نیک", "پیک‌نیک"] },
+    "didaar": { "rom": "didaar", "en": "meeting, a visit", "fa": "دیدار", "note": "*Khoshhaal-am az didaar-e shomaa* is I'm glad to see you." },
+    "kooh": { "rom": "kooh", "en": "mountain", "fa": "کوه" },
+    "daryaa": { "rom": "daryaa", "en": "sea", "fa": "دریا" },
+    "jangal": { "rom": "jangal", "en": "forest", "fa": "جنگل" },
+    "shomaal": { "rom": "shomaal", "en": "north (the Caspian coast)", "fa": "شمال", "note": "Says \"the north\" and means the green coastal region where families go on holiday." },
+    "gardesh": { "rom": "gardesh", "en": "outing, stroll", "fa": "گردش" },
+
+    "tabestaan": { "rom": "tabestaan", "en": "summer", "fa": "تابستون", "faAccept": ["تابستان"], "note": "Written *taabestaan*, spoken *tabestun*." },
+    "zemestaan": { "rom": "zemestaan", "en": "winter", "fa": "زمستون", "faAccept": ["زمستان"], "note": "Written *zemestaan*, spoken *zemestun*." },
+    "bahaar": { "rom": "bahaar", "en": "spring", "fa": "بهار" },
+    "paayiz": { "rom": "paayiz", "en": "autumn", "fa": "پاییز" },
+    "avaayel": { "rom": "avaayel", "en": "early part of", "fa": "اوایل" },
+    "avaakher": { "rom": "avaakher", "en": "late part of", "fa": "اواخر" },
+    "fasl": { "rom": "fasl", "en": "season, chapter", "fa": "فصل" },
+
+    "bar-migardam": { "rom": "bar-migardam", "en": "I come back", "fa": "برمیگردم", "faAccept": ["بر می‌گردم", "برمی‌گردم", "برمیگردم"] },
+    "mimoonam": { "rom": "mimoonam", "en": "I stay", "fa": "میمونم", "faAccept": ["می‌مونم", "می‌مانم"] },
+    "mirasam": { "rom": "mirasam", "en": "I arrive", "fa": "میرسم", "faAccept": ["می‌رسم"] },
+    "mibaram": { "rom": "mibaram", "en": "I take (away)", "fa": "میبرم", "faAccept": ["می‌برم"] },
+    "miyaaram": { "rom": "miyaaram", "en": "I bring", "fa": "میارم", "faAccept": ["می‌ارم", "می‌آورم", "میآورم"] },
+    "mizaaram": { "rom": "mizaaram", "en": "I put, I leave", "fa": "میذارم", "faAccept": ["می‌ذارم", "می‌گذارم"] },
+    "mifrestam": { "rom": "mifrestam", "en": "I send", "fa": "میفرستم", "faAccept": ["می‌فرستم"] },
+
+    "gharaar-mizaarim": { "rom": "gharaar mizaarim", "en": "we'll arrange it", "fa": "قرار میذاریم", "faAccept": ["قرار می‌ذاریم", "قرار می‌گذاریم"] },
+    "khabar-midam": { "rom": "khabar midam", "en": "I'll let you know", "fa": "خبر میدم", "faAccept": ["خبر می‌دم", "خبر می‌دهم"] },
+    "mowaafegham": { "rom": "mowaafegham", "en": "I agree", "fa": "موافقم" },
+    "yaadaavari": { "rom": "yaadaavari", "en": "reminder", "fa": "یادآوری", "faAccept": ["یاد آوری"] },
+    "pas": { "rom": "pas", "en": "so, then, therefore", "fa": "پس" },
+    "hamraah": { "rom": "hamraah", "en": "along with, together", "fa": "همراه" },
+    "montazer": { "rom": "montazer", "en": "waiting", "fa": "منتظر", "note": "*Montazer-am* is I'm waiting. Said to someone you're looking forward to seeing." }
+  },
+
+  "lessons": [
+    {
+      "id": "u26l1",
+      "title": "I have plans",
+      "intro": "Barnaame daaram is I have plans. Ghasd daaram is I intend to, followed by the be- form. Ehtemaalan is probably.",
+      "teach": ["barnaame", "ghasd", "aayande", "tasmim", "ehtemaalan", "be-zoodi", "hadaaghal"],
+      "sentences": [
+        { "id": "u26l1s1", "rom": "Barnaame daaram.", "en": "I have plans.", "fa": "برنامه دارم." },
+        { "id": "u26l1s2", "rom": "Ghasd daaram beram.", "en": "I intend to go.", "fa": "قصد دارم برم.", "faAccept": ["قصد دارم بروم"] },
+        { "id": "u26l1s3", "rom": "Hafte-ye aayande vaght daaram.", "en": "I'm free next week.", "fa": "هفته‌ی آینده وقت دارم.", "faAccept": ["هفته آینده وقت دارم"] },
+        { "id": "u26l1s4", "rom": "Tasmim gereftam.", "en": "I've decided.", "fa": "تصمیم گرفتم." },
+        { "id": "u26l1s5", "rom": "Ehtemaalan fardaa miyaam.", "en": "I'll probably come tomorrow.", "fa": "احتمالا فردا میام.", "faAccept": ["احتمالاً فردا می‌ام"] },
+        { "id": "u26l1s6", "rom": "Be zoodi miyaam.", "en": "I'll come soon.", "fa": "به زودی میام.", "faAccept": ["بزودی می‌ام"] },
+        { "id": "u26l1s7", "rom": "Hadaaghal ye hafte.", "en": "At least a week.", "fa": "حداقل یه هفته.", "faAccept": ["حداقل یک هفته"] }
+      ],
+      "contrasts": [
+        { "prompt": "Say \"I intend to go\".", "right": "Ghasd daaram beram", "wrong": "Ghasd daaram miram", "why": "After ghasd daaram the second verb uses be-, not mi-." }
+      ]
+    },
+    {
+      "id": "u26l2",
+      "title": "A trip, a picnic, the north",
+      "intro": "Families go to the shomaal, the green north, in summer. Kooh is mountain, daryaa sea, jangal forest. Gardesh is an outing.",
+      "teach": ["piknik", "didaar", "kooh", "daryaa", "jangal", "shomaal", "gardesh"],
+      "sentences": [
+        { "id": "u26l2s1", "rom": "Maa mikhaaym berim piknik.", "en": "We want to go on a picnic.", "fa": "ما میخوایم بریم پیکنیک.", "faAccept": ["ما می‌خواهیم برویم پیک نیک"] },
+        { "id": "u26l2s2", "rom": "Kheli khoshhaal-am az didaar-e shomaa.", "en": "I'm very glad to see you.", "fa": "خیلی خوشحالم از دیدار شما." },
+        { "id": "u26l2s3", "rom": "Kooh door-e.", "en": "The mountains are far.", "fa": "کوه دوره.", "faAccept": ["کوه دور است"] },
+        { "id": "u26l2s4", "rom": "Daryaa ghashang-e.", "en": "The sea is lovely.", "fa": "دریا قشنگه.", "faAccept": ["دریا قشنگ است"] },
+        { "id": "u26l2s5", "rom": "Jangal sard-e.", "en": "The forest is cold.", "fa": "جنگل سرده.", "faAccept": ["جنگل سرد است"] },
+        { "id": "u26l2s6", "rom": "Shomaal miram.", "en": "I'm going to the north.", "fa": "شمال میرم.", "faAccept": ["شمال می‌رم"] },
+        { "id": "u26l2s7", "rom": "Gardesh miram.", "en": "I'm going for a stroll.", "fa": "گردش میرم.", "faAccept": ["گردش می‌رم"] }
+      ],
+      "contrasts": [
+        { "prompt": "Say \"I'm going to the north\".", "right": "Shomaal miram", "wrong": "Shomaal miyaam", "why": "Miram is go. Miyaam is come." }
+      ]
+    },
+    {
+      "id": "u26l3",
+      "title": "Seasons",
+      "intro": "Bahaar, tabestaan, paayiz, zemestaan. Avaayel is the early part, avaakher the late part: avaakher-e tabestaan is late summer.",
+      "teach": ["tabestaan", "zemestaan", "bahaar", "paayiz", "avaayel", "avaakher", "fasl"],
+      "sentences": [
+        { "id": "u26l3s1", "rom": "Tabestaan garm-e.", "en": "Summer is hot.", "fa": "تابستون گرمه.", "faAccept": ["تابستان گرم است"] },
+        { "id": "u26l3s2", "rom": "Zemestaan sard-e.", "en": "Winter is cold.", "fa": "زمستون سرده.", "faAccept": ["زمستان سرد است"] },
+        { "id": "u26l3s3", "rom": "Bahaar ghashang-e.", "en": "Spring is lovely.", "fa": "بهار قشنگه.", "faAccept": ["بهار قشنگ است"] },
+        { "id": "u26l3s4", "rom": "Paayiz khoob-e.", "en": "Autumn is good.", "fa": "پاییز خوبه.", "faAccept": ["پاییز خوب است"] },
+        { "id": "u26l3s5", "rom": "Avaayel-e bahaar miram.", "en": "I'm going in early spring.", "fa": "اوایل بهار میرم.", "faAccept": ["اوایل بهار می‌رم"] },
+        { "id": "u26l3s6", "rom": "Avaakher-e tabestaan miyaam.", "en": "I'll come in late summer.", "fa": "اواخر تابستون میام.", "faAccept": ["اواخر تابستان می‌ام"] },
+        { "id": "u26l3s7", "rom": "Kodoom fasl?", "en": "Which season?", "fa": "کدوم فصل؟", "faAccept": ["کدام فصل؟"] }
+      ],
+      "contrasts": [
+        { "prompt": "Say \"summer is hot\".", "right": "Tabestaan garm-e", "wrong": "Zemestaan garm-e", "why": "Zemestaan is winter. Tabestaan is summer." }
+      ]
+    },
+    {
+      "id": "u26l4",
+      "title": "I'll come back, I'll bring it",
+      "intro": "Seven verbs for plans in the I form: come back, stay, arrive, take away, bring, put, send. Miyaaram is bring here, mibaram is take away.",
+      "teach": ["bar-migardam", "mimoonam", "mirasam", "mibaram", "miyaaram", "mizaaram", "mifrestam"],
+      "sentences": [
+        { "id": "u26l4s1", "rom": "Fardaa bar-migardam.", "en": "I'll be back tomorrow.", "fa": "فردا برمیگردم.", "faAccept": ["فردا بر می‌گردم", "فردا برمی‌گردم"] },
+        { "id": "u26l4s2", "rom": "Man mimoonam.", "en": "I'm staying.", "fa": "من میمونم.", "faAccept": ["من می‌مونم"] },
+        { "id": "u26l4s3", "rom": "Saat haft mirasam.", "en": "I'll arrive at seven.", "fa": "ساعت هفت میرسم.", "faAccept": ["ساعت هفت می‌رسم"] },
+        { "id": "u26l4s4", "rom": "Man mibaram.", "en": "I'll take it away.", "fa": "من میبرم.", "faAccept": ["من می‌برم"] },
+        { "id": "u26l4s5", "rom": "Man miyaaram.", "en": "I'll bring it.", "fa": "من میارم.", "faAccept": ["من می‌آورم", "من می‌ارم"] },
+        { "id": "u26l4s6", "rom": "Man mizaaram.", "en": "I'll put it down.", "fa": "من میذارم.", "faAccept": ["من می‌ذارم", "من می‌گذارم"] },
+        { "id": "u26l4s7", "rom": "Man mifrestam.", "en": "I'll send it.", "fa": "من میفرستم.", "faAccept": ["من می‌فرستم"] }
+      ],
+      "contrasts": [
+        { "prompt": "Say \"I'll bring it\".", "right": "Miyaaram", "wrong": "Mibaram", "why": "Miyaaram is bring here. Mibaram is take away." }
+      ]
+    },
+    {
+      "id": "u26l5",
+      "title": "Making arrangements",
+      "intro": "Gharaar mizaarim is we'll arrange it. Khabar midam is I'll let you know. Mowaafegham is I agree. Montazer-am is I'm looking forward to it.",
+      "teach": ["gharaar-mizaarim", "khabar-midam", "mowaafegham", "yaadaavari", "pas", "hamraah", "montazer"],
+      "sentences": [
+        { "id": "u26l5s1", "rom": "Gharaar mizaarim.", "en": "We'll arrange it.", "fa": "قرار میذاریم.", "faAccept": ["قرار می‌ذاریم", "قرار می‌گذاریم"] },
+        { "id": "u26l5s2", "rom": "Khabar midam.", "en": "I'll let you know.", "fa": "خبر میدم.", "faAccept": ["خبر می‌دم", "خبر می‌دهم"] },
+        { "id": "u26l5s3", "rom": "Mowaafegham.", "en": "I agree.", "fa": "موافقم." },
+        { "id": "u26l5s4", "rom": "Yaadaavari mikonam.", "en": "I'll remind you.", "fa": "یادآوری میکنم.", "faAccept": ["یادآوری می‌کنم", "یاد آوری می‌کنم"] },
+        { "id": "u26l5s5", "rom": "Pas fardaa shaam.", "en": "So tomorrow evening.", "fa": "پس فردا شام.", "faAccept": ["پس فردا شب"] },
+        { "id": "u26l5s6", "rom": "Hamraah miyaaym.", "en": "We'll come along.", "fa": "همراه میایم.", "faAccept": ["همراه می‌ایم", "همراه می‌آییم"] },
+        { "id": "u26l5s7", "rom": "Montazer-am.", "en": "I'm looking forward to it.", "fa": "منتظرم.", "faAccept": ["منتظر هستم"] }
+      ],
+      "contrasts": [
+        { "prompt": "Say \"I'll let you know\".", "right": "Khabar midam", "wrong": "Khabar daaram", "why": "Khabar daaram is I have news. Khabar midam is I'll give news." }
+      ]
+    }
+  ],
+
+  "dialogues": [
+    {
+      "id": "rp-weekend-plan",
+      "title": "Plans for the weekend",
+      "scene": "A cousin asks about your plans for the weekend.",
+      "level": "u26l5",
+      "nodes": [
+        { "id": "start", "t": "narr", "text": "A cousin catches you in the hall and asks about the weekend.", "next": "h1" },
+        { "id": "h1", "t": "host", "rom": "Aakhar-e hafte barnaame daarin?", "en": "Do you have plans for the weekend?", "fa": "آخر هفته برنامه دارین؟", "next": "c1" },
+        {
+          "id": "c1",
+          "t": "choose",
+          "prompt": "Say yes, you intend to go north.",
+          "options": [
+            { "rom": "Baleh, ghasd daaram beram shomaal.", "grade": "best", "say": "Right. Ghasd daaram plus the be- form." },
+            { "rom": "Baleh, ghasd daaram miram shomaal.", "grade": "bad", "say": "After ghasd daaram use be-: beram, not miram." },
+            { "rom": "Baleh, ghasd daarin beram shomaal.", "grade": "bad", "say": "Daarin is you. About yourself: daaram." }
+          ],
+          "next": "h2"
+        },
+        { "id": "h2", "t": "host", "rom": "Che khoob! Key bar-migardin?", "en": "How lovely! When will you be back?", "fa": "چه خوب! کی برمیگردین؟", "next": "t1" },
+        {
+          "id": "t1",
+          "t": "type",
+          "prompt": "Say you'll be back on Sunday.",
+          "target": "Yekshanbe bar-migardam.",
+          "accept": ["Man yekshanbe bar-migardam"],
+          "en": "I'll be back on Sunday.",
+          "fa": "یکشنبه برمیگردم.",
+          "faAccept": ["من یکشنبه برمیگردم", "یکشنبه بر می‌گردم"],
+          "hint": "yekshanbe + bar-migardam",
+          "next": "h3"
+        },
+        { "id": "h3", "t": "host", "rom": "Baashe. Khabar midin?", "en": "All right. Will you let me know?", "fa": "باشه. خبر میدین؟", "next": "t2" },
+        {
+          "id": "t2",
+          "t": "type",
+          "prompt": "Say yes, you'll let her know.",
+          "target": "Baleh, khabar midam.",
+          "accept": ["Khabar midam", "Aare, khabar midam"],
+          "en": "Yes, I'll let you know.",
+          "fa": "بله، خبر میدم.",
+          "faAccept": ["خبر میدم", "آره، خبر میدم", "بله، خبر می‌دم"],
+          "hint": "baleh + khabar midam",
+          "traps": [{ "wrong": "midin", "why": "Midin is you give. About yourself: midam." }],
+          "next": "end"
+        },
+        { "id": "end", "t": "end", "text": "You said where you were going, when you'd be back, and that you'd report in. That's a plan." }
+      ]
+    },
+    {
+      "id": "rp-next-visit",
+      "title": "When will you come again?",
+      "scene": "Your aunt wants to know when you'll visit next.",
+      "level": "u26l3",
+      "nodes": [
+        { "id": "start", "t": "narr", "text": "As you leave, your aunt asks when you'll visit again.", "next": "h1" },
+        { "id": "h1", "t": "host", "rom": "Key dobaare miyaayin? Tabestaan yaa zemestaan?", "en": "When will you come again? In summer or winter?", "fa": "کی دوباره میاین؟ تابستون یا زمستون؟", "next": "c1" },
+        {
+          "id": "c1",
+          "t": "choose",
+          "prompt": "Say summer, God willing.",
+          "options": [
+            { "rom": "Tabestaan, inshaallaah.", "grade": "best", "say": "Right. Summer, God willing." },
+            { "rom": "Shaayad tabestaan.", "grade": "ok", "say": "Also fine. Maybe summer." },
+            { "rom": "Zemestaan, inshaallaah.", "grade": "bad", "say": "Zemestaan is winter. You said summer: tabestaan." }
+          ],
+          "next": "h2"
+        },
+        { "id": "h2", "t": "host", "rom": "Khoob! Avaayel-e tabestaan?", "en": "Good! Early summer?", "fa": "خوب! اوایل تابستون؟", "next": "t1" },
+        {
+          "id": "t1",
+          "t": "type",
+          "prompt": "Say no, the end of summer is better.",
+          "target": "Na, avaakher-e tabestaan behtar-e.",
+          "accept": ["Avaakher-e tabestaan behtar-e"],
+          "en": "No, the end of summer is better.",
+          "fa": "نه، اواخر تابستون بهتره.",
+          "faAccept": ["اواخر تابستون بهتره", "نه، اواخر تابستان بهتر است"],
+          "hint": "na + avaakher-e tabestaan + behtar-e",
+          "traps": [{ "wrong": "avaayel", "why": "Avaayel is the early part. You said the end: avaakher." }],
+          "next": "h3"
+        },
+        { "id": "h3", "t": "host", "rom": "Baashe. Montazer-am.", "en": "All right. I'll be waiting.", "fa": "باشه. منتظرم.", "next": "c2" },
+        {
+          "id": "c2",
+          "t": "choose",
+          "prompt": "Answer warmly and say goodbye.",
+          "options": [
+            { "rom": "Ghorbunet. Khodaahaafez.", "grade": "best", "say": "Right. A warm reply and goodbye." },
+            { "rom": "Mersi, khodaahaafez.", "grade": "ok", "say": "Fine. A little plainer." },
+            { "rom": "Ghabul nakonin.", "grade": "bad", "say": "That says don't accept it. It doesn't answer her." }
+          ],
+          "next": "end"
+        },
+        { "id": "end", "t": "end", "text": "You agreed the season, refined it to the end of summer, and left on a warm note." }
+      ]
+    }
+  ]
+}

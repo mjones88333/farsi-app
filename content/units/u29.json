@@ -1,0 +1,250 @@
+{
+  "id": "u29",
+  "title": "Mashhad",
+  "blurb": "The city, the shrine, the pilgrim words, the local food and the nearby places families talk about. Standard spoken Farsi only: no local forms are claimed.",
+  "review": true,
+  "grammar": [
+    {
+      "id": "g-mashhad-note",
+      "title": "About Mashhad, and about this course's Farsi",
+      "body": "Mashhad is a large city in the northeast of Iran, in the province of Khorasan, and one of the most visited pilgrimage cities in the world. The *haram* (shrine) of *Emaam Rezaa*, the eighth Shia imam, sits at its centre.\n\nEvery word in this unit is the standard spoken Farsi used across Iran. Families from Mashhad may pronounce some words differently, or use words of their own. This course doesn't claim to teach any of those. When you hear something you don't recognise, ask what it means and where it comes from. People are usually pleased to be asked.\n\nA word that matters here: *ziyaarat* is pilgrimage. Someone who has been to Mashhad on pilgrimage may be called *Mashti*, a title of respect."
+    },
+    {
+      "id": "g-pilgrim-words",
+      "title": "Pilgrimage, vows and shared food",
+      "body": "A *zaaer* is a pilgrim. A *nazr* is a vow, often to give food to others if something good happens. The food that results is *nazri*, and it is shared with neighbours and visitors. If you are offered it, accept with *ghabul baashe* (may it be accepted).\n\nTo someone who has just returned from the shrine, say *ziyaarat ghabul* (may your pilgrimage be accepted).\n\nA visitor to a holy city brings back a *soghaati*, a small gift for those at home. Typical ones are saffron, prayer beads (*tasbih*) and prayer clay (*mohr*).\n\nBehave with respect around anything religious, and follow the family's lead."
+    }
+  ],
+  "items": {
+    "khorasaan": { "rom": "khorasaan", "en": "Khorasan (the northeastern region)", "fa": "خراسان" },
+    "shargh": { "rom": "shargh", "en": "east", "fa": "شرق" },
+    "gharb": { "rom": "gharb", "en": "west", "fa": "غرب" },
+    "jonoob": { "rom": "jonoob", "en": "south", "fa": "جنوب" },
+    "marz": { "rom": "marz", "en": "border", "fa": "مرز" },
+    "paaytakht": { "rom": "paaytakht", "en": "capital city", "fa": "پایتخت" },
+    "ostaan": { "rom": "ostaan", "en": "province", "fa": "استان" },
+
+    "haram": { "rom": "haram", "en": "shrine (the Imam Reza shrine in Mashhad)", "fa": "حرم", "note": "*Haram* means a sacred precinct. In Mashhad it names the shrine of Imam Reza." },
+    "emaam": { "rom": "emaam", "en": "imam", "fa": "امام" },
+    "zarih": { "rom": "zarih", "en": "the enclosure over the tomb", "fa": "ضریح" },
+    "gonbad": { "rom": "gonbad", "en": "dome", "fa": "گنبد" },
+    "saahn": { "rom": "saahn", "en": "courtyard (of a shrine)", "fa": "صحن" },
+    "goldaste": { "rom": "goldaste", "en": "minaret", "fa": "گلدسته" },
+    "zaaer": { "rom": "zaaer", "en": "pilgrim", "fa": "زائر", "note": "Written *zaa'er*." },
+
+    "ziyaarat": { "rom": "ziyaarat", "en": "pilgrimage, a visit to a shrine", "fa": "زیارت" },
+    "mashti": { "rom": "mashti", "en": "Mashti (title of someone who has been to Mashhad)", "fa": "مشتی", "note": "A respectful title for someone who has made the pilgrimage. Also used warmly for a good friend." },
+    "nazr": { "rom": "nazr", "en": "vow, an offering made in thanks", "fa": "نذر" },
+    "nazri": { "rom": "nazri", "en": "food given as a vow", "fa": "نذری" },
+    "tasbih": { "rom": "tasbih", "en": "prayer beads", "fa": "تسبیح" },
+    "sajjaade": { "rom": "sajjaade", "en": "prayer rug", "fa": "سجاده" },
+    "mohr": { "rom": "mohr", "en": "clay tablet for prayer", "fa": "مهر" },
+
+    "sholeh-mashhadi": { "rom": "sholeh mashhadi", "en": "sholeh Mashhadi (a thick, hearty soup)", "fa": "شله مشهدی", "faAccept": ["شله‌مشهدی"], "note": "A classic dish of the city." },
+    "zaafaraan": { "rom": "zaafaraan", "en": "saffron", "fa": "زعفران", "note": "Most of the world's saffron comes from Khorasan." },
+    "shishlik": { "rom": "shishlik", "en": "shishlik (grilled lamb chops)", "fa": "شیشلیک" },
+    "kabaab": { "rom": "kabaab", "en": "kebab", "fa": "کباب" },
+    "sholeh-zard": { "rom": "sholeh-zard", "en": "saffron rice pudding", "fa": "شله زرد", "faAccept": ["شله‌زرد"], "note": "Often given as nazri." },
+    "halim": { "rom": "halim", "en": "halim (a thick wheat and meat porridge)", "fa": "حلیم" },
+    "aab-goosht": { "rom": "aab-goosht", "en": "aab-goosht (a meat and chickpea stew)", "fa": "آبگوشت", "faAccept": ["آب گوشت", "آب‌گوشت"] },
+
+    "ziyaarat-ghabul": { "rom": "ziyaarat ghabul", "en": "may your pilgrimage be accepted", "fa": "زیارت قبول", "note": "Said to someone back from a shrine." },
+    "soghaati": { "rom": "soghaati", "en": "a souvenir gift from a trip", "fa": "سوغاتی" },
+    "moze": { "rom": "moze", "en": "museum", "fa": "موزه" },
+    "ketaabkhaane": { "rom": "ketaabkhaane", "en": "library", "fa": "کتابخونه", "faAccept": ["کتابخانه", "کتاب خونه"], "note": "Written *ketaabkhaane*, spoken *ketaabkhoone*." },
+    "ferdowsi": { "rom": "ferdowsi", "en": "Ferdowsi (the poet)", "fa": "فردوسی", "note": "The poet of the Shahnameh. His tomb is in Tus, near Mashhad." },
+    "toos": { "rom": "toos", "en": "Tus (an ancient city near Mashhad)", "fa": "طوس" },
+    "shaahnaame": { "rom": "shaahnaame", "en": "the Shahnameh (the Book of Kings)", "fa": "شاهنامه", "note": "Iran's national epic, written by Ferdowsi around 1000 years ago." }
+  },
+
+  "lessons": [
+    {
+      "id": "u29l1",
+      "title": "Where is Mashhad?",
+      "intro": "Mashhad is in the northeast, in Khorasan. Shargh is east, gharb west, jonoob south, and shomaal, north, you already know.",
+      "teach": ["khorasaan", "shargh", "gharb", "jonoob", "marz", "paaytakht", "ostaan"],
+      "sentences": [
+        { "id": "u29l1s1", "rom": "Mashhad tu Khorasaan-e.", "en": "Mashhad is in Khorasan.", "fa": "مشهد تو خراسانه.", "faAccept": ["مشهد در خراسان است"] },
+        { "id": "u29l1s2", "rom": "Mashhad shargh-e Iraan-e.", "en": "Mashhad is in the east of Iran.", "fa": "مشهد شرق ایرانه.", "faAccept": ["مشهد شرق ایران است"] },
+        { "id": "u29l1s3", "rom": "Tehraan gharb-e Mashhad-e.", "en": "Tehran is to the west of Mashhad.", "fa": "تهران غرب مشهده.", "faAccept": ["تهران غرب مشهد است"] },
+        { "id": "u29l1s4", "rom": "Shiraaz jonoob-e Iraan-e.", "en": "Shiraz is in the south of Iran.", "fa": "شیراز جنوب ایرانه.", "faAccept": ["شیراز جنوب ایران است"] },
+        { "id": "u29l1s5", "rom": "Marz door-e.", "en": "The border is far.", "fa": "مرز دوره.", "faAccept": ["مرز دور است"] },
+        { "id": "u29l1s6", "rom": "Tehraan paaytakht-e Iraan-e.", "en": "Tehran is the capital of Iran.", "fa": "تهران پایتخت ایرانه.", "faAccept": ["تهران پایتخت ایران است"] },
+        { "id": "u29l1s7", "rom": "Khorasaan ostaan-e bozorg-e.", "en": "Khorasan is a big province.", "fa": "خراسان استان بزرگیه.", "faAccept": ["خراسان استان بزرگی است"] }
+      ],
+      "contrasts": [
+        { "prompt": "Say \"Tehran is the capital\".", "right": "Tehraan paaytakht-e Iraan-e", "wrong": "Mashhad paaytakht-e Iraan-e", "why": "Tehran is the capital. Mashhad is a big city in the east." }
+      ]
+    },
+    {
+      "id": "u29l2",
+      "title": "The shrine",
+      "intro": "The haram of Emaam Rezaa is at the heart of the city. The words below are for talking about it respectfully: dome, courtyard, minaret.",
+      "teach": ["haram", "emaam", "zarih", "gonbad", "saahn", "goldaste", "zaaer"],
+      "sentences": [
+        { "id": "u29l2s1", "rom": "Haram-e Emaam Rezaa.", "en": "The shrine of Imam Reza.", "fa": "حرم امام رضا." },
+        { "id": "u29l2s2", "rom": "Haram kojaast?", "en": "Where is the shrine?", "fa": "حرم کجاست؟" },
+        { "id": "u29l2s3", "rom": "Zarih ghashang-e.", "en": "The tomb enclosure is beautiful.", "fa": "ضریح قشنگه.", "faAccept": ["ضریح قشنگ است"] },
+        { "id": "u29l2s4", "rom": "Gonbad bozorg-e.", "en": "The dome is big.", "fa": "گنبد بزرگه.", "faAccept": ["گنبد بزرگ است"] },
+        { "id": "u29l2s5", "rom": "Saahn por-e.", "en": "The courtyard is full.", "fa": "صحن پره.", "faAccept": ["صحن پر است"] },
+        { "id": "u29l2s6", "rom": "Goldaste ghashang-e.", "en": "The minaret is lovely.", "fa": "گلدسته قشنگه.", "faAccept": ["گلدسته قشنگ است"] },
+        { "id": "u29l2s7", "rom": "Man zaaer hastam.", "en": "I'm a pilgrim.", "fa": "من زائر هستم.", "faAccept": ["من زائرم"] }
+      ],
+      "contrasts": [
+        { "prompt": "Ask where the shrine is.", "right": "Haram kojaast?", "wrong": "Haram kojaa hastin?", "why": "Hastin goes with shomaa. For a thing, kojaast." }
+      ]
+    },
+    {
+      "id": "u29l3",
+      "title": "Pilgrimage and vows",
+      "intro": "Ziyaarat is a pilgrimage. A nazr is a vow, and food given because of one is nazri. A Mashti is someone who has made the trip.",
+      "teach": ["ziyaarat", "mashti", "nazr", "nazri", "tasbih", "sajjaade", "mohr"],
+      "sentences": [
+        { "id": "u29l3s1", "rom": "Ziyaarat miram.", "en": "I'm going on pilgrimage.", "fa": "زیارت میرم.", "faAccept": ["زیارت می‌رم"] },
+        { "id": "u29l3s2", "rom": "Baabaa-bozorg-e man mashti-e.", "en": "My grandfather is a Mashti.", "fa": "بابابزرگ من مشتیه.", "faAccept": ["بابابزرگ من مشتی است"] },
+        { "id": "u29l3s3", "rom": "Nazr kardam.", "en": "I made a vow.", "fa": "نذر کردم." },
+        { "id": "u29l3s4", "rom": "Nazri mikhoram.", "en": "I'll have some of the vow food.", "fa": "نذری میخورم.", "faAccept": ["نذری می‌خورم"] },
+        { "id": "u29l3s5", "rom": "Tasbih daaram.", "en": "I have prayer beads.", "fa": "تسبیح دارم." },
+        { "id": "u29l3s6", "rom": "Sajjaade kojaast?", "en": "Where is the prayer rug?", "fa": "سجاده کجاست؟" },
+        { "id": "u29l3s7", "rom": "Mohr baraatoon miyaaram.", "en": "I'll bring you a prayer tablet.", "fa": "مهر براتون میارم.", "faAccept": ["مهر برایتان می‌آورم"] }
+      ],
+      "contrasts": [
+        { "prompt": "Say \"I made a vow\".", "right": "Nazr kardam", "wrong": "Nazr mikhoram", "why": "Kardam is I did, so I made. Mikhoram is I eat." }
+      ]
+    },
+    {
+      "id": "u29l4",
+      "title": "Food of the region",
+      "intro": "Saffron comes from Khorasan, and sholeh is a classic dish of the city. Sholeh-zard and halim are often nazri.",
+      "teach": ["sholeh-mashhadi", "zaafaraan", "shishlik", "kabaab", "sholeh-zard", "halim", "aab-goosht"],
+      "sentences": [
+        { "id": "u29l4s1", "rom": "Sholeh mashhadi khoshmaze-s.", "en": "The sholeh Mashhadi is delicious.", "fa": "شله مشهدی خوشمزه‌ست.", "faAccept": ["شله مشهدی خوشمزه است"] },
+        { "id": "u29l4s2", "rom": "Zaafaraan gerun-e.", "en": "Saffron is expensive.", "fa": "زعفران گرونه.", "faAccept": ["زعفران گران است"] },
+        { "id": "u29l4s3", "rom": "Shishlik mikhoram.", "en": "I'll have the shishlik.", "fa": "شیشلیک میخورم.", "faAccept": ["شیشلیک می‌خورم"] },
+        { "id": "u29l4s4", "rom": "Kabaab daarin?", "en": "Do you have kebab?", "fa": "کباب دارین؟", "faAccept": ["کباب دارید؟"] },
+        { "id": "u29l4s5", "rom": "Sholeh-zard nazri-e.", "en": "The sholeh-zard is a vow offering.", "fa": "شله زرد نذریه.", "faAccept": ["شله‌زرد نذری است"] },
+        { "id": "u29l4s6", "rom": "Halim mikhaayin?", "en": "Would you like some halim?", "fa": "حلیم میخواین؟", "faAccept": ["حلیم می‌خواهید؟"] },
+        { "id": "u29l4s7", "rom": "Aab-goosht khoshmaze-s.", "en": "The aab-goosht is delicious.", "fa": "آبگوشت خوشمزه‌ست.", "faAccept": ["آبگوشت خوشمزه است"] }
+      ],
+      "contrasts": [
+        { "prompt": "Say \"saffron is expensive\".", "right": "Zaafaraan gerun-e", "wrong": "Zaafaraan arzun-e", "why": "Gerun is expensive. Arzun is cheap." }
+      ]
+    },
+    {
+      "id": "u29l5",
+      "title": "Near Mashhad: Tus and Ferdowsi",
+      "intro": "Ziyaarat ghabul is said to someone back from the shrine. Soghaati is a souvenir. Ferdowsi, the Shahnameh poet, is buried in nearby Toos.",
+      "teach": ["ziyaarat-ghabul", "soghaati", "moze", "ketaabkhaane", "ferdowsi", "toos", "shaahnaame"],
+      "sentences": [
+        { "id": "u29l5s1", "rom": "Ziyaarat ghabul!", "en": "May your pilgrimage be accepted!", "fa": "زیارت قبول!" },
+        { "id": "u29l5s2", "rom": "Soghaati aavordam.", "en": "I brought a souvenir.", "fa": "سوغاتی آوردم." },
+        { "id": "u29l5s3", "rom": "Moze nazdik-e.", "en": "The museum is close.", "fa": "موزه نزدیکه.", "faAccept": ["موزه نزدیک است"] },
+        { "id": "u29l5s4", "rom": "Ketaabkhaane baaz-e.", "en": "The library is open.", "fa": "کتابخونه بازه.", "faAccept": ["کتابخانه باز است"] },
+        { "id": "u29l5s5", "rom": "Ferdowsi shaaer-e Toos-e.", "en": "Ferdowsi is the poet of Tus.", "fa": "فردوسی شاعر طوسه.", "faAccept": ["فردوسی شاعر طوس است"] },
+        { "id": "u29l5s6", "rom": "Shaahnaame mikhoonam.", "en": "I read the Shahnameh.", "fa": "شاهنامه میخونم.", "faAccept": ["شاهنامه می‌خوانم", "شاهنامه می‌خونم"] },
+        { "id": "u29l5s7", "rom": "Toos nazdik-e Mashhad-e.", "en": "Tus is near Mashhad.", "fa": "طوس نزدیک مشهده.", "faAccept": ["طوس نزدیک مشهد است"] }
+      ],
+      "contrasts": [
+        { "prompt": "Say \"I brought a souvenir\".", "right": "Soghaati aavordam", "wrong": "Soghaati miyaaram", "why": "Aavordam is I brought, past. Miyaaram is I'll bring." }
+      ]
+    }
+  ],
+
+  "dialogues": [
+    {
+      "id": "rp-about-mashhad",
+      "title": "Asking about Mashhad",
+      "scene": "An older relative tells you about the city.",
+      "level": "u29l5",
+      "nodes": [
+        { "id": "start", "t": "narr", "text": "An older relative sits next to you and talks about the city she knows.", "next": "h1" },
+        { "id": "h1", "t": "host", "rom": "Man ahl-e Mashhad hastam.", "en": "I'm from Mashhad.", "fa": "من اهل مشهد هستم.", "next": "c1" },
+        {
+          "id": "c1",
+          "t": "choose",
+          "prompt": "Say it's a beautiful city.",
+          "options": [
+            { "rom": "Mashhad kheli ghashang-e!", "grade": "best", "say": "Right. A warm opening." },
+            { "rom": "Mashhad khoobe.", "grade": "ok", "say": "Fine. Kheli ghashang is warmer." },
+            { "rom": "Mashhad kheli kasif-e!", "grade": "bad", "say": "Kasif is dirty. You wanted ghashang, lovely." }
+          ],
+          "next": "h2"
+        },
+        { "id": "h2", "t": "host", "rom": "Haram-e Emaam Rezaa unjaast. Shomaa ziyaarat raftin?", "en": "The shrine of Imam Reza is there. Have you been on a pilgrimage?", "fa": "حرم امام رضا اونجاست. شما زیارت رفتین؟", "next": "t1" },
+        {
+          "id": "t1",
+          "t": "type",
+          "prompt": "Say no, not yet.",
+          "target": "Na, hanuz naraftam.",
+          "accept": ["Hanuz naraftam", "Na, naraftam"],
+          "en": "No, not yet.",
+          "fa": "نه، هنوز نرفتم.",
+          "faAccept": ["هنوز نرفتم", "نه، نرفتم"],
+          "hint": "na + hanuz + naraftam",
+          "traps": [{ "wrong": "naraftin", "why": "Naraftin is you didn't go. About yourself: naraftam." }],
+          "next": "h3"
+        },
+        { "id": "h3", "t": "host", "rom": "Pas hatman berin! Soghaati baraatoon miyaaram.", "en": "Then you must go! I'll bring you a souvenir.", "fa": "پس حتما برین! سوغاتی براتون میارم.", "next": "c2" },
+        {
+          "id": "c2",
+          "t": "choose",
+          "prompt": "Say you'd like to, God willing.",
+          "options": [
+            { "rom": "Inshaallaah, hatman.", "grade": "best", "say": "Right. God willing, definitely." },
+            { "rom": "Mersi, kheli lotf daarin.", "grade": "ok", "say": "A polite thanks, but it doesn't answer her suggestion." },
+            { "rom": "Nemishe, bebakhshin.", "grade": "bad", "say": "That says it's not possible. You haven't ruled it out." }
+          ],
+          "next": "end"
+        },
+        { "id": "end", "t": "end", "text": "You admired the city and said you hoped to visit. That's all it takes to please someone from there." }
+      ]
+    },
+    {
+      "id": "rp-nazri-offer",
+      "title": "Food given as a vow",
+      "scene": "A neighbour brings round a pot of food that was a vow.",
+      "level": "u29l4",
+      "nodes": [
+        { "id": "start", "t": "narr", "text": "A neighbour arrives with a pot of food and offers it to everyone in the room.", "next": "h1" },
+        { "id": "h1", "t": "host", "rom": "Nazri-e! Befarmaayin. Sholeh-zard bokhorin.", "en": "It's a vow offering! Please, have some sholeh-zard.", "fa": "نذریه! بفرمایین. شله زرد بخورین.", "next": "c1" },
+        {
+          "id": "c1",
+          "t": "choose",
+          "prompt": "Accept it respectfully.",
+          "options": [
+            { "rom": "Ghabul baashe. Mersi.", "grade": "best", "say": "Right. May it be accepted, thank you." },
+            { "rom": "Mersi.", "grade": "ok", "say": "Fine. Ghabul baashe is the proper reply." },
+            { "rom": "Mersi, nemikhaam.", "grade": "bad", "say": "Refusing a vow offering would be unkind. Accept a little." }
+          ],
+          "next": "h2"
+        },
+        { "id": "h2", "t": "host", "rom": "Mersi. Halim ham hast.", "en": "Thank you. There's halim too.", "fa": "مرسی. حلیم هم هست.", "next": "t1" },
+        {
+          "id": "t1",
+          "t": "type",
+          "prompt": "Say yes, a little, please.",
+          "target": "Kam, lotfan.",
+          "accept": ["Baleh, kam, lotfan", "Ye kam, lotfan"],
+          "en": "A little, please.",
+          "fa": "کم، لطفا.",
+          "faAccept": ["بله، کم، لطفا", "یه کم، لطفا"],
+          "hint": "kam + lotfan",
+          "next": "h3"
+        },
+        { "id": "h3", "t": "host", "rom": "Befarmaayin. Khoshmaze-s?", "en": "Here you are. Is it good?", "fa": "بفرمایین. خوشمزه‌ست؟", "next": "c2" },
+        {
+          "id": "c2",
+          "t": "choose",
+          "prompt": "Praise it and thank her.",
+          "options": [
+            { "rom": "Kheli khoshmaze-s, dast-e shomaa dard nakone.", "grade": "best", "say": "Right. Praise the food, thank the cook." },
+            { "rom": "Kheli khoshmaze-s.", "grade": "ok", "say": "Fine. Add dast-e shomaa dard nakone for the cook." },
+            { "rom": "Kheli gerun-e.", "grade": "bad", "say": "That says it's expensive. It's a gift." }
+          ],
+          "next": "end"
+        },
+        { "id": "end", "t": "end", "text": "You took the nazri with grace and thanked the cook. That is exactly right." }
+      ]
+    }
+  ]
+}

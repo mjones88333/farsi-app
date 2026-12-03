@@ -19,5 +19,5 @@
     "wrongBranchPerDialogue": { "min": 1 }
   },
 
-  "allowVariants": [["maa", "maah"]]
+  "allowVariants": [["maa", "maah"], ["baar", "bar"], ["shaam", "sham"]]
 }
