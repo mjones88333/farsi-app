@@ -49,13 +49,53 @@ function lev(a, b) {
   return prev[n];
 }
 
+// ---- Farsi script -----------------------------------------------------------
+// The learner may type the answer in Persian script instead of Finglish. Script is only ever
+// graded, never shown. Spacing, ZWNJ, diacritics and Arabic look-alike letters don't matter.
+const FA = /[؀-ۿݐ-ݿ]/;
+export const hasScript = (s) => FA.test(s);
+
+const faTokens = (s) =>
+  s
+    .replace(/[ً-ٰٟۖ-ۭـ]/g, '') // diacritics, tatweel
+    .replace(/[يى]/g, 'ی') // Arabic yeh -> Persian yeh
+    .replace(/ك/g, 'ک') // Arabic kaf -> Persian kaf
+    .replace(/[‌‍‎‏،؛؟٫٬.,!?;:"'«»()\-\s]+/g, ' ')
+    .trim()
+    .split(' ')
+    .filter(Boolean);
+// Written endings and their spoken twins, applied to both sides: hastid/hastin, dastetaan/dastetoon.
+// Keep this list tiny. A fold that merges two real words lets a wrong answer through: an earlier
+// -and/-an fold made the verb nakonad match the command nakon. List other written forms in script-answers.json.
+const faFold = (w) => w.replace(/ید$/, 'ین').replace(/تان$/, 'تون').replace(/شان$/, 'شون').replace(/مان$/, 'مون');
+const faKeys = (s) => {
+  const t = faTokens(s);
+  return { exact: t.join(''), fold: t.map(faFold).join('') };
+};
+
+function evaluateScript(input, target) {
+  const forms = [target.fa, ...(target.faAccept || [])].filter(Boolean);
+  if (!forms.length) return { result: 'wrong', note: 'Farsi script is not set up for this one yet. Type it in Finglish.' };
+  const given = faKeys(input);
+  const std = target.rom.replace(/[.!?\s]+$/, '');
+  const main = faKeys(forms[0]);
+  if (given.exact === main.exact) return { result: 'exact' };
+  for (const f of forms) {
+    const k = faKeys(f);
+    if (given.exact === k.exact || given.fold === k.fold) return { result: 'variant', note: `Accepted. Say it: ${std}.` };
+  }
+  if (main.fold.length >= 4 && lev(given.fold, main.fold) <= 1) return { result: 'near', note: 'Close. Check the spelling.' };
+  return { result: 'wrong' };
+}
+
 /**
- * Grade a typed answer.
+ * Grade a typed answer, in Finglish or in Farsi script.
  * @param input   what the learner typed
- * @param target  { rom, accept?: string[], traps?: {wrong, why}[] }
+ * @param target  { rom, accept?: string[], traps?: {wrong, why}[], fa?: string, faAccept?: string[] }
  * @returns { result: 'exact'|'variant'|'trap'|'near'|'wrong', note?: string }
  */
 export function evaluate(input, target) {
+  if (hasScript(input)) return evaluateScript(input, target);
   const given = keys(input);
   if (!given.exact) return { result: 'wrong' };
   const forms = [target.rom, ...(target.accept || [])];

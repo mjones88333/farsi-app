@@ -114,8 +114,34 @@ for (const f of unitFiles) {
   units.push(rest);
 }
 
+// ---- Farsi-script answers (typed answers in script are graded, never shown) --
+const SCRIPT = path.join(appDir, 'content', 'script-answers.json');
+const scriptAnswers = fs.existsSync(SCRIPT) ? JSON.parse(fs.readFileSync(SCRIPT, 'utf8')) : { items: {}, sentences: {}, nodes: {} };
+for (const [id, list] of Object.entries(scriptAnswers.items || {})) {
+  if (!items[id]) err(`script-answers: unknown item "${id}"`);
+  else items[id].faAccept = list;
+}
+{
+  const allSentences = new Map(units.flatMap((u) => u.lessons.flatMap((l) => (l.sentences || []).map((s) => [s.id, s]))));
+  for (const [id, list] of Object.entries(scriptAnswers.sentences || {})) {
+    if (!allSentences.has(id)) err(`script-answers: unknown sentence "${id}"`);
+    else allSentences.get(id).faAccept = list;
+  }
+  const allNodes = new Map(dialogues.flatMap((d) => d.nodes.map((n) => [`${d.id}/${n.id}`, n])));
+  for (const [key, v] of Object.entries(scriptAnswers.nodes || {})) {
+    const n = allNodes.get(key);
+    if (!n) err(`script-answers: unknown node "${key}"`);
+    else if (n.t !== 'type') err(`script-answers: node "${key}" is not a typed answer`);
+    else {
+      n.fa = v.fa;
+      n.faAccept = v.accept || [];
+    }
+  }
+  for (const d of dialogues) for (const n of d.nodes) if (n.t === 'type' && !n.fa) warn(`dialogue ${d.id}/${n.id}: typed answer has no Farsi-script version in script-answers.json`);
+}
+
 // ---- lint -------------------------------------------------------------------
-const checkRom = (where, s) => {
+const checkRom =(where, s) => {
   if (ARABIC.test(s)) err(`${where}: Persian script in a displayed field`);
   else if (!ROM_OK.test(s)) err(`${where}: unexpected characters in romanization "${s}"`);
 };

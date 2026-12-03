@@ -309,7 +309,7 @@ RENDER.match = (s, api) => {
 };
 
 function typeUI(s, api, { onResult }) {
-  const input = h('input', { class: 'field', type: 'text', autocomplete: 'off', autocapitalize: 'none', autocorrect: 'off', spellcheck: 'false', placeholder: 'Type it in Finglish', 'aria-label': 'Your answer' });
+  const input = h('input', { class: 'field', type: 'text', autocomplete: 'off', autocapitalize: 'none', autocorrect: 'off', spellcheck: 'false', dir: 'auto', placeholder: 'Type in Finglish or Farsi script', 'aria-label': 'Your answer' });
   const check = h('button', { class: 'btn block', id: 'primary', type: 'button', disabled: true, onclick: submit }, 'Check');
   const idk = h('button', { class: 'link', type: 'button', onclick: giveUp }, "I don't know");
   input.addEventListener('input', () => (check.disabled = !input.value.trim()));
@@ -514,7 +514,7 @@ function roleplayScreen(rid) {
 
   function askType(n) {
     const fb = h('div', { class: 'note-line bad', hidden: true });
-    const input = h('input', { class: 'field', style: 'margin-top:8px', type: 'text', autocomplete: 'off', autocapitalize: 'none', autocorrect: 'off', spellcheck: 'false', placeholder: 'Type it in Finglish', 'aria-label': 'Your reply' });
+    const input = h('input', { class: 'field', style: 'margin-top:8px', type: 'text', autocomplete: 'off', autocapitalize: 'none', autocorrect: 'off', spellcheck: 'false', dir: 'auto', placeholder: 'Type in Finglish or Farsi script', 'aria-label': 'Your reply' });
     const check = h('button', { class: 'btn block', type: 'button', style: 'margin-top:10px', disabled: true, onclick: submit }, 'Say it');
     const hint = h('button', { class: 'link', type: 'button', onclick: () => show(`Hint: ${n.hint || n.target}`) }, 'Hint');
     const reveal = h('button', { class: 'link', type: 'button', onclick: () => show(`Answer: ${n.target}`) }, 'Show answer');
@@ -533,7 +533,7 @@ function roleplayScreen(rid) {
     }
     function submit() {
       const val = input.value.trim();
-      const r = evaluate(val, { rom: n.target, accept: n.accept, traps: n.traps });
+      const r = evaluate(val, { rom: n.target, accept: n.accept, traps: n.traps, fa: n.fa, faAccept: n.faAccept });
       const first = !tried.has(n.id);
       if (isCorrect(r)) {
         if (first) {

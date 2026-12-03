@@ -33,6 +33,12 @@ It also warns when a taught word never appears in a sentence or role-play.
 
 The default build is **public**, safe to host and commit. It leaves out the Mistake Log, the Culture notes and tutor remarks about the learner that sit in vault word notes (lines like "He said -e"). `--full` adds them back for private use.
 
+## Typing answers in Farsi script
+
+Typed answers accept Finglish or Farsi script. The app never shows script, it only grades what you type. Script answers come from each word's and sentence's `fa` field, plus extra spellings in `content/script-answers.json` (written forms, the other common spelling, shorter answers). Every typed role-play node needs an entry there, and the build warns if one is missing.
+
+The matcher ignores spacing, ZWNJ, vowel marks and Arabic look-alike letters (ي ك), and treats the -id/-in and -tan/-toon endings as the same. Keep that list tiny: an earlier -and/-an fold made the written *nakonad* match the command *nakon*, which let a truncated answer through. A test now guards that.
+
 ## Checkpoints
 
 A lesson with a `checkpoint` field is a quiz drawn from the covered units: `{ "covers": ["u1"], "size": 12, "pass": 0.8 }`. First-try accuracy decides the pass. A passed checkpoint stays passed.

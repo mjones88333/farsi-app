@@ -51,8 +51,8 @@ function sentMcStep(s, allSentences) {
   return { kind: 'sentmc', sentenceId: s.id, rom: s.rom, fa: s.fa, options, answer: options.indexOf(s.en) };
 }
 
-const typeItem = (it) => ({ kind: 'type', itemId: it.id, prompt: it.en, target: { rom: it.rom, accept: it.accept, traps: it.traps }, fa: it.fa });
-const typeSentence = (s) => ({ kind: 'type', sentenceId: s.id, prompt: s.en, target: { rom: s.rom, accept: s.accept, traps: s.traps }, fa: s.fa });
+const typeItem = (it) => ({ kind: 'type', itemId: it.id, prompt: it.en, target: { rom: it.rom, accept: it.accept, traps: it.traps, fa: it.fa, faAccept: it.faAccept }, fa: it.fa });
+const typeSentence = (s) => ({ kind: 'type', sentenceId: s.id, prompt: s.en, target: { rom: s.rom, accept: s.accept, traps: s.traps, fa: s.fa, faAccept: s.faAccept }, fa: s.fa });
 
 function contrastStep(c) {
   const options = shuffle([c.right, c.wrong]);
