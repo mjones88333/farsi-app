@@ -1,0 +1,250 @@
+{
+  "id": "u36",
+  "title": "Jokes and teasing",
+  "blurb": "Take a joke, give one gently, hear when someone is teasing and when they're serious, and use a few proverbs that every family knows.",
+  "review": true,
+  "grammar": [
+    {
+      "id": "g-tone-teasing",
+      "title": "Teasing and how to take it",
+      "body": "Families tease each other, especially people they like. The tone is warm, the words may sound sharp, and a smile follows.\n\n- *Shookhi kardam* (I was joking) is the usual tail.\n- *Jeddi nagirin* (don't take it seriously) and *eyb nadaare* (no harm done) are what you say to someone who looks hurt.\n- *Naaraahat nashin* means don't be upset. To someone older, *naaraahat nashin* becomes *naaraahat nashin* with a softer tone, or you can say *bebakhshin* first.\n\nA good rule: tease only the people who tease you, and only about small things. Never joke about religion, someone's family loss or their health.\n\n*Bi-adab* (rude) is a serious word. *Khandedaar* (funny) is the compliment you want."
+    },
+    {
+      "id": "g-proverbs",
+      "title": "Three proverbs",
+      "body": "A *zarbolmasal* is a proverb. Families use them to close a conversation or comfort someone.\n\n- *Ghatre ghatre daryaa mishe.* Drop by drop it becomes a river. Small steps add up.\n- *Sabr talkh-e, vali bar-e shirin daare.* Patience is bitter, but its fruit is sweet.\n- *Har che pish biyaad, khosh biyaad.* Whatever comes, welcome. Accept what happens.\n\nA relative may start one and wait for you to finish it. If you can, they will be delighted. If you can't, say *yaani chi?* and they will explain."
+    }
+  ],
+  "items": {
+    "latife": { "rom": "latife", "en": "joke", "fa": "لطیفه" },
+    "mazaah": { "rom": "mazaah", "en": "joking, teasing", "fa": "مزاح", "note": "*Mazaah nakonin* is don't tease." },
+    "tikke": { "rom": "tikke", "en": "a barbed remark, a piece", "fa": "تیکه", "note": "*Tikke andaakht* is he or she made a pointed remark." },
+    "shirin": { "rom": "shirin", "en": "sweet, charming", "fa": "شیرین", "note": "Not to be mixed up with *shirini* (sweets)." },
+    "khandedaar": { "rom": "khandedaar", "en": "funny", "fa": "خنده دار", "faAccept": ["خنده‌دار", "خندهدار"] },
+    "sar-be-sar": { "rom": "sar be sar", "en": "teasingly (as in sar be sar mizaare)", "fa": "سر به سر", "faAccept": ["سربهسر"], "note": "*Sar be sar mizaare* is he or she is teasing." },
+    "bi-adab": { "rom": "bi-adab", "en": "rude, ill-mannered", "fa": "بی ادب", "faAccept": ["بی‌ادب", "بیادب"] },
+
+    "lahn": { "rom": "lahn", "en": "tone (of voice)", "fa": "لحن" },
+    "jeddi": { "rom": "jeddi", "en": "serious", "fa": "جدی", "note": "*Jeddi nagirin* is don't take it seriously." },
+    "naaraahat": { "rom": "naaraahat", "en": "upset, uncomfortable", "fa": "ناراحت", "note": "*Naaraahat nashin* is don't be upset." },
+    "narm": { "rom": "narm", "en": "soft, gentle", "fa": "نرم" },
+    "samimi": { "rom": "samimi", "en": "friendly, close, warm", "fa": "صمیمی" },
+    "rasmi": { "rom": "rasmi", "en": "formal, official", "fa": "رسمی" },
+    "khashen": { "rom": "khashen", "en": "harsh, rough", "fa": "خشن" },
+
+    "zarbolmasal": { "rom": "zarbolmasal", "en": "proverb", "fa": "ضرب المثل", "faAccept": ["ضرب‌المثل", "ضربالمثل"] },
+    "ghatre": { "rom": "ghatre", "en": "a drop", "fa": "قطره" },
+    "talkh": { "rom": "talkh", "en": "bitter", "fa": "تلخ" },
+    "bar": { "rom": "bar", "en": "fruit, result (of effort)", "fa": "بر", "note": "Only in this proverb: *bar-e shirin* is sweet fruit." },
+    "ghatre-ghatre-daryaa-mishe": { "rom": "ghatre ghatre daryaa mishe", "en": "drop by drop it becomes a river", "fa": "قطره قطره دریا میشه", "faAccept": ["قطره قطره دریا می‌شه", "قطره قطره دریا می‌شود"] },
+    "sabr-talkh-e": { "rom": "sabr talkh-e", "en": "patience is bitter", "fa": "صبر تلخه", "faAccept": ["صبر تلخ است"] },
+    "har-che-pish-biyaad": { "rom": "har che pish biyaad", "en": "whatever comes, welcome", "fa": "هر چه پیش بیاد", "faAccept": ["هرچه پیش بیاد", "هر چه پیش بیاید"] },
+
+    "eyb": { "rom": "eyb", "en": "fault, shame", "fa": "عیب", "note": "*Eyb nadaare* is no harm done, it's fine." },
+    "aadat": { "rom": "aadat", "en": "habit", "fa": "عادت" },
+    "bi-khiyaal": { "rom": "bi-khiyaal", "en": "never mind, forget it", "fa": "بی خیال", "faAccept": ["بیخیال", "بی‌خیال"] },
+    "aasoon-begir": { "rom": "aasoon begir", "en": "take it easy", "fa": "آسون بگیر", "faAccept": ["آسان بگیر"], "register": "informal" },
+    "aakhe": { "rom": "aakhe", "en": "but, well, after all (a particle)", "fa": "آخه", "note": "Adds a plea or protest: *Aakhe chera?* But why?" },
+    "delkhosh": { "rom": "delkhosh", "en": "cheerful, happy at heart", "fa": "دلخوش" },
+    "tashvigh": { "rom": "tashvigh", "en": "encouragement, applause", "fa": "تشویق" },
+
+    "khandidam": { "rom": "khandidam", "en": "I laughed", "fa": "خندیدم" },
+    "mikhande": { "rom": "mikhande", "en": "he, she laughs", "fa": "میخنده", "faAccept": ["می‌خنده", "می‌خندد"] },
+    "mikhandan": { "rom": "mikhandan", "en": "they laugh", "fa": "میخندن", "faAccept": ["می‌خندن", "می‌خندند"] },
+    "nakhandin": { "rom": "nakhandin", "en": "don't laugh (polite)", "fa": "نخندین", "faAccept": ["نخندید"], "register": "polite" },
+    "laghab": { "rom": "laghab", "en": "nickname", "fa": "لقب" },
+    "mazze": { "rom": "mazze", "en": "taste, fun, flavour", "fa": "مزه", "note": "*Mazze daare* is it's fun, it has flavour." },
+    "bimazze": { "rom": "bimazze", "en": "flat, tasteless, not funny", "fa": "بی مزه", "faAccept": ["بی‌مزه", "بیمزه"] }
+  },
+
+  "lessons": [
+    {
+      "id": "u36l1",
+      "title": "A joke, a tease",
+      "intro": "Latife is a joke, mazaah teasing. Khandedaar is funny. Bi-adab is rude: the one word you don't want said about you.",
+      "teach": ["latife", "mazaah", "tikke", "shirin", "khandedaar", "sar-be-sar", "bi-adab"],
+      "sentences": [
+        { "id": "u36l1s1", "rom": "Latife daaram.", "en": "I have a joke.", "fa": "لطیفه دارم." },
+        { "id": "u36l1s2", "rom": "Mazaah nakonin.", "en": "Don't tease.", "fa": "مزاح نکنین.", "faAccept": ["مزاح نکنید"] },
+        { "id": "u36l1s3", "rom": "Un tikke andaakht.", "en": "He made a barbed remark. / She made a barbed remark.", "fa": "اون تیکه انداخت.", "faAccept": ["او تیکه انداخت"] },
+        { "id": "u36l1s4", "rom": "Un shirin-e.", "en": "He's charming. / She's charming.", "fa": "اون شیرینه.", "faAccept": ["او شیرین است"] },
+        { "id": "u36l1s5", "rom": "Kheli khandedaar-e.", "en": "It's very funny.", "fa": "خیلی خنده داره.", "faAccept": ["خیلی خنده دار است", "خیلی خنده‌داره"] },
+        { "id": "u36l1s6", "rom": "Sar be sar mizaare.", "en": "He's teasing. / She's teasing.", "fa": "سر به سر میذاره.", "faAccept": ["سربهسر می‌ذاره", "سر به سر می‌گذارد"] },
+        { "id": "u36l1s7", "rom": "Bi-adab nist.", "en": "He isn't rude. / She isn't rude.", "fa": "بی ادب نیست.", "faAccept": ["بی‌ادب نیست"] }
+      ],
+      "contrasts": [
+        { "prompt": "Say \"it's very funny\".", "right": "Kheli khandedaar-e", "wrong": "Kheli khandedaar hastam", "why": "For a thing, -e. Hastam is I am." }
+      ]
+    },
+    {
+      "id": "u36l2",
+      "title": "Tone: warm, formal, serious",
+      "intro": "Jeddi nagirin is don't take it seriously. Naaraahat nashin is don't be upset. Samimi is close and warm, rasmi is formal.",
+      "teach": ["lahn", "jeddi", "naaraahat", "narm", "samimi", "rasmi", "khashen"],
+      "sentences": [
+        { "id": "u36l2s1", "rom": "Lahn-e shomaa khoob-e.", "en": "Your tone is good.", "fa": "لحن شما خوبه.", "faAccept": ["لحن شما خوب است"] },
+        { "id": "u36l2s2", "rom": "Jeddi nagirin.", "en": "Don't take it seriously.", "fa": "جدی نگیرین.", "faAccept": ["جدی نگیرید"] },
+        { "id": "u36l2s3", "rom": "Naaraahat nashin.", "en": "Don't be upset.", "fa": "ناراحت نشین.", "faAccept": ["ناراحت نشید"] },
+        { "id": "u36l2s4", "rom": "Narm harf bezanin.", "en": "Speak gently.", "fa": "نرم حرف بزنین.", "faAccept": ["نرم حرف بزنید"] },
+        { "id": "u36l2s5", "rom": "Samimi hastim.", "en": "We're close.", "fa": "صمیمی هستیم.", "faAccept": ["صمیمی‌ایم"] },
+        { "id": "u36l2s6", "rom": "Rasmi nist.", "en": "It's not formal.", "fa": "رسمی نیست." },
+        { "id": "u36l2s7", "rom": "Khashen harf nazanin.", "en": "Don't speak harshly.", "fa": "خشن حرف نزنین.", "faAccept": ["خشن حرف نزنید"] }
+      ],
+      "contrasts": [
+        { "prompt": "Tell someone not to take it seriously.", "right": "Jeddi nagirin", "wrong": "Jeddi begirin", "why": "Na- makes it negative: don't take it seriously." }
+      ]
+    },
+    {
+      "id": "u36l3",
+      "title": "Three proverbs",
+      "intro": "A zarbolmasal closes a conversation or comforts someone. Three every family knows: ghatre ghatre daryaa mishe, sabr talkh-e, har che pish biyaad khosh biyaad.",
+      "teach": ["zarbolmasal", "ghatre", "talkh", "bar", "ghatre-ghatre-daryaa-mishe", "sabr-talkh-e", "har-che-pish-biyaad"],
+      "sentences": [
+        { "id": "u36l3s1", "rom": "Zarbolmasal-e khoobi-e.", "en": "That's a good proverb.", "fa": "ضرب المثل خوبیه.", "faAccept": ["ضرب‌المثل خوبی است"] },
+        { "id": "u36l3s2", "rom": "In zarbolmasal-o midoonin?", "en": "Do you know this proverb?", "fa": "این ضرب المثل رو میدونین؟", "faAccept": ["این ضرب‌المثل را می‌دانید؟"] },
+        { "id": "u36l3s3", "rom": "Ghatre ghatre daryaa mishe.", "en": "Drop by drop a river forms.", "fa": "قطره قطره دریا میشه.", "faAccept": ["قطره قطره دریا می‌شه"] },
+        { "id": "u36l3s4", "rom": "Ye ghatre aab.", "en": "A drop of water.", "fa": "یه قطره آب.", "faAccept": ["یک قطره آب"] },
+        { "id": "u36l3s5", "rom": "Sabr talkh-e, vali bar-e shirin daare.", "en": "Patience is bitter, but its fruit is sweet.", "fa": "صبر تلخه، ولی بر شیرین داره.", "faAccept": ["صبر تلخ است، ولی بر شیرین دارد", "صبر تلخه، ولی برِ شیرین داره"] },
+        { "id": "u36l3s6", "rom": "Talkh-e.", "en": "It's bitter.", "fa": "تلخه.", "faAccept": ["تلخ است"] },
+        { "id": "u36l3s7", "rom": "Har che pish biyaad, khosh biyaad.", "en": "Whatever comes, welcome.", "fa": "هر چه پیش بیاد، خوش بیاد.", "faAccept": ["هرچه پیش بیاد، خوش بیاد", "هر چه پیش آید، خوش آید"] }
+      ],
+      "contrasts": [
+        { "prompt": "Finish the proverb: ghatre ghatre ...", "right": "daryaa mishe", "wrong": "aab mishe", "why": "Drop by drop, a sea forms: daryaa." }
+      ]
+    },
+    {
+      "id": "u36l4",
+      "title": "It's fine, never mind",
+      "intro": "Eyb nadaare is no harm done. Bi-khiyaal is never mind, aasoon begir is take it easy. Aakhe adds a protest.",
+      "teach": ["eyb", "aadat", "bi-khiyaal", "aasoon-begir", "aakhe", "delkhosh", "tashvigh"],
+      "sentences": [
+        { "id": "u36l4s1", "rom": "Eyb nadaare.", "en": "No harm done.", "fa": "عیب نداره.", "faAccept": ["عیب ندارد"] },
+        { "id": "u36l4s2", "rom": "Aadat-e man-e.", "en": "It's my habit.", "fa": "عادت منه.", "faAccept": ["عادت من است"] },
+        { "id": "u36l4s3", "rom": "Bi-khiyaal!", "en": "Never mind!", "fa": "بی خیال!", "faAccept": ["بیخیال!", "بی‌خیال!"] },
+        { "id": "u36l4s4", "rom": "Aasoon begir.", "en": "Take it easy.", "fa": "آسون بگیر.", "faAccept": ["آسان بگیر"] },
+        { "id": "u36l4s5", "rom": "Aakhe chera?", "en": "But why?", "fa": "آخه چرا؟", "faAccept": ["آخر چرا؟"] },
+        { "id": "u36l4s6", "rom": "Delkhosh-am.", "en": "I'm content.", "fa": "دلخوشم.", "faAccept": ["دلخوش هستم"] },
+        { "id": "u36l4s7", "rom": "Tashvigh kardan.", "en": "They applauded.", "fa": "تشویق کردن.", "faAccept": ["تشویق کردند"] }
+      ],
+      "contrasts": [
+        { "prompt": "Say \"no harm done\".", "right": "Eyb nadaare", "wrong": "Eyb daare", "why": "Nadaare is it doesn't have. Daare says there is a fault." }
+      ]
+    },
+    {
+      "id": "u36l5",
+      "title": "Laughing together",
+      "intro": "Khandidam is I laughed, mikhande is he or she laughs. Mazze daare is it's fun, bimazze-s is it's flat.",
+      "teach": ["khandidam", "mikhande", "mikhandan", "nakhandin", "laghab", "mazze", "bimazze"],
+      "sentences": [
+        { "id": "u36l5s1", "rom": "Khandidam.", "en": "I laughed.", "fa": "خندیدم." },
+        { "id": "u36l5s2", "rom": "Un mikhande.", "en": "He's laughing. / She's laughing.", "fa": "اون میخنده.", "faAccept": ["او می‌خندد"] },
+        { "id": "u36l5s3", "rom": "Unaa mikhandan.", "en": "They're laughing.", "fa": "اونا میخندن.", "faAccept": ["آنها می‌خندند"] },
+        { "id": "u36l5s4", "rom": "Nakhandin.", "en": "Don't laugh.", "fa": "نخندین.", "faAccept": ["نخندید"] },
+        { "id": "u36l5s5", "rom": "Laghab-e man in-e.", "en": "This is my nickname.", "fa": "لقب من اینه.", "faAccept": ["لقب من این است"] },
+        { "id": "u36l5s6", "rom": "Mazze daare.", "en": "It's fun.", "fa": "مزه داره.", "faAccept": ["مزه دارد"] },
+        { "id": "u36l5s7", "rom": "Bimazze-s.", "en": "It's flat.", "fa": "بی مزه‌ست.", "faAccept": ["بی‌مزه است", "بیمزه است"] }
+      ],
+      "contrasts": [
+        { "prompt": "Say \"I laughed\".", "right": "Khandidam", "wrong": "Mikhandam", "why": "Khandidam is past. Mikhandam is I laugh." }
+      ]
+    }
+  ],
+
+  "dialogues": [
+    {
+      "id": "rp-teased",
+      "title": "Teased by an uncle",
+      "scene": "An uncle likes to tease the newcomer at the table.",
+      "level": "u36l5",
+      "nodes": [
+        { "id": "start", "t": "narr", "text": "An uncle likes to tease the newcomer at the table. He gives you a mock-stern look.", "next": "h1" },
+        { "id": "h1", "t": "host", "rom": "Shomaa tanbal-in, na?", "en": "You're lazy, aren't you?", "fa": "شما تنبلین، نه؟", "next": "c1" },
+        {
+          "id": "c1",
+          "t": "choose",
+          "prompt": "Take it with humour.",
+          "options": [
+            { "rom": "Shookhi mikonin! Man kaar mikonam.", "grade": "best", "say": "Right. You're joking! I work. Warm and light." },
+            { "rom": "Baleh, ye kam tanbal-am.", "grade": "ok", "say": "Fine. Agreeing with the tease is also a good way to play along." },
+            { "rom": "Bi-adab-in!", "grade": "bad", "say": "That says you are rude. It turns teasing into an insult." }
+          ],
+          "next": "h2"
+        },
+        { "id": "h2", "t": "host", "rom": "Khandidam! Eyb nadaare.", "en": "I laughed! No harm done.", "fa": "خندیدم! عیب نداره.", "next": "t1" },
+        {
+          "id": "t1",
+          "t": "type",
+          "prompt": "Say you laughed too.",
+          "target": "Man ham khandidam.",
+          "accept": ["Man ham khandidam", "Ham khandidam"],
+          "en": "I laughed too.",
+          "fa": "من هم خندیدم.",
+          "faAccept": ["هم خندیدم", "من هم خندیدم"],
+          "hint": "man + ham + khandidam",
+          "traps": [{ "wrong": "mikhandam", "why": "Mikhandam is I laugh, now. You laughed: khandidam." }],
+          "next": "h3"
+        },
+        { "id": "h3", "t": "host", "rom": "Har che pish biyaad, khosh biyaad!", "en": "Whatever comes, welcome!", "fa": "هر چه پیش بیاد، خوش بیاد!", "next": "c2" },
+        {
+          "id": "c2",
+          "t": "choose",
+          "prompt": "Agree with him.",
+          "options": [
+            { "rom": "Doroost migin!", "grade": "best", "say": "Right. You're right." },
+            { "rom": "Aare.", "grade": "ok", "say": "Fine, a little informal for an uncle." },
+            { "rom": "Ghabul nadaaram.", "grade": "bad", "say": "That says I don't accept that. You've just laughed along." }
+          ],
+          "next": "end"
+        },
+        { "id": "end", "t": "end", "text": "You took the teasing well, said you laughed, and agreed with his proverb. He'll remember it." }
+      ]
+    },
+    {
+      "id": "rp-proverb-game",
+      "title": "Finish the proverb",
+      "scene": "Your grandmother likes to start a proverb and see if you can finish it.",
+      "level": "u36l3",
+      "nodes": [
+        { "id": "start", "t": "narr", "text": "Your grandmother likes to start a proverb and see if you can finish it.", "next": "h1" },
+        { "id": "h1", "t": "host", "rom": "Ghatre ghatre...", "en": "Drop by drop...", "fa": "قطره قطره...", "next": "c1" },
+        {
+          "id": "c1",
+          "t": "choose",
+          "prompt": "Finish it.",
+          "options": [
+            { "rom": "daryaa mishe.", "grade": "best", "say": "Right. Drop by drop, a sea forms." },
+            { "rom": "aab mishe.", "grade": "bad", "say": "That says it becomes water. The proverb ends in daryaa, sea." },
+            { "rom": "shirin mishe.", "grade": "bad", "say": "That says it becomes sweet. The proverb ends in daryaa." }
+          ],
+          "next": "h2"
+        },
+        { "id": "h2", "t": "host", "rom": "Aafarin! Sabr talkh-e, vali bar-e shirin daare.", "en": "Well done! Patience is bitter, but its fruit is sweet.", "fa": "آفرین! صبر تلخه، ولی بر شیرین داره.", "next": "t1" },
+        {
+          "id": "t1",
+          "t": "type",
+          "prompt": "Ask what it means.",
+          "target": "Yaani chi?",
+          "accept": ["Yaani chiye?", "Yaani chi migin?"],
+          "en": "What does it mean?",
+          "fa": "یعنی چی؟",
+          "faAccept": ["یعنی چیه؟", "یعنی چه؟"],
+          "hint": "yaani + chi",
+          "next": "h3"
+        },
+        { "id": "h3", "t": "host", "rom": "Yaani sabr khoobe. Aakharesh shirin mishe.", "en": "It means patience is good. In the end it becomes sweet.", "fa": "یعنی صبر خوبه. آخرش شیرین میشه.", "next": "c2" },
+        {
+          "id": "c2",
+          "t": "choose",
+          "prompt": "Say you understood.",
+          "options": [
+            { "rom": "Fahmidam, mersi.", "grade": "best", "say": "Right. I understood, thanks." },
+            { "rom": "Motevajjeh nashodam.", "grade": "bad", "say": "That says you didn't catch it. She just explained it." },
+            { "rom": "Yaadam raft.", "grade": "bad", "say": "That says I forgot. You've only just heard it." }
+          ],
+          "next": "end"
+        },
+        { "id": "end", "t": "end", "text": "You finished one proverb, asked about another and understood. She'll be pleased." }
+      ]
+    }
+  ]
+}

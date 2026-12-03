@@ -1,0 +1,249 @@
+{
+  "id": "u39",
+  "title": "Big moments",
+  "blurb": "Condolences, congratulations on a new home or a result, a toast, and a short thank-you speech. The set phrases for the moments that matter.",
+  "review": true,
+  "grammar": [
+    {
+      "id": "g-condolence",
+      "title": "When someone has died",
+      "body": "Condolences have their own phrases, and the congratulation words must never be used.\n\n- *Tasliyat migam.* I offer my condolences.\n- *Sartoon salaamat.* May your head be safe. The classic reply.\n- *Khodaa sabr bede.* May God give you patience.\n- *Ham-ghamam.* I share your grief.\n\nFor the person who has died: *Khodaa biyaamorzesh* or *Khodaa rahmat-esh kone* (may God forgive or have mercy on him or her), and *yaad-esh be kheyr* (may their memory be good). The late person is *marhoom*.\n\nDon't mix up *shafaa* (healing) with the dead. *Khodaa shafaa bede* is for the sick. For the dead, *biyaamorzesh*.\n\nA memorial gathering is a *majles*. Dress quietly and say little. Your presence is the message."
+    },
+    {
+      "id": "g-toasts-speeches",
+      "title": "Congratulating, toasting, saying a few words",
+      "body": "For good news use *mobaarak* with the thing: *khaane-ye now mobaarak*, *ghabuli mobaarak* (you passed or were accepted), *movafaghiyat mobaarak* (success).\n\nFor a baby, *ghadam-esh mobaarak* (may their arrival be blessed).\n\nA toast is *be salaamati*, to your health.\n\nA short speech: begin with *azizaan* (dear ones) or *hozzaar-e mohtaram* (respected guests), say what you want to say, and finish with *sepaas* (thanks). Short is better than clever.\n\nTo close with good wishes: *omr-e shomaa tolaani baashe* (may you live long), *tandorosti aarezoo mikonam* (I wish you good health)."
+    }
+  ],
+  "items": {
+    "tasliyat": { "rom": "tasliyat", "en": "condolence", "fa": "تسلیت", "note": "*Tasliyat migam* is the standard words to someone who has lost a person." },
+    "ghamgin": { "rom": "ghamgin", "en": "sad, grieving", "fa": "غمگین" },
+    "fot": { "rom": "fot", "en": "death (of a person)", "fa": "فوت", "note": "*Fot kard* is he or she passed away." },
+    "majles": { "rom": "majles", "en": "memorial gathering", "fa": "مجلس", "note": "Also means a gathering or parliament. Context tells you which." },
+    "rahmat": { "rom": "rahmat", "en": "mercy", "fa": "رحمت" },
+    "sartoon-salaamat": { "rom": "sartoon salaamat", "en": "may your head be safe (the reply to condolences)", "fa": "سرتون سلامت", "faAccept": ["سرتان سلامت"], "register": "polite" },
+    "khodaa-sabr-bede": { "rom": "khodaa sabr bede", "en": "may God give you patience", "fa": "خدا صبر بده", "faAccept": ["خدا صبر بدهد"] },
+
+    "hamdardi": { "rom": "hamdardi", "en": "sympathy", "fa": "همدردی", "faAccept": ["هم دردی"] },
+    "ham-ghamam": { "rom": "ham-ghamam", "en": "I share your grief", "fa": "هم غمم", "faAccept": ["همغمم", "هم‌غمم"] },
+    "tasalli": { "rom": "tasalli", "en": "consolation, comfort", "fa": "تسلی" },
+    "marhoom": { "rom": "marhoom", "en": "the late (a man)", "fa": "مرحوم", "note": "For a woman, *marhoome*." },
+    "khodaa-biyaamorzesh": { "rom": "khodaa biyaamorzesh", "en": "may God forgive him, her", "fa": "خدا بیامرزدش", "faAccept": ["خدا بیامرزش"], "note": "Said about the dead." },
+    "khodaa-rahmatesh-kone": { "rom": "khodaa rahmat-esh kone", "en": "may God have mercy on him, her", "fa": "خدا رحمتش کنه", "faAccept": ["خدا رحمتش کند"], "note": "Said about the dead." },
+    "yaadesh-be-kheyr": { "rom": "yaad-esh be kheyr", "en": "may his, her memory be kept well", "fa": "یادش به خیر", "note": "Also said fondly about a good old time." },
+
+    "movafaghiyat": { "rom": "movafaghiyat", "en": "success", "fa": "موفقیت" },
+    "peyroozi": { "rom": "peyroozi", "en": "victory", "fa": "پیروزی" },
+    "ghabuli": { "rom": "ghabuli", "en": "being accepted, passing (an exam)", "fa": "قبولی", "note": "*Ghabuli mobaarak* is congratulations on getting in." },
+    "faareghottahsil": { "rom": "faareghottahsil", "en": "graduate", "fa": "فارغ التحصیل", "faAccept": ["فارغ‌التحصیل", "فارغالتحصیل"] },
+    "tarfi": { "rom": "tarfi", "en": "promotion", "fa": "ترفیع" },
+    "ghadam-esh-mobaarak": { "rom": "ghadam-esh mobaarak", "en": "welcome the newborn (may their step be blessed)", "fa": "قدمش مبارک", "faAccept": ["قدم‌ش مبارک"], "note": "Said when a baby is born." },
+    "khaane-ye-now": { "rom": "khaane-ye now", "en": "new house", "fa": "خونه ی نو", "faAccept": ["خونه‌ی نو", "خانه نو", "خانه‌ی نو"] },
+
+    "be-salaamati": { "rom": "be salaamati", "en": "to your health! (a toast)", "fa": "به سلامتی" },
+    "sokhanraani": { "rom": "sokhanraani", "en": "speech", "fa": "سخنرانی" },
+    "sokhan": { "rom": "sokhan", "en": "word, speech", "fa": "سخن" },
+    "azizaan": { "rom": "azizaan", "en": "dear ones (to a group)", "fa": "عزیزان" },
+    "hozzaar": { "rom": "hozzaar", "en": "those present, the audience", "fa": "حضار", "note": "*Hozzaar-e mohtaram* is respected guests." },
+    "sepaas": { "rom": "sepaas", "en": "thanks (in a speech)", "fa": "سپاس" },
+    "sepaasgozaar": { "rom": "sepaasgozaar", "en": "grateful", "fa": "سپاسگزار", "note": "*Sepaasgozaar-am* is I'm grateful." },
+
+    "omr": { "rom": "omr", "en": "life, age", "fa": "عمر", "note": "*Omr-e shomaa tolaani baashe* is may you live long." },
+    "ezzat": { "rom": "ezzat", "en": "honour, dignity", "fa": "عزت" },
+    "saadat": { "rom": "saadat", "en": "happiness, good fortune", "fa": "سعادت" },
+    "khoshbakhti": { "rom": "khoshbakhti", "en": "happiness, good luck", "fa": "خوشبختی" },
+    "tandorosti": { "rom": "tandorosti", "en": "good health", "fa": "تندرستی" },
+    "ghadrdaan": { "rom": "ghadrdaan", "en": "appreciative", "fa": "قدردان" },
+    "saalhaa-ye-saal": { "rom": "saalhaa-ye saal", "en": "for many years", "fa": "سال‌های سال", "faAccept": ["سالهای سال", "سال های سال"] }
+  },
+
+  "lessons": [
+    {
+      "id": "u39l1",
+      "title": "Offering condolences",
+      "intro": "For sad news: tasliyat migam. The reply is sartoon salaamat. Never use mobaarak. Khodaa sabr bede is may God give you patience.",
+      "teach": ["tasliyat", "ghamgin", "fot", "majles", "rahmat", "sartoon-salaamat", "khodaa-sabr-bede"],
+      "sentences": [
+        { "id": "u39l1s1", "rom": "Tasliyat migam.", "en": "I offer my condolences.", "fa": "تسلیت میگم.", "faAccept": ["تسلیت می‌گم", "تسلیت می‌گویم"] },
+        { "id": "u39l1s2", "rom": "Kheli ghamgin-am.", "en": "I'm very sad.", "fa": "خیلی غمگینم.", "faAccept": ["خیلی غمگین هستم"] },
+        { "id": "u39l1s3", "rom": "Fot kard.", "en": "He passed away. / She passed away.", "fa": "فوت کرد." },
+        { "id": "u39l1s4", "rom": "Majles saat chand-e?", "en": "What time is the memorial?", "fa": "مجلس ساعت چنده؟", "faAccept": ["مجلس ساعت چند است؟"] },
+        { "id": "u39l1s5", "rom": "Rahmat-e khodaa.", "en": "God's mercy.", "fa": "رحمت خدا." },
+        { "id": "u39l1s6", "rom": "Sartoon salaamat.", "en": "May your head be safe.", "fa": "سرتون سلامت.", "faAccept": ["سرتان سلامت"] },
+        { "id": "u39l1s7", "rom": "Khodaa sabr bede.", "en": "May God give you patience.", "fa": "خدا صبر بده.", "faAccept": ["خدا صبر بدهد"] }
+      ],
+      "contrasts": [
+        { "prompt": "Someone has lost a relative. What do you say?", "right": "Tasliyat migam", "wrong": "Mobaarak baashe", "why": "Mobaarak baashe is a congratulation. For sad news: tasliyat migam." }
+      ]
+    },
+    {
+      "id": "u39l2",
+      "title": "Speaking of the dead",
+      "intro": "For the person who has died: khodaa biyaamorzesh or khodaa rahmat-esh kone. Shafaa is only for the living.",
+      "teach": ["hamdardi", "ham-ghamam", "tasalli", "marhoom", "khodaa-biyaamorzesh", "khodaa-rahmatesh-kone", "yaadesh-be-kheyr"],
+      "sentences": [
+        { "id": "u39l2s1", "rom": "Hamdardi daaram.", "en": "I sympathise.", "fa": "همدردی دارم." },
+        { "id": "u39l2s2", "rom": "Ham-ghamam.", "en": "I share your grief.", "fa": "هم غمم.", "faAccept": ["همغمم"] },
+        { "id": "u39l2s3", "rom": "Tasalli bedin.", "en": "Comfort them.", "fa": "تسلی بدین.", "faAccept": ["تسلی بدهید"] },
+        { "id": "u39l2s4", "rom": "Marhoom khoob bood.", "en": "The late man was good.", "fa": "مرحوم خوب بود." },
+        { "id": "u39l2s5", "rom": "Khodaa biyaamorzesh.", "en": "May God forgive him. / May God forgive her.", "fa": "خدا بیامرزدش.", "faAccept": ["خدا بیامرزش"] },
+        { "id": "u39l2s6", "rom": "Khodaa rahmat-esh kone.", "en": "May God have mercy on him. / May God have mercy on her.", "fa": "خدا رحمتش کنه.", "faAccept": ["خدا رحمتش کند"] },
+        { "id": "u39l2s7", "rom": "Yaad-esh be kheyr.", "en": "May his memory be kept well. / May her memory be kept well.", "fa": "یادش به خیر." }
+      ],
+      "contrasts": [
+        { "prompt": "Say \"may God have mercy on him\", about someone who has died.", "right": "Khodaa rahmat-esh kone", "wrong": "Khodaa shafaa bede", "why": "Shafaa is healing, for the living. For the dead, rahmat or biyaamorzesh." }
+      ]
+    },
+    {
+      "id": "u39l3",
+      "title": "Good news",
+      "intro": "Mobaarak goes with the thing: khaane-ye now mobaarak, ghabuli mobaarak. Ghadam-esh mobaarak is for a newborn.",
+      "teach": ["movafaghiyat", "peyroozi", "ghabuli", "faareghottahsil", "tarfi", "ghadam-esh-mobaarak", "khaane-ye-now"],
+      "sentences": [
+        { "id": "u39l3s1", "rom": "Movafaghiyat mobaarak.", "en": "Congratulations on your success.", "fa": "موفقیت مبارک." },
+        { "id": "u39l3s2", "rom": "Peyroozi mobaarak.", "en": "Congratulations on the victory.", "fa": "پیروزی مبارک." },
+        { "id": "u39l3s3", "rom": "Ghabuli mobaarak.", "en": "Congratulations on getting in.", "fa": "قبولی مبارک." },
+        { "id": "u39l3s4", "rom": "Faareghottahsil shodam.", "en": "I graduated.", "fa": "فارغ التحصیل شدم.", "faAccept": ["فارغ‌التحصیل شدم"] },
+        { "id": "u39l3s5", "rom": "Tarfi gereftam.", "en": "I got a promotion.", "fa": "ترفیع گرفتم." },
+        { "id": "u39l3s6", "rom": "Ghadam-esh mobaarak.", "en": "Welcome to the baby.", "fa": "قدمش مبارک.", "faAccept": ["قدم‌ش مبارک"] },
+        { "id": "u39l3s7", "rom": "Khaane-ye now mobaarak.", "en": "Congratulations on the new house.", "fa": "خونه ی نو مبارک.", "faAccept": ["خونه‌ی نو مبارک", "خانه نو مبارک"] }
+      ],
+      "contrasts": [
+        { "prompt": "Congratulate someone on a new house.", "right": "Khaane-ye now mobaarak", "wrong": "Tasliyat migam", "why": "Tasliyat is for sad news. For good news, mobaarak." }
+      ]
+    },
+    {
+      "id": "u39l4",
+      "title": "A toast and a few words",
+      "intro": "Be salaamati is the toast. A short speech starts azizaan or hozzaar-e mohtaram and ends sepaas.",
+      "teach": ["be-salaamati", "sokhanraani", "sokhan", "azizaan", "hozzaar", "sepaas", "sepaasgozaar"],
+      "sentences": [
+        { "id": "u39l4s1", "rom": "Be salaamati!", "en": "To your health!", "fa": "به سلامتی!" },
+        { "id": "u39l4s2", "rom": "Sokhanraani daaram.", "en": "I have a speech to give.", "fa": "سخنرانی دارم." },
+        { "id": "u39l4s3", "rom": "Ye sokhan daaram.", "en": "I have a word to say.", "fa": "یه سخن دارم.", "faAccept": ["یک سخن دارم"] },
+        { "id": "u39l4s4", "rom": "Azizaan, salaam.", "en": "Dear everyone, hello.", "fa": "عزیزان، سلام." },
+        { "id": "u39l4s5", "rom": "Hozzaar-e mohtaram.", "en": "Respected guests.", "fa": "حضار محترم." },
+        { "id": "u39l4s6", "rom": "Sepaas az shomaa.", "en": "Thank you all.", "fa": "سپاس از شما." },
+        { "id": "u39l4s7", "rom": "Sepaasgozaar-am.", "en": "I'm grateful.", "fa": "سپاسگزارم.", "faAccept": ["سپاسگزار هستم"] }
+      ],
+      "contrasts": [
+        { "prompt": "Raise a glass.", "right": "Be salaamati", "wrong": "Khodaahaafez", "why": "Be salaamati is the toast. Khodaahaafez is goodbye." }
+      ]
+    },
+    {
+      "id": "u39l5",
+      "title": "Good wishes",
+      "intro": "Omr-e shomaa tolaani baashe is may you live long. Tandorosti aarezoo mikonam is I wish you good health.",
+      "teach": ["omr", "ezzat", "saadat", "khoshbakhti", "tandorosti", "ghadrdaan", "saalhaa-ye-saal"],
+      "sentences": [
+        { "id": "u39l5s1", "rom": "Omr-e shomaa tolaani baashe.", "en": "May you live long.", "fa": "عمر شما طولانی باشه.", "faAccept": ["عمر شما طولانی باشد"] },
+        { "id": "u39l5s2", "rom": "Ezzat-e shomaa ziyaad baashe.", "en": "May your honour grow.", "fa": "عزت شما زیاد باشه.", "faAccept": ["عزت شما زیاد باشد"] },
+        { "id": "u39l5s3", "rom": "Saadat-e shomaa aarezoo-e man-e.", "en": "Your happiness is my wish.", "fa": "سعادت شما آرزوی منه.", "faAccept": ["سعادت شما آرزوی من است"] },
+        { "id": "u39l5s4", "rom": "Khoshbakhti aarezoo mikonam.", "en": "I wish you happiness.", "fa": "خوشبختی آرزو میکنم.", "faAccept": ["خوشبختی آرزو می‌کنم"] },
+        { "id": "u39l5s5", "rom": "Tandorosti aarezoo mikonam.", "en": "I wish you good health.", "fa": "تندرستی آرزو میکنم.", "faAccept": ["تندرستی آرزو می‌کنم"] },
+        { "id": "u39l5s6", "rom": "Ghadrdaan-e shomaa hastam.", "en": "I appreciate you.", "fa": "قدردان شما هستم.", "faAccept": ["قدردانتان هستم"] },
+        { "id": "u39l5s7", "rom": "Saalhaa-ye saal salaamat baashin.", "en": "May you be well for many years.", "fa": "سالهای سال سلامت باشین.", "faAccept": ["سال های سال سلامت باشید", "سال‌های سال سلامت باشین"] }
+      ],
+      "contrasts": [
+        { "prompt": "Say \"I wish you good health\".", "right": "Tandorosti aarezoo mikonam", "wrong": "Tandorosti daaram", "why": "Aarezoo mikonam is I wish. Daaram is I have." }
+      ]
+    }
+  ],
+
+  "dialogues": [
+    {
+      "id": "rp-condolence",
+      "title": "Paying your respects",
+      "scene": "A neighbour's elderly father has died. You go to the memorial gathering.",
+      "level": "u39l2",
+      "nodes": [
+        { "id": "start", "t": "narr", "text": "A neighbour's elderly father has died. You go to the memorial gathering and meet the family at the door.", "next": "c1" },
+        {
+          "id": "c1",
+          "t": "choose",
+          "prompt": "Say the right words to the family.",
+          "options": [
+            { "rom": "Tasliyat migam. Sartoon salaamat.", "grade": "best", "say": "Right. I offer condolences. May your head be safe." },
+            { "rom": "Tasliyat migam.", "grade": "ok", "say": "Fine. The reply sartoon salaamat will be said back to you." },
+            { "rom": "Mobaarak baashe.", "grade": "bad", "say": "That is congratulations. At a memorial it would be deeply wrong. Tasliyat migam." }
+          ],
+          "next": "h1"
+        },
+        { "id": "h1", "t": "host", "rom": "Mersi. Lotf kardin umadin.", "en": "Thank you. It was kind of you to come.", "fa": "مرسی. لطف کردین اومدین.", "next": "t1" },
+        {
+          "id": "t1",
+          "t": "type",
+          "prompt": "Say may God forgive him.",
+          "target": "Khodaa biyaamorzesh.",
+          "accept": ["Khodaa rahmat-esh kone", "Khodaa rahmatesh kone"],
+          "en": "May God forgive him.",
+          "fa": "خدا بیامرزدش.",
+          "faAccept": ["خدا رحمتش کنه", "خدا بیامرزش", "خدا رحمتش کند"],
+          "hint": "khodaa + biyaamorzesh",
+          "traps": [{ "wrong": "shafaa", "why": "Khodaa shafaa bede is for someone who is ill. For someone who has died: biyaamorzesh or rahmat-esh kone." }],
+          "next": "h2"
+        },
+        { "id": "h2", "t": "host", "rom": "Mersi. Marhoom kheli mehrabun bood.", "en": "Thank you. He was very kind.", "fa": "مرسی. مرحوم خیلی مهربون بود.", "next": "c2" },
+        {
+          "id": "c2",
+          "t": "choose",
+          "prompt": "Respond with sympathy.",
+          "options": [
+            { "rom": "Ham-ghamam. Yaad-esh be kheyr.", "grade": "best", "say": "Right. I share your grief. May his memory be kept well." },
+            { "rom": "Khoshhaal shodam.", "grade": "bad", "say": "That says I'm glad. It is the opposite of what is called for." },
+            { "rom": "Chizi nist.", "grade": "bad", "say": "That says it's nothing. A death is never nothing." }
+          ],
+          "next": "end"
+        },
+        { "id": "end", "t": "end", "text": "You said the right words and said little else. At a time like this, that's the right amount." }
+      ]
+    },
+    {
+      "id": "rp-toast",
+      "title": "A toast to a cousin",
+      "scene": "At a family celebration, someone raises a glass to a cousin who has just passed an exam.",
+      "level": "u39l4",
+      "nodes": [
+        { "id": "start", "t": "narr", "text": "At a family celebration, an uncle stands and raises a glass to a cousin who has just passed an important exam.", "next": "h1" },
+        { "id": "h1", "t": "host", "rom": "Azizaan! Ghabuli-ye pesar-amoo mobaarak! Be salaamati!", "en": "Dear everyone! Congratulations on our cousin's success! To your health!", "fa": "عزیزان! قبولی پسرعمو مبارک! به سلامتی!", "next": "c1" },
+        {
+          "id": "c1",
+          "t": "choose",
+          "prompt": "Join in the toast.",
+          "options": [
+            { "rom": "Be salaamati! Mobaarak baashe!", "grade": "best", "say": "Right. To your health, and congratulations." },
+            { "rom": "Tasliyat migam!", "grade": "bad", "say": "That's condolences. This is a celebration." },
+            { "rom": "Khodaa biyaamorzesh!", "grade": "bad", "say": "That's said about the dead. This is a celebration." }
+          ],
+          "next": "h2"
+        },
+        { "id": "h2", "t": "host", "rom": "Mersi! Shomaa ham ye sokhan daarin?", "en": "Thank you! Do you have a few words too?", "fa": "مرسی! شما هم یه سخن دارین؟", "next": "t1" },
+        {
+          "id": "t1",
+          "t": "type",
+          "prompt": "Wish your cousin success.",
+          "target": "Movafaghiyat aarezoo mikonam.",
+          "accept": ["Movafaghiyat mobaarak", "Aarezoo mikonam movafagh baashin"],
+          "en": "I wish you success.",
+          "fa": "موفقیت آرزو میکنم.",
+          "faAccept": ["موفقیت مبارک", "موفقیت آرزو می‌کنم", "آرزو میکنم موفق باشین"],
+          "hint": "movafaghiyat + aarezoo mikonam",
+          "next": "h3"
+        },
+        { "id": "h3", "t": "host", "rom": "Mersi! Lotf kardin.", "en": "Thank you! You're kind.", "fa": "مرسی! لطف کردین.", "next": "c2" },
+        {
+          "id": "c2",
+          "t": "choose",
+          "prompt": "Answer warmly.",
+          "options": [
+            { "rom": "Khoshhaal shodam. Salaamat baashin.", "grade": "best", "say": "Right. I'm glad, stay well." },
+            { "rom": "Ghaabel nadaare.", "grade": "ok", "say": "Fine. It's nothing." },
+            { "rom": "Eshkaal nadaare.", "grade": "bad", "say": "That's the reply to sorry. Nobody apologised." }
+          ],
+          "next": "end"
+        },
+        { "id": "end", "t": "end", "text": "You joined the toast, gave your own wish and answered the thanks. A good family moment." }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,288 @@
+{
+  "id": "u35",
+  "title": "Following a dinner",
+  "blurb": "Keep up when several people talk at once: the little words people use, how to ask for a repeat, how tone changes meaning. The scenes are read by the app's voice, not real recordings, and then checked with questions.",
+  "review": true,
+  "grammar": [
+    {
+      "id": "g-keeping-up",
+      "title": "Keeping up with a fast table",
+      "body": "At a family table people talk over each other, finish each other's sentences and switch speakers mid-line. You won't catch everything, and nobody expects you to.\n\nTwo things help.\n\n1. Ask early and ask kindly: *Mishe tekraar konin?* (Could you repeat that?), *Yavaash tar harf bezanin* (speak more slowly), *Motevajjeh nashodam* (I didn't follow).\n2. Listen for the small words. *Raastesh* (actually), *raasti* (by the way), *bebin* (look), *yaani* (I mean) tell you what kind of sentence is coming.\n\nTone matters too. A raised voice at a family table is often cheerful. Watch faces before you decide someone is angry."
+    },
+    {
+      "id": "g-reported-speech",
+      "title": "He said, they say, I heard",
+      "body": "To report what you heard, say *shenidam ke* (I heard that) or *migan ke* (they say that), then the news.\n\n- *Shenidam ke raft.* I heard that he left.\n- *Migan ke fardaa miyaan.* They say they're coming tomorrow.\n\nTo say you misheard, *eshtebaah shenidam*. To say you understood, *fahmidam*.\n\nTo ask where someone got a story, *az kojaa shenidin?* A *shaaye'e* is a rumour. Family news travels fast and not always accurately, so asking is polite."
+    }
+  ],
+  "items": {
+    "waay": { "rom": "waay", "en": "oh! wow! oh dear", "fa": "وای", "note": "Delight or dismay, depending on the face." },
+    "aafarin": { "rom": "aafarin", "en": "well done!", "fa": "آفرین" },
+    "baarikallaa": { "rom": "baarikallaa", "en": "bravo, well done (warm)", "fa": "بارک الله", "faAccept": ["بارکالله", "بارک‌الله"] },
+    "bebin": { "rom": "bebin", "en": "look, listen (informal)", "fa": "ببین", "register": "informal", "note": "A softener to someone close. With elders, *bebinin*." },
+    "raastesh": { "rom": "raastesh", "en": "actually, to tell the truth", "fa": "راستش" },
+    "raasti": { "rom": "raasti", "en": "by the way", "fa": "راستی" },
+    "aakh": { "rom": "aakh", "en": "ow! (pain)", "fa": "آخ" },
+
+    "harf": { "rom": "harf", "en": "speech, a word", "fa": "حرف", "note": "*Harf bezanam* is let me speak." },
+    "tekraar": { "rom": "tekraar", "en": "repetition", "fa": "تکرار", "note": "*Tekraar konin* is please repeat." },
+    "yavaash": { "rom": "yavaash", "en": "slowly, quietly", "fa": "یواش" },
+    "aarum": { "rom": "aarum", "en": "calm, quiet", "fa": "آروم", "faAccept": ["آرام"], "note": "Written *aaraam*, spoken *aarum*." },
+    "boland": { "rom": "boland", "en": "loud, tall, high", "fa": "بلند" },
+    "yek-baar-dige": { "rom": "yek baar dige", "en": "once more", "fa": "یک بار دیگه", "faAccept": ["یه بار دیگه", "یک بار دیگر"] },
+    "motevajjeh": { "rom": "motevajjeh", "en": "aware, following", "fa": "متوجه", "note": "*Motevajjeh nashodam* is I didn't catch that." },
+
+    "labkhand": { "rom": "labkhand", "en": "smile", "fa": "لبخند" },
+    "akhm": { "rom": "akhm", "en": "frown", "fa": "اخم" },
+    "faryaad": { "rom": "faryaad", "en": "shout", "fa": "فریاد" },
+    "pichpich": { "rom": "pichpich", "en": "whispering", "fa": "پچ پچ", "faAccept": ["پچ‌پچ", "پچپچ"] },
+    "shookhi": { "rom": "shookhi", "en": "a joke", "fa": "شوخی", "note": "*Shookhi kardam* is I was joking." },
+    "gerye": { "rom": "gerye", "en": "crying", "fa": "گریه" },
+    "sokoot": { "rom": "sokoot", "en": "silence", "fa": "سکوت" },
+
+    "azizam": { "rom": "azizam", "en": "my dear", "fa": "عزیزم" },
+    "joonam": { "rom": "joonam", "en": "my dear, oh my", "fa": "جونم", "faAccept": ["جانم"], "note": "Said warmly to children and close family." },
+    "khodaa": { "rom": "khodaa", "en": "God", "fa": "خدا", "note": "*Khodaa kone* is hopefully, God willing. Used all the time." },
+    "daadaash": { "rom": "daadaash", "en": "brother (friendly)", "fa": "داداش" },
+    "aabji": { "rom": "aabji", "en": "sister (friendly)", "fa": "آبجی" },
+    "aaghaa-jaan": { "rom": "aaghaa-jaan", "en": "dear sir (said warmly)", "fa": "آقا جان", "faAccept": ["آقاجان", "آقا جون"] },
+    "khaanom-jaan": { "rom": "khaanom-jaan", "en": "dear madam (said warmly)", "fa": "خانم جان", "faAccept": ["خانم جون", "خانمجان"] },
+
+    "migan": { "rom": "migan", "en": "they say", "fa": "میگن", "faAccept": ["می‌گن", "می‌گویند"] },
+    "shenidam": { "rom": "shenidam", "en": "I heard", "fa": "شنیدم" },
+    "fahmidam": { "rom": "fahmidam", "en": "I understood", "fa": "فهمیدم" },
+    "shaaye'e": { "rom": "shaaye'e", "en": "rumour", "fa": "شایعه" },
+    "yaadam-raft": { "rom": "yaadam raft", "en": "I forgot", "fa": "یادم رفت" },
+    "eshtebaah-shenidam": { "rom": "eshtebaah shenidam", "en": "I misheard", "fa": "اشتباه شنیدم" },
+    "az-kojaa-shenidin": { "rom": "az kojaa shenidin", "en": "where did you hear that?", "fa": "از کجا شنیدین", "faAccept": ["از کجا شنیدید"], "register": "polite" }
+  },
+
+  "lessons": [
+    {
+      "id": "u35l1",
+      "title": "The little words",
+      "intro": "Short words carry the tone at a family table: waay, aafarin, bebin, raastesh, raasti. Learn to hear them first.",
+      "teach": ["waay", "aafarin", "baarikallaa", "bebin", "raastesh", "raasti", "aakh"],
+      "sentences": [
+        { "id": "u35l1s1", "rom": "Waay, che ghashang!", "en": "Oh, how lovely!", "fa": "وای، چه قشنگ!" },
+        { "id": "u35l1s2", "rom": "Aafarin!", "en": "Well done!", "fa": "آفرین!" },
+        { "id": "u35l1s3", "rom": "Baarikallaa!", "en": "Bravo!", "fa": "بارک الله!", "faAccept": ["بارکالله!"] },
+        { "id": "u35l1s4", "rom": "Bebin, man midoonam.", "en": "Look, I know.", "fa": "ببین، من میدونم.", "faAccept": ["ببین، من می‌دانم"] },
+        { "id": "u35l1s5", "rom": "Raastesh, khaste-am.", "en": "Actually, I'm tired.", "fa": "راستش، خسته‌ام.", "faAccept": ["راستش، خسته ام", "راستش، خسته هستم"] },
+        { "id": "u35l1s6", "rom": "Raasti, ye chizi yaadam umad.", "en": "By the way, I just remembered something.", "fa": "راستی، یه چیزی یادم اومد.", "faAccept": ["راستی، یک چیزی یادم آمد"] },
+        { "id": "u35l1s7", "rom": "Aakh, dastam!", "en": "Ow, my hand!", "fa": "آخ، دستم!" }
+      ],
+      "contrasts": [
+        { "prompt": "Say \"well done!\".", "right": "Aafarin", "wrong": "Aakh", "why": "Aakh is a cry of pain. Aafarin is well done." }
+      ]
+    },
+    {
+      "id": "u35l2",
+      "title": "Say that again, please",
+      "intro": "Ask for a repeat early and kindly: mishe tekraar konin? Yavaash is slowly, motevajjeh nashodam is I didn't catch it.",
+      "teach": ["harf", "tekraar", "yavaash", "aarum", "boland", "yek-baar-dige", "motevajjeh"],
+      "sentences": [
+        { "id": "u35l2s1", "rom": "Harf bezanam?", "en": "May I say something?", "fa": "حرف بزنم؟" },
+        { "id": "u35l2s2", "rom": "Mishe tekraar konin?", "en": "Could you repeat that?", "fa": "میشه تکرار کنین؟", "faAccept": ["می‌شه تکرار کنین؟", "می‌شود تکرار کنید؟"] },
+        { "id": "u35l2s3", "rom": "Yavaash harf bezanin.", "en": "Please speak slowly.", "fa": "یواش حرف بزنین.", "faAccept": ["یواش حرف بزنید"] },
+        { "id": "u35l2s4", "rom": "Aarum baashin.", "en": "Please be calm.", "fa": "آروم باشین.", "faAccept": ["آرام باشید"] },
+        { "id": "u35l2s5", "rom": "Boland harf bezanin.", "en": "Please speak up.", "fa": "بلند حرف بزنین.", "faAccept": ["بلند حرف بزنید"] },
+        { "id": "u35l2s6", "rom": "Yek baar dige, lotfan.", "en": "Once more, please.", "fa": "یک بار دیگه، لطفا.", "faAccept": ["یه بار دیگه، لطفا", "یک بار دیگر، لطفا"] },
+        { "id": "u35l2s7", "rom": "Motevajjeh nashodam.", "en": "I didn't catch that.", "fa": "متوجه نشدم." }
+      ],
+      "contrasts": [
+        { "prompt": "Politely ask someone to repeat.", "right": "Mishe tekraar konin?", "wrong": "Mishe tekraar kardin?", "why": "Konin asks them to do it. Kardin says they did it." }
+      ]
+    },
+    {
+      "id": "u35l3",
+      "title": "Reading the room",
+      "intro": "Smiles, frowns, shouting, whispering and silence. Sentences about people's reactions help you follow what is going on.",
+      "teach": ["labkhand", "akhm", "faryaad", "pichpich", "shookhi", "gerye", "sokoot"],
+      "sentences": [
+        { "id": "u35l3s1", "rom": "Labkhand mizane.", "en": "She's smiling. / He's smiling.", "fa": "لبخند میزنه.", "faAccept": ["لبخند می‌زند"] },
+        { "id": "u35l3s2", "rom": "Akhm kard.", "en": "She frowned. / He frowned.", "fa": "اخم کرد." },
+        { "id": "u35l3s3", "rom": "Faryaad mizane.", "en": "She's shouting. / He's shouting.", "fa": "فریاد میزنه.", "faAccept": ["فریاد می‌زند"] },
+        { "id": "u35l3s4", "rom": "Pichpich mikonan.", "en": "They're whispering.", "fa": "پچ پچ میکنن.", "faAccept": ["پچ‌پچ می‌کنن"] },
+        { "id": "u35l3s5", "rom": "Shookhi kardam.", "en": "I was joking.", "fa": "شوخی کردم." },
+        { "id": "u35l3s6", "rom": "Gerye nakonin.", "en": "Don't cry.", "fa": "گریه نکنین.", "faAccept": ["گریه نکنید"] },
+        { "id": "u35l3s7", "rom": "Sokoot shod.", "en": "It went quiet.", "fa": "سکوت شد." }
+      ],
+      "contrasts": [
+        { "prompt": "Say \"I was joking\".", "right": "Shookhi kardam", "wrong": "Shookhi mikhoram", "why": "Kardam is I did, so I made a joke. Mikhoram is I eat." }
+      ]
+    },
+    {
+      "id": "u35l4",
+      "title": "What people call each other",
+      "intro": "Warm terms of address: azizam, joonam, daadaash, aabji. Add -jaan to a title for warmth. Khodaa kone, hopefully, comes up constantly.",
+      "teach": ["azizam", "joonam", "khodaa", "daadaash", "aabji", "aaghaa-jaan", "khaanom-jaan"],
+      "sentences": [
+        { "id": "u35l4s1", "rom": "Azizam, befarmaayin.", "en": "My dear, please go ahead.", "fa": "عزیزم، بفرمایین.", "faAccept": ["عزیزم، بفرمایید"] },
+        { "id": "u35l4s2", "rom": "Joonam!", "en": "Oh, my dear!", "fa": "جونم!", "faAccept": ["جانم!"] },
+        { "id": "u35l4s3", "rom": "Khodaa kone biyaan.", "en": "Hopefully they come.", "fa": "خدا کنه بیان.", "faAccept": ["خدا کند بیایند"] },
+        { "id": "u35l4s4", "rom": "Daadaash, kojaa miri?", "en": "Brother, where are you going?", "fa": "داداش، کجا میری؟", "faAccept": ["داداش، کجا می‌ری؟"] },
+        { "id": "u35l4s5", "rom": "Aabji, chetori?", "en": "Sis, how are you?", "fa": "آبجی، چطوری؟" },
+        { "id": "u35l4s6", "rom": "Aaghaa-jaan, befarmaayin.", "en": "Dear sir, please go ahead.", "fa": "آقا جان، بفرمایین.", "faAccept": ["آقاجان، بفرمایید"] },
+        { "id": "u35l4s7", "rom": "Khaanom-jaan, mersi.", "en": "Dear madam, thank you.", "fa": "خانم جان، مرسی.", "faAccept": ["خانم جون، مرسی"] }
+      ],
+      "contrasts": [
+        { "prompt": "Say \"my dear\".", "right": "Azizam", "wrong": "Azizi", "why": "-am is my. Azizam is my dear." }
+      ]
+    },
+    {
+      "id": "u35l5",
+      "title": "They say, I heard",
+      "intro": "Migan ke is they say that, shenidam ke is I heard that. Eshtebaah shenidam means I misheard. A shaaye'e is a rumour.",
+      "teach": ["migan", "shenidam", "fahmidam", "shaaye'e", "yaadam-raft", "eshtebaah-shenidam", "az-kojaa-shenidin"],
+      "sentences": [
+        { "id": "u35l5s1", "rom": "Migan ke fardaa miyaan.", "en": "They say they're coming tomorrow.", "fa": "میگن که فردا میان.", "faAccept": ["می‌گن که فردا می‌ان", "می‌گویند که فردا می‌آیند"] },
+        { "id": "u35l5s2", "rom": "Shenidam ke raft.", "en": "I heard that he left. / I heard that she left.", "fa": "شنیدم که رفت." },
+        { "id": "u35l5s3", "rom": "Fahmidam.", "en": "I understood.", "fa": "فهمیدم." },
+        { "id": "u35l5s4", "rom": "In shaaye'e-s.", "en": "That's a rumour.", "fa": "این شایعه‌ست.", "faAccept": ["این شایعه است"] },
+        { "id": "u35l5s5", "rom": "Yaadam raft.", "en": "I forgot.", "fa": "یادم رفت." },
+        { "id": "u35l5s6", "rom": "Eshtebaah shenidam.", "en": "I misheard.", "fa": "اشتباه شنیدم." },
+        { "id": "u35l5s7", "rom": "Az kojaa shenidin?", "en": "Where did you hear that?", "fa": "از کجا شنیدین؟", "faAccept": ["از کجا شنیدید؟"] }
+      ],
+      "contrasts": [
+        { "prompt": "Say \"I forgot\".", "right": "Yaadam raft", "wrong": "Yaadam umad", "why": "Yaadam umad is I remembered. Yaadam raft is it left my memory." }
+      ]
+    }
+  ],
+
+  "dialogues": [
+    {
+      "id": "rp-busy-table",
+      "title": "A busy table",
+      "scene": "Dinner at the in-laws'. Your aunt, uncle, grandmother and a small cousin are all talking. Tap Listen on each line, then pick what was said.",
+      "level": "u35l5",
+      "nodes": [
+        { "id": "start", "t": "narr", "text": "A busy dinner. Four people are talking: your aunt, your uncle, your grandmother and a small cousin. Tap Listen on each line, then choose what was said.", "next": "n1" },
+        { "id": "n1", "t": "narr", "text": "Your aunt speaks.", "next": "h1" },
+        { "id": "h1", "t": "host", "rom": "Raastesh, fardaa shaam mehmoon daarim.", "en": "Actually, we have guests for dinner tomorrow.", "fa": "راستش، فردا شام مهمون داریم.", "next": "c1" },
+        {
+          "id": "c1",
+          "t": "choose",
+          "prompt": "What did she say?",
+          "options": [
+            { "rom": "Fardaa shaam mehmoon daaran.", "grade": "best", "say": "Right. They have guests for dinner tomorrow." },
+            { "rom": "Dirooz shaam mehmoon daashtan.", "grade": "bad", "say": "That's yesterday. She said fardaa, tomorrow." },
+            { "rom": "Fardaa naahaar mehmoon daaran.", "grade": "bad", "say": "That's lunch. She said shaam, dinner." }
+          ],
+          "next": "n2"
+        },
+        { "id": "n2", "t": "narr", "text": "Your uncle interrupts.", "next": "h2" },
+        { "id": "h2", "t": "host", "rom": "Bebakhshin, harf bezanam. Man fardaa kaar daaram.", "en": "Sorry, let me speak. I have work tomorrow.", "fa": "ببخشین، حرف بزنم. من فردا کار دارم.", "next": "c2" },
+        {
+          "id": "c2",
+          "t": "choose",
+          "prompt": "What did your uncle say?",
+          "options": [
+            { "rom": "Un fardaa kaar daare.", "grade": "best", "say": "Right. He has work tomorrow." },
+            { "rom": "Un fardaa khaste-s.", "grade": "bad", "say": "He didn't say he was tired. He said kaar daaram, I have work." },
+            { "rom": "Un dirooz kaar daasht.", "grade": "bad", "say": "That's yesterday. He said fardaa." }
+          ],
+          "next": "n3"
+        },
+        { "id": "n3", "t": "narr", "text": "Your grandmother says something quietly.", "next": "h3" },
+        { "id": "h3", "t": "host", "rom": "Yavaash, yavaash. Man nemifahmam.", "en": "Slowly, slowly. I don't understand.", "fa": "یواش، یواش. من نمیفهمم.", "next": "c3" },
+        {
+          "id": "c3",
+          "t": "choose",
+          "prompt": "What does she want?",
+          "options": [
+            { "rom": "Un mikhaad yavaash harf bezanan.", "grade": "best", "say": "Right. She wants them to speak slowly." },
+            { "rom": "Un mikhaad boland harf bezanan.", "grade": "bad", "say": "That's loud. She said yavaash, slowly." },
+            { "rom": "Un mikhaad bemoone.", "grade": "bad", "say": "She didn't say anything about staying." }
+          ],
+          "next": "n4"
+        },
+        { "id": "n4", "t": "narr", "text": "The small cousin shouts from under the table.", "next": "h4" },
+        { "id": "h4", "t": "host", "rom": "Man gorosne-am! Shaam key-e?", "en": "I'm hungry! When is dinner?", "fa": "من گرسنه‌ام! شام کیه؟", "next": "c4" },
+        {
+          "id": "c4",
+          "t": "choose",
+          "prompt": "What did the child ask?",
+          "options": [
+            { "rom": "Un gorosne-s. Shaam key-e?", "grade": "best", "say": "Right. He's hungry. When is dinner?" },
+            { "rom": "Un teshne-s.", "grade": "bad", "say": "That's thirsty. He said gorosne, hungry." },
+            { "rom": "Un khaabaalu-s.", "grade": "bad", "say": "That's sleepy. He said gorosne." }
+          ],
+          "next": "n5"
+        },
+        { "id": "n5", "t": "narr", "text": "Your aunt turns to you.", "next": "h5" },
+        { "id": "h5", "t": "host", "rom": "Shomaa chi fekr mikonin? Mehmooni khoobe?", "en": "What do you think? Is a party a good idea?", "fa": "شما چی فکر میکنین؟ مهمونی خوبه؟", "next": "t1" },
+        {
+          "id": "t1",
+          "t": "type",
+          "prompt": "Say it's a good idea.",
+          "target": "Fekr-e khoobi-e.",
+          "accept": ["Ide-ye khoobi-e", "Be nazaram khoobe"],
+          "en": "That's a good idea.",
+          "fa": "فکر خوبیه.",
+          "faAccept": ["ایده ی خوبیه", "به نظرم خوبه", "فکر خوبی است"],
+          "next": "end"
+        },
+        { "id": "end", "t": "end", "text": "Four speakers, four questions, one answer from you. You followed a real table." }
+      ]
+    },
+    {
+      "id": "rp-family-news",
+      "title": "Family news, fast",
+      "scene": "Two relatives are catching up on family news very quickly. Tap Listen, then say what you understood.",
+      "level": "u35l5",
+      "nodes": [
+        { "id": "start", "t": "narr", "text": "Two relatives are catching up on family news very quickly. Tap Listen on each line, then say what you understood.", "next": "h1" },
+        { "id": "h1", "t": "host", "rom": "Shenidam ke pesar-amoo-ye shomaa ezdevaaj kard.", "en": "I heard your cousin got married.", "fa": "شنیدم که پسرعموی شما ازدواج کرد.", "next": "c1" },
+        {
+          "id": "c1",
+          "t": "choose",
+          "prompt": "What did she hear?",
+          "options": [
+            { "rom": "Pesar-amoo-ye man ezdevaaj kard.", "grade": "best", "say": "Right. Her cousin got married." },
+            { "rom": "Pesar-amoo-ye man safar raft.", "grade": "bad", "say": "That's he went on a trip. She said ezdevaaj, got married." },
+            { "rom": "Pesar-amoo-ye man mariz shod.", "grade": "bad", "say": "That's he became ill. She said ezdevaaj." }
+          ],
+          "next": "h2"
+        },
+        { "id": "h2", "t": "host", "rom": "Baleh, migan aroosi jome-s, saat haft.", "en": "Yes, they say the wedding is on Friday at seven.", "fa": "بله، میگن عروسی جمعه‌ست، ساعت هفت.", "next": "c2" },
+        {
+          "id": "c2",
+          "t": "choose",
+          "prompt": "When is the wedding?",
+          "options": [
+            { "rom": "Aroosi jome-s.", "grade": "best", "say": "Right. On Friday." },
+            { "rom": "Aroosi shanbe-s.", "grade": "bad", "say": "That's Saturday. She said jome, Friday." },
+            { "rom": "Aroosi nist.", "grade": "bad", "say": "She didn't say there's no wedding." }
+          ],
+          "next": "h3"
+        },
+        { "id": "h3", "t": "host", "rom": "Aahaa, raasti, shaaye'e-ham hast ke aghd tu Mashhad-e.", "en": "Oh, by the way, there's a rumour the aghd is in Mashhad.", "fa": "آها، راستی، شایعه هم هست که عقد تو مشهده.", "next": "t1" },
+        {
+          "id": "t1",
+          "t": "type",
+          "prompt": "You didn't catch that. Ask her to repeat.",
+          "target": "Mishe tekraar konin?",
+          "accept": ["Yek baar dige, lotfan", "Bebakhshin, mishe tekraar konin?"],
+          "en": "Could you repeat that?",
+          "fa": "میشه تکرار کنین؟",
+          "faAccept": ["یک بار دیگه، لطفا", "ببخشین، میشه تکرار کنین؟", "می‌شه تکرار کنین؟"],
+          "next": "h4"
+        },
+        { "id": "h4", "t": "host", "rom": "Albatte! Migan aghd tu Mashhad-e.", "en": "Of course! They say the aghd is in Mashhad.", "fa": "البته! میگن عقد تو مشهده.", "next": "c3" },
+        {
+          "id": "c3",
+          "t": "choose",
+          "prompt": "Say you understood.",
+          "options": [
+            { "rom": "Fahmidam, mersi.", "grade": "best", "say": "Right. I understood, thanks." },
+            { "rom": "Motevajjeh nashodam.", "grade": "bad", "say": "That says you still didn't catch it. She just repeated it." },
+            { "rom": "Yaadam raft.", "grade": "bad", "say": "That says I forgot. You just heard it." }
+          ],
+          "next": "end"
+        },
+        { "id": "end", "t": "end", "text": "You followed fast news, asked once for a repeat and got it. That's what a real listener does." }
+      ]
+    }
+  ]
+}

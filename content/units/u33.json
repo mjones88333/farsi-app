@@ -1,0 +1,249 @@
+{
+  "id": "u33",
+  "title": "If, part 1",
+  "blurb": "Real conditions: \"if you come, I'll be glad\", \"if I'm tired, I'll go\". Plus the polite \"if it's no trouble\" openers.",
+  "review": true,
+  "grammar": [
+    {
+      "id": "g-agar-real",
+      "title": "If, with be-: agar biyaayin",
+      "body": "A real condition, something that may well happen, starts with *agar* and takes the *be-* form from Unit 15. The result follows in the ordinary present.\n\n- *Agar biyaayin, khoshhaal misham.* If you come, I'll be glad.\n- *Agar bekhaabin, behtar mishe.* If you sleep, it will be better.\n- *Agar khaste baasham, miram.* If I'm tired, I'll go.\n\nFor \"to be\" after *agar*, use *baasham, baashi, baashin, baashe, baashim, baashan*. Negative is *nabaasham*.\n\nSo it's *agar biyaayin*, not *agar miyaayin*, and *agar khaste baasham*, not *agar khaste hastam*.\n\n*Vagarna* is otherwise: *Biyaayin, vagarna man miram.* Come, or I'll go."
+    },
+    {
+      "id": "g-polite-if",
+      "title": "If it's no trouble: the polite opener",
+      "body": "Many polite requests start with a fixed *agar*:\n\n- *Agar ejaaze bedin...* If you'll allow me...\n- *Agar zahmati nist...* If it's no trouble...\n- *Agar momken-e...* If it's possible...\n- *Agar lotf konin...* If you'd be so kind...\n- *Agar eshkaali nadaare...* If there's no objection...\n\nPut the request after it. *Agar zahmati nist, ye aab mishe?* is the politest way to ask for water.\n\n*Khob* (well, right) starts many answers. It is a filler, not a question."
+    }
+  ],
+  "items": {
+    "agar": { "rom": "agar", "en": "if", "fa": "اگر" },
+    "vagarna": { "rom": "vagarna", "en": "otherwise, or else", "fa": "وگرنه", "faAccept": ["و گرنه"] },
+    "shart": { "rom": "shart", "en": "condition, bet", "fa": "شرط" },
+    "dar-sooratike": { "rom": "dar sooratike", "en": "provided that", "fa": "در صورتیکه", "faAccept": ["در صورتی که", "در صورتیکه"] },
+    "dar-soorat-e": { "rom": "dar soorat-e", "en": "in case of", "fa": "در صورت" },
+    "har-vaght": { "rom": "har vaght", "en": "whenever", "fa": "هر وقت", "faAccept": ["هروقت"] },
+    "hamin-ke": { "rom": "hamin ke", "en": "as soon as", "fa": "همین که" },
+
+    "bekonin": { "rom": "bekonin", "en": "(that) you do (polite)", "fa": "بکنین", "faAccept": ["بکنید"], "register": "polite" },
+    "bebinin": { "rom": "bebinin", "en": "(that) you see (polite)", "fa": "ببینین", "faAccept": ["ببینید"], "register": "polite" },
+    "bekhaabin": { "rom": "bekhaabin", "en": "(that) you sleep (polite)", "fa": "بخوابین", "faAccept": ["بخوابید"], "register": "polite" },
+    "bepazin": { "rom": "bepazin", "en": "(that) you cook (polite)", "fa": "بپزین", "faAccept": ["بپزید"], "register": "polite" },
+    "bekhoonin": { "rom": "bekhoonin", "en": "(that) you read (polite)", "fa": "بخونین", "faAccept": ["بخوانید"], "register": "polite" },
+    "binevisin": { "rom": "binevisin", "en": "(that) you write (polite)", "fa": "بنویسین", "faAccept": ["بنویسید"], "register": "polite" },
+    "bepoorsin": { "rom": "bepoorsin", "en": "(that) you ask (polite)", "fa": "بپرسین", "faAccept": ["بپرسید"], "register": "polite" },
+
+    "baasham": { "rom": "baasham", "en": "(that) I be", "fa": "باشم" },
+    "baashi": { "rom": "baashi", "en": "(that) you be (informal)", "fa": "باشی", "register": "informal" },
+    "baashim": { "rom": "baashim", "en": "(that) we be", "fa": "باشیم" },
+    "baashan": { "rom": "baashan", "en": "(that) they be", "fa": "باشن", "faAccept": ["باشند"] },
+    "nabaasham": { "rom": "nabaasham", "en": "(that) I not be", "fa": "نباشم" },
+    "ghaader": { "rom": "ghaader", "en": "able, capable", "fa": "قادر" },
+    "raazi": { "rom": "raazi", "en": "satisfied, in agreement", "fa": "راضی" },
+
+    "dar-natije": { "rom": "dar natije", "en": "as a result", "fa": "در نتیجه" },
+    "baraaye-hamin": { "rom": "baraaye hamin", "en": "for that reason, that's why", "fa": "برای همین" },
+    "vaaghan": { "rom": "vaaghan", "en": "really, truly", "fa": "واقعا", "faAccept": ["واقعاً"] },
+    "aakharesh": { "rom": "aakharesh", "en": "in the end", "fa": "آخرش" },
+    "dar-har-soorat": { "rom": "dar har soorat", "en": "in any case", "fa": "در هر صورت" },
+    "be-har-haal": { "rom": "be har haal", "en": "anyway, in any event", "fa": "به هر حال" },
+    "bi-shak": { "rom": "bi-shak", "en": "without doubt", "fa": "بی شک", "faAccept": ["بیشک", "بی‌شک"] },
+
+    "khob": { "rom": "khob", "en": "well, right (a filler)", "fa": "خب", "note": "Starts many replies. Written *khub* too." },
+    "ye-vaght": { "rom": "ye vaght", "en": "in case, one day", "fa": "یه وقت", "faAccept": ["یک وقت"], "note": "*Ye vaght biyaan* is in case they come." },
+    "agar-ejaaze-bedin": { "rom": "agar ejaaze bedin", "en": "if you'll allow me", "fa": "اگر اجازه بدین", "faAccept": ["اگر اجازه بدهید"], "register": "polite" },
+    "agar-zahmati-nist": { "rom": "agar zahmati nist", "en": "if it's no trouble", "fa": "اگر زحمتی نیست", "register": "polite" },
+    "agar-momken-e": { "rom": "agar momken-e", "en": "if it's possible", "fa": "اگر ممکنه", "faAccept": ["اگر ممکن است"], "register": "polite" },
+    "agar-lotf-konin": { "rom": "agar lotf konin", "en": "if you'd be so kind", "fa": "اگر لطف کنین", "faAccept": ["اگر لطف کنید"], "register": "polite" },
+    "agar-eshkaali-nadaare": { "rom": "agar eshkaali nadaare", "en": "if there's no objection", "fa": "اگر اشکالی نداره", "faAccept": ["اگر اشکالی ندارد"], "register": "polite" }
+  },
+
+  "lessons": [
+    {
+      "id": "u33l1",
+      "title": "If you come, I'll be glad",
+      "intro": "Agar is if. The verb after it takes be-. Vagarna is otherwise. Har vaght is whenever, hamin ke is as soon as.",
+      "teach": ["agar", "vagarna", "shart", "dar-sooratike", "dar-soorat-e", "har-vaght", "hamin-ke"],
+      "sentences": [
+        { "id": "u33l1s1", "rom": "Agar biyaayin, khoshhaal misham.", "en": "If you come, I'll be glad.", "fa": "اگر بیاین، خوشحال میشم.", "faAccept": ["اگر بیایید، خوشحال می‌شم"] },
+        { "id": "u33l1s2", "rom": "Biyaayin, vagarna man miram.", "en": "Come, or else I'll go.", "fa": "بیاین، وگرنه من میرم.", "faAccept": ["بیایید، و گرنه من می‌روم"] },
+        { "id": "u33l1s3", "rom": "Shart-e man in-e.", "en": "My condition is this.", "fa": "شرط من اینه.", "faAccept": ["شرط من این است"] },
+        { "id": "u33l1s4", "rom": "Dar sooratike vaght daarin, biyaayin.", "en": "If you have time, come.", "fa": "در صورتیکه وقت دارین، بیاین.", "faAccept": ["در صورتی که وقت دارید، بیایید"] },
+        { "id": "u33l1s5", "rom": "Dar soorat-e eshtebaah, bebakhshin.", "en": "In case of a mistake, sorry.", "fa": "در صورت اشتباه، ببخشین.", "faAccept": ["در صورت اشتباه، ببخشید"] },
+        { "id": "u33l1s6", "rom": "Har vaght biyaayin, khoshhaal misham.", "en": "Whenever you come, I'll be glad.", "fa": "هر وقت بیاین، خوشحال میشم.", "faAccept": ["هروقت بیایید، خوشحال می‌شم"] },
+        { "id": "u33l1s7", "rom": "Hamin ke umad, raftam.", "en": "As soon as he came, I left.", "fa": "همین که اومد، رفتم.", "faAccept": ["همین که آمد، رفتم"] }
+      ],
+      "contrasts": [
+        { "prompt": "Say \"if you come\".", "right": "Agar biyaayin", "wrong": "Agar miyaayin", "why": "After agar the verb takes be-, not mi-." }
+      ]
+    },
+    {
+      "id": "u33l2",
+      "title": "If you do, see, sleep",
+      "intro": "The you-form after agar is the same as a polite command: bekonin, bebinin, bekhaabin. Seven new ones.",
+      "teach": ["bekonin", "bebinin", "bekhaabin", "bepazin", "bekhoonin", "binevisin", "bepoorsin"],
+      "sentences": [
+        { "id": "u33l2s1", "rom": "Agar bekonin, khoobe.", "en": "If you do it, it's good.", "fa": "اگر بکنین، خوبه.", "faAccept": ["اگر بکنید، خوب است"] },
+        { "id": "u33l2s2", "rom": "Agar bebinin, khoshhaal misham.", "en": "If you see it, I'll be glad.", "fa": "اگر ببینین، خوشحال میشم.", "faAccept": ["اگر ببینید، خوشحال می‌شم"] },
+        { "id": "u33l2s3", "rom": "Agar bekhaabin, behtar mishe.", "en": "If you sleep, it will be better.", "fa": "اگر بخوابین، بهتر میشه.", "faAccept": ["اگر بخوابید، بهتر می‌شود"] },
+        { "id": "u33l2s4", "rom": "Agar bepazin, hatman miyaam.", "en": "If you cook, I'll definitely come.", "fa": "اگر بپزین، حتما میام.", "faAccept": ["اگر بپزید، حتماً می‌آیم"] },
+        { "id": "u33l2s5", "rom": "Agar bekhoonin, zood tamoom mishe.", "en": "If you read it, it will finish soon.", "fa": "اگر بخونین، زود تموم میشه.", "faAccept": ["اگر بخوانید، زود تمام می‌شود"] },
+        { "id": "u33l2s6", "rom": "Agar binevisin, khoob-e.", "en": "If you write it, that's good.", "fa": "اگر بنویسین، خوبه.", "faAccept": ["اگر بنویسید، خوب است"] },
+        { "id": "u33l2s7", "rom": "Agar bepoorsin, midoonam.", "en": "If you ask, I'll know.", "fa": "اگر بپرسین، میدونم.", "faAccept": ["اگر بپرسید، می‌دانم"] }
+      ],
+      "contrasts": [
+        { "prompt": "Say \"if you sleep\".", "right": "Agar bekhaabin", "wrong": "Agar mikhaabin", "why": "After agar the verb takes be-." }
+      ]
+    },
+    {
+      "id": "u33l3",
+      "title": "If I am, if you are",
+      "intro": "For to be after agar, use baasham, baashi, baashin, baashe, baashim, baashan. Agar khaste baasham, miram.",
+      "teach": ["baasham", "baashi", "baashim", "baashan", "nabaasham", "ghaader", "raazi"],
+      "sentences": [
+        { "id": "u33l3s1", "rom": "Agar khaste baasham, miram.", "en": "If I'm tired, I'll go.", "fa": "اگر خسته باشم، میرم.", "faAccept": ["اگر خسته باشم، می‌روم"] },
+        { "id": "u33l3s2", "rom": "Agar khaste baashi, miram.", "en": "If you're tired, I'll go. (informal)", "fa": "اگر خسته باشی، میرم.", "faAccept": ["اگر خسته باشی، می‌روم"] },
+        { "id": "u33l3s3", "rom": "Agar maa khaste baashim, bar-migardim.", "en": "If we're tired, we'll come back.", "fa": "اگر ما خسته باشیم، برمیگردیم.", "faAccept": ["اگر ما خسته باشیم، برمی‌گردیم"] },
+        { "id": "u33l3s4", "rom": "Agar unaa khaste baashan, nemiyaan.", "en": "If they're tired, they won't come.", "fa": "اگر اونا خسته باشن، نمیان.", "faAccept": ["اگر آنها خسته باشند، نمی‌آیند"] },
+        { "id": "u33l3s5", "rom": "Agar khaste nabaasham, miyaam.", "en": "If I'm not tired, I'll come.", "fa": "اگر خسته نباشم، میام.", "faAccept": ["اگر خسته نباشم، می‌آیم"] },
+        { "id": "u33l3s6", "rom": "Man ghaader hastam.", "en": "I'm able to.", "fa": "من قادر هستم.", "faAccept": ["من قادرم"] },
+        { "id": "u33l3s7", "rom": "Man raazi hastam.", "en": "I'm satisfied. I agree.", "fa": "من راضی هستم.", "faAccept": ["من راضیم"] }
+      ],
+      "contrasts": [
+        { "prompt": "Say \"if I'm tired\".", "right": "Agar khaste baasham", "wrong": "Agar khaste hastam", "why": "After agar, to be becomes baasham. Hastam is the plain I am." }
+      ]
+    },
+    {
+      "id": "u33l4",
+      "title": "So, that's why, anyway",
+      "intro": "Words that carry a conclusion: dar natije (as a result), baraaye hamin (that's why), be har haal (anyway).",
+      "teach": ["dar-natije", "baraaye-hamin", "vaaghan", "aakharesh", "dar-har-soorat", "be-har-haal", "bi-shak"],
+      "sentences": [
+        { "id": "u33l4s1", "rom": "Dar natije, raftim.", "en": "As a result, we left.", "fa": "در نتیجه، رفتیم." },
+        { "id": "u33l4s2", "rom": "Baraaye hamin umadam.", "en": "That's why I came.", "fa": "برای همین اومدم.", "faAccept": ["برای همین آمدم"] },
+        { "id": "u33l4s3", "rom": "Vaaghan khoobe.", "en": "It's really good.", "fa": "واقعا خوبه.", "faAccept": ["واقعاً خوب است"] },
+        { "id": "u33l4s4", "rom": "Aakharesh umad.", "en": "In the end he came. / In the end she came.", "fa": "آخرش اومد.", "faAccept": ["آخرش آمد"] },
+        { "id": "u33l4s5", "rom": "Dar har soorat, miyaam.", "en": "In any case, I'll come.", "fa": "در هر صورت، میام.", "faAccept": ["در هر صورت، می‌آیم"] },
+        { "id": "u33l4s6", "rom": "Be har haal, mersi.", "en": "Anyway, thank you.", "fa": "به هر حال، مرسی." },
+        { "id": "u33l4s7", "rom": "Bi-shak doroost-e.", "en": "It's certainly right.", "fa": "بی شک درسته.", "faAccept": ["بیشک درست است", "بی‌شک درسته"] }
+      ],
+      "contrasts": [
+        { "prompt": "Say \"that's why I came\".", "right": "Baraaye hamin umadam", "wrong": "Baraaye hamin miram", "why": "Umadam is I came, past. Miram is I go." }
+      ]
+    },
+    {
+      "id": "u33l5",
+      "title": "If it's no trouble...",
+      "intro": "Polite requests open with a fixed agar: agar zahmati nist, agar momken-e, agar lotf konin. Khob (well, right) starts many answers.",
+      "teach": ["khob", "ye-vaght", "agar-ejaaze-bedin", "agar-zahmati-nist", "agar-momken-e", "agar-lotf-konin", "agar-eshkaali-nadaare"],
+      "sentences": [
+        { "id": "u33l5s1", "rom": "Khob, baashe.", "en": "Well, all right.", "fa": "خب، باشه.", "faAccept": ["خوب، باشه"] },
+        { "id": "u33l5s2", "rom": "Ye vaght biyaan.", "en": "In case they come.", "fa": "یه وقت بیان.", "faAccept": ["یک وقت بیایند"] },
+        { "id": "u33l5s3", "rom": "Agar ejaaze bedin, miram.", "en": "If you'll allow me, I'll go.", "fa": "اگر اجازه بدین، میرم.", "faAccept": ["اگر اجازه بدهید، می‌روم"] },
+        { "id": "u33l5s4", "rom": "Agar zahmati nist, ye aab mishe?", "en": "If it's no trouble, could I have some water?", "fa": "اگر زحمتی نیست، یه آب میشه؟", "faAccept": ["اگر زحمتی نیست، یک آب می‌شود؟"] },
+        { "id": "u33l5s5", "rom": "Agar momken-e, biyaam?", "en": "If it's possible, may I come?", "fa": "اگر ممکنه، بیام؟", "faAccept": ["اگر ممکن است، بیایم؟"] },
+        { "id": "u33l5s6", "rom": "Agar lotf konin, ye kam sabr konin.", "en": "If you'd be so kind, wait a little.", "fa": "اگر لطف کنین، یه کم صبر کنین.", "faAccept": ["اگر لطف کنید، یک کم صبر کنید"] },
+        { "id": "u33l5s7", "rom": "Agar eshkaali nadaare, benshinam?", "en": "If there's no objection, may I sit?", "fa": "اگر اشکالی نداره، بشینم؟", "faAccept": ["اگر اشکالی ندارد، بنشینم؟"] }
+      ],
+      "contrasts": [
+        { "prompt": "Ask for water in the politest way.", "right": "Agar zahmati nist, ye aab mishe?", "wrong": "Ye aab bedin", "why": "The polite opener softens the request. Bedin alone is a plain command." }
+      ]
+    }
+  ],
+
+  "dialogues": [
+    {
+      "id": "rp-if-you-come",
+      "title": "If you can come",
+      "scene": "Your aunt is organising a weekend gathering and wants to know if you'll come.",
+      "level": "u33l5",
+      "nodes": [
+        { "id": "start", "t": "narr", "text": "Your aunt is organising a weekend gathering and wants to know whether you'll come.", "next": "h1" },
+        { "id": "h1", "t": "host", "rom": "Agar biyaayin, khoshhaal misham.", "en": "If you come, I'll be glad.", "fa": "اگر بیاین، خوشحال میشم.", "next": "c1" },
+        {
+          "id": "c1",
+          "t": "choose",
+          "prompt": "Say you'll come if you're not tired.",
+          "options": [
+            { "rom": "Agar khaste nabaasham, miyaam.", "grade": "best", "say": "Right. After agar, nabaasham." },
+            { "rom": "Agar khaste nistam, miyaam.", "grade": "ok", "say": "People say it, but the careful form is nabaasham." },
+            { "rom": "Agar khaste nabaashin, miyaam.", "grade": "bad", "say": "Nabaashin is you. About yourself: nabaasham." }
+          ],
+          "next": "h2"
+        },
+        { "id": "h2", "t": "host", "rom": "Baashe. Khabar midin?", "en": "All right. Will you let me know?", "fa": "باشه. خبر میدین؟", "next": "t1" },
+        {
+          "id": "t1",
+          "t": "type",
+          "prompt": "Say if it's possible, you'll let her know.",
+          "target": "Agar momken-e, khabar midam.",
+          "accept": ["Agar momken-e khabar midam", "Baleh, khabar midam"],
+          "en": "If it's possible, I'll let you know.",
+          "fa": "اگر ممکنه، خبر میدم.",
+          "faAccept": ["اگر ممکن است، خبر میدم", "بله، خبر میدم", "اگر ممکنه، خبر می‌دم"],
+          "hint": "agar momken-e + khabar midam",
+          "traps": [{ "wrong": "midin", "why": "Midin is you give. About yourself: midam." }],
+          "next": "h3"
+        },
+        { "id": "h3", "t": "host", "rom": "Hatman biyaayin, vagarna man khoshhaal nemisham.", "en": "Do come, or I won't be glad.", "fa": "حتما بیاین، وگرنه من خوشحال نمیشم.", "next": "c2" },
+        {
+          "id": "c2",
+          "t": "choose",
+          "prompt": "Promise.",
+          "options": [
+            { "rom": "Cheshm, hatman miyaam.", "grade": "best", "say": "Right. Of course, I'll come." },
+            { "rom": "Cheshm, nemiyaam.", "grade": "bad", "say": "That says I won't come. The opposite of a promise." },
+            { "rom": "Cheshm, miyaayin.", "grade": "bad", "say": "Miyaayin is you come. About yourself: miyaam." }
+          ],
+          "next": "end"
+        },
+        { "id": "end", "t": "end", "text": "You made a conditional promise and then made it a real one. Perfectly polite." }
+      ]
+    },
+    {
+      "id": "rp-polite-request",
+      "title": "If there's no objection",
+      "scene": "You arrive at a family gathering and would like to sit near the window.",
+      "level": "u33l5",
+      "nodes": [
+        { "id": "start", "t": "narr", "text": "You arrive at a family gathering. There's a seat by the window and you'd like it.", "next": "c1" },
+        {
+          "id": "c1",
+          "t": "choose",
+          "prompt": "Ask politely if you may sit there.",
+          "options": [
+            { "rom": "Agar eshkaali nadaare, benshinam?", "grade": "best", "say": "Right. If there's no objection, may I sit?" },
+            { "rom": "Mishe benshinam?", "grade": "ok", "say": "Fine. The agar opener is more formal." },
+            { "rom": "Agar eshkaali nadaare, minshinam?", "grade": "bad", "say": "After a question like this use be-: benshinam." }
+          ],
+          "next": "h1"
+        },
+        { "id": "h1", "t": "host", "rom": "Na, eshkaali nadaare. Benshinin, raahat baashin.", "en": "No, no objection. Sit down, make yourself comfortable.", "fa": "نه، اشکالی نداره. بشینین، راحت باشین.", "next": "t1" },
+        {
+          "id": "t1",
+          "t": "type",
+          "prompt": "Ask for some water, in the politest way.",
+          "target": "Agar zahmati nist, ye aab mishe?",
+          "accept": ["Agar zahmati nist, ye aab mishe", "Agar lotf konin, ye aab mishe?"],
+          "en": "If it's no trouble, could I have some water?",
+          "fa": "اگر زحمتی نیست، یه آب میشه؟",
+          "faAccept": ["اگر زحمتی نیست، یک آب میشه؟", "اگر لطف کنین، یه آب میشه؟", "اگر زحمتی نیست، یه آب می‌شه؟"],
+          "hint": "agar zahmati nist + ye aab mishe",
+          "next": "h2"
+        },
+        { "id": "h2", "t": "host", "rom": "Albatte. Ye livaan aab?", "en": "Of course. A glass of water?", "fa": "البته. یه لیوان آب؟", "next": "c2" },
+        {
+          "id": "c2",
+          "t": "choose",
+          "prompt": "Say yes with thanks.",
+          "options": [
+            { "rom": "Baleh, lotfan. Mersi.", "grade": "best", "say": "Right. Yes please, thank you." },
+            { "rom": "Bas-e, mersi.", "grade": "bad", "say": "That says that's enough. You haven't had any yet." },
+            { "rom": "Khodaahaafez.", "grade": "bad", "say": "That's goodbye. You've only just sat down." }
+          ],
+          "next": "end"
+        },
+        { "id": "end", "t": "end", "text": "Two requests, both wrapped in the polite agar. A good way to settle in." }
+      ]
+    }
+  ]
+}

@@ -29,6 +29,22 @@ Per unit: 5 or 6 lessons, no more than 7 new words per lesson, 30 to 42 words, a
 
 It also warns when a taught word never appears in a sentence or role-play.
 
+## Writing a unit
+
+Copy a finished unit (`content/units/u05.json` is a good model) and keep the same shape. Set `"review": true` at the top of the file and every new item and host line is flagged for a native speaker.
+
+A unit holds `grammar` notes, `items` (one per word: `rom`, `en`, `fa`, optional `faAccept`, `note`, `register`), `lessons` (5 or 6, each with `teach`, `sentences`, `contrasts`) and `dialogues` (at least 2). A checkpoint unit sets `"checkpointUnit": true`, has no items, and one lesson with a `checkpoint` field.
+
+Rules the tests and build catch, in the order they usually bite:
+
+- A word's `rom` can appear in only one unit. Two real words that share a folded spelling (maa and maah, bad and ba'd) go in `allowVariants`.
+- Two words must not share the same `fa`, including through `faAccept`. The tests fail with the pair named.
+- A taught word must appear as its own token in a sentence or role-play. Write `ghashang-e`, not `ghashange`.
+- No colons or other punctuation in romanization, and no Persian script in anything shown.
+- Every typed role-play node needs a `fa` answer. Nodes without a `hint` show no Hint button, which is how the checkpoint scenes work.
+
+`tests/course.test.mjs` builds every lesson, checkpoint and role-play and plays each one through, so a broken unit shows up as a test failure, not a bug on the phone.
+
 ## Public build vs full build
 
 The default build is **public**, safe to host and commit. It leaves out the Mistake Log, the Culture notes and tutor remarks about the learner that sit in vault word notes (lines like "He said -e"). `--full` adds them back for private use.

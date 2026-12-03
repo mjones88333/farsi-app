@@ -1,0 +1,264 @@
+{
+  "id": "u30",
+  "title": "Family stories",
+  "blurb": "Who married whom, how people met, how they grew up. The past tense with the little words that tie a story together.",
+  "review": true,
+  "grammar": [
+    {
+      "id": "g-shodan-past",
+      "title": "I became: shodam",
+      "body": "*Shodan* (to become) is behind many everyday events. Its past is *shodam, shodi, shodin, shod, shodim, shodan*, the same endings as every other past verb.\n\n- *ashnaa shodim* (we got to know each other)\n- *aashegh shodam* (I fell in love)\n- *motevalled shodam* (I was born)\n- *bozorg shodam* (I grew up)\n\nSay both words, then the ending. The first word does not change.\n\nCompare *Aashegh hastam* (I'm in love, a state) with *Aashegh shodam* (I fell in love, an event)."
+    },
+    {
+      "id": "g-story-connectors",
+      "title": "Tying a story together",
+      "body": "A story needs more than *ba'd* (then). Use these to give it shape:\n\n- *un moghe* (at that time) and *ye rooz* (one day) set the scene\n- *yaho* (suddenly) and *ettefaaghi* (by chance) mark a surprise\n- *ba'd az ke* (after) and *ghabl az ke* (before) put events in order\n- *belakhare* (finally) closes it\n\n*Ke* joins the clauses: *ba'd az ke umad, shaam khordim* is after he came, we had dinner. The verb after *ke* is the plain past, as in any sentence."
+    }
+  ],
+  "items": {
+    "aashegh": { "rom": "aashegh", "en": "in love", "fa": "عاشق" },
+    "khaastegaari": { "rom": "khaastegaari", "en": "marriage proposal (the formal visit)", "fa": "خواستگاری", "note": "The groom's family visits the bride's family to ask formally." },
+    "baleh-boroon": { "rom": "baleh boroon", "en": "the engagement ceremony", "fa": "بله برون", "faAccept": ["بله‌برون", "بلهبرون"], "note": "Literally \"saying yes\", when the families agree and the engagement is announced." },
+    "ashnaa": { "rom": "ashnaa", "en": "acquainted, familiar", "fa": "آشنا", "note": "*Ashnaa shodim* is we got to know each other." },
+    "motevalled": { "rom": "motevalled", "en": "born", "fa": "متولد", "note": "*Motevalled-e Tehraan-am* is I was born in Tehran." },
+    "donyaa": { "rom": "donyaa", "en": "world", "fa": "دنیا" },
+    "vaaledein": { "rom": "vaaledein", "en": "parents (formal)", "fa": "والدین" },
+
+    "shodam": { "rom": "shodam", "en": "I became", "fa": "شدم" },
+    "shodin": { "rom": "shodin", "en": "you became (polite)", "fa": "شدین", "faAccept": ["شدید"], "register": "polite" },
+    "shodim": { "rom": "shodim", "en": "we became", "fa": "شدیم" },
+    "shodan": { "rom": "shodan", "en": "they became", "fa": "شدن", "faAccept": ["شدند"] },
+    "hamsaaye": { "rom": "hamsaaye", "en": "neighbour", "fa": "همسایه" },
+    "hamkelaasi": { "rom": "hamkelaasi", "en": "classmate", "fa": "همکلاسی" },
+    "mahalle": { "rom": "mahalle", "en": "neighbourhood", "fa": "محله" },
+
+    "belakhare": { "rom": "belakhare", "en": "finally, at last", "fa": "بالاخره" },
+    "yaho": { "rom": "yaho", "en": "suddenly", "fa": "یهو" },
+    "ba'd-az-ke": { "rom": "ba'd az ke", "en": "after (he, she, I) ...", "fa": "بعد از اینکه", "faAccept": ["بعد از این که", "بعد از اینکه"] },
+    "ghabl-az-ke": { "rom": "ghabl az ke", "en": "before (he, she, I) ...", "fa": "قبل از اینکه", "faAccept": ["قبل از این که", "قبل از اینکه"] },
+    "dar-in-bein": { "rom": "dar in bein", "en": "meanwhile", "fa": "در این بین" },
+    "hamintor": { "rom": "hamintor", "en": "just like that, in the same way", "fa": "همینطور", "faAccept": ["همین طور", "همین‌طور"] },
+    "un-moghe": { "rom": "un moghe", "en": "at that time", "fa": "اون موقع", "faAccept": ["آن موقع"] },
+
+    "ettefaaghi": { "rom": "ettefaaghi", "en": "by chance", "fa": "اتفاقی" },
+    "ettefaagh": { "rom": "ettefaagh", "en": "event, something that happened", "fa": "اتفاق" },
+    "ghesmat": { "rom": "ghesmat", "en": "fate, destiny", "fa": "قسمت", "note": "*Ghesmat bood* is it was meant to be." },
+    "zendegi": { "rom": "zendegi", "en": "life", "fa": "زندگی" },
+    "khaatere": { "rom": "khaatere", "en": "a memory", "fa": "خاطره" },
+    "ye-rooz": { "rom": "ye rooz", "en": "one day", "fa": "یه روز", "faAccept": ["یک روز"] },
+    "moghe": { "rom": "moghe", "en": "time, moment", "fa": "موقع" },
+
+    "mehrabun": { "rom": "mehrabun", "en": "kind, warm", "fa": "مهربون", "faAccept": ["مهربان"], "note": "Written *mehrabaan*, spoken *mehrabun*." },
+    "khosh-akhlaagh": { "rom": "khosh-akhlaagh", "en": "good-natured", "fa": "خوش اخلاق", "faAccept": ["خوش‌اخلاق", "خوشاخلاق"] },
+    "shookh": { "rom": "shookh", "en": "playful, witty", "fa": "شوخ" },
+    "khejaalati": { "rom": "khejaalati", "en": "shy", "fa": "خجالتی" },
+    "tanbal": { "rom": "tanbal", "en": "lazy", "fa": "تنبل" },
+    "zerang": { "rom": "zerang", "en": "smart, quick-witted", "fa": "زرنگ" },
+    "daanaa": { "rom": "daanaa", "en": "wise", "fa": "دانا" }
+  },
+
+  "lessons": [
+    {
+      "id": "u30l1",
+      "title": "Falling in love, getting engaged",
+      "intro": "Aashegh is in love, khaastegaari is the formal proposal visit, baleh boroon is the engagement. Motevalled means born.",
+      "teach": ["aashegh", "khaastegaari", "baleh-boroon", "ashnaa", "motevalled", "donyaa", "vaaledein"],
+      "sentences": [
+        { "id": "u30l1s1", "rom": "Un aashegh-e.", "en": "He's in love. / She's in love.", "fa": "اون عاشقه.", "faAccept": ["او عاشق است"] },
+        { "id": "u30l1s2", "rom": "Khaastegaari kardan.", "en": "They made the formal proposal.", "fa": "خواستگاری کردن.", "faAccept": ["خواستگاری کردند"] },
+        { "id": "u30l1s3", "rom": "Baleh boroon jome-s.", "en": "The engagement is on Friday.", "fa": "بله برون جمعه‌ست.", "faAccept": ["بله‌برون جمعه است"] },
+        { "id": "u30l1s4", "rom": "Shomaa ashnaa hastin?", "en": "Do you know each other?", "fa": "شما آشنا هستین؟", "faAccept": ["شما آشنا هستید؟"] },
+        { "id": "u30l1s5", "rom": "Motevalled-e Tehraan-am.", "en": "I was born in Tehran.", "fa": "متولد تهرانم.", "faAccept": ["متولد تهران هستم"] },
+        { "id": "u30l1s6", "rom": "Donyaa ghashang-e.", "en": "The world is lovely.", "fa": "دنیا قشنگه.", "faAccept": ["دنیا قشنگ است"] },
+        { "id": "u30l1s7", "rom": "Vaaledein-e man irooni hastan.", "en": "My parents are Iranian.", "fa": "والدین من ایرانی هستن.", "faAccept": ["والدین من ایرانی هستند"] }
+      ],
+      "contrasts": [
+        { "prompt": "Say \"I was born in Tehran\", not just \"I'm from\".", "right": "Motevalled-e Tehraan-am", "wrong": "Ahl-e Tehraan-am", "why": "Ahl-e is from, a native of. Motevalled is where you were born." }
+      ]
+    },
+    {
+      "id": "u30l2",
+      "title": "We got to know each other",
+      "intro": "Shodam is I became. Say the first word, then the ending: ashnaa shodim, we got to know each other. Hamsaaye is a neighbour.",
+      "teach": ["shodam", "shodin", "shodim", "shodan", "hamsaaye", "hamkelaasi", "mahalle"],
+      "sentences": [
+        { "id": "u30l2s1", "rom": "Aashegh shodam.", "en": "I fell in love.", "fa": "عاشق شدم." },
+        { "id": "u30l2s2", "rom": "Ashnaa shodim.", "en": "We got to know each other.", "fa": "آشنا شدیم." },
+        { "id": "u30l2s3", "rom": "Hamsaaye budim.", "en": "We were neighbours.", "fa": "همسایه بودیم." },
+        { "id": "u30l2s4", "rom": "Hamkelaasi budin?", "en": "Were you classmates?", "fa": "همکلاسی بودین؟", "faAccept": ["همکلاسی بودید؟"] },
+        { "id": "u30l2s5", "rom": "Tu ye mahalle bozorg shodam.", "en": "I grew up in a neighbourhood.", "fa": "تو یه محله بزرگ شدم.", "faAccept": ["در یک محله بزرگ شدم"] },
+        { "id": "u30l2s6", "rom": "Unaa ashnaa shodan.", "en": "They got to know each other.", "fa": "اونا آشنا شدن.", "faAccept": ["آنها آشنا شدند"] },
+        { "id": "u30l2s7", "rom": "Shomaa key motevalled shodin?", "en": "When were you born?", "fa": "شما کی متولد شدین؟", "faAccept": ["شما کی متولد شدید؟"] }
+      ],
+      "contrasts": [
+        { "prompt": "Say \"we got to know each other\".", "right": "Ashnaa shodim", "wrong": "Ashnaa shodam", "why": "-im is we. -am is I." }
+      ]
+    },
+    {
+      "id": "u30l3",
+      "title": "Then, suddenly, finally",
+      "intro": "The little words that make a story: belakhare, yaho, ba'd az ke, ghabl az ke. Ke joins the clauses.",
+      "teach": ["belakhare", "yaho", "ba'd-az-ke", "ghabl-az-ke", "dar-in-bein", "hamintor", "un-moghe"],
+      "sentences": [
+        { "id": "u30l3s1", "rom": "Belakhare umad.", "en": "Finally he came. / Finally she came.", "fa": "بالاخره اومد.", "faAccept": ["بالاخره آمد"] },
+        { "id": "u30l3s2", "rom": "Yaho raft.", "en": "Suddenly he left. / Suddenly she left.", "fa": "یهو رفت." },
+        { "id": "u30l3s3", "rom": "Ba'd az ke umad, shaam khordim.", "en": "After he came, we had dinner.", "fa": "بعد از اینکه اومد، شام خوردیم.", "faAccept": ["بعد از این که آمد، شام خوردیم"] },
+        { "id": "u30l3s4", "rom": "Ghabl az ke biyaad, raftam.", "en": "Before he came, I left.", "fa": "قبل از اینکه بیاد، رفتم.", "faAccept": ["قبل از این که بیاد، رفتم"] },
+        { "id": "u30l3s5", "rom": "Dar in bein, chaayi khordim.", "en": "Meanwhile, we had tea.", "fa": "در این بین، چایی خوردیم." },
+        { "id": "u30l3s6", "rom": "Hamintor bood.", "en": "That's just how it was.", "fa": "همینطور بود.", "faAccept": ["همین طور بود"] },
+        { "id": "u30l3s7", "rom": "Un moghe, khaane budam.", "en": "At that time I was at home.", "fa": "اون موقع، خونه بودم.", "faAccept": ["آن موقع، خانه بودم"] }
+      ],
+      "contrasts": [
+        { "prompt": "Say \"after he came\".", "right": "Ba'd az ke umad", "wrong": "Ghabl az ke umad", "why": "Ba'd is after. Ghabl is before." }
+      ]
+    },
+    {
+      "id": "u30l4",
+      "title": "How it happened",
+      "intro": "Ye rooz is one day, ettefaaghi is by chance. Ghesmat bood is it was fate. Khaatere is a memory.",
+      "teach": ["ettefaaghi", "ettefaagh", "ghesmat", "zendegi", "khaatere", "ye-rooz", "moghe"],
+      "sentences": [
+        { "id": "u30l4s1", "rom": "Ye rooz ettefaaghi un-o didam.", "en": "One day I saw him by chance. / One day I saw her by chance.", "fa": "یه روز اتفاقی اونو دیدم.", "faAccept": ["یک روز اتفاقی او را دیدم"] },
+        { "id": "u30l4s2", "rom": "Ettefaagh khoobi bood.", "en": "It was a good thing that happened.", "fa": "اتفاق خوبی بود." },
+        { "id": "u30l4s3", "rom": "Ghesmat bood.", "en": "It was meant to be.", "fa": "قسمت بود." },
+        { "id": "u30l4s4", "rom": "Zendegi ghashang-e.", "en": "Life is lovely.", "fa": "زندگی قشنگه.", "faAccept": ["زندگی قشنگ است"] },
+        { "id": "u30l4s5", "rom": "Khaatere-ye khoobi daaram.", "en": "I have a good memory of it.", "fa": "خاطره‌ی خوبی دارم.", "faAccept": ["خاطره خوبی دارم"] },
+        { "id": "u30l4s6", "rom": "Un moghe javoon budim.", "en": "At that time we were young.", "fa": "اون موقع جوون بودیم.", "faAccept": ["آن موقع جوان بودیم"] },
+        { "id": "u30l4s7", "rom": "Moghe-ye aroosi khoshhaal budam.", "en": "At the time of the wedding I was happy.", "fa": "موقع عروسی خوشحال بودم.", "faAccept": ["موقع‌ی عروسی خوشحال بودم"] }
+      ],
+      "contrasts": [
+        { "prompt": "Say \"it was meant to be\".", "right": "Ghesmat bood", "wrong": "Ghesmat hast", "why": "It happened in the past: bood." }
+      ]
+    },
+    {
+      "id": "u30l5",
+      "title": "What people are like",
+      "intro": "Seven words for character: kind, good-natured, witty, shy, lazy, smart, wise. Say them with the spoken -e.",
+      "teach": ["mehrabun", "khosh-akhlaagh", "shookh", "khejaalati", "tanbal", "zerang", "daanaa"],
+      "sentences": [
+        { "id": "u30l5s1", "rom": "Un mehrabun-e.", "en": "He's kind. / She's kind.", "fa": "اون مهربونه.", "faAccept": ["او مهربان است"] },
+        { "id": "u30l5s2", "rom": "Pedar-e man khosh-akhlaagh-e.", "en": "My father is good-natured.", "fa": "پدر من خوش اخلاقه.", "faAccept": ["پدر من خوش‌اخلاق است"] },
+        { "id": "u30l5s3", "rom": "Un shookh-e.", "en": "He's witty. / She's witty.", "fa": "اون شوخه.", "faAccept": ["او شوخ است"] },
+        { "id": "u30l5s4", "rom": "Un khejaalati-e.", "en": "He's shy. / She's shy.", "fa": "اون خجالتیه.", "faAccept": ["او خجالتی است"] },
+        { "id": "u30l5s5", "rom": "Baraadar-e man tanbal-e.", "en": "My brother is lazy.", "fa": "برادر من تنبله.", "faAccept": ["برادر من تنبل است"] },
+        { "id": "u30l5s6", "rom": "Khaahar-e man zerang-e.", "en": "My sister is smart.", "fa": "خواهر من زرنگه.", "faAccept": ["خواهر من زرنگ است"] },
+        { "id": "u30l5s7", "rom": "Maamaan-bozorg-e man daanaa-ye.", "en": "My grandmother is wise.", "fa": "مامان بزرگ من دانایه.", "faAccept": ["مامان‌بزرگ من داناست", "مامان بزرگ من دانا است"] }
+      ],
+      "contrasts": [
+        { "prompt": "Say \"she is kind\".", "right": "Un mehrabun-e", "wrong": "Un mehrabun hastam", "why": "Hastam is I am. For one other person, -e." }
+      ]
+    }
+  ],
+
+  "dialogues": [
+    {
+      "id": "rp-how-you-met",
+      "title": "How did you two meet?",
+      "scene": "An aunt leans in and asks how you and your spouse met.",
+      "level": "u30l5",
+      "nodes": [
+        { "id": "start", "t": "narr", "text": "At the table, an aunt leans in and smiles.", "next": "h1" },
+        { "id": "h1", "t": "host", "rom": "Shomaa chetor ashnaa shodin?", "en": "How did you two get to know each other?", "fa": "شما چطور آشنا شدین؟", "next": "t1" },
+        {
+          "id": "t1",
+          "t": "type",
+          "prompt": "Say you met by chance one day.",
+          "target": "Ye rooz ettefaaghi ashnaa shodim.",
+          "accept": ["Ettefaaghi ashnaa shodim", "Ye rooz ettefaaghi ashnaa shodim, ghesmat bood"],
+          "en": "One day we met by chance.",
+          "fa": "یه روز اتفاقی آشنا شدیم.",
+          "faAccept": ["اتفاقی آشنا شدیم", "یک روز اتفاقی آشنا شدیم"],
+          "hint": "ye rooz + ettefaaghi + ashnaa shodim",
+          "traps": [{ "wrong": "shodam", "why": "Shodam is I became. For both of you: shodim." }],
+          "next": "h2"
+        },
+        { "id": "h2", "t": "host", "rom": "Che ghashang! Kojaa bood?", "en": "How lovely! Where was it?", "fa": "چه قشنگ! کجا بود؟", "next": "c1" },
+        {
+          "id": "c1",
+          "t": "choose",
+          "prompt": "Say it was at a party.",
+          "options": [
+            { "rom": "Tu ye mehmooni bood.", "grade": "best", "say": "Right. Bood is it was." },
+            { "rom": "Tu ye mehmooni budam.", "grade": "bad", "say": "Budam is I was. You mean the event: bood." },
+            { "rom": "Tu ye mehmooni hast.", "grade": "bad", "say": "Hast is present. It already happened: bood." }
+          ],
+          "next": "h3"
+        },
+        { "id": "h3", "t": "host", "rom": "Ba'd az ke ashnaa shodin, chikaar kardin?", "en": "After you met, what did you do?", "fa": "بعد از اینکه آشنا شدین، چیکار کردین؟", "next": "t2" },
+        {
+          "id": "t2",
+          "t": "type",
+          "prompt": "Say you became friends, then you got married.",
+          "target": "Doost shodim, ba'd ezdevaaj kardim.",
+          "accept": ["Doost shodim, ba'd aroosi kardim", "Doost shodim va ezdevaaj kardim"],
+          "en": "We became friends, then we got married.",
+          "fa": "دوست شدیم، بعد ازدواج کردیم.",
+          "faAccept": ["دوست شدیم و ازدواج کردیم", "دوست شدیم، بعد عروسی کردیم"],
+          "hint": "doost shodim + ba'd + ezdevaaj kardim",
+          "traps": [{ "wrong": "kardam", "why": "Kardam is I did. For both of you: kardim." }],
+          "next": "h4"
+        },
+        { "id": "h4", "t": "host", "rom": "Mobaarak baashe!", "en": "Congratulations!", "fa": "مبارک باشه!", "next": "c2" },
+        {
+          "id": "c2",
+          "t": "choose",
+          "prompt": "Answer warmly.",
+          "options": [
+            { "rom": "Ghorbunet. Kheli khoshhaal-am.", "grade": "best", "say": "Right. A warm reply." },
+            { "rom": "Mersi.", "grade": "ok", "say": "Fine. A little plain for a family." },
+            { "rom": "Eshkaal nadaare.", "grade": "bad", "say": "That's the reply to sorry. You're being congratulated." }
+          ],
+          "next": "end"
+        },
+        { "id": "end", "t": "end", "text": "You told how you met, how it went on and how it ended. A whole family story in four sentences." }
+      ]
+    },
+    {
+      "id": "rp-grandfather-story",
+      "title": "Grandfather's story",
+      "scene": "Your spouse's grandfather loves telling stories about when he was young.",
+      "level": "u30l4",
+      "nodes": [
+        { "id": "start", "t": "narr", "text": "Your spouse's grandfather settles back in his chair. He loves to tell stories.", "next": "h1" },
+        { "id": "h1", "t": "host", "rom": "Man tu ye mahalle-ye ghadimi bozorg shodam.", "en": "I grew up in an old neighbourhood.", "fa": "من تو یه محله ی قدیمی بزرگ شدم.", "next": "c1" },
+        {
+          "id": "c1",
+          "t": "choose",
+          "prompt": "Ask him to tell you a memory.",
+          "options": [
+            { "rom": "Ye khaatere ta'rif konin?", "grade": "best", "say": "Right. A polite request to tell a memory." },
+            { "rom": "Ye khaatere ta'rif mikonam?", "grade": "bad", "say": "Mikonam is I tell. You're asking him: konin." },
+            { "rom": "Ye khaatere ta'rif kardin.", "grade": "bad", "say": "Kardin is you told, past. You're asking for one." }
+          ],
+          "next": "h2"
+        },
+        { "id": "h2", "t": "host", "rom": "Baleh. Vaghti javoon budam, aashegh shodam.", "en": "Yes. When I was young, I fell in love.", "fa": "بله. وقتی جوون بودم، عاشق شدم.", "next": "t1" },
+        {
+          "id": "t1",
+          "t": "type",
+          "prompt": "Ask whether she was kind.",
+          "target": "Un mehrabun bood?",
+          "accept": ["Mehrabun bood?", "Un mehrabun bood"],
+          "en": "Was she kind?",
+          "fa": "اون مهربون بود؟",
+          "faAccept": ["مهربون بود؟", "او مهربان بود؟"],
+          "hint": "un + mehrabun + bood",
+          "next": "h3"
+        },
+        { "id": "h3", "t": "host", "rom": "Baleh! Kheli mehrabun bood. Belakhare ezdevaaj kardim.", "en": "Yes! She was very kind. And finally we got married.", "fa": "بله! خیلی مهربون بود. بالاخره ازدواج کردیم.", "next": "c2" },
+        {
+          "id": "c2",
+          "t": "choose",
+          "prompt": "Say it's a lovely story.",
+          "options": [
+            { "rom": "Che ghashang! Mobaarak baashe.", "grade": "best", "say": "Right. How lovely, and a congratulation after all these years." },
+            { "rom": "Ghashang-e.", "grade": "ok", "say": "Fine. A fuller reaction is warmer." },
+            { "rom": "Che kasif!", "grade": "bad", "say": "Kasif is dirty. That is not what you mean about a love story." }
+          ],
+          "next": "end"
+        },
+        { "id": "end", "t": "end", "text": "He told his story, you asked the right question, and he finished it with a smile." }
+      ]
+    }
+  ]
+}

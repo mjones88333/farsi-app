@@ -1,0 +1,292 @@
+{
+  "id": "u40",
+  "title": "Checkpoint 4: a family dinner",
+  "blurb": "Units 26 to 39 in one go. A 30-question check, then a full dinner from the front door to goodbye with no hints, and the thank-you call the next morning.",
+  "checkpointUnit": true,
+  "review": true,
+  "grammar": [],
+  "items": {},
+  "lessons": [
+    {
+      "id": "u40check",
+      "title": "Checkpoint 4: the quiz",
+      "checkpoint": { "covers": ["u26", "u27", "u28", "u29", "u30", "u31", "u32", "u33", "u34", "u35", "u36", "u37", "u38", "u39"], "size": 30, "pass": 0.8 },
+      "intro": "Thirty questions from everything in Units 26 to 39. You need 80% to pass. Miss one and it comes back at the end of the check. After it, try the two scenes below, which give no hints. The first one is the full dinner and takes about five minutes."
+    }
+  ],
+  "dialogues": [
+    {
+      "id": "rp-dinner-4",
+      "title": "The family dinner, start to finish",
+      "scene": "A Friday evening at the in-laws', about a dozen people. From the front door to goodbye. No hints. Everything you need is in the course.",
+      "level": "u39l5",
+      "nodes": [
+        { "id": "start", "t": "narr", "text": "A Friday evening at the in-laws'. About a dozen people. Five minutes, from the front door to goodbye.", "next": "h1" },
+        { "id": "h1", "t": "host", "rom": "Salaam! Khosh omadin! Haal-e shomaa chetore?", "en": "Hello! Welcome! How are you?", "fa": "سلام! خوش اومدین! حال شما چطوره؟", "next": "t1" },
+        {
+          "id": "t1",
+          "t": "type",
+          "prompt": "Greet her and ask after her family.",
+          "target": "Salaam. Mersi. Haal-e khaanevaade-ye shomaa chetore?",
+          "accept": ["Salaam, haal-e khaanevaade-ye shomaa chetore?", "Salaam, khoobam. Haal-e khaanevaade chetore?", "Salaam. Haal-e khaanevaade chetore?"],
+          "en": "Hello. Thank you. How is your family?",
+          "fa": "سلام. مرسی. حال خانواده ی شما چطوره؟",
+          "faAccept": ["سلام. حال خانواده شما چطوره؟", "سلام، حال خانواده‌ی شما چطوره؟", "سلام. مرسی. حال خانواده‌ی شما چطوره؟"],
+          "next": "h2"
+        },
+        { "id": "h2", "t": "host", "rom": "Khoobin, mersi. Befarmaayin, benshinin.", "en": "We're well, thank you. Please, sit down.", "fa": "خوبیم، مرسی. بفرمایین، بشینین.", "next": "c1" },
+        {
+          "id": "c1",
+          "t": "choose",
+          "prompt": "Thank her and sit.",
+          "options": [
+            { "rom": "Mersi, kheli lotf daarin.", "grade": "best", "say": "Right. Thanks, you're very kind." },
+            { "rom": "Mersi.", "grade": "ok", "say": "Fine. A warmer thank-you is better." },
+            { "rom": "Eshkaal nadaare.", "grade": "bad", "say": "That's the reply to sorry. She invited you to sit." }
+          ],
+          "next": "n1"
+        },
+        { "id": "n1", "t": "narr", "text": "A cousin you haven't met sits down next to you.", "next": "h3" },
+        { "id": "h3", "t": "host", "rom": "Salaam! Man pesar-khaale-ye hamsar-e shomaa hastam.", "en": "Hello! I'm your spouse's cousin.", "fa": "سلام! من پسرخاله ی همسر شما هستم.", "next": "t2" },
+        {
+          "id": "t2",
+          "t": "type",
+          "prompt": "Say nice to meet you, and give your name.",
+          "target": "Khoshbakhtam. Esm-e man Sam-e.",
+          "accept": ["Man ham khoshbakhtam. Esm-e man Sam-e", "Khoshbakhtam, man Sam hastam"],
+          "en": "Nice to meet you. My name is Sam.",
+          "fa": "خوشبختم. اسم من سمه.",
+          "faAccept": ["من هم خوشبختم. اسم من سمه", "خوشبختم، من سم هستم"],
+          "next": "h4"
+        },
+        { "id": "h4", "t": "host", "rom": "Shomaa chikaar mikonin?", "en": "What do you do?", "fa": "شما چیکار میکنین؟", "next": "t3" },
+        {
+          "id": "t3",
+          "t": "type",
+          "prompt": "Say you're an engineer and work at a company.",
+          "target": "Man mohandes hastam, tu sherkat kaar mikonam.",
+          "accept": ["Mohandes hastam, tu sherkat kaar mikonam", "Man mohandes hastam va tu sherkat kaar mikonam"],
+          "en": "I'm an engineer, I work at a company.",
+          "fa": "من مهندس هستم، تو شرکت کار میکنم.",
+          "faAccept": ["مهندس هستم، تو شرکت کار میکنم", "من مهندسم، تو شرکت کار می‌کنم"],
+          "traps": [{ "wrong": "mohandesdaaram", "why": "A job takes hastam, not daaram." }],
+          "next": "h5"
+        },
+        { "id": "h5", "t": "host", "rom": "Aali! Shomaa chetor ashnaa shodin?", "en": "Excellent! How did you two meet?", "fa": "عالی! شما چطور آشنا شدین؟", "next": "t4" },
+        {
+          "id": "t4",
+          "t": "type",
+          "prompt": "Say you met by chance one day.",
+          "target": "Ye rooz ettefaaghi ashnaa shodim.",
+          "accept": ["Ettefaaghi ashnaa shodim", "Ye rooz ettefaaghi ashnaa shodim, ghesmat bood"],
+          "en": "One day we met by chance.",
+          "fa": "یه روز اتفاقی آشنا شدیم.",
+          "faAccept": ["اتفاقی آشنا شدیم", "یک روز اتفاقی آشنا شدیم"],
+          "traps": [{ "wrong": "shodam", "why": "Shodam is I became. For both of you: shodim." }],
+          "next": "n2"
+        },
+        { "id": "n2", "t": "narr", "text": "The food arrives. Rice, stew, bread, herbs. Your host heaps your plate.", "next": "h6" },
+        { "id": "h6", "t": "host", "rom": "Bokhorin! Khejaalat nakeshin!", "en": "Please eat! Don't be shy!", "fa": "بخورین! خجالت نکشین!", "next": "c2" },
+        {
+          "id": "c2",
+          "t": "choose",
+          "prompt": "You've finished. Decline more, kindly.",
+          "options": [
+            { "rom": "Mersi, sir shodam, kheli khoshmaze-s.", "grade": "best", "say": "Right. Thanks, I'm full, and a compliment." },
+            { "rom": "Na, mersi.", "grade": "ok", "say": "Fine, but short. Add sir shodam and a compliment." },
+            { "rom": "Taarof nakonin.", "grade": "bad", "say": "That tells her not to taarof. She's the one offering." }
+          ],
+          "next": "h7"
+        },
+        { "id": "h7", "t": "host", "rom": "Ye lokme dobaare!", "en": "One more bite!", "fa": "یه لقمه دوباره!", "next": "t5" },
+        {
+          "id": "t5",
+          "t": "type",
+          "prompt": "Say yes to just one bite.",
+          "target": "Faghat ye lokme, lotfan.",
+          "accept": ["Ye lokme, lotfan", "Faghat ye lokme"],
+          "en": "Just one bite, please.",
+          "fa": "فقط یه لقمه، لطفا.",
+          "faAccept": ["یه لقمه، لطفا", "فقط یه لقمه"],
+          "next": "h8"
+        },
+        { "id": "h8", "t": "host", "rom": "Khoshmaze-s?", "en": "Is it delicious?", "fa": "خوشمزه‌ست؟", "next": "t6" },
+        {
+          "id": "t6",
+          "t": "type",
+          "prompt": "Praise her cooking.",
+          "target": "Dastpokht-e shomaa aali-e.",
+          "accept": ["Dastpokht-e shomaa kheli aali-e", "Dastpokht-e shomaa behtarin-e"],
+          "en": "Your cooking is excellent.",
+          "fa": "دستپخت شما عالیه.",
+          "faAccept": ["دستپخت شما خیلی عالیه", "دست‌پخت شما عالیه", "دستپخت شما عالی است"],
+          "traps": [{ "wrong": "dastpokhtman", "why": "Dastpokht-e man is my cooking. You're praising hers: shomaa." }],
+          "next": "n3"
+        },
+        { "id": "n3", "t": "narr", "text": "Over tea, talk turns to prices.", "next": "h9" },
+        { "id": "h9", "t": "host", "rom": "Kheli gerooni ziyaad-e. Shomaa chi fekr mikonin?", "en": "Prices are very high. What do you think?", "fa": "خیلی گرونی زیاده. شما چی فکر میکنین؟", "next": "c3" },
+        {
+          "id": "c3",
+          "t": "choose",
+          "prompt": "Give a gentle opinion.",
+          "options": [
+            { "rom": "Be nazaram dorost-e. Omidvaaram behtar beshe.", "grade": "best", "say": "Right. I think so too, and I hope it gets better." },
+            { "rom": "Nemidoonam.", "grade": "ok", "say": "Honest, but it ends the conversation." },
+            { "rom": "Mokhaalefam!", "grade": "bad", "say": "Too blunt for a dinner. Soften it, or agree." }
+          ],
+          "next": "h10"
+        },
+        { "id": "h10", "t": "host", "rom": "Footbaal ham doost daarin?", "en": "Do you like football too?", "fa": "فوتبال هم دوست دارین؟", "next": "t7" },
+        {
+          "id": "t7",
+          "t": "type",
+          "prompt": "Say you don't like football much, but you like music.",
+          "target": "Footbaal kheli doost nadaaram, vali mosighi doost daaram.",
+          "accept": ["Footbaal doost nadaaram, vali mosighi doost daaram", "Man footbaal doost nadaaram, vali mosighi doost daaram"],
+          "en": "I don't like football much, but I like music.",
+          "fa": "فوتبال خیلی دوست ندارم، ولی موسیقی دوست دارم.",
+          "faAccept": ["فوتبال دوست ندارم، ولی موسیقی دوست دارم", "من فوتبال دوست ندارم، ولی موسیقی دوست دارم"],
+          "traps": [{ "wrong": "nadaarin", "why": "Nadaarin is you don't. About yourself: nadaaram." }],
+          "next": "n4"
+        },
+        { "id": "n4", "t": "narr", "text": "An uncle gives you a mock-stern look.", "next": "h11" },
+        { "id": "h11", "t": "host", "rom": "Shomaa tanbal-in, na?", "en": "You're lazy, aren't you?", "fa": "شما تنبلین، نه؟", "next": "c4" },
+        {
+          "id": "c4",
+          "t": "choose",
+          "prompt": "Take the tease with humour.",
+          "options": [
+            { "rom": "Shookhi mikonin! Man kaar mikonam.", "grade": "best", "say": "Right. You're joking! I work. Warm and light." },
+            { "rom": "Baleh, ye kam tanbal-am.", "grade": "ok", "say": "Fine. Agreeing is also a way to play along." },
+            { "rom": "Bi-adab-in!", "grade": "bad", "say": "That says you are rude. It turns a tease into an insult." }
+          ],
+          "next": "n5"
+        },
+        { "id": "n5", "t": "narr", "text": "Your aunt asks about your plans.", "next": "h12" },
+        { "id": "h12", "t": "host", "rom": "Aakhar-e hafte barnaame daarin?", "en": "Do you have plans for the weekend?", "fa": "آخر هفته برنامه دارین؟", "next": "t8" },
+        {
+          "id": "t8",
+          "t": "type",
+          "prompt": "Say you intend to go north.",
+          "target": "Ghasd daaram beram shomaal.",
+          "accept": ["Baleh, ghasd daaram beram shomaal", "Ghasd daaram shomaal beram"],
+          "en": "I intend to go north.",
+          "fa": "قصد دارم برم شمال.",
+          "faAccept": ["بله، قصد دارم برم شمال", "قصد دارم بروم شمال"],
+          "traps": [{ "wrong": "miram", "why": "After ghasd daaram use be-: beram, not miram." }],
+          "next": "h13"
+        },
+        { "id": "h13", "t": "host", "rom": "Che khoob! Hafte-ye aayande miyaayin?", "en": "How lovely! Will you come next week?", "fa": "چه خوب! هفته ی آینده میاین؟", "next": "c5" },
+        {
+          "id": "c5",
+          "t": "choose",
+          "prompt": "Say you will if you're not tired.",
+          "options": [
+            { "rom": "Agar khaste nabaasham, hatman miyaam.", "grade": "best", "say": "Right. After agar, nabaasham." },
+            { "rom": "Agar khaste nabaashin, hatman miyaam.", "grade": "bad", "say": "Nabaashin is you. About yourself: nabaasham." },
+            { "rom": "Agar khaste nistam, miyaam.", "grade": "ok", "say": "People say it, but nabaasham is the careful form." }
+          ],
+          "next": "n6"
+        },
+        { "id": "n6", "t": "narr", "text": "It's late. You stand to leave and your host steps in front of you.", "next": "h14" },
+        { "id": "h14", "t": "host", "rom": "Hanuz zood-e! Bemoonin!", "en": "It's still early! Stay!", "fa": "هنوز زوده! بمونین!", "next": "c6" },
+        {
+          "id": "c6",
+          "t": "choose",
+          "prompt": "Decline kindly.",
+          "options": [
+            { "rom": "Mersi, kheli lotf daarin, vali nemimoonam.", "grade": "best", "say": "Right. Thanks, you're kind, but I'm not staying." },
+            { "rom": "Nemimoonam.", "grade": "ok", "say": "Fine but blunt. Add a thank-you." },
+            { "rom": "Bemoonin!", "grade": "bad", "say": "Bemoonin is her line. You'd be telling her to stay." }
+          ],
+          "next": "n7"
+        },
+        { "id": "n7", "t": "narr", "text": "Your aunt raises a glass.", "next": "h15" },
+        { "id": "h15", "t": "host", "rom": "Be salaamati! Saalhaa-ye saal salaamat baashin!", "en": "To your health! May you be well for many years!", "fa": "به سلامتی! سالهای سال سلامت باشین!", "next": "c7" },
+        {
+          "id": "c7",
+          "t": "choose",
+          "prompt": "Answer the toast.",
+          "options": [
+            { "rom": "Be salaamati! Shomaa ham.", "grade": "best", "say": "Right. To your health, and yours too." },
+            { "rom": "Tasliyat migam.", "grade": "bad", "say": "That's condolences. This is a toast." },
+            { "rom": "Khodaahaafez.", "grade": "bad", "say": "That's goodbye. You're still at the table." }
+          ],
+          "next": "h16"
+        },
+        { "id": "h16", "t": "host", "rom": "Khodaa-negahdaar! Salaamat baashin.", "en": "Goodbye! Stay well.", "fa": "خدانگهدار! سلامت باشین.", "next": "t9" },
+        {
+          "id": "t9",
+          "t": "type",
+          "prompt": "Say good night and thank everyone for everything.",
+          "target": "Shab-e shomaa bekheyr. Mersi baraaye hame chiz.",
+          "accept": ["Shab bekheyr, mersi baraaye hame chiz", "Shab-e shomaa bekheyr"],
+          "en": "Good night. Thank you for everything.",
+          "fa": "شب شما بخیر. مرسی برای همه چیز.",
+          "faAccept": ["شب بخیر، مرسی برای همه چیز", "شب شما بخیر"],
+          "next": "end"
+        },
+        { "id": "end", "t": "end", "text": "Greeting, introductions, food, news, football, teasing, plans, a toast and goodbye. That's a whole family dinner, and you handled all of it." }
+      ]
+    },
+    {
+      "id": "rp-thank-you-call",
+      "title": "The thank-you call",
+      "scene": "The next morning you phone your mother-in-law to thank her. No hints.",
+      "level": "u39l5",
+      "nodes": [
+        { "id": "start", "t": "narr", "text": "The next morning you phone your mother-in-law to thank her for the dinner.", "next": "h1" },
+        { "id": "h1", "t": "host", "rom": "Alo? Salaam! Chetorin?", "en": "Hello? Hello! How are you?", "fa": "الو؟ سلام! چطورین؟", "next": "t1" },
+        {
+          "id": "t1",
+          "t": "type",
+          "prompt": "Say hello, you're well, and thank her for dinner.",
+          "target": "Salaam, khoobam. Mersi baraaye shaam.",
+          "accept": ["Salaam, khoobam, mersi baraaye shaam", "Khoobam. Mersi baraaye shaam"],
+          "en": "Hello, I'm well. Thanks for dinner.",
+          "fa": "سلام، خوبم. مرسی برای شام.",
+          "faAccept": ["سلام، خوبم، مرسی برای شام", "خوبم. مرسی برای شام"],
+          "next": "h2"
+        },
+        { "id": "h2", "t": "host", "rom": "Ghaabel nadaare! Khosh gozasht?", "en": "It was nothing! Did you have a nice time?", "fa": "قابل نداره! خوش گذشت؟", "next": "t2" },
+        {
+          "id": "t2",
+          "t": "type",
+          "prompt": "Say yes, you had a lovely time.",
+          "target": "Baleh, kheli khosh gozasht.",
+          "accept": ["Kheli khosh gozasht", "Aare, kheli khosh gozasht"],
+          "en": "Yes, we had a lovely time.",
+          "fa": "بله، خیلی خوش گذشت.",
+          "faAccept": ["خیلی خوش گذشت", "آره، خیلی خوش گذشت"],
+          "traps": [{ "wrong": "gozashtam", "why": "Khosh gozasht has no personal ending: it passed pleasantly." }],
+          "next": "h3"
+        },
+        { "id": "h3", "t": "host", "rom": "Che khoob! Hafte-ye aayande dobaare biyaayin.", "en": "How lovely! Come again next week.", "fa": "چه خوب! هفته ی آینده دوباره بیاین.", "next": "c1" },
+        {
+          "id": "c1",
+          "t": "choose",
+          "prompt": "Say yes, God willing.",
+          "options": [
+            { "rom": "Cheshm, inshaallaah.", "grade": "best", "say": "Right. Of course, God willing." },
+            { "rom": "Cheshm, biyaayin.", "grade": "bad", "say": "Biyaayin is a command to her. You're the one coming: miyaam." },
+            { "rom": "Nemishe, bebakhshin.", "grade": "bad", "say": "That says it's not possible. You're happy to come." }
+          ],
+          "next": "h4"
+        },
+        { "id": "h4", "t": "host", "rom": "Salaam beresoonin be hamsar-e shomaa.", "en": "Give my regards to your spouse.", "fa": "سلام برسونین به همسر شما.", "next": "t3" },
+        {
+          "id": "t3",
+          "t": "type",
+          "prompt": "Say you will, and with her permission you'll hang up.",
+          "target": "Cheshm. Baa ejaaze, ghat mikonam.",
+          "accept": ["Cheshm, baa ejaaze ghat mikonam", "Cheshm. Agar ejaaze bedin, ghat mikonam"],
+          "en": "Of course. With your permission, I'll hang up.",
+          "fa": "چشم. با اجازه، قطع میکنم.",
+          "faAccept": ["چشم، با اجازه قطع میکنم", "چشم. با اجازه، قطع می‌کنم"],
+          "next": "end"
+        },
+        { "id": "end", "t": "end", "text": "Thanks, a promise, regards and a polite end. A short call, done properly." }
+      ]
+    }
+  ]
+}

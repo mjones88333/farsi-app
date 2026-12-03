@@ -1,0 +1,250 @@
+{
+  "id": "u37",
+  "title": "Small talk",
+  "blurb": "The weather, the news, prices and football: the four topics that fill any family table, and the words to join in.",
+  "review": true,
+  "grammar": [
+    {
+      "id": "g-weather-verbs",
+      "title": "Weather uses \"comes\"",
+      "body": "In Farsi, rain, snow and wind come: *baaraan miyaad* (rain comes, it's raining), *barf miyaad*, *baad miyaad*. They don't fall or blow.\n\nThe weather itself is described with *-e*: *Hava sard-e* (it's cold), *hava garm-e* (it's hot), *hava abri-e* (it's cloudy).\n\n*Hava* means both the weather and the air.\n\nTemperatures are in Celsius. *Bist daraje* is twenty degrees."
+    },
+    {
+      "id": "g-small-talk-topics",
+      "title": "What people talk about",
+      "body": "Four safe topics at any family table:\n\n- **Weather.** Always welcome. *Hava chetore?*\n- **Prices.** *Gerooni* (high prices) and *tavarrom* (inflation) come up a lot. Agree and sympathise: *Baleh, hame chiz gerun-e.*\n- **Football.** Almost everyone has a team and an opinion. Ask *Tarafdaar-e kodoom tim hastin?* (Which team do you support?)\n- **Health and family.** *Haal-e khaanevaade chetore?*\n\nAvoid politics until you know the family well. A friendly *Che khabar?* is the standard opener for news."
+    }
+  ],
+  "items": {
+    "hava": { "rom": "hava", "en": "weather, air", "fa": "هوا" },
+    "baaraan": { "rom": "baaraan", "en": "rain", "fa": "بارون", "faAccept": ["باران"], "note": "Written *baaraan*, spoken *baaroon*." },
+    "barf": { "rom": "barf", "en": "snow", "fa": "برف" },
+    "baad": { "rom": "baad", "en": "wind", "fa": "باد" },
+    "aaftaab": { "rom": "aaftaab", "en": "sun, sunshine", "fa": "آفتاب" },
+    "abri": { "rom": "abri", "en": "cloudy", "fa": "ابری" },
+    "sarma": { "rom": "sarma", "en": "cold (the cold weather)", "fa": "سرما", "note": "Also in *sarma-khordegi* (a cold)." },
+
+    "garmaa": { "rom": "garmaa", "en": "heat", "fa": "گرما" },
+    "damaa": { "rom": "damaa", "en": "temperature", "fa": "دما" },
+    "daraje": { "rom": "daraje", "en": "degree", "fa": "درجه" },
+    "motedel": { "rom": "motedel", "en": "mild, moderate", "fa": "معتدل" },
+    "khonak": { "rom": "khonak", "en": "cool, chilly", "fa": "خنک" },
+    "toofaan": { "rom": "toofaan", "en": "storm", "fa": "طوفان" },
+    "meh": { "rom": "meh", "en": "fog", "fa": "مه" },
+
+    "gerooni": { "rom": "gerooni", "en": "high prices, expensiveness", "fa": "گرونی", "faAccept": ["گرانی"] },
+    "tavarrom": { "rom": "tavarrom", "en": "inflation", "fa": "تورم" },
+    "hoghooq": { "rom": "hoghooq", "en": "salary, pay", "fa": "حقوق" },
+    "dolaar": { "rom": "dolaar", "en": "dollar", "fa": "دلار" },
+    "ejaare": { "rom": "ejaare", "en": "rent", "fa": "اجاره" },
+    "kharj": { "rom": "kharj", "en": "expense, spending", "fa": "خرج" },
+    "pasandaaz": { "rom": "pasandaaz", "en": "savings", "fa": "پس انداز", "faAccept": ["پس‌انداز", "پسانداز"] },
+
+    "baazi": { "rom": "baazi", "en": "game, match", "fa": "بازی" },
+    "tim": { "rom": "tim", "en": "team", "fa": "تیم" },
+    "baazikon": { "rom": "baazikon", "en": "player", "fa": "بازیکن" },
+    "ghahremaan": { "rom": "ghahremaan", "en": "champion, hero", "fa": "قهرمان" },
+    "mosaabeghe": { "rom": "mosaabeghe", "en": "competition, tournament", "fa": "مسابقه" },
+    "tamaashaa": { "rom": "tamaashaa", "en": "watching, a show", "fa": "تماشا" },
+    "varzeshgaah": { "rom": "varzeshgaah", "en": "stadium, sports ground", "fa": "ورزشگاه" },
+
+    "bord": { "rom": "bord", "en": "a win, he or she won", "fa": "برد" },
+    "baakht": { "rom": "baakht", "en": "a loss, he or she lost", "fa": "باخت" },
+    "mosaavi": { "rom": "mosaavi", "en": "a draw, equal", "fa": "مساوی" },
+    "tarafdaar": { "rom": "tarafdaar", "en": "supporter, fan", "fa": "طرفدار" },
+    "jaam": { "rom": "jaam", "en": "cup, trophy", "fa": "جام" },
+    "omid": { "rom": "omid", "en": "hope", "fa": "امید" },
+    "naaomid": { "rom": "naaomid", "en": "hopeless, discouraged", "fa": "ناامید", "faAccept": ["نا امید"] }
+  },
+
+  "lessons": [
+    {
+      "id": "u37l1",
+      "title": "The weather",
+      "intro": "Rain, snow and wind come: baaraan miyaad. The weather itself takes -e: hava abri-e. Hava means weather and air.",
+      "teach": ["hava", "baaraan", "barf", "baad", "aaftaab", "abri", "sarma"],
+      "sentences": [
+        { "id": "u37l1s1", "rom": "Hava ghashang-e.", "en": "The weather is lovely.", "fa": "هوا قشنگه.", "faAccept": ["هوا قشنگ است"] },
+        { "id": "u37l1s2", "rom": "Baaraan miyaad.", "en": "It's raining.", "fa": "بارون میاد.", "faAccept": ["باران می‌آید", "بارون می‌اد"] },
+        { "id": "u37l1s3", "rom": "Barf miyaad.", "en": "It's snowing.", "fa": "برف میاد.", "faAccept": ["برف می‌آید"] },
+        { "id": "u37l1s4", "rom": "Baad miyaad.", "en": "It's windy.", "fa": "باد میاد.", "faAccept": ["باد می‌آید"] },
+        { "id": "u37l1s5", "rom": "Aaftaab garm-e.", "en": "The sun is warm.", "fa": "آفتاب گرمه.", "faAccept": ["آفتاب گرم است"] },
+        { "id": "u37l1s6", "rom": "Hava abri-e.", "en": "It's cloudy.", "fa": "هوا ابریه.", "faAccept": ["هوا ابری است"] },
+        { "id": "u37l1s7", "rom": "Emrooz sarma-s.", "en": "It's cold today.", "fa": "امروز سرماست.", "faAccept": ["امروز سرما است"] }
+      ],
+      "contrasts": [
+        { "prompt": "Say \"it's raining\".", "right": "Baaraan miyaad", "wrong": "Baaraan miram", "why": "Rain comes: miyaad. Miram is I go." }
+      ]
+    },
+    {
+      "id": "u37l2",
+      "title": "How hot is it?",
+      "intro": "Garmaa is heat, damaa temperature, daraje degrees. Motedel is mild, khonak is cool.",
+      "teach": ["garmaa", "damaa", "daraje", "motedel", "khonak", "toofaan", "meh"],
+      "sentences": [
+        { "id": "u37l2s1", "rom": "Garmaa ziyaad-e.", "en": "The heat is intense.", "fa": "گرما زیاده.", "faAccept": ["گرما زیاد است"] },
+        { "id": "u37l2s2", "rom": "Damaa chand-e?", "en": "What's the temperature?", "fa": "دما چنده؟", "faAccept": ["دما چند است؟"] },
+        { "id": "u37l2s3", "rom": "Bist daraje.", "en": "Twenty degrees.", "fa": "بیست درجه." },
+        { "id": "u37l2s4", "rom": "Hava motedel-e.", "en": "The weather is mild.", "fa": "هوا معتدله.", "faAccept": ["هوا معتدل است"] },
+        { "id": "u37l2s5", "rom": "Khonak-e.", "en": "It's cool.", "fa": "خنکه.", "faAccept": ["خنک است"] },
+        { "id": "u37l2s6", "rom": "Toofaan miyaad.", "en": "A storm is coming.", "fa": "طوفان میاد.", "faAccept": ["طوفان می‌آید"] },
+        { "id": "u37l2s7", "rom": "Meh daare.", "en": "It's foggy.", "fa": "مه داره.", "faAccept": ["مه دارد"] }
+      ],
+      "contrasts": [
+        { "prompt": "Ask the temperature.", "right": "Damaa chand-e?", "wrong": "Damaa kojaast?", "why": "Chand-e? asks how much. Kojaast? asks where." }
+      ]
+    },
+    {
+      "id": "u37l3",
+      "title": "Prices and money",
+      "intro": "Everyone talks about gerooni and tavarrom. Agree and sympathise: baleh, hame chiz gerun-e.",
+      "teach": ["gerooni", "tavarrom", "hoghooq", "dolaar", "ejaare", "kharj", "pasandaaz"],
+      "sentences": [
+        { "id": "u37l3s1", "rom": "Gerooni ziyaad-e.", "en": "Prices are high.", "fa": "گرونی زیاده.", "faAccept": ["گرانی زیاد است"] },
+        { "id": "u37l3s2", "rom": "Tavarrom bishtar mishe.", "en": "Inflation is getting worse.", "fa": "تورم بیشتر میشه.", "faAccept": ["تورم بیشتر می‌شود"] },
+        { "id": "u37l3s3", "rom": "Hoghooq kam-e.", "en": "The pay is low.", "fa": "حقوق کمه.", "faAccept": ["حقوق کم است"] },
+        { "id": "u37l3s4", "rom": "Dolaar gerun-e.", "en": "The dollar is expensive.", "fa": "دلار گرونه.", "faAccept": ["دلار گران است"] },
+        { "id": "u37l3s5", "rom": "Ejaare gerun-e.", "en": "Rent is expensive.", "fa": "اجاره گرونه.", "faAccept": ["اجاره گران است"] },
+        { "id": "u37l3s6", "rom": "Kharj ziyaad-e.", "en": "The expenses are high.", "fa": "خرج زیاده.", "faAccept": ["خرج زیاد است"] },
+        { "id": "u37l3s7", "rom": "Pasandaaz nemikonam.", "en": "I don't save.", "fa": "پس انداز نمیکنم.", "faAccept": ["پس‌انداز نمی‌کنم", "پسانداز نمی‌کنم"] }
+      ],
+      "contrasts": [
+        { "prompt": "Say \"prices are high\".", "right": "Gerooni ziyaad-e", "wrong": "Gerooni kam-e", "why": "Ziyaad is a lot. Kam is little." }
+      ]
+    },
+    {
+      "id": "u37l4",
+      "title": "Football and sport",
+      "intro": "Almost everyone has a team. Baazi is a match, tim a team, baazikon a player, tarafdaar a fan.",
+      "teach": ["baazi", "tim", "baazikon", "ghahremaan", "mosaabeghe", "tamaashaa", "varzeshgaah"],
+      "sentences": [
+        { "id": "u37l4s1", "rom": "Baazi shoroo shod.", "en": "The match has started.", "fa": "بازی شروع شد." },
+        { "id": "u37l4s2", "rom": "Tim-e man khoob-e.", "en": "My team is good.", "fa": "تیم من خوبه.", "faAccept": ["تیم من خوب است"] },
+        { "id": "u37l4s3", "rom": "Baazikon-e khoobi-e.", "en": "He's a good player. / She's a good player.", "fa": "بازیکن خوبیه.", "faAccept": ["بازیکن خوبی است"] },
+        { "id": "u37l4s4", "rom": "Ghahremaan kie?", "en": "Who's the champion?", "fa": "قهرمان کیه؟", "faAccept": ["قهرمان کیست؟"] },
+        { "id": "u37l4s5", "rom": "Mosaabeghe saat chand-e?", "en": "What time is the match?", "fa": "مسابقه ساعت چنده؟", "faAccept": ["مسابقه ساعت چند است؟"] },
+        { "id": "u37l4s6", "rom": "Tamaashaa mikonam.", "en": "I'm watching.", "fa": "تماشا میکنم.", "faAccept": ["تماشا می‌کنم"] },
+        { "id": "u37l4s7", "rom": "Varzeshgaah bozorg-e.", "en": "The stadium is big.", "fa": "ورزشگاه بزرگه.", "faAccept": ["ورزشگاه بزرگ است"] }
+      ],
+      "contrasts": [
+        { "prompt": "Say \"the match has started\".", "right": "Baazi shoroo shod", "wrong": "Baazi shoroo mishe", "why": "Shod is the past: it has started. Mishe is it starts." }
+      ]
+    },
+    {
+      "id": "u37l5",
+      "title": "Win, lose, draw",
+      "intro": "Bord is a win, baakht a loss, mosaavi a draw. Tarafdaar is a supporter. Omid is hope.",
+      "teach": ["bord", "baakht", "mosaavi", "tarafdaar", "jaam", "omid", "naaomid"],
+      "sentences": [
+        { "id": "u37l5s1", "rom": "Tim-e man bord.", "en": "My team won.", "fa": "تیم من برد." },
+        { "id": "u37l5s2", "rom": "Un tim baakht.", "en": "That team lost.", "fa": "اون تیم باخت.", "faAccept": ["آن تیم باخت"] },
+        { "id": "u37l5s3", "rom": "Mosaavi shod.", "en": "It was a draw.", "fa": "مساوی شد." },
+        { "id": "u37l5s4", "rom": "Man tarafdaar-e un tim-am.", "en": "I support that team.", "fa": "من طرفدار اون تیمم.", "faAccept": ["من طرفدار آن تیم هستم"] },
+        { "id": "u37l5s5", "rom": "Jaam bozorg-e.", "en": "The cup is big.", "fa": "جام بزرگه.", "faAccept": ["جام بزرگ است"] },
+        { "id": "u37l5s6", "rom": "Omid daaram.", "en": "I have hope.", "fa": "امید دارم." },
+        { "id": "u37l5s7", "rom": "Naaomid nistam.", "en": "I'm not discouraged.", "fa": "ناامید نیستم.", "faAccept": ["نا امید نیستم"] }
+      ],
+      "contrasts": [
+        { "prompt": "Say \"my team won\".", "right": "Tim-e man bord", "wrong": "Tim-e man baakht", "why": "Bord is a win. Baakht is a loss." }
+      ]
+    }
+  ],
+
+  "dialogues": [
+    {
+      "id": "rp-weather-chat",
+      "title": "Talking about the weather",
+      "scene": "Your father-in-law looks out of the window and starts talking about the weather.",
+      "level": "u37l2",
+      "nodes": [
+        { "id": "start", "t": "narr", "text": "Your father-in-law looks out of the window and starts talking about the weather.", "next": "h1" },
+        { "id": "h1", "t": "host", "rom": "Emrooz hava khonak-e, na?", "en": "It's cool today, isn't it?", "fa": "امروز هوا خنکه، نه؟", "next": "c1" },
+        {
+          "id": "c1",
+          "t": "choose",
+          "prompt": "Agree, and say it may rain.",
+          "options": [
+            { "rom": "Baleh, khonak-e. Shaayad baaraan biyaad.", "grade": "best", "say": "Right. Cool, and maybe the rain will come." },
+            { "rom": "Baleh, khonak-e.", "grade": "ok", "say": "Fine. A bit short." },
+            { "rom": "Baleh, khonak-e. Shaayad baaraan miram.", "grade": "bad", "say": "Miram is I go. Rain comes: biyaad." }
+          ],
+          "next": "h2"
+        },
+        { "id": "h2", "t": "host", "rom": "Baaraan miyaad. Barf ham miyaad.", "en": "It rains. It snows too.", "fa": "بارون میاد. برف هم میاد.", "next": "t1" },
+        {
+          "id": "t1",
+          "t": "type",
+          "prompt": "Say you like snow.",
+          "target": "Man barf doost daaram.",
+          "accept": ["Barf doost daaram", "Barf khosham miyaad"],
+          "en": "I like snow.",
+          "fa": "من برف دوست دارم.",
+          "faAccept": ["برف دوست دارم", "برف خوشم میاد"],
+          "hint": "man + barf + doost daaram",
+          "traps": [{ "wrong": "hastam", "why": "Doost daaram is I like. Doost hastam is I'm a friend." }],
+          "next": "h3"
+        },
+        { "id": "h3", "t": "host", "rom": "Che khoob! Aaftaab ham?", "en": "Lovely! And sun?", "fa": "چه خوب! آفتاب هم؟", "next": "c2" },
+        {
+          "id": "c2",
+          "t": "choose",
+          "prompt": "Say sun is good too.",
+          "options": [
+            { "rom": "Aaftaab ham khoobe.", "grade": "best", "say": "Right. The sun is good too." },
+            { "rom": "Aaftaab ham miyaad.", "grade": "bad", "say": "Rain comes. Sun is good: khoob-e." },
+            { "rom": "Aaftaab badam miyaad.", "grade": "bad", "say": "That says you dislike the sun. You said you like it." }
+          ],
+          "next": "end"
+        },
+        { "id": "end", "t": "end", "text": "You agreed, mentioned rain, and said you liked snow and sun. A good bit of weather talk." }
+      ]
+    },
+    {
+      "id": "rp-prices-chat",
+      "title": "Talking about prices",
+      "scene": "Your aunt shakes her head and talks about how expensive everything has become.",
+      "level": "u37l3",
+      "nodes": [
+        { "id": "start", "t": "narr", "text": "Your aunt shakes her head and talks about how expensive everything has become.", "next": "h1" },
+        { "id": "h1", "t": "host", "rom": "Kheli gerooni ziyaad-e.", "en": "Prices are really high.", "fa": "خیلی گرونی زیاده.", "next": "c1" },
+        {
+          "id": "c1",
+          "t": "choose",
+          "prompt": "Sympathise.",
+          "options": [
+            { "rom": "Baleh, hame chiz gerun-e.", "grade": "best", "say": "Right. Yes, everything is expensive." },
+            { "rom": "Baleh.", "grade": "ok", "say": "Fine. A short agreement." },
+            { "rom": "Baleh, kheli arzun-e.", "grade": "bad", "say": "Arzun is cheap. You agreed that prices are high." }
+          ],
+          "next": "h2"
+        },
+        { "id": "h2", "t": "host", "rom": "Ejaare ham gerun-e. Hoghooq kam-e.", "en": "Rent is expensive too. Pay is low.", "fa": "اجاره هم گرونه. حقوق کمه.", "next": "t1" },
+        {
+          "id": "t1",
+          "t": "type",
+          "prompt": "Say you hope it gets better.",
+          "target": "Omidvaaram behtar beshe.",
+          "accept": ["Inshaallaah behtar mishe", "Omidvaaram behtar mishe"],
+          "en": "I hope it gets better.",
+          "fa": "امیدوارم بهتر بشه.",
+          "faAccept": ["انشاالله بهتر میشه", "امیدوارم بهتر میشه", "امیدوارم بهتر بشود"],
+          "hint": "omidvaaram + behtar + beshe",
+          "next": "h3"
+        },
+        { "id": "h3", "t": "host", "rom": "Khodaa kone. Mersi.", "en": "Hopefully. Thank you.", "fa": "خدا کنه. مرسی.", "next": "c2" },
+        {
+          "id": "c2",
+          "t": "choose",
+          "prompt": "Answer kindly.",
+          "options": [
+            { "rom": "Ghaabel nadaare. Salaamat baashin.", "grade": "best", "say": "Right. It's nothing, stay well." },
+            { "rom": "Mersi.", "grade": "ok", "say": "Fine, but ghaabel nadaare is the reply to thanks." },
+            { "rom": "Eshkaal nadaare.", "grade": "bad", "say": "That's the reply to sorry. She thanked you." }
+          ],
+          "next": "end"
+        },
+        { "id": "end", "t": "end", "text": "You agreed, offered a hope, and ended kindly. That's all small talk asks." }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,263 @@
+{
+  "id": "u38",
+  "title": "Phone calls, part 2",
+  "blurb": "Longer calls, voice messages, bad connections, and the polite ways to open, extend and end a call.",
+  "review": true,
+  "grammar": [
+    {
+      "id": "g-long-call",
+      "title": "Opening, extending and ending a longer call",
+      "body": "A long call has three stages, each with its own polite phrases.\n\n**Opening.** *Salaam, man hastam* (hello, it's me). *Mozaahem shodam?* (am I disturbing you?).\n\n**Middle.** *Sohbat mikonim* (we talk), *mokaleme tool mikeshe* (the call will take a while). Check the line: *Sedaa miyaad?*\n\n**Ending.** Thank them for calling: *Lotf kardin zang zadin.* Ask permission to go: *Baa ejaaze, ghat mikonam.* Pass on regards: *Salaam beresoonin.* Say goodbye twice if you like. People do.\n\nNever hang up without the permission phrase to an elder."
+    },
+    {
+      "id": "g-voice-messages",
+      "title": "Voice messages and texts",
+      "body": "A *peyghaam* is a message. You *zabt mikonam* (record) it, *ersaal mikonam* (send) it, and the other person *dariaaft mikone* (receives) it and may *pakhsh mikone* (play) it.\n\nA text is a *payaamak*. A picture is a *tasvir* or *aks*. If there's no signal, *aantan nist*.\n\nVoice messages are hugely popular in Iran and many relatives will send long ones. If you didn't follow, ask for a text: *Mishe payaamak bezanin?*\n\nWhen someone doesn't pick up: *Javaab nadaadin.* To ask them to call: *Taamaas begirin.*"
+    }
+  ],
+  "items": {
+    "sohbat": { "rom": "sohbat", "en": "conversation, talk", "fa": "صحبت", "note": "*Sohbat mikonim* is we talk." },
+    "mokaleme": { "rom": "mokaleme", "en": "a conversation (formal), a call", "fa": "مکالمه" },
+    "chand-daghighe": { "rom": "chand daghighe", "en": "a few minutes", "fa": "چند دقیقه" },
+    "tool": { "rom": "tool", "en": "length, duration", "fa": "طول", "note": "*Tool mikeshe* is it takes a while." },
+    "mikeshe": { "rom": "mikeshe", "en": "it pulls, it takes (time)", "fa": "میکشه", "faAccept": ["می‌کشه", "می‌کشد"] },
+    "kootaah": { "rom": "kootaah", "en": "short", "fa": "کوتاه" },
+    "ghat-mikonam": { "rom": "ghat mikonam", "en": "I'm hanging up", "fa": "قطع میکنم", "faAccept": ["قطع می‌کنم"] },
+
+    "peyghaam": { "rom": "peyghaam", "en": "message (left for someone)", "fa": "پیغام" },
+    "zabt": { "rom": "zabt", "en": "recording", "fa": "ضبط", "note": "*Zabt mikonam* is I'm recording." },
+    "ersaal": { "rom": "ersaal", "en": "sending", "fa": "ارسال", "note": "*Ersaal kardam* is I sent it." },
+    "dariaaft": { "rom": "dariaaft", "en": "receiving", "fa": "دریافت" },
+    "pakhsh": { "rom": "pakhsh", "en": "playing, broadcasting", "fa": "پخش" },
+    "pak": { "rom": "pak", "en": "deleted, clean", "fa": "پاک", "note": "*Pak nakonin* is don't delete it." },
+    "zakhire": { "rom": "zakhire", "en": "saving, storing", "fa": "ذخیره" },
+
+    "payaamak": { "rom": "payaamak", "en": "text message (SMS)", "fa": "پیامک" },
+    "tasvir": { "rom": "tasvir", "en": "picture, image", "fa": "تصویر" },
+    "safhe": { "rom": "safhe", "en": "screen, page", "fa": "صفحه" },
+    "dokme": { "rom": "dokme", "en": "button", "fa": "دکمه" },
+    "baatri": { "rom": "baatri", "en": "battery", "fa": "باتری" },
+    "eenternet": { "rom": "eenternet", "en": "internet", "fa": "اینترنت" },
+    "aantan": { "rom": "aantan", "en": "signal (mobile reception)", "fa": "آنتن", "note": "*Aantan nist* is there's no signal." },
+
+    "khoshhaal-shodam": { "rom": "khoshhaal shodam", "en": "I'm glad (to hear from you)", "fa": "خوشحال شدم" },
+    "lotf-kardin-zang-zadin": { "rom": "lotf kardin zang zadin", "en": "thank you for calling", "fa": "لطف کردین زنگ زدین", "faAccept": ["لطف کردید زنگ زدید"], "register": "polite" },
+    "zang-zadam": { "rom": "zang zadam", "en": "I called", "fa": "زنگ زدم" },
+    "tashakkor": { "rom": "tashakkor", "en": "thanks (formal)", "fa": "تشکر" },
+    "tavajjoh": { "rom": "tavajjoh", "en": "attention", "fa": "توجه", "note": "*Tavajjoh konin* is please pay attention." },
+    "dobaare-zang-bezanin": { "rom": "dobaare zang bezanin", "en": "please call again", "fa": "دوباره زنگ بزنین", "faAccept": ["دوباره زنگ بزنید"], "register": "polite" },
+    "baa-ejaaze-ghat-mikonam": { "rom": "baa ejaaze ghat mikonam", "en": "with your permission, I'll hang up", "fa": "با اجازه قطع میکنم", "faAccept": ["با اجازه قطع می‌کنم"], "register": "polite" },
+
+    "peyghaam-mizaaram": { "rom": "peyghaam mizaaram", "en": "I'm leaving a message", "fa": "پیغام میذارم", "faAccept": ["پیغام می‌ذارم", "پیغام می‌گذارم"] },
+    "javaab-nadaadin": { "rom": "javaab nadaadin", "en": "you didn't answer", "fa": "جواب ندادین", "faAccept": ["جواب ندادید"], "register": "polite" },
+    "taamaas-begirin": { "rom": "taamaas begirin", "en": "please get in touch", "fa": "تماس بگیرین", "faAccept": ["تماس بگیرید"], "register": "polite" },
+    "dastras": { "rom": "dastras", "en": "reach, availability", "fa": "دسترس", "note": "*Dar dastras nistam* is I'm not available." },
+    "javaab-midam": { "rom": "javaab midam", "en": "I'll answer", "fa": "جواب میدم", "faAccept": ["جواب می‌دم", "جواب می‌دهم"] },
+    "gooshi-ro-bardaarin": { "rom": "gooshi-ro bardaarin", "en": "please pick up the phone", "fa": "گوشی رو بردارین", "faAccept": ["گوشی را بردارید"], "register": "polite" },
+    "montazer-e-javaab": { "rom": "montazer-e javaab", "en": "waiting for an answer", "fa": "منتظر جواب", "faAccept": ["منتظر جواب هستم"] }
+  },
+
+  "lessons": [
+    {
+      "id": "u38l1",
+      "title": "A longer call",
+      "intro": "Sohbat mikonim is we talk. Mokaleme tool mikeshe is the call will take a while. Ghat mikonam is I'm hanging up.",
+      "teach": ["sohbat", "mokaleme", "chand-daghighe", "tool", "mikeshe", "kootaah", "ghat-mikonam"],
+      "sentences": [
+        { "id": "u38l1s1", "rom": "Sohbat mikonim.", "en": "We'll talk.", "fa": "صحبت میکنیم.", "faAccept": ["صحبت می‌کنیم"] },
+        { "id": "u38l1s2", "rom": "Mokaleme tool mikeshe.", "en": "The call will take a while.", "fa": "مکالمه طول میکشه.", "faAccept": ["مکالمه طول می‌کشد"] },
+        { "id": "u38l1s3", "rom": "Faghat chand daghighe.", "en": "Only a few minutes.", "fa": "فقط چند دقیقه." },
+        { "id": "u38l1s4", "rom": "Kootaah sohbat mikonam.", "en": "I'll keep it short.", "fa": "کوتاه صحبت میکنم.", "faAccept": ["کوتاه صحبت می‌کنم"] },
+        { "id": "u38l1s5", "rom": "Ghat mikonam.", "en": "I'm hanging up.", "fa": "قطع میکنم.", "faAccept": ["قطع می‌کنم"] },
+        { "id": "u38l1s6", "rom": "Chera tool mikeshe?", "en": "Why is it taking so long?", "fa": "چرا طول میکشه؟", "faAccept": ["چرا طول می‌کشد؟"] },
+        { "id": "u38l1s7", "rom": "Baa shomaa sohbat daaram.", "en": "I need to talk with you.", "fa": "با شما صحبت دارم." }
+      ],
+      "contrasts": [
+        { "prompt": "Say \"I'm hanging up\".", "right": "Ghat mikonam", "wrong": "Ghat daaram", "why": "Mikonam is I do. Ghat mikonam is I cut." }
+      ]
+    },
+    {
+      "id": "u38l2",
+      "title": "Record, send, play, delete",
+      "intro": "Zabt mikonam is I record, ersaal kardam is I sent. Pakhsh is play, pak is deleted, zakhire is saved.",
+      "teach": ["peyghaam", "zabt", "ersaal", "dariaaft", "pakhsh", "pak", "zakhire"],
+      "sentences": [
+        { "id": "u38l2s1", "rom": "Peyghaam daaram.", "en": "I have a message.", "fa": "پیغام دارم." },
+        { "id": "u38l2s2", "rom": "Zabt mikonam.", "en": "I'm recording.", "fa": "ضبط میکنم.", "faAccept": ["ضبط می‌کنم"] },
+        { "id": "u38l2s3", "rom": "Ersaal kardam.", "en": "I sent it.", "fa": "ارسال کردم." },
+        { "id": "u38l2s4", "rom": "Dariaaft kardam.", "en": "I received it.", "fa": "دریافت کردم." },
+        { "id": "u38l2s5", "rom": "Pakhsh mikonam.", "en": "I'll play it.", "fa": "پخش میکنم.", "faAccept": ["پخش می‌کنم"] },
+        { "id": "u38l2s6", "rom": "Pak nakonin.", "en": "Don't delete it.", "fa": "پاک نکنین.", "faAccept": ["پاک نکنید"] },
+        { "id": "u38l2s7", "rom": "Zakhire mikonam.", "en": "I'll save it.", "fa": "ذخیره میکنم.", "faAccept": ["ذخیره می‌کنم"] }
+      ],
+      "contrasts": [
+        { "prompt": "Say \"I sent it\".", "right": "Ersaal kardam", "wrong": "Dariaaft kardam", "why": "Dariaaft is received. Ersaal is sent." }
+      ]
+    },
+    {
+      "id": "u38l3",
+      "title": "Phone words",
+      "intro": "Payaamak is a text, tasvir a picture, safhe the screen, dokme a button. Aantan nist means there's no signal.",
+      "teach": ["payaamak", "tasvir", "safhe", "dokme", "baatri", "eenternet", "aantan"],
+      "sentences": [
+        { "id": "u38l3s1", "rom": "Payaamak daaram.", "en": "I have a text.", "fa": "پیامک دارم." },
+        { "id": "u38l3s2", "rom": "Tasvir ghashang-e.", "en": "The picture is lovely.", "fa": "تصویر قشنگه.", "faAccept": ["تصویر قشنگ است"] },
+        { "id": "u38l3s3", "rom": "Safhe roshan-e.", "en": "The screen is on.", "fa": "صفحه روشنه.", "faAccept": ["صفحه روشن است"] },
+        { "id": "u38l3s4", "rom": "Dokme kojaast?", "en": "Where is the button?", "fa": "دکمه کجاست؟" },
+        { "id": "u38l3s5", "rom": "Baatri tamoom shod.", "en": "The battery died.", "fa": "باتری تموم شد.", "faAccept": ["باتری تمام شد"] },
+        { "id": "u38l3s6", "rom": "Eenternet nadaaram.", "en": "I don't have internet.", "fa": "اینترنت ندارم." },
+        { "id": "u38l3s7", "rom": "Aantan nist.", "en": "There's no signal.", "fa": "آنتن نیست." }
+      ],
+      "contrasts": [
+        { "prompt": "Say \"there's no signal\".", "right": "Aantan nist", "wrong": "Aantan hast", "why": "Nist is the negative. Hast says there is one." }
+      ]
+    },
+    {
+      "id": "u38l4",
+      "title": "Polite endings, again",
+      "intro": "Thank them for calling: lotf kardin zang zadin. Ask leave to go: baa ejaaze, ghat mikonam. Dobaare zang bezanin is please call again.",
+      "teach": ["khoshhaal-shodam", "lotf-kardin-zang-zadin", "zang-zadam", "tashakkor", "tavajjoh", "dobaare-zang-bezanin", "baa-ejaaze-ghat-mikonam"],
+      "sentences": [
+        { "id": "u38l4s1", "rom": "Khoshhaal shodam.", "en": "I'm glad.", "fa": "خوشحال شدم." },
+        { "id": "u38l4s2", "rom": "Lotf kardin zang zadin.", "en": "Thank you for calling.", "fa": "لطف کردین زنگ زدین.", "faAccept": ["لطف کردید زنگ زدید"] },
+        { "id": "u38l4s3", "rom": "Zang zadam.", "en": "I called.", "fa": "زنگ زدم." },
+        { "id": "u38l4s4", "rom": "Tashakkor.", "en": "Thank you.", "fa": "تشکر." },
+        { "id": "u38l4s5", "rom": "Tavajjoh konin.", "en": "Please pay attention.", "fa": "توجه کنین.", "faAccept": ["توجه کنید"] },
+        { "id": "u38l4s6", "rom": "Dobaare zang bezanin.", "en": "Please call again.", "fa": "دوباره زنگ بزنین.", "faAccept": ["دوباره زنگ بزنید"] },
+        { "id": "u38l4s7", "rom": "Baa ejaaze ghat mikonam.", "en": "With your permission, I'll hang up.", "fa": "با اجازه قطع میکنم.", "faAccept": ["با اجازه، قطع می‌کنم"] }
+      ],
+      "contrasts": [
+        { "prompt": "Thank someone for calling.", "right": "Lotf kardin zang zadin", "wrong": "Lotf kardin zang mizanin", "why": "They already called: zadin, the past." }
+      ]
+    },
+    {
+      "id": "u38l5",
+      "title": "No answer",
+      "intro": "Peyghaam mizaaram is I'm leaving a message. Javaab nadaadin is you didn't answer. Taamaas begirin is get in touch.",
+      "teach": ["peyghaam-mizaaram", "javaab-nadaadin", "taamaas-begirin", "dastras", "javaab-midam", "gooshi-ro-bardaarin", "montazer-e-javaab"],
+      "sentences": [
+        { "id": "u38l5s1", "rom": "Peyghaam mizaaram.", "en": "I'm leaving a message.", "fa": "پیغام میذارم.", "faAccept": ["پیغام می‌ذارم"] },
+        { "id": "u38l5s2", "rom": "Javaab nadaadin.", "en": "You didn't answer.", "fa": "جواب ندادین.", "faAccept": ["جواب ندادید"] },
+        { "id": "u38l5s3", "rom": "Taamaas begirin.", "en": "Please get in touch.", "fa": "تماس بگیرین.", "faAccept": ["تماس بگیرید"] },
+        { "id": "u38l5s4", "rom": "Dar dastras nistam.", "en": "I'm not available.", "fa": "در دسترس نیستم." },
+        { "id": "u38l5s5", "rom": "Javaab midam.", "en": "I'll answer.", "fa": "جواب میدم.", "faAccept": ["جواب می‌دم"] },
+        { "id": "u38l5s6", "rom": "Gooshi-ro bardaarin.", "en": "Please pick up the phone.", "fa": "گوشی رو بردارین.", "faAccept": ["گوشی را بردارید"] },
+        { "id": "u38l5s7", "rom": "Montazer-e javaab hastam.", "en": "I'm waiting for an answer.", "fa": "منتظر جواب هستم.", "faAccept": ["منتظر جوابم"] }
+      ],
+      "contrasts": [
+        { "prompt": "Tell someone to pick up the phone.", "right": "Gooshi-ro bardaarin", "wrong": "Gooshi-ro bezaarin", "why": "Bardaarin is pick up. Bezaarin is put down." }
+      ]
+    }
+  ],
+
+  "dialogues": [
+    {
+      "id": "rp-voicemail",
+      "title": "Leaving a voicemail",
+      "scene": "Your mother-in-law doesn't answer. You get her voicemail.",
+      "level": "u38l5",
+      "nodes": [
+        { "id": "start", "t": "narr", "text": "You ring your mother-in-law. She doesn't answer and the voicemail picks up.", "next": "h1" },
+        { "id": "h1", "t": "host", "rom": "Alo? Dar dastras nistam. Peyghaam bezaarin.", "en": "Hello? I'm not available. Please leave a message.", "fa": "الو؟ در دسترس نیستم. پیغام بذارین.", "next": "c1" },
+        {
+          "id": "c1",
+          "t": "choose",
+          "prompt": "Start your message.",
+          "options": [
+            { "rom": "Salaam, man hastam.", "grade": "best", "say": "Right. Hello, it's me." },
+            { "rom": "Alo?", "grade": "ok", "say": "Fine, but a recording is not a person: say who you are." },
+            { "rom": "Khodaahaafez.", "grade": "bad", "say": "That's goodbye. You haven't said anything yet." }
+          ],
+          "next": "t1"
+        },
+        {
+          "id": "t1",
+          "t": "type",
+          "prompt": "Say you'll call again later.",
+          "target": "Ba'dan dobaare zang mizanam.",
+          "accept": ["Dobaare zang mizanam", "Ba'dan zang mizanam"],
+          "en": "I'll call again later.",
+          "fa": "بعدا دوباره زنگ میزنم.",
+          "faAccept": ["دوباره زنگ میزنم", "بعدا زنگ میزنم", "بعداً دوباره زنگ می‌زنم"],
+          "hint": "ba'dan + dobaare + zang mizanam",
+          "traps": [{ "wrong": "mizanin", "why": "Mizanin is you call. About yourself: mizanam." }],
+          "next": "n1"
+        },
+        { "id": "n1", "t": "narr", "text": "A minute later, she calls you back.", "next": "h2" },
+        { "id": "h2", "t": "host", "rom": "Alo! Lotf kardin zang zadin.", "en": "Hello! Thank you for calling.", "fa": "الو! لطف کردین زنگ زدین.", "next": "c2" },
+        {
+          "id": "c2",
+          "t": "choose",
+          "prompt": "Say you're glad she called back.",
+          "options": [
+            { "rom": "Khoshhaal shodam ke zang zadin.", "grade": "best", "say": "Right. I'm glad that you called." },
+            { "rom": "Khoshhaal shodam ke zang zadam.", "grade": "bad", "say": "Zadam is I called. She is the one who called back: zadin." },
+            { "rom": "Khoshhaal shodam ke zang mizanin.", "grade": "bad", "say": "She already called. Use the past: zadin." }
+          ],
+          "next": "end"
+        },
+        { "id": "end", "t": "end", "text": "You left a message, said you'd ring again, and she rang back first. Better than planned." }
+      ]
+    },
+    {
+      "id": "rp-long-call",
+      "title": "A call on a bad line",
+      "scene": "A longer call with your father-in-law. The signal keeps dropping.",
+      "level": "u38l4",
+      "nodes": [
+        { "id": "start", "t": "narr", "text": "You're on a longer call with your father-in-law. The signal keeps dropping.", "next": "h1" },
+        { "id": "h1", "t": "host", "rom": "Alo! Salaam! Chetorin?", "en": "Hello! Hello! How are you?", "fa": "الو! سلام! چطورین؟", "next": "t1" },
+        {
+          "id": "t1",
+          "t": "type",
+          "prompt": "Say you're well but the sound isn't coming.",
+          "target": "Khoobam. Sedaa nemiyaad.",
+          "accept": ["Khoobam, vali sedaa nemiyaad", "Khoobam. Aantan nist"],
+          "en": "I'm well. I can't hear you.",
+          "fa": "خوبم. صدا نمیاد.",
+          "faAccept": ["خوبم، ولی صدا نمیاد", "خوبم. آنتن نیست", "خوبم. صدا نمی‌اد"],
+          "hint": "khoobam + sedaa nemiyaad",
+          "next": "h2"
+        },
+        { "id": "h2", "t": "host", "rom": "Khat ghat-e. Aantan nist.", "en": "The line is cutting out. There's no signal.", "fa": "خط قطعه. آنتن نیست.", "next": "c1" },
+        {
+          "id": "c1",
+          "t": "choose",
+          "prompt": "Offer to call back.",
+          "options": [
+            { "rom": "Man dobaare zang mizanam.", "grade": "best", "say": "Right. I'll call again." },
+            { "rom": "Shomaa dobaare zang mizanin.", "grade": "ok", "say": "Fine, but he's already struggling; offering is kinder." },
+            { "rom": "Man ghat mizanam.", "grade": "bad", "say": "That's not a phrase. I'm hanging up is ghat mikonam." }
+          ],
+          "next": "h3"
+        },
+        { "id": "h3", "t": "host", "rom": "Baashe. Kootaah sohbat konim.", "en": "All right. Let's keep it short.", "fa": "باشه. کوتاه صحبت کنیم.", "next": "c2" },
+        {
+          "id": "c2",
+          "t": "choose",
+          "prompt": "Agree.",
+          "options": [
+            { "rom": "Baleh, kootaah.", "grade": "best", "say": "Right. Yes, short." },
+            { "rom": "Baleh, tool bekeshe.", "grade": "bad", "say": "That says let it take a long time. You agreed on short." },
+            { "rom": "Na, khodaahaafez.", "grade": "bad", "say": "That says no and goodbye. He just asked you to be brief." }
+          ],
+          "next": "h4"
+        },
+        { "id": "h4", "t": "host", "rom": "Pas mersi. Salaam beresoonin.", "en": "Then thank you. Give my regards.", "fa": "پس مرسی. سلام برسونین.", "next": "t2" },
+        {
+          "id": "t2",
+          "t": "type",
+          "prompt": "Say with his permission you'll hang up.",
+          "target": "Baa ejaaze, ghat mikonam.",
+          "accept": ["Baa ejaaze ghat mikonam", "Agar ejaaze bedin, ghat mikonam"],
+          "en": "With your permission, I'll hang up.",
+          "fa": "با اجازه، قطع میکنم.",
+          "faAccept": ["با اجازه قطع میکنم", "اگر اجازه بدین، قطع میکنم", "با اجازه، قطع می‌کنم"],
+          "hint": "baa ejaaze + ghat mikonam",
+          "next": "end"
+        },
+        { "id": "end", "t": "end", "text": "You greeted, handled the bad line, kept it short and ended with the proper phrase." }
+      ]
+    }
+  ]
+}

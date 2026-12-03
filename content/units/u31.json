@@ -1,0 +1,250 @@
+{
+  "id": "u31",
+  "title": "Opinions, part 1",
+  "blurb": "Say what you think, what you like and don't like, and give an opinion without stepping on anyone's toes.",
+  "review": true,
+  "grammar": [
+    {
+      "id": "g-liking",
+      "title": "I like it: doost daaram and khosham miyaad",
+      "body": "There are two everyday ways to say you like something.\n\n- *Doost daaram* is I like, or love. It is for things and people: *Chaayi doost daaram.* I like tea.\n- *Khosham miyaad* is literally \"it comes pleasing to me\": *Un film khosham miyaad.* I like that film.\n\nTo say you don't, change the verb: *doost nadaaram* and *badam miyaad*.\n\n*Doost daaram* is a plain phrase with *daaram*. Do not say *doost hastam*, which means I am a friend.\n\nFor how much, put *kheli* before it: *Kheli doost daaram.*"
+    },
+    {
+      "id": "g-giving-opinion",
+      "title": "Giving an opinion without offending",
+      "body": "Soften an opinion with *be nazar-e man* (in my opinion) or *fekr mikonam* (I think):\n\n- *Be nazar-e man khoobe.* I think it's good.\n- *Fekr mikonam ke dorost-e.* I think it's right.\n\nAnd hedge when you're not sure: *shak daaram* (I doubt it), *motmaen nistam* (I'm not sure), *hads mizanam* (I'm guessing), *ta hodi* (to some extent).\n\nWhen someone shows you something they made or bought, praise it first. A strong negative opinion is rarely wanted. *Zesht-e* (it's ugly) is not a good thing to say to a host."
+    }
+  ],
+  "items": {
+    "fekr": { "rom": "fekr", "en": "thought, idea", "fa": "فکر", "note": "*Fekr mikonam* is I think." },
+    "be-nazar-e-man": { "rom": "be nazar-e man", "en": "in my opinion", "fa": "به نظر من" },
+    "doost-daaram": { "rom": "doost daaram", "en": "I like, I love", "fa": "دوست دارم", "faAccept": ["دوست دارم"], "note": "Not to be mixed up with *doost* (friend)." },
+    "doost-nadaaram": { "rom": "doost nadaaram", "en": "I don't like", "fa": "دوست ندارم" },
+    "khosham-miyaad": { "rom": "khosham miyaad", "en": "I like it, it pleases me", "fa": "خوشم میاد", "faAccept": ["خوشم می‌اد", "خوشم می‌آید"] },
+    "badam-miyaad": { "rom": "badam miyaad", "en": "I dislike it", "fa": "بدم میاد", "faAccept": ["بدم می‌اد", "بدم می‌آید"] },
+    "alaaghe": { "rom": "alaaghe", "en": "interest, liking", "fa": "علاقه", "note": "*Alaaghe daaram* is I'm interested." },
+
+    "mosighi": { "rom": "mosighi", "en": "music", "fa": "موسیقی" },
+    "ghazaa": { "rom": "ghazaa", "en": "food, a dish", "fa": "غذا", "note": "Written *ghazaa*, spoken *ghazaa*." },
+    "naghaashi": { "rom": "naghaashi", "en": "painting", "fa": "نقاشی" },
+    "footbaal": { "rom": "footbaal", "en": "football, soccer", "fa": "فوتبال" },
+    "sinamaa": { "rom": "sinamaa", "en": "cinema", "fa": "سینما" },
+    "aavaaz": { "rom": "aavaaz", "en": "song, singing", "fa": "آواز" },
+    "baaghbaani": { "rom": "baaghbaani", "en": "gardening", "fa": "باغبانی" },
+
+    "bad": { "rom": "bad", "en": "bad", "fa": "بد", "note": "Don't mix it up with *ba'd* (then). *Bad nist* is it's not bad." },
+    "baamaze": { "rom": "baamaze", "en": "funny, tasty, charming", "fa": "بامزه" },
+    "jaaleb": { "rom": "jaaleb", "en": "interesting", "fa": "جالب" },
+    "khaste-konande": { "rom": "khaste-konande", "en": "tiring, boring", "fa": "خسته کننده", "faAccept": ["خسته‌کننده", "خسته کننده"] },
+    "ajib": { "rom": "ajib", "en": "strange, odd", "fa": "عجیب" },
+    "zibaa": { "rom": "zibaa", "en": "beautiful", "fa": "زیبا" },
+    "zesht": { "rom": "zesht", "en": "ugly", "fa": "زشت", "note": "Strong. Avoid it about anything a person made or owns." },
+
+    "motmaen": { "rom": "motmaen", "en": "sure, certain", "fa": "مطمئن" },
+    "shak": { "rom": "shak", "en": "doubt", "fa": "شک", "note": "*Shak daaram* is I doubt it." },
+    "yaghin": { "rom": "yaghin", "en": "certainty", "fa": "یقین", "note": "*Yaghin daaram* is I'm certain." },
+    "hads": { "rom": "hads", "en": "a guess", "fa": "حدس", "note": "*Hads mizanam* is I'm guessing." },
+    "ta-hodi": { "rom": "ta hodi", "en": "to some extent", "fa": "تا حدی", "faAccept": ["تاحدی"] },
+    "ehsaas": { "rom": "ehsaas", "en": "feeling", "fa": "احساس", "note": "*Ehsaas mikonam* is I feel." },
+    "ehtemaal": { "rom": "ehtemaal", "en": "probability, chance", "fa": "احتمال", "note": "*Ehtemaal daare* is it's possible." },
+
+    "tarjih": { "rom": "tarjih", "en": "preference", "fa": "ترجیح", "note": "*Tarjih midam* is I prefer." },
+    "entekhaab": { "rom": "entekhaab", "en": "choice, selection", "fa": "انتخاب" },
+    "salighe": { "rom": "salighe", "en": "taste, style", "fa": "سلیقه" },
+    "khosh-salighe": { "rom": "khosh-salighe", "en": "having good taste", "fa": "خوش سلیقه", "faAccept": ["خوش‌سلیقه", "خوشسلیقه"], "note": "A real compliment about someone's choices." },
+    "nazar-e-shomaa-chiye": { "rom": "nazar-e shomaa chiye", "en": "what is your opinion?", "fa": "نظر شما چیه", "faAccept": ["نظر شما چیست"], "register": "polite" },
+    "shomaa-chi-fekr-mikonin": { "rom": "shomaa chi fekr mikonin", "en": "what do you think?", "fa": "شما چی فکر میکنین", "faAccept": ["شما چه فکر می‌کنید", "شما چی فکر می‌کنین"], "register": "polite" },
+    "ham-nazar": { "rom": "ham-nazar", "en": "of the same opinion", "fa": "هم نظر", "faAccept": ["هم‌نظر", "همنظر"] }
+  },
+
+  "lessons": [
+    {
+      "id": "u31l1",
+      "title": "I think, I like",
+      "intro": "Fekr mikonam is I think. Doost daaram is I like, khosham miyaad is it pleases me. Their opposites are doost nadaaram and badam miyaad.",
+      "teach": ["fekr", "be-nazar-e-man", "doost-daaram", "doost-nadaaram", "khosham-miyaad", "badam-miyaad", "alaaghe"],
+      "sentences": [
+        { "id": "u31l1s1", "rom": "Fekr mikonam.", "en": "I think so.", "fa": "فکر میکنم.", "faAccept": ["فکر می‌کنم"] },
+        { "id": "u31l1s2", "rom": "Be nazar-e man khoobe.", "en": "In my opinion it's good.", "fa": "به نظر من خوبه.", "faAccept": ["به نظر من خوب است"] },
+        { "id": "u31l1s3", "rom": "Man chaayi doost daaram.", "en": "I like tea.", "fa": "من چایی دوست دارم.", "faAccept": ["من چای دوست دارم"] },
+        { "id": "u31l1s4", "rom": "Man shirini doost nadaaram.", "en": "I don't like sweets.", "fa": "من شیرینی دوست ندارم." },
+        { "id": "u31l1s5", "rom": "Khosham miyaad.", "en": "I like it.", "fa": "خوشم میاد.", "faAccept": ["خوشم می‌اد"] },
+        { "id": "u31l1s6", "rom": "Badam miyaad.", "en": "I don't like it.", "fa": "بدم میاد.", "faAccept": ["بدم می‌اد"] },
+        { "id": "u31l1s7", "rom": "Alaaghe daaram.", "en": "I'm interested.", "fa": "علاقه دارم." }
+      ],
+      "contrasts": [
+        { "prompt": "Say \"I like tea\".", "right": "Chaayi doost daaram", "wrong": "Chaayi doost hastam", "why": "Doost daaram is I like. Doost hastam would mean I'm a friend." }
+      ]
+    },
+    {
+      "id": "u31l2",
+      "title": "Things you like",
+      "intro": "Music, food, painting, football, cinema, singing, gardening. Name the thing, then doost daaram, or a verb like miram.",
+      "teach": ["mosighi", "ghazaa", "naghaashi", "footbaal", "sinamaa", "aavaaz", "baaghbaani"],
+      "sentences": [
+        { "id": "u31l2s1", "rom": "Mosighi doost daaram.", "en": "I like music.", "fa": "موسیقی دوست دارم." },
+        { "id": "u31l2s2", "rom": "Ghazaa-ye irooni khoshmaze-s.", "en": "Iranian food is delicious.", "fa": "غذای ایرانی خوشمزه‌ست.", "faAccept": ["غذای ایرانی خوشمزه است", "غذا ایرانی خوشمزه است"] },
+        { "id": "u31l2s3", "rom": "Naghaashi mikonam.", "en": "I paint.", "fa": "نقاشی میکنم.", "faAccept": ["نقاشی می‌کنم"] },
+        { "id": "u31l2s4", "rom": "Footbaal mibinam.", "en": "I watch football.", "fa": "فوتبال میبینم.", "faAccept": ["فوتبال می‌بینم"] },
+        { "id": "u31l2s5", "rom": "Sinamaa miram.", "en": "I go to the cinema.", "fa": "سینما میرم.", "faAccept": ["سینما می‌رم"] },
+        { "id": "u31l2s6", "rom": "Aavaaz mikhoonam.", "en": "I sing.", "fa": "آواز میخونم.", "faAccept": ["آواز می‌خوانم", "آواز می‌خونم"] },
+        { "id": "u31l2s7", "rom": "Baaghbaani doost daaram.", "en": "I like gardening.", "fa": "باغبانی دوست دارم." }
+      ],
+      "contrasts": [
+        { "prompt": "Say \"I go to the cinema\".", "right": "Sinamaa miram", "wrong": "Sinamaa miyaam", "why": "Miram is go. Miyaam is come." }
+      ]
+    },
+    {
+      "id": "u31l3",
+      "title": "Good, bad, interesting, ugly",
+      "intro": "Bad nist is it's not bad. Jaaleb is interesting, baamaze charming. Zesht is ugly: avoid it about anything someone made or owns.",
+      "teach": ["bad", "baamaze", "jaaleb", "khaste-konande", "ajib", "zibaa", "zesht"],
+      "sentences": [
+        { "id": "u31l3s1", "rom": "In bad nist.", "en": "This isn't bad.", "fa": "این بد نیست." },
+        { "id": "u31l3s2", "rom": "Kheli baamaze-s.", "en": "It's very charming.", "fa": "خیلی بامزه‌ست.", "faAccept": ["خیلی بامزه است"] },
+        { "id": "u31l3s3", "rom": "Jaaleb-e!", "en": "It's interesting!", "fa": "جالبه!", "faAccept": ["جالب است!"] },
+        { "id": "u31l3s4", "rom": "Khaste-konande-s.", "en": "It's tiring.", "fa": "خسته کننده‌ست.", "faAccept": ["خسته‌کننده است", "خسته کننده است"] },
+        { "id": "u31l3s5", "rom": "Ajib-e.", "en": "It's strange.", "fa": "عجیبه.", "faAccept": ["عجیب است"] },
+        { "id": "u31l3s6", "rom": "Zibaa hast.", "en": "It is beautiful.", "fa": "زیبا هست." },
+        { "id": "u31l3s7", "rom": "Zesht-e.", "en": "It's ugly.", "fa": "زشته.", "faAccept": ["زشت است"] }
+      ],
+      "contrasts": [
+        { "prompt": "Say \"it's not bad\".", "right": "Bad nist", "wrong": "Bad hast", "why": "Nist is the negative. Bad hast would say it is bad." }
+      ]
+    },
+    {
+      "id": "u31l4",
+      "title": "How sure are you?",
+      "intro": "Hedge when you're not sure: shak daaram, motmaen nistam, hads mizanam. Ta hodi is to some extent.",
+      "teach": ["motmaen", "shak", "yaghin", "hads", "ta-hodi", "ehsaas", "ehtemaal"],
+      "sentences": [
+        { "id": "u31l4s1", "rom": "Motmaen-am.", "en": "I'm sure.", "fa": "مطمئنم.", "faAccept": ["مطمئن هستم"] },
+        { "id": "u31l4s2", "rom": "Shak daaram.", "en": "I doubt it.", "fa": "شک دارم." },
+        { "id": "u31l4s3", "rom": "Yaghin daaram.", "en": "I'm certain.", "fa": "یقین دارم." },
+        { "id": "u31l4s4", "rom": "Hads mizanam.", "en": "I'm guessing.", "fa": "حدس میزنم.", "faAccept": ["حدس می‌زنم"] },
+        { "id": "u31l4s5", "rom": "Ta hodi doroost-e.", "en": "It's right to some extent.", "fa": "تا حدی درسته.", "faAccept": ["تاحدی درست است"] },
+        { "id": "u31l4s6", "rom": "Ehsaas mikonam khaste hastam.", "en": "I feel tired.", "fa": "احساس میکنم خسته هستم.", "faAccept": ["احساس می‌کنم خسته هستم"] },
+        { "id": "u31l4s7", "rom": "Ehtemaal daare.", "en": "It's possible.", "fa": "احتمال داره.", "faAccept": ["احتمال دارد"] }
+      ],
+      "contrasts": [
+        { "prompt": "Say \"I'm not sure\".", "right": "Motmaen nistam", "wrong": "Motmaen hastam", "why": "Nistam is the negative of hastam." }
+      ]
+    },
+    {
+      "id": "u31l5",
+      "title": "What do you think?",
+      "intro": "Ask nazar-e shomaa chiye? or shomaa chi fekr mikonin? Tarjih is preference, salighe is taste. Khosh-salighe is a real compliment.",
+      "teach": ["tarjih", "entekhaab", "salighe", "khosh-salighe", "nazar-e-shomaa-chiye", "shomaa-chi-fekr-mikonin", "ham-nazar"],
+      "sentences": [
+        { "id": "u31l5s1", "rom": "Nazar-e shomaa chiye?", "en": "What is your opinion?", "fa": "نظر شما چیه؟", "faAccept": ["نظر شما چیست؟"] },
+        { "id": "u31l5s2", "rom": "Shomaa chi fekr mikonin?", "en": "What do you think?", "fa": "شما چی فکر میکنین؟", "faAccept": ["شما چه فکر می‌کنید؟"] },
+        { "id": "u31l5s3", "rom": "Kodoom-o tarjih midin?", "en": "Which one do you prefer?", "fa": "کدومو ترجیح میدین؟", "faAccept": ["کدام را ترجیح می‌دهید؟", "کدوم رو ترجیح می‌دین؟"] },
+        { "id": "u31l5s4", "rom": "Entekhaab-e shomaa khoobe.", "en": "Your choice is good.", "fa": "انتخاب شما خوبه.", "faAccept": ["انتخاب شما خوب است"] },
+        { "id": "u31l5s5", "rom": "Salighe-ye shomaa aali-e.", "en": "Your taste is excellent.", "fa": "سلیقه‌ی شما عالیه.", "faAccept": ["سلیقه شما عالیه", "سلیقه شما عالی است"] },
+        { "id": "u31l5s6", "rom": "Shomaa khosh-salighe hastin.", "en": "You have good taste.", "fa": "شما خوش سلیقه هستین.", "faAccept": ["شما خوش‌سلیقه هستید"] },
+        { "id": "u31l5s7", "rom": "Man ham-nazar-am.", "en": "I agree. (I'm of the same opinion.)", "fa": "من هم نظرم.", "faAccept": ["من هم‌نظرم", "من همنظرم"] }
+      ],
+      "contrasts": [
+        { "prompt": "Ask an elder what they think.", "right": "Shomaa chi fekr mikonin?", "wrong": "Shomaa chi fekr mikoni?", "why": "Shomaa takes -in. The -i ending goes with to." }
+      ]
+    }
+  ],
+
+  "dialogues": [
+    {
+      "id": "rp-what-do-you-like",
+      "title": "What do you like?",
+      "scene": "An uncle wants to know what you like to do.",
+      "level": "u31l5",
+      "nodes": [
+        { "id": "start", "t": "narr", "text": "An uncle settles next to you. He wants to know what you like.", "next": "h1" },
+        { "id": "h1", "t": "host", "rom": "Shomaa chi doost daarin? Mosighi? Footbaal?", "en": "What do you like? Music? Football?", "fa": "شما چی دوست دارین؟ موسیقی؟ فوتبال؟", "next": "c1" },
+        {
+          "id": "c1",
+          "t": "choose",
+          "prompt": "Say you like music.",
+          "options": [
+            { "rom": "Mosighi doost daaram.", "grade": "best", "say": "Right. Doost daaram is I like." },
+            { "rom": "Mosighi doost daarin.", "grade": "bad", "say": "Doost daarin is you like. About yourself: daaram." },
+            { "rom": "Mosighi doost hastam.", "grade": "bad", "say": "Doost hastam means I am a friend. I like: doost daaram." }
+          ],
+          "next": "h2"
+        },
+        { "id": "h2", "t": "host", "rom": "Che khoob! Footbaal chi?", "en": "Lovely! And football?", "fa": "چه خوب! فوتبال چی؟", "next": "t1" },
+        {
+          "id": "t1",
+          "t": "type",
+          "prompt": "Say you don't like football much.",
+          "target": "Footbaal kheli doost nadaaram.",
+          "accept": ["Man footbaal doost nadaaram", "Footbaal doost nadaaram"],
+          "en": "I don't like football much.",
+          "fa": "فوتبال خیلی دوست ندارم.",
+          "faAccept": ["من فوتبال دوست ندارم", "فوتبال دوست ندارم"],
+          "hint": "footbaal + kheli + doost nadaaram",
+          "traps": [{ "wrong": "nadaarin", "why": "Nadaarin is you don't. About yourself: nadaaram." }],
+          "next": "h3"
+        },
+        { "id": "h3", "t": "host", "rom": "Aah! Ghazaa-ye irooni chi?", "en": "Oh! And Iranian food?", "fa": "آه! غذای ایرانی چی؟", "next": "c2" },
+        {
+          "id": "c2",
+          "t": "choose",
+          "prompt": "Say you love it.",
+          "options": [
+            { "rom": "Kheli doost daaram!", "grade": "best", "say": "Right. Kheli doost daaram, I love it." },
+            { "rom": "Khoobe.", "grade": "ok", "say": "Polite, but he'll want more warmth." },
+            { "rom": "Badam miyaad.", "grade": "bad", "say": "That says you dislike it. You said you love it." }
+          ],
+          "next": "end"
+        },
+        { "id": "end", "t": "end", "text": "Music yes, football not much, Iranian food very much. A good set of answers." }
+      ]
+    },
+    {
+      "id": "rp-polite-opinion",
+      "title": "A painting on the wall",
+      "scene": "Your host proudly shows you a painting she has just bought.",
+      "level": "u31l3",
+      "nodes": [
+        { "id": "start", "t": "narr", "text": "Your host proudly shows you a painting she has just bought.", "next": "h1" },
+        { "id": "h1", "t": "host", "rom": "Nazar-e shomaa chiye?", "en": "What do you think of it?", "fa": "نظر شما چیه؟", "next": "c1" },
+        {
+          "id": "c1",
+          "t": "choose",
+          "prompt": "Give a polite opinion.",
+          "options": [
+            { "rom": "Be nazar-e man kheli zibaa hast.", "grade": "best", "say": "Right. In my opinion it's very beautiful." },
+            { "rom": "Khoobe.", "grade": "ok", "say": "Fine, but a fuller answer is warmer." },
+            { "rom": "Zesht-e.", "grade": "bad", "say": "Zesht is ugly. Never say it about something your host just bought." }
+          ],
+          "next": "h2"
+        },
+        { "id": "h2", "t": "host", "rom": "Mersi! Shomaa naghaashi doost daarin?", "en": "Thank you! Do you like painting?", "fa": "مرسی! شما نقاشی دوست دارین؟", "next": "t1" },
+        {
+          "id": "t1",
+          "t": "type",
+          "prompt": "Say yes, you're a little interested.",
+          "target": "Baleh, ye kam alaaghe daaram.",
+          "accept": ["Ye kam alaaghe daaram", "Aare, alaaghe daaram"],
+          "en": "Yes, I'm a little interested.",
+          "fa": "بله، یه کم علاقه دارم.",
+          "faAccept": ["یه کم علاقه دارم", "آره، علاقه دارم", "بله، علاقه دارم"],
+          "hint": "baleh + ye kam + alaaghe daaram",
+          "next": "h3"
+        },
+        { "id": "h3", "t": "host", "rom": "Pas baraatoon ye naghaashi miyaaram.", "en": "Then I'll bring you a painting.", "fa": "پس براتون یه نقاشی میارم.", "next": "c2" },
+        {
+          "id": "c2",
+          "t": "choose",
+          "prompt": "Answer kindly.",
+          "options": [
+            { "rom": "Kheli lotf daarin! Montazer-am.", "grade": "best", "say": "Right. You're kind. I'm looking forward to it." },
+            { "rom": "Mersi.", "grade": "ok", "say": "Fine. A warm word is better." },
+            { "rom": "Nemikhaam.", "grade": "bad", "say": "That says I don't want any. She is giving you a gift." }
+          ],
+          "next": "end"
+        },
+        { "id": "end", "t": "end", "text": "You gave an honest, kind opinion and a hint of interest. That's what she wanted to hear." }
+      ]
+    }
+  ]
+}

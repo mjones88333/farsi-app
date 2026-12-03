@@ -1,0 +1,250 @@
+{
+  "id": "u32",
+  "title": "Opinions, part 2",
+  "blurb": "Give reasons, compare two things, disagree gently, and describe things by colour and quality.",
+  "review": true,
+  "grammar": [
+    {
+      "id": "g-chon-vali",
+      "title": "Because, but, although: chon, vali, agarche",
+      "body": "*Chon* is because and joins a reason to what it explains: *Khaste budam chon dir bood.* I was tired because it was late. It can also open the sentence: *Chon khaste budam, raftam.*\n\n*Chera?* is the question why. Answer it with *chon* or *baraaye in ke*.\n\n*Vali* is but, *agarche* is although: *Agarche khoobe, vali gerun-e.* Although it's good, it's expensive.\n\n*Yaani* means that is, I mean. It's the word people use when they stop to rephrase."
+    },
+    {
+      "id": "g-compare-disagree",
+      "title": "Comparing and disagreeing without a fight",
+      "body": "To compare, add *-tar* to the adjective and put *az* (than) before the thing: *in aasaan-tar-e az un.* This one is easier than that one. You already know *behtar*, *bishtar*, *kamtar*.\n\nTo say two things are alike, use *mesl-e* (like) or *shabih-e* (similar to). To say it makes no difference, *farghi nadaare*.\n\nTo disagree, soften it:\n- *Bebakhshin, vali fekr nemikonam.* Sorry, but I don't think so.\n- *Ye jooraayi dorost-e.* In a way that's right.\n- *Shaayad eshtebaah konam.* I may be wrong.\n\n*Mokhaalefam* (I disagree) is blunt. Use it with friends, not elders."
+    }
+  ],
+  "items": {
+    "chon": { "rom": "chon", "en": "because", "fa": "چون" },
+    "baraaye-in-ke": { "rom": "baraaye in ke", "en": "because (more formal)", "fa": "برای اینکه", "faAccept": ["برای این که"] },
+    "be-khaatere": { "rom": "be khaatere", "en": "because of, for the sake of", "fa": "به خاطر", "faAccept": ["بخاطر"] },
+    "dalil": { "rom": "dalil", "en": "reason", "fa": "دلیل" },
+    "natije": { "rom": "natije", "en": "result, outcome", "fa": "نتیجه" },
+    "yaani": { "rom": "yaani", "en": "that is, I mean", "fa": "یعنی" },
+    "masalan": { "rom": "masalan", "en": "for example", "fa": "مثلا", "faAccept": ["مثلاً"] },
+
+    "mesl": { "rom": "mesl", "en": "like, similar to", "fa": "مثل", "note": "*Mesl-e un* is like that." },
+    "shabih": { "rom": "shabih", "en": "similar, resembling", "fa": "شبیه" },
+    "farghi": { "rom": "farghi", "en": "a difference", "fa": "فرقی", "note": "*Farghi nadaare* is it makes no difference." },
+    "yeksaan": { "rom": "yeksaan", "en": "the same, identical", "fa": "یکسان" },
+    "baraabar": { "rom": "baraabar", "en": "equal", "fa": "برابر" },
+    "mokhtalef": { "rom": "mokhtalef", "en": "different", "fa": "مختلف" },
+    "hamoon": { "rom": "hamoon", "en": "that same, that very", "fa": "همون", "faAccept": ["همان"], "note": "Written *hamaan*, spoken *hamoon*." },
+
+    "mokhaalefam": { "rom": "mokhaalefam", "en": "I disagree", "fa": "مخالفم", "note": "Blunt. Soften it with *bebakhshin, vali*." },
+    "ye-jooraayi": { "rom": "ye jooraayi", "en": "in a way, somehow", "fa": "یه جورایی", "faAccept": ["یک جورایی"] },
+    "agarche": { "rom": "agarche", "en": "although", "fa": "اگرچه", "faAccept": ["اگر چه"] },
+    "bebakhshin-vali": { "rom": "bebakhshin vali", "en": "sorry, but ...", "fa": "ببخشین ولی", "faAccept": ["ببخشید ولی"], "register": "polite" },
+    "fekr-nemikonam": { "rom": "fekr nemikonam", "en": "I don't think so", "fa": "فکر نمیکنم", "faAccept": ["فکر نمی‌کنم"] },
+    "doroost-migin": { "rom": "doroost migin", "en": "you're right (what you say is right)", "fa": "درست میگین", "faAccept": ["درست می‌گین", "درست می‌گویید"], "register": "polite" },
+    "shaayad-eshtebaah-konam": { "rom": "shaayad eshtebaah konam", "en": "I may be wrong", "fa": "شاید اشتباه کنم" },
+
+    "aasaan": { "rom": "aasaan", "en": "easy", "fa": "آسان", "note": "Also *raahat* for comfortable. For easy, *aasaan*." },
+    "sari": { "rom": "sari", "en": "fast, quick", "fa": "سریع", "note": "Written *sari'*. *Tond* is fast for vehicles." },
+    "baakefiyat": { "rom": "baakefiyat", "en": "good quality", "fa": "باکیفیت", "faAccept": ["با کیفیت"] },
+    "kohne": { "rom": "kohne", "en": "old (worn, used)", "fa": "کهنه" },
+    "mohkam": { "rom": "mohkam", "en": "solid, sturdy", "fa": "محکم" },
+    "shik": { "rom": "shik", "en": "smart, stylish", "fa": "شیک" },
+    "saade": { "rom": "saade", "en": "simple, plain", "fa": "ساده" },
+
+    "ghermez": { "rom": "ghermez", "en": "red", "fa": "قرمز" },
+    "aabi": { "rom": "aabi", "en": "blue", "fa": "آبی", "note": "From *aab* (water)." },
+    "sabz": { "rom": "sabz", "en": "green", "fa": "سبز", "note": "Not to be mixed up with *sabze* (sprouts) or *sabzi* (herbs)." },
+    "zard": { "rom": "zard", "en": "yellow", "fa": "زرد" },
+    "siyaah": { "rom": "siyaah", "en": "black", "fa": "سیاه" },
+    "sefid": { "rom": "sefid", "en": "white", "fa": "سفید" },
+    "narenji": { "rom": "narenji", "en": "orange (the colour)", "fa": "نارنجی" }
+  },
+
+  "lessons": [
+    {
+      "id": "u32l1",
+      "title": "Because, a reason, for example",
+      "intro": "Chon is because. Be khaatere is because of someone. Yaani is I mean, masalan is for example.",
+      "teach": ["chon", "baraaye-in-ke", "be-khaatere", "dalil", "natije", "yaani", "masalan"],
+      "sentences": [
+        { "id": "u32l1s1", "rom": "Chon khaste budam.", "en": "Because I was tired.", "fa": "چون خسته بودم." },
+        { "id": "u32l1s2", "rom": "Baraaye in ke dir bood.", "en": "Because it was late.", "fa": "برای اینکه دیر بود.", "faAccept": ["برای این که دیر بود"] },
+        { "id": "u32l1s3", "rom": "Be khaatere shomaa umadam.", "en": "I came because of you.", "fa": "به خاطر شما اومدم.", "faAccept": ["بخاطر شما اومدم", "به خاطر شما آمدم"] },
+        { "id": "u32l1s4", "rom": "Dalil-e man in-e.", "en": "My reason is this.", "fa": "دلیل من اینه.", "faAccept": ["دلیل من این است"] },
+        { "id": "u32l1s5", "rom": "Natije khoob bood.", "en": "The result was good.", "fa": "نتیجه خوب بود." },
+        { "id": "u32l1s6", "rom": "Yaani chi?", "en": "What do you mean?", "fa": "یعنی چی؟", "faAccept": ["یعنی چه؟"] },
+        { "id": "u32l1s7", "rom": "Masalan chaayi.", "en": "For example, tea.", "fa": "مثلا چایی.", "faAccept": ["مثلاً چای"] }
+      ],
+      "contrasts": [
+        { "prompt": "Say \"because I was tired\".", "right": "Chon khaste budam", "wrong": "Chera khaste budam", "why": "Chera is why, a question. Chon is because, the answer." }
+      ]
+    },
+    {
+      "id": "u32l2",
+      "title": "Like, similar, different",
+      "intro": "Mesl-e is like. Farghi nadaare is it makes no difference. Hamoon is that same one.",
+      "teach": ["mesl", "shabih", "farghi", "yeksaan", "baraabar", "mokhtalef", "hamoon"],
+      "sentences": [
+        { "id": "u32l2s1", "rom": "In mesl-e un-e.", "en": "This is like that.", "fa": "این مثل اونه.", "faAccept": ["این مثل آن است"] },
+        { "id": "u32l2s2", "rom": "Un shabih-e man-e.", "en": "He looks like me. / She looks like me.", "fa": "اون شبیه منه.", "faAccept": ["او شبیه من است"] },
+        { "id": "u32l2s3", "rom": "Farghi nadaare.", "en": "It makes no difference.", "fa": "فرقی نداره.", "faAccept": ["فرقی ندارد"] },
+        { "id": "u32l2s4", "rom": "Yeksaan-e.", "en": "It's the same.", "fa": "یکسانه.", "faAccept": ["یکسان است"] },
+        { "id": "u32l2s5", "rom": "Baraabar-e.", "en": "They're equal.", "fa": "برابره.", "faAccept": ["برابر است"] },
+        { "id": "u32l2s6", "rom": "Mokhtalef-e.", "en": "It's different.", "fa": "مختلفه.", "faAccept": ["مختلف است"] },
+        { "id": "u32l2s7", "rom": "Hamoon-e.", "en": "It's that very one.", "fa": "همونه.", "faAccept": ["همان است"] }
+      ],
+      "contrasts": [
+        { "prompt": "Say \"it makes no difference\".", "right": "Farghi nadaare", "wrong": "Farghi daare", "why": "Nadaare is it doesn't have. Daare would say there is a difference." }
+      ]
+    },
+    {
+      "id": "u32l3",
+      "title": "Disagreeing gently",
+      "intro": "Soften a disagreement: bebakhshin, vali fekr nemikonam. Ye jooraayi dorost-e. Doroost migin concedes a point.",
+      "teach": ["mokhaalefam", "ye-jooraayi", "agarche", "bebakhshin-vali", "fekr-nemikonam", "doroost-migin", "shaayad-eshtebaah-konam"],
+      "sentences": [
+        { "id": "u32l3s1", "rom": "Man mokhaalefam.", "en": "I disagree.", "fa": "من مخالفم." },
+        { "id": "u32l3s2", "rom": "Ye jooraayi doroost-e.", "en": "In a way that's right.", "fa": "یه جورایی درسته.", "faAccept": ["یک جورایی درست است"] },
+        { "id": "u32l3s3", "rom": "Agarche khoobe, vali gerun-e.", "en": "Although it's good, it's expensive.", "fa": "اگرچه خوبه، ولی گرونه.", "faAccept": ["اگرچه خوب است، ولی گران است"] },
+        { "id": "u32l3s4", "rom": "Bebakhshin vali, fekr nemikonam.", "en": "Sorry, but I don't think so.", "fa": "ببخشین ولی، فکر نمیکنم.", "faAccept": ["ببخشید ولی فکر نمی‌کنم", "ببخشین، ولی فکر نمیکنم"] },
+        { "id": "u32l3s5", "rom": "Doroost migin.", "en": "You're right.", "fa": "درست میگین.", "faAccept": ["درست می‌گویید"] },
+        { "id": "u32l3s6", "rom": "Shaayad eshtebaah konam.", "en": "I may be wrong.", "fa": "شاید اشتباه کنم." }
+      ],
+      "contrasts": [
+        { "prompt": "Disagree politely with an elder.", "right": "Bebakhshin vali, fekr nemikonam", "wrong": "Mokhaalefam", "why": "Mokhaalefam is blunt. Soften it: sorry, but I don't think so." }
+      ]
+    },
+    {
+      "id": "u32l4",
+      "title": "Easy, fast, sturdy, stylish",
+      "intro": "The words you need to describe how good something is: aasaan, sari, baakefiyat, mohkam, shik.",
+      "teach": ["aasaan", "sari", "baakefiyat", "kohne", "mohkam", "shik", "saade"],
+      "sentences": [
+        { "id": "u32l4s1", "rom": "In aasaan-e.", "en": "This is easy.", "fa": "این آسونه.", "faAccept": ["این آسان است"] },
+        { "id": "u32l4s2", "rom": "Un sari-e.", "en": "It's fast.", "fa": "اون سریعه.", "faAccept": ["آن سریع است"] },
+        { "id": "u32l4s3", "rom": "In baakefiyat-e.", "en": "This is good quality.", "fa": "این باکیفیته.", "faAccept": ["این با کیفیت است", "این باکیفیت است"] },
+        { "id": "u32l4s4", "rom": "Un kohne-s.", "en": "That one is old.", "fa": "اون کهنه‌ست.", "faAccept": ["آن کهنه است"] },
+        { "id": "u32l4s5", "rom": "Mohkam-e.", "en": "It's sturdy.", "fa": "محکمه.", "faAccept": ["محکم است"] },
+        { "id": "u32l4s6", "rom": "Shik-e.", "en": "It's stylish.", "fa": "شیکه.", "faAccept": ["شیک است"] },
+        { "id": "u32l4s7", "rom": "Saade-s.", "en": "It's plain.", "fa": "ساده‌ست.", "faAccept": ["ساده است"] }
+      ],
+      "contrasts": [
+        { "prompt": "Say \"it's easy\".", "right": "Aasaan-e", "wrong": "Sakht-e", "why": "Sakht is hard. Aasaan is easy." }
+      ]
+    },
+    {
+      "id": "u32l5",
+      "title": "Colours",
+      "intro": "Red, blue, green, yellow, black, white, orange. Put the colour after the thing, with the link if you like.",
+      "teach": ["ghermez", "aabi", "sabz", "zard", "siyaah", "sefid", "narenji"],
+      "sentences": [
+        { "id": "u32l5s1", "rom": "Ghermez ghashang-e.", "en": "Red is lovely.", "fa": "قرمز قشنگه.", "faAccept": ["قرمز قشنگ است"] },
+        { "id": "u32l5s2", "rom": "Aabi doost daaram.", "en": "I like blue.", "fa": "آبی دوست دارم." },
+        { "id": "u32l5s3", "rom": "Sabz khoobe.", "en": "Green is good.", "fa": "سبز خوبه.", "faAccept": ["سبز خوب است"] },
+        { "id": "u32l5s4", "rom": "Zard-e.", "en": "It's yellow.", "fa": "زرده.", "faAccept": ["زرد است"] },
+        { "id": "u32l5s5", "rom": "Siyaah shik-e.", "en": "Black is stylish.", "fa": "سیاه شیکه.", "faAccept": ["سیاه شیک است"] },
+        { "id": "u32l5s6", "rom": "Sefid tamiz-e.", "en": "White is clean.", "fa": "سفید تمیزه.", "faAccept": ["سفید تمیز است"] },
+        { "id": "u32l5s7", "rom": "Porteghaal narenji-e.", "en": "The orange is orange.", "fa": "پرتقال نارنجیه.", "faAccept": ["پرتقال نارنجی است"] }
+      ],
+      "contrasts": [
+        { "prompt": "Say \"I like blue\".", "right": "Aabi doost daaram", "wrong": "Aabi doost hastam", "why": "Doost daaram is I like. Doost hastam is I'm a friend." }
+      ]
+    }
+  ],
+
+  "dialogues": [
+    {
+      "id": "rp-gentle-disagreement",
+      "title": "Disagreeing with an uncle",
+      "scene": "At dinner, an uncle says Isfahan is a better city than Shiraz.",
+      "level": "u32l3",
+      "nodes": [
+        { "id": "start", "t": "narr", "text": "At dinner, an uncle says confidently that Isfahan is a better city than Shiraz.", "next": "h1" },
+        { "id": "h1", "t": "host", "rom": "Esfahaan behtar-e. Shomaa fekr nemikonin?", "en": "Isfahan is better. Don't you think so?", "fa": "اصفهان بهتره. شما فکر نمیکنین؟", "next": "c1" },
+        {
+          "id": "c1",
+          "t": "choose",
+          "prompt": "Disagree gently.",
+          "options": [
+            { "rom": "Bebakhshin vali, man ye kam mokhaalefam.", "grade": "best", "say": "Right. Sorry, but I slightly disagree." },
+            { "rom": "Mokhaalefam.", "grade": "ok", "say": "Understood, but blunt for an uncle." },
+            { "rom": "Shomaa ghalat-e!", "grade": "bad", "say": "That says you are wrong. Too strong for an elder." }
+          ],
+          "next": "h2"
+        },
+        { "id": "h2", "t": "host", "rom": "Chera? Dalil-e shomaa chiye?", "en": "Why? What's your reason?", "fa": "چرا؟ دلیل شما چیه؟", "next": "t1" },
+        {
+          "id": "t1",
+          "t": "type",
+          "prompt": "Say because Shiraz is cheaper.",
+          "target": "Chon Shiraaz arzun-e.",
+          "accept": ["Baraaye in ke Shiraaz arzun-e", "Chon Shiraaz arzun-tar-e"],
+          "en": "Because Shiraz is cheap.",
+          "fa": "چون شیراز ارزونه.",
+          "faAccept": ["برای اینکه شیراز ارزونه", "چون شیراز ارزان است", "چون شیراز ارزون‌تره"],
+          "hint": "chon + Shiraaz + arzun-e",
+          "traps": [{ "wrong": "chera", "why": "Chera is why, the question. For the reason, chon." }],
+          "next": "h3"
+        },
+        { "id": "h3", "t": "host", "rom": "Hmm. Ye jooraayi doroost-e. Farghi nadaare.", "en": "Hmm. In a way, that's right. It makes no difference.", "fa": "هوم. یه جورایی درسته. فرقی نداره.", "next": "c2" },
+        {
+          "id": "c2",
+          "t": "choose",
+          "prompt": "Concede gracefully.",
+          "options": [
+            { "rom": "Shomaa ham doroost migin.", "grade": "best", "say": "Right. You're right too, and no one loses." },
+            { "rom": "Man hagh daaram.", "grade": "bad", "say": "That says I'm right. It undoes the politeness." },
+            { "rom": "Khodaahaafez.", "grade": "bad", "say": "That's goodbye. The conversation is going well." }
+          ],
+          "next": "end"
+        },
+        { "id": "end", "t": "end", "text": "You disagreed, gave a reason, and let him have the last word. That's the polite way to win." }
+      ]
+    },
+    {
+      "id": "rp-choose-colour",
+      "title": "Choosing a colour",
+      "scene": "You're buying a scarf as a gift. The seller shows you the colours.",
+      "level": "u32l5",
+      "nodes": [
+        { "id": "start", "t": "narr", "text": "You're buying a scarf as a gift. The seller spreads out three colours on the counter.", "next": "h1" },
+        { "id": "h1", "t": "host", "rom": "Befarmaayin. Aabi, ghermez, sabz.", "en": "Please. Blue, red, green.", "fa": "بفرمایین. آبی، قرمز، سبز.", "next": "c1" },
+        {
+          "id": "c1",
+          "t": "choose",
+          "prompt": "Ask for the blue one.",
+          "options": [
+            { "rom": "Aabi, lotfan.", "grade": "best", "say": "Right. Blue, please." },
+            { "rom": "Aabi.", "grade": "ok", "say": "Fine, but lotfan is friendlier." },
+            { "rom": "Aabi, befarmaayin.", "grade": "bad", "say": "Befarmaayin is the seller's word. You'd be offering him his own scarf." }
+          ],
+          "next": "h2"
+        },
+        { "id": "h2", "t": "host", "rom": "Aabi shik-e. Mesl-e un-e?", "en": "Blue is stylish. Is it like that one?", "fa": "آبی شیکه. مثل اونه؟", "next": "t1" },
+        {
+          "id": "t1",
+          "t": "type",
+          "prompt": "Say no, red is better.",
+          "target": "Na, ghermez behtar-e.",
+          "accept": ["Ghermez behtar-e", "Na, ghermez khoobtar-e"],
+          "en": "No, red is better.",
+          "fa": "نه، قرمز بهتره.",
+          "faAccept": ["قرمز بهتره", "نه، قرمز بهتر است"],
+          "hint": "na + ghermez + behtar-e",
+          "traps": [{ "wrong": "behtarin", "why": "Behtarin is the best. You compared two things: behtar." }],
+          "next": "h3"
+        },
+        { "id": "h3", "t": "host", "rom": "Baashe. Ghermez gerun-e.", "en": "All right. The red is more expensive.", "fa": "باشه. قرمز گرونه.", "next": "c2" },
+        {
+          "id": "c2",
+          "t": "choose",
+          "prompt": "Ask politely for a small discount.",
+          "options": [
+            { "rom": "Ye kam takhfif mishe?", "grade": "best", "say": "Right. A little discount, could I?" },
+            { "rom": "Takhfif daarin?", "grade": "ok", "say": "Fine. Do you have a discount?" },
+            { "rom": "Takhfif nemikhaam.", "grade": "bad", "say": "That says I don't want a discount. The opposite of what you mean." }
+          ],
+          "next": "end"
+        },
+        { "id": "end", "t": "end", "text": "You asked for a colour, said red was better, and asked for a discount. A shopper's whole conversation." }
+      ]
+    }
+  ]
+}

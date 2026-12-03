@@ -1,0 +1,249 @@
+{
+  "id": "u34",
+  "title": "If, part 2",
+  "blurb": "Suggest something, offer an alternative, accept or turn down an idea, and ask permission with \"is it possible that...?\".",
+  "review": true,
+  "grammar": [
+    {
+      "id": "g-suggestions",
+      "title": "Suggesting: chetore berim?",
+      "body": "A suggestion uses the *be-* form with *-im* (we): *Berim* (let's go), *Bokhorim* (let's eat), *Benshinim* (let's sit).\n\nSoften it with a question: *Chetore berim?* How about we go? Or *Behtar nist berim?* Wouldn't it be better if we went?\n\nTo make a formal suggestion: *Pishnahaad mikonam berim.* I suggest we go. Or announce one first: *Ye pishnahaad daaram.* I have a suggestion.\n\nDon't use *mi-* for a suggestion. *Chetore berim?* not *chetore mirim?*"
+    },
+    {
+      "id": "g-momken-ke",
+      "title": "Is it possible that...? Mishe ke, momken-e ke",
+      "body": "To ask permission, name the event and put it after *ke*: *Momken-e ke biyaam?* May I come? *Mishe ke bemoonam?* Could I stay?\n\nAfter *ke*, the verb is the be- form: *biyaam, bemoonam, benshinam*.\n\nThe same idea explains *Bebakhshin ke dir umadam* (sorry that I came late). After a past event the verb stays in the past.\n\n*Agar beshe* is if it's possible. *Beshe* is the be- form of *mishe*."
+    }
+  ],
+  "items": {
+    "pishnahaad": { "rom": "pishnahaad", "en": "suggestion, proposal", "fa": "پیشنهاد" },
+    "pishnahaad-mikonam": { "rom": "pishnahaad mikonam", "en": "I suggest", "fa": "پیشنهاد میکنم", "faAccept": ["پیشنهاد می‌کنم"] },
+    "ye-pishnahaad-daaram": { "rom": "ye pishnahaad daaram", "en": "I have a suggestion", "fa": "یه پیشنهاد دارم", "faAccept": ["یک پیشنهاد دارم"] },
+    "chetore-berim": { "rom": "chetore berim", "en": "how about we go?", "fa": "چطوره بریم", "faAccept": ["چطور است برویم"] },
+    "behtar-nist": { "rom": "behtar nist", "en": "wouldn't it be better?", "fa": "بهتر نیست", "note": "A gentle way to suggest: *behtar nist berim?*" },
+    "be-nazaram": { "rom": "be nazaram", "en": "I think, in my view", "fa": "به نظرم", "faAccept": ["بنظرم"] },
+
+    "bekhaabim": { "rom": "bekhaabim", "en": "(that) we sleep", "fa": "بخوابیم" },
+    "bebinim": { "rom": "bebinim", "en": "(that) we see", "fa": "ببینیم" },
+    "bezanim": { "rom": "bezanim", "en": "(that) we strike, we call", "fa": "بزنیم", "note": "*Zang bezanim* is let's call." },
+    "bepazim": { "rom": "bepazim", "en": "(that) we cook", "fa": "بپزیم" },
+    "bekhoonim": { "rom": "bekhoonim", "en": "(that) we read", "fa": "بخونیم", "faAccept": ["بخوانیم"] },
+    "benshinim": { "rom": "benshinim", "en": "(that) we sit", "fa": "بشینیم", "faAccept": ["بنشینیم"] },
+    "bemoonim": { "rom": "bemoonim", "en": "(that) we stay", "fa": "بمونیم", "faAccept": ["بمانیم"] },
+
+    "yaa-ke": { "rom": "yaa ke", "en": "or else, or maybe", "fa": "یا که" },
+    "ye-raah-e-dige": { "rom": "ye raah-e dige", "en": "another way", "fa": "یه راه دیگه", "faAccept": ["یک راه دیگر"] },
+    "raah-e-hal": { "rom": "raah-e hal", "en": "solution", "fa": "راه حل", "faAccept": ["راهحل"] },
+    "jaayegozin": { "rom": "jaayegozin", "en": "substitute, alternative", "fa": "جایگزین" },
+    "gozine": { "rom": "gozine", "en": "option, choice", "fa": "گزینه" },
+    "mashveret": { "rom": "mashveret", "en": "consultation, advice", "fa": "مشورت", "note": "*Mashveret mikonim* is we'll talk it over." },
+    "tasmim-begirim": { "rom": "tasmim begirim", "en": "let's decide", "fa": "تصمیم بگیریم" },
+
+    "ide": { "rom": "ide", "en": "idea", "fa": "ایده" },
+    "fekr-e-khoobi-e": { "rom": "fekr-e khoobi-e", "en": "that's a good idea", "fa": "فکر خوبیه", "faAccept": ["فکر خوبی است"] },
+    "ye-ide-ye-dige-daaram": { "rom": "ye ide-ye dige daaram", "en": "I have another idea", "fa": "یه ایده ی دیگه دارم", "faAccept": ["یه ایده‌ی دیگه دارم", "یک ایده دیگر دارم"] },
+    "ghabul-daaram": { "rom": "ghabul daaram", "en": "I accept", "fa": "قبول دارم" },
+    "ghabul-nadaaram": { "rom": "ghabul nadaaram", "en": "I don't accept", "fa": "قبول ندارم" },
+    "chaare": { "rom": "chaare", "en": "remedy, way out", "fa": "چاره", "note": "*Chaare-i nist* is there's no way out." },
+    "ghaaede": { "rom": "ghaaede", "en": "rule, custom", "fa": "قاعده" },
+
+    "momken-e-ke": { "rom": "momken-e ke", "en": "is it possible that ...?", "fa": "ممکنه که", "faAccept": ["ممکن است که"] },
+    "bebakhshin-ke": { "rom": "bebakhshin ke", "en": "sorry that ...", "fa": "ببخشین که", "faAccept": ["ببخشید که"], "register": "polite" },
+    "mishe-ke": { "rom": "mishe ke", "en": "could it be that ...?", "fa": "میشه که", "faAccept": ["می‌شه که"] },
+    "beshe": { "rom": "beshe", "en": "(that) it be possible", "fa": "بشه", "note": "*Agar beshe* is if it's possible." },
+    "baaz-ham": { "rom": "baaz ham", "en": "again, still", "fa": "باز هم", "faAccept": ["بازهم"] },
+    "baraaye-man": { "rom": "baraaye man", "en": "for me (the full form)", "fa": "برای من" },
+    "baraaye-shomaa": { "rom": "baraaye shomaa", "en": "for you (the full form)", "fa": "برای شما", "register": "polite" }
+  },
+
+  "lessons": [
+    {
+      "id": "u34l1",
+      "title": "How about we...?",
+      "intro": "A suggestion uses be- and -im: berim, bokhorim. Soften it with chetore (how about) or behtar nist (wouldn't it be better).",
+      "teach": ["pishnahaad", "pishnahaad-mikonam", "ye-pishnahaad-daaram", "chetore-berim", "behtar-nist", "be-nazaram"],
+      "sentences": [
+        { "id": "u34l1s1", "rom": "Pishnahaad daaram.", "en": "I have a suggestion.", "fa": "پیشنهاد دارم." },
+        { "id": "u34l1s2", "rom": "Pishnahaad mikonam berim.", "en": "I suggest we go.", "fa": "پیشنهاد میکنم بریم.", "faAccept": ["پیشنهاد می‌کنم برویم"] },
+        { "id": "u34l1s3", "rom": "Ye pishnahaad daaram.", "en": "I have a suggestion.", "fa": "یه پیشنهاد دارم.", "faAccept": ["یک پیشنهاد دارم"] },
+        { "id": "u34l1s4", "rom": "Chetore berim?", "en": "How about we go?", "fa": "چطوره بریم؟", "faAccept": ["چطور است برویم؟"] },
+        { "id": "u34l1s5", "rom": "Behtar nist berim?", "en": "Wouldn't it be better if we went?", "fa": "بهتر نیست بریم؟", "faAccept": ["بهتر نیست برویم؟"] },
+        { "id": "u34l1s6", "rom": "Be nazaram khoobe.", "en": "I think it's good.", "fa": "به نظرم خوبه.", "faAccept": ["به نظرم خوب است"] },
+        { "id": "u34l1s7", "rom": "Be nazaram aali-e.", "en": "I think it's excellent.", "fa": "به نظرم عالیه.", "faAccept": ["به نظرم عالی است"] }
+      ],
+      "contrasts": [
+        { "prompt": "Suggest \"how about we go?\".", "right": "Chetore berim?", "wrong": "Chetore berin?", "why": "Berim is we. Berin is you." }
+      ]
+    },
+    {
+      "id": "u34l2",
+      "title": "Let's sleep, let's see, let's call",
+      "intro": "The we-form of the be- verbs: bekhaabim, bebinim, bezanim, bepazim, bekhoonim, benshinim, bemoonim.",
+      "teach": ["bekhaabim", "bebinim", "bezanim", "bepazim", "bekhoonim", "benshinim", "bemoonim"],
+      "sentences": [
+        { "id": "u34l2s1", "rom": "Khaste hastim, bekhaabim?", "en": "We're tired, shall we sleep?", "fa": "خسته هستیم، بخوابیم؟" },
+        { "id": "u34l2s2", "rom": "Bebinim.", "en": "Let's see.", "fa": "ببینیم." },
+        { "id": "u34l2s3", "rom": "Zang bezanim.", "en": "Let's call.", "fa": "زنگ بزنیم.", "faAccept": ["تلفن بزنیم"] },
+        { "id": "u34l2s4", "rom": "Bepazim.", "en": "Let's cook.", "fa": "بپزیم." },
+        { "id": "u34l2s5", "rom": "Bekhoonim.", "en": "Let's read.", "fa": "بخونیم.", "faAccept": ["بخوانیم"] },
+        { "id": "u34l2s6", "rom": "Benshinim.", "en": "Let's sit.", "fa": "بشینیم.", "faAccept": ["بنشینیم"] },
+        { "id": "u34l2s7", "rom": "Bemoonim.", "en": "Let's stay.", "fa": "بمونیم.", "faAccept": ["بمانیم"] }
+      ],
+      "contrasts": [
+        { "prompt": "Suggest \"let's sit\".", "right": "Benshinim", "wrong": "Minshinim", "why": "A suggestion uses be-, not mi-." }
+      ]
+    },
+    {
+      "id": "u34l3",
+      "title": "Or else? Another way",
+      "intro": "Offer alternatives: yaa ke (or else), ye raah-e dige (another way), gozine (an option). Tasmim begirim is let's decide.",
+      "teach": ["yaa-ke", "ye-raah-e-dige", "raah-e-hal", "jaayegozin", "gozine", "mashveret", "tasmim-begirim"],
+      "sentences": [
+        { "id": "u34l3s1", "rom": "Berim, yaa ke bemoonim?", "en": "Shall we go, or stay?", "fa": "بریم، یا که بمونیم؟", "faAccept": ["برویم، یا که بمانیم؟"] },
+        { "id": "u34l3s2", "rom": "Ye raah-e dige hast.", "en": "There's another way.", "fa": "یه راه دیگه هست.", "faAccept": ["یک راه دیگر هست"] },
+        { "id": "u34l3s3", "rom": "Raah-e hal chiye?", "en": "What's the solution?", "fa": "راه حل چیه؟", "faAccept": ["راه حل چیست؟"] },
+        { "id": "u34l3s4", "rom": "Jaayegozin daarin?", "en": "Do you have an alternative?", "fa": "جایگزین دارین؟", "faAccept": ["جایگزین دارید؟"] },
+        { "id": "u34l3s5", "rom": "Gozine-ye dige?", "en": "Another option?", "fa": "گزینه ی دیگه؟", "faAccept": ["گزینه‌ی دیگه؟"] },
+        { "id": "u34l3s6", "rom": "Baa ham mashveret mikonim.", "en": "We'll talk it over together.", "fa": "با هم مشورت میکنیم.", "faAccept": ["با هم مشورت می‌کنیم"] },
+        { "id": "u34l3s7", "rom": "Tasmim begirim.", "en": "Let's decide.", "fa": "تصمیم بگیریم." }
+      ],
+      "contrasts": [
+        { "prompt": "Say \"let's decide\".", "right": "Tasmim begirim", "wrong": "Tasmim migirim", "why": "A suggestion uses be-." }
+      ]
+    },
+    {
+      "id": "u34l4",
+      "title": "Good idea, no thanks",
+      "intro": "Accept with fekr-e khoobi-e, decline with ghabul nadaaram. Ye ide-ye dige daaram lets you offer your own.",
+      "teach": ["ide", "fekr-e-khoobi-e", "ye-ide-ye-dige-daaram", "ghabul-daaram", "ghabul-nadaaram", "chaare", "ghaaede"],
+      "sentences": [
+        { "id": "u34l4s1", "rom": "Ide-ye khoobi-e.", "en": "That's a good idea.", "fa": "ایده ی خوبیه.", "faAccept": ["ایده‌ی خوبی است", "ایده خوبیه"] },
+        { "id": "u34l4s2", "rom": "Fekr-e khoobi-e.", "en": "That's a good thought.", "fa": "فکر خوبیه.", "faAccept": ["فکر خوبی است"] },
+        { "id": "u34l4s3", "rom": "Ye ide-ye dige daaram.", "en": "I have another idea.", "fa": "یه ایده ی دیگه دارم.", "faAccept": ["یه ایده‌ی دیگه دارم", "یک ایده دیگر دارم"] },
+        { "id": "u34l4s4", "rom": "Ghabul daaram.", "en": "I accept.", "fa": "قبول دارم." },
+        { "id": "u34l4s5", "rom": "Ghabul nadaaram.", "en": "I don't accept that.", "fa": "قبول ندارم." },
+        { "id": "u34l4s6", "rom": "Chaare-i nist.", "en": "There's no way out.", "fa": "چاره ای نیست.", "faAccept": ["چاره‌ای نیست", "چارهای نیست"] },
+        { "id": "u34l4s7", "rom": "Ghaaede hamin-e.", "en": "That's the rule.", "fa": "قاعده همینه.", "faAccept": ["قاعده همین است"] }
+      ],
+      "contrasts": [
+        { "prompt": "Say \"I accept\".", "right": "Ghabul daaram", "wrong": "Ghabul hastam", "why": "Ghabul daaram is I accept. Hastam is I am." }
+      ]
+    },
+    {
+      "id": "u34l5",
+      "title": "Is it possible that...?",
+      "intro": "Ask permission with momken-e ke or mishe ke, then the be- verb. Bebakhshin ke dir umadam is sorry that I came late.",
+      "teach": ["momken-e-ke", "bebakhshin-ke", "mishe-ke", "beshe", "baaz-ham", "baraaye-man", "baraaye-shomaa"],
+      "sentences": [
+        { "id": "u34l5s1", "rom": "Momken-e ke biyaam?", "en": "May I come?", "fa": "ممکنه که بیام؟", "faAccept": ["ممکن است که بیایم؟"] },
+        { "id": "u34l5s2", "rom": "Bebakhshin ke dir umadam.", "en": "Sorry that I came late.", "fa": "ببخشین که دیر اومدم.", "faAccept": ["ببخشید که دیر آمدم"] },
+        { "id": "u34l5s3", "rom": "Mishe ke bemoonam?", "en": "Could I stay?", "fa": "میشه که بمونم؟", "faAccept": ["می‌شه که بمونم؟"] },
+        { "id": "u34l5s4", "rom": "Agar beshe, miyaam.", "en": "If it's possible, I'll come.", "fa": "اگر بشه، میام.", "faAccept": ["اگر بشود، می‌آیم"] },
+        { "id": "u34l5s5", "rom": "Baaz ham biyaayin.", "en": "Do come again.", "fa": "باز هم بیاین.", "faAccept": ["بازهم بیایید"] },
+        { "id": "u34l5s6", "rom": "Baraaye man mohem-e.", "en": "It matters to me.", "fa": "برای من مهمه.", "faAccept": ["برای من مهم است"] },
+        { "id": "u34l5s7", "rom": "Baraaye shomaa ham khoobe.", "en": "It's good for you too.", "fa": "برای شما هم خوبه.", "faAccept": ["برای شما هم خوب است"] }
+      ],
+      "contrasts": [
+        { "prompt": "Say \"sorry that I came late\".", "right": "Bebakhshin ke dir umadam", "wrong": "Bebakhshin ke dir miyaam", "why": "It already happened: umadam, past. Miyaam is I come, or I'll come." }
+      ]
+    }
+  ],
+
+  "dialogues": [
+    {
+      "id": "rp-lets-plan-friday",
+      "title": "What shall we do on Friday?",
+      "scene": "You and your relatives are deciding what to do on Friday.",
+      "level": "u34l4",
+      "nodes": [
+        { "id": "start", "t": "narr", "text": "You and your relatives are deciding what to do on Friday.", "next": "h1" },
+        { "id": "h1", "t": "host", "rom": "Jome chikaar konim?", "en": "What shall we do on Friday?", "fa": "جمعه چیکار کنیم؟", "next": "c1" },
+        {
+          "id": "c1",
+          "t": "choose",
+          "prompt": "Suggest going to the park.",
+          "options": [
+            { "rom": "Chetore berim park?", "grade": "best", "say": "Right. How about we go to the park?" },
+            { "rom": "Chetore berin park?", "grade": "bad", "say": "Berin is you. A suggestion for everyone, including you, is berim." },
+            { "rom": "Chetore miram park?", "grade": "bad", "say": "Miram is I go. Use be- and -im: berim." }
+          ],
+          "next": "h2"
+        },
+        { "id": "h2", "t": "host", "rom": "Fekr-e khoobi-e! Yaa ke berim shomaal?", "en": "Good idea! Or shall we go north?", "fa": "فکر خوبیه! یا که بریم شمال؟", "next": "t1" },
+        {
+          "id": "t1",
+          "t": "type",
+          "prompt": "Say you have another idea.",
+          "target": "Ye ide-ye dige daaram.",
+          "accept": ["Ide-ye dige daaram", "Man ye ide-ye dige daaram"],
+          "en": "I have another idea.",
+          "fa": "یه ایده ی دیگه دارم.",
+          "faAccept": ["یه ایده‌ی دیگه دارم", "ایده ی دیگه دارم", "یک ایده دیگر دارم"],
+          "hint": "ye ide-ye dige daaram",
+          "traps": [{ "wrong": "daarin", "why": "Daarin is you. About yourself: daaram." }],
+          "next": "h3"
+        },
+        { "id": "h3", "t": "host", "rom": "Che ide-i?", "en": "What idea?", "fa": "چه ایده ای؟", "next": "c2" },
+        {
+          "id": "c2",
+          "t": "choose",
+          "prompt": "Suggest staying home to cook, then eating together.",
+          "options": [
+            { "rom": "Bepazim, ba'd baa ham bokhorim.", "grade": "best", "say": "Right. Let's cook, then eat together." },
+            { "rom": "Bepazam, ba'd baa ham bokhorim.", "grade": "bad", "say": "Bepazam is I cook. For everyone: bepazim." },
+            { "rom": "Mipazim, ba'd baa ham mikhorim.", "grade": "bad", "say": "That states a fact. For a suggestion use be-: bepazim." }
+          ],
+          "next": "end"
+        },
+        { "id": "end", "t": "end", "text": "You suggested a place, offered a better idea and explained it. That's how a family makes a plan." }
+      ]
+    },
+    {
+      "id": "rp-late-arrival",
+      "title": "Sorry I'm late",
+      "scene": "You arrive an hour late for dinner.",
+      "level": "u34l5",
+      "nodes": [
+        { "id": "start", "t": "narr", "text": "You arrive an hour late for dinner. Everyone has already started.", "next": "c1" },
+        {
+          "id": "c1",
+          "t": "choose",
+          "prompt": "Apologise for being late.",
+          "options": [
+            { "rom": "Bebakhshin ke dir umadam.", "grade": "best", "say": "Right. Sorry that I came late." },
+            { "rom": "Bebakhshin ke dir miyaam.", "grade": "bad", "say": "Miyaam is I come, or I'll come. You're already here: umadam." },
+            { "rom": "Bebakhsh ke dir umadam.", "grade": "bad", "say": "Bebakhsh is informal. With elders, bebakhshin." }
+          ],
+          "next": "h1"
+        },
+        { "id": "h1", "t": "host", "rom": "Eshkaal nadaare! Benshinin.", "en": "No problem! Sit down.", "fa": "اشکال نداره! بشینین.", "next": "t1" },
+        {
+          "id": "t1",
+          "t": "type",
+          "prompt": "Ask if you may sit here.",
+          "target": "Momken-e ke inja benshinam?",
+          "accept": ["Momken-e inja benshinam?", "Mishe inja benshinam?"],
+          "en": "May I sit here?",
+          "fa": "ممکنه که اینجا بشینم؟",
+          "faAccept": ["ممکنه اینجا بشینم؟", "میشه اینجا بشینم؟", "ممکن است اینجا بنشینم؟"],
+          "hint": "momken-e ke + inja + benshinam",
+          "traps": [{ "wrong": "minshinam", "why": "After momken-e ke use be-: benshinam." }],
+          "next": "h2"
+        },
+        { "id": "h2", "t": "host", "rom": "Albatte. Befarmaayin.", "en": "Of course. Please.", "fa": "البته. بفرمایین.", "next": "c2" },
+        {
+          "id": "c2",
+          "t": "choose",
+          "prompt": "Thank her.",
+          "options": [
+            { "rom": "Mersi, kheli lotf daarin.", "grade": "best", "say": "Right. Thanks, you're very kind." },
+            { "rom": "Eshkaal nadaare.", "grade": "bad", "say": "That's the reply to sorry. You should thank her." },
+            { "rom": "Khodaahaafez.", "grade": "bad", "say": "That's goodbye. You've only just arrived." }
+          ],
+          "next": "end"
+        },
+        { "id": "end", "t": "end", "text": "An apology, a request, and a thank-you. You came in late and still left a good impression." }
+      ]
+    }
+  ]
+}
