@@ -1,7 +1,7 @@
 import * as store from './store.js';
 import { evaluate, isCorrect, sameTokens } from './matcher.js';
 import { buildLesson, buildReview, shuffle } from './exercises.js';
-import { speak, ttsAvailable, voiceName } from './tts.js';
+import { speak, ttsAvailable, ttsDetected, forced, setForced, voiceName } from './tts.js';
 
 let C; // content
 const $app = document.getElementById('app');
@@ -392,10 +392,11 @@ RENDER.contrast = (s, api) => {
 function lessonScreen(lid) {
   const lesson = C.units.flatMap((u) => u.lessons).find((l) => l.id === lid);
   if (!lesson) return go('#/');
-  runSession({ steps: buildLesson(lesson, C, { tts: ttsAvailable() }), kind: 'lesson', id: lid, exit: () => go('#/'), done: () => go('#/') });
+  // Listen-and-pick exercises need a voice we can confirm, so they ignore the forced mode.
+  runSession({ steps: buildLesson(lesson, C, { tts: ttsDetected() }), kind: 'lesson', id: lid, exit: () => go('#/'), done: () => go('#/') });
 }
 function reviewScreen() {
-  const steps = buildReview(C, { tts: ttsAvailable() });
+  const steps = buildReview(C, { tts: ttsDetected() });
   if (!steps.length) return go('#/practice');
   runSession({ steps, kind: 'review', exit: () => go('#/practice'), done: () => go('#/practice') });
 }
@@ -612,7 +613,14 @@ function settingsView() {
   const wrap = h('div', {});
   wrap.append(
     h('h2', {}, 'Audio'),
-    h('div', { class: 'card' }, h('p', { style: 'margin:0 0 8px' }, ttsAvailable() ? `Persian voice: ${voiceName()}` : 'No Persian voice found on this device.'), ttsAvailable() ? h('button', { class: 'btn ghost', type: 'button', onclick: () => speak('سلام. حال شما چطوره؟') }, 'Test voice') : h('p', { class: 'small muted', style: 'margin:0' }, 'On Android: Settings, then System, Languages, Text-to-speech output, Google engine, Install voice data, Persian. Reload the app after.')),
+    h(
+      'div',
+      { class: 'card' },
+      h('p', { style: 'margin:0 0 8px' }, ttsAvailable() ? `Voice: ${voiceName()}` : 'No Persian voice found, so speaker buttons are hidden.'),
+      h('label', { style: 'display:flex;gap:10px;align-items:flex-start;margin:8px 0' }, h('input', { type: 'checkbox', checked: forced(), style: 'margin-top:4px;width:20px;height:20px', onchange: (e) => { setForced(e.target.checked); route(); } }), h('span', {}, 'Show speaker buttons even if no Persian voice is listed', h('div', { class: 'small muted' }, 'Turn this on after installing a Persian engine such as eSpeak NG and choosing it as your phone’s speech engine.'))),
+      ttsAvailable() ? h('button', { class: 'btn ghost block', type: 'button', onclick: () => speak('سلام. حال شما چطوره؟') }, 'Test voice: "salaam, haal-e shomaa chetore?"') : null,
+      h('p', { class: 'small muted', style: 'margin:10px 0 0' }, 'Android has no built-in Persian voice. eSpeak NG is a free third-party engine that has one, and it sounds robotic. If the test is silent or reads letters one by one, the engine is not set up for Persian.'),
+    ),
     h('h2', {}, 'Progress'),
     h(
       'div',

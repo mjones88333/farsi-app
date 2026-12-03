@@ -1,6 +1,12 @@
 // Text-to-speech through the device's Persian voice. Persian script is used for audio
 // only and is never shown on screen.
+//
+// Android has no built-in Persian voice. With a third-party engine such as eSpeak NG installed,
+// Chrome may not list it as a voice, but it will still speak if we ask for lang fa-IR. So there
+// are two modes: "detected" (a Persian voice is listed) and "forced" (the learner turned it on
+// in Settings and we speak with lang fa-IR and let the system pick the engine).
 
+const FORCE_KEY = 'farsi.tts.force';
 let voice = null;
 
 function pick() {
@@ -15,15 +21,35 @@ if ('speechSynthesis' in window) {
   pick();
 }
 
-export const ttsAvailable = () => !!(voice || pick());
-export const voiceName = () => (ttsAvailable() ? `${voice.name} (${voice.lang})` : null);
+export const forced = () => {
+  try {
+    return localStorage.getItem(FORCE_KEY) === '1';
+  } catch {
+    return false;
+  }
+};
+export const setForced = (on) => {
+  try {
+    localStorage.setItem(FORCE_KEY, on ? '1' : '0');
+  } catch {}
+};
+
+/** A Persian voice is actually listed by the browser. */
+export const ttsDetected = () => !!(voice || pick());
+/** Show speaker buttons: a voice is listed, or the learner forced it on. */
+export const ttsAvailable = () => 'speechSynthesis' in window && (ttsDetected() || forced());
+export const voiceName = () => (ttsDetected() ? `${voice.name} (${voice.lang})` : forced() ? 'system default, asked for fa-IR (not listed by the browser)' : null);
 
 export function speak(text, rate = 0.85) {
   if (!text || !ttsAvailable()) return false;
   speechSynthesis.cancel();
   const u = new SpeechSynthesisUtterance(text);
-  u.voice = voice;
-  u.lang = voice.lang || 'fa-IR';
+  if (ttsDetected()) {
+    u.voice = voice;
+    u.lang = voice.lang || 'fa-IR';
+  } else {
+    u.lang = 'fa-IR';
+  }
   u.rate = rate;
   speechSynthesis.speak(u);
   return true;

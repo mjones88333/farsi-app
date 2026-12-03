@@ -32,4 +32,4 @@ Settings, Export progress saves `farsi-progress-DATE.json`. Its `summaryMd` fiel
 
 ## Audio
 
-Uses the device's Persian text-to-speech voice. On Android: Settings, System, Languages, Text-to-speech output, Google engine, Install voice data, Persian.
+Uses the device's Persian text-to-speech voice when one exists. Android has no built-in Persian voice, and Google's engine doesn't offer one, so on most phones the speaker buttons stay hidden. The only system option is the third-party eSpeak NG engine, which sounds robotic. Recorded voices are the better route and are not built yet.
