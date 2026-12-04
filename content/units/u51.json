@@ -1,0 +1,237 @@
+{
+  "id": "u51",
+  "title": "At the doctor",
+  "blurb": "More of the body, symptoms, what happens in a consultation, the doctor's instructions, and how families talk about illness and hospital visits.",
+  "review": true,
+  "grammar": [
+    {
+      "id": "g-describe-symptoms",
+      "title": "Describing symptoms",
+      "body": "Use *daaram* for what you have: *Sargije daaram* (I'm dizzy), *Khaarosh daaram* (I'm itching). For pain in a part of the body, *dard mikone* (Unit 18).\n\nSay how long: *Se rooze* (for three days), *az dirooz* (since yesterday).\n\nThe doctor asks *Kojaa dard mikone?* (where does it hurt?) and *Che moghe shoroo shod?* (when did it start?). Answer with the body part and *az*."
+    },
+    {
+      "id": "g-doctor-instructions",
+      "title": "What the doctor says",
+      "body": "Prescriptions come with instructions: *roozi do baar* (twice a day), *ghabl az ghazaa* (before food), *baad az ghazaa* (after food), *mayeaat ziyaad bokhorin* (drink plenty of fluids), *estraahat konin* (rest).\n\nA *nosskhe* is a prescription and *tajviz* is the verb for the doctor prescribing it. *Parhiz* is staying away from something: *Az shirini parhiz konin.*\n\nWhen visiting someone in hospital you say *ayaadat* is going to visit, and *zood behtar beshin* (get better soon)."
+    }
+  ],
+  "items": {
+    "goosh": { "rom": "goosh", "en": "ear", "fa": "گوش" },
+    "bini": { "rom": "bini", "en": "nose", "fa": "بینی" },
+    "dahaan": { "rom": "dahaan", "en": "mouth", "fa": "دهان" },
+    "zabaan": { "rom": "zabaan", "en": "tongue, language", "fa": "زبان" },
+    "poost": { "rom": "poost", "en": "skin", "fa": "پوست" },
+    "ghalb": { "rom": "ghalb", "en": "heart", "fa": "قلب" },
+    "ostokhaan": { "rom": "ostokhaan", "en": "bone", "fa": "استخوان" },
+
+    "sargije": { "rom": "sargije", "en": "dizziness", "fa": "سرگیجه" },
+    "tahavvo": { "rom": "tahavvo", "en": "nausea", "fa": "تهوع" },
+    "estefraagh": { "rom": "estefraagh", "en": "vomiting", "fa": "استفراغ" },
+    "eshaal": { "rom": "eshaal", "en": "diarrhoea", "fa": "اسهال" },
+    "tangi-ye-nafas": { "rom": "tangi-ye nafas", "en": "shortness of breath", "fa": "تنگی نفس" },
+    "khaarosh": { "rom": "khaarosh", "en": "itch", "fa": "خارش" },
+    "varam": { "rom": "varam", "en": "swelling", "fa": "ورم" },
+
+    "moayene": { "rom": "moayene", "en": "examination", "fa": "معاینه" },
+    "tashkhis": { "rom": "tashkhis", "en": "diagnosis", "fa": "تشخیص" },
+    "nosskhe": { "rom": "nosskhe", "en": "prescription", "fa": "نسخه" },
+    "aksbardaari": { "rom": "aksbardaari", "en": "X-ray, imaging", "fa": "عکس برداری", "faAccept": ["عکسبرداری", "عکس‌برداری"] },
+    "feshaar-e-khoon": { "rom": "feshaar-e khoon", "en": "blood pressure", "fa": "فشار خون" },
+    "khoon": { "rom": "khoon", "en": "blood", "fa": "خون" },
+    "tazrigh": { "rom": "tazrigh", "en": "injection", "fa": "تزریق" },
+
+    "roozi-do-baar": { "rom": "roozi do baar", "en": "twice a day", "fa": "روزی دو بار" },
+    "mayeaat": { "rom": "mayeaat", "en": "fluids", "fa": "مایعات" },
+    "parhiz": { "rom": "parhiz", "en": "abstaining, a diet", "fa": "پرهیز" },
+    "aasaayesh": { "rom": "aasaayesh", "en": "rest, comfort", "fa": "آسایش" },
+    "tajviz": { "rom": "tajviz", "en": "prescribing", "fa": "تجویز" },
+    "avaarez": { "rom": "avaarez", "en": "side effects", "fa": "عوارض" },
+    "dooz": { "rom": "dooz", "en": "dose", "fa": "دوز" },
+
+    "ayaadat": { "rom": "ayaadat", "en": "visiting a sick person", "fa": "عیادت" },
+    "bastari": { "rom": "bastari", "en": "admitted to hospital", "fa": "بستری" },
+    "amal": { "rom": "amal", "en": "operation, action", "fa": "عمل" },
+    "jarraahi": { "rom": "jarraahi", "en": "surgery", "fa": "جراحی" },
+    "pezeshk": { "rom": "pezeshk", "en": "physician", "fa": "پزشک" },
+    "zood-behtar-beshin": { "rom": "zood behtar beshin", "en": "get better soon", "fa": "زود بهتر بشین", "faAccept": ["زود بهتر بشید"], "register": "polite" },
+    "bi-khatar": { "rom": "bi-khatar", "en": "harmless, safe", "fa": "بی خطر", "faAccept": ["بی‌خطر", "بیخطر"] }
+  },
+
+  "lessons": [
+    {
+      "id": "u51l1",
+      "title": "More of the body",
+      "intro": "Ears, nose, mouth, tongue, skin, heart and bones.",
+      "teach": ["goosh", "bini", "dahaan", "zabaan", "poost", "ghalb", "ostokhaan"],
+      "sentences": [
+        { "id": "u51l1s1", "rom": "Goosh-am dard mikone.", "en": "My ear hurts.", "fa": "گوشم درد میکنه.", "faAccept": ["گوشم درد می‌کند"] },
+        { "id": "u51l1s2", "rom": "Bini-am bast-e.", "en": "My nose is blocked.", "fa": "بینیم بسته‌ست.", "faAccept": ["بینی‌ام بسته است"] },
+        { "id": "u51l1s3", "rom": "Dahaan-am khoshk-e.", "en": "My mouth is dry.", "fa": "دهانم خشکه.", "faAccept": ["دهانم خشک است"] },
+        { "id": "u51l1s4", "rom": "Zabaan-am sookhte.", "en": "My tongue is burnt.", "fa": "زبانم سوخته.", "faAccept": ["زبانم سوخته است"] },
+        { "id": "u51l1s5", "rom": "Poost-am khaarosh daare.", "en": "My skin itches.", "fa": "پوستم خارش داره.", "faAccept": ["پوستم خارش دارد"] },
+        { "id": "u51l1s6", "rom": "Ghalb-am sahih-e.", "en": "My heart is fine.", "fa": "قلبم سالمه.", "faAccept": ["قلبم سالم است"] },
+        { "id": "u51l1s7", "rom": "Ostokhaan-am dard mikone.", "en": "My bones ache.", "fa": "استخونم درد میکنه.", "faAccept": ["استخوانم درد می‌کند"] }
+      ],
+      "contrasts": [{ "prompt": "Say \"my ear hurts\".", "right": "Goosh-am dard mikone", "wrong": "Goosh-am dard miyaad", "why": "A body part aches with dard mikone." }]
+    },
+    {
+      "id": "u51l2",
+      "title": "Symptoms",
+      "intro": "Dizziness, nausea, vomiting, breathlessness, itching, swelling.",
+      "teach": ["sargije", "tahavvo", "estefraagh", "eshaal", "tangi-ye-nafas", "khaarosh", "varam"],
+      "sentences": [
+        { "id": "u51l2s1", "rom": "Sargije daaram.", "en": "I'm dizzy.", "fa": "سرگیجه دارم." },
+        { "id": "u51l2s2", "rom": "Tahavvo daaram.", "en": "I feel nauseous.", "fa": "تهوع دارم." },
+        { "id": "u51l2s3", "rom": "Estefraagh kardam.", "en": "I vomited.", "fa": "استفراغ کردم." },
+        { "id": "u51l2s4", "rom": "Eshaal daaram.", "en": "I have diarrhoea.", "fa": "اسهال دارم." },
+        { "id": "u51l2s5", "rom": "Tangi-ye nafas daaram.", "en": "I'm short of breath.", "fa": "تنگی نفس دارم." },
+        { "id": "u51l2s6", "rom": "Khaarosh daaram.", "en": "I'm itching.", "fa": "خارش دارم." },
+        { "id": "u51l2s7", "rom": "Varam daare.", "en": "It's swollen.", "fa": "ورم داره.", "faAccept": ["ورم دارد"] }
+      ],
+      "contrasts": [{ "prompt": "Say \"I'm dizzy\".", "right": "Sargije daaram", "wrong": "Sargije hastam", "why": "You have it: daaram. Hastam is I am." }]
+    },
+    {
+      "id": "u51l3",
+      "title": "In the consultation",
+      "intro": "Examination, diagnosis, prescription and tests.",
+      "teach": ["moayene", "tashkhis", "nosskhe", "aksbardaari", "feshaar-e-khoon", "khoon", "tazrigh"],
+      "sentences": [
+        { "id": "u51l3s1", "rom": "Moayene mikonam.", "en": "I'll examine you.", "fa": "معاینه میکنم.", "faAccept": ["معاینه می‌کنم"] },
+        { "id": "u51l3s2", "rom": "Tashkhis chiye?", "en": "What's the diagnosis?", "fa": "تشخیص چیه؟", "faAccept": ["تشخیص چیست؟"] },
+        { "id": "u51l3s3", "rom": "Nosskhe midam.", "en": "I'll give you a prescription.", "fa": "نسخه میدم.", "faAccept": ["نسخه می‌دم"] },
+        { "id": "u51l3s4", "rom": "Aksbardaari daarin.", "en": "You have an X-ray.", "fa": "عکس برداری دارین.", "faAccept": ["عکسبرداری دارید"] },
+        { "id": "u51l3s5", "rom": "Feshaar-e khoon baalaa-st.", "en": "Your blood pressure is high.", "fa": "فشار خون بالاست.", "faAccept": ["فشار خون بالا است"] },
+        { "id": "u51l3s6", "rom": "Khoon midam.", "en": "I'll give blood.", "fa": "خون میدم.", "faAccept": ["خون می‌دم"] },
+        { "id": "u51l3s7", "rom": "Tazrigh daare.", "en": "It needs an injection.", "fa": "تزریق داره.", "faAccept": ["تزریق دارد"] }
+      ],
+      "contrasts": [{ "prompt": "Ask about the diagnosis.", "right": "Tashkhis chiye?", "wrong": "Tashkhis kojaast?", "why": "Chiye asks what it is. Kojaast asks where." }]
+    },
+    {
+      "id": "u51l4",
+      "title": "The doctor's instructions",
+      "intro": "How often, how much, what to avoid.",
+      "teach": ["roozi-do-baar", "mayeaat", "parhiz", "aasaayesh", "tajviz", "avaarez", "dooz"],
+      "sentences": [
+        { "id": "u51l4s1", "rom": "Roozi do baar bokhorin.", "en": "Take it twice a day.", "fa": "روزی دو بار بخورین.", "faAccept": ["روزی دو بار بخورید"] },
+        { "id": "u51l4s2", "rom": "Mayeaat ziyaad bokhorin.", "en": "Drink plenty of fluids.", "fa": "مایعات زیاد بخورین.", "faAccept": ["مایعات زیاد بخورید"] },
+        { "id": "u51l4s3", "rom": "Parhiz konin.", "en": "Follow a diet.", "fa": "پرهیز کنین.", "faAccept": ["پرهیز کنید"] },
+        { "id": "u51l4s4", "rom": "Aasaayesh laazem-e.", "en": "Rest is necessary.", "fa": "آسایش لازمه.", "faAccept": ["آسایش لازم است"] },
+        { "id": "u51l4s5", "rom": "Daaroo tajviz kardam.", "en": "I prescribed medicine.", "fa": "دارو تجویز کردم." },
+        { "id": "u51l4s6", "rom": "Avaarez daare?", "en": "Does it have side effects?", "fa": "عوارض داره؟", "faAccept": ["عوارض دارد؟"] },
+        { "id": "u51l4s7", "rom": "Dooz-e daaroo chande?", "en": "What's the dose?", "fa": "دوز دارو چنده؟", "faAccept": ["دوز دارو چند است؟"] }
+      ],
+      "contrasts": [{ "prompt": "Say \"twice a day\".", "right": "roozi do baar", "wrong": "hafte-i do baar", "why": "Roozi is daily. Hafte-i would be weekly." }]
+    },
+    {
+      "id": "u51l5",
+      "title": "Hospital and visiting the sick",
+      "intro": "Operation, admission, and what to say at a bedside.",
+      "teach": ["ayaadat", "bastari", "amal", "jarraahi", "pezeshk", "zood-behtar-beshin", "bi-khatar"],
+      "sentences": [
+        { "id": "u51l5s1", "rom": "Baraaye ayaadat miram.", "en": "I'm going to visit him. / I'm going to visit her. (in hospital)", "fa": "برای عیادت میرم.", "faAccept": ["برای عیادت می‌روم"] },
+        { "id": "u51l5s2", "rom": "Un bastari-e.", "en": "He's in hospital. / She's in hospital.", "fa": "اون بستریه.", "faAccept": ["او بستری است"] },
+        { "id": "u51l5s3", "rom": "Amal daasht.", "en": "He had an operation. / She had an operation.", "fa": "عمل داشت." },
+        { "id": "u51l5s4", "rom": "Jarraahi mohem-e.", "en": "Surgery is serious.", "fa": "جراحی مهمه.", "faAccept": ["جراحی مهم است"] },
+        { "id": "u51l5s5", "rom": "Pezeshk goft.", "en": "The doctor said.", "fa": "پزشک گفت." },
+        { "id": "u51l5s6", "rom": "Zood behtar beshin.", "en": "Get better soon.", "fa": "زود بهتر بشین.", "faAccept": ["زود بهتر بشید"] },
+        { "id": "u51l5s7", "rom": "Bi-khatar-e.", "en": "It's harmless.", "fa": "بی خطره.", "faAccept": ["بی‌خطر است"] }
+      ],
+      "contrasts": [{ "prompt": "Say \"get better soon\" to an elder.", "right": "Zood behtar beshin", "wrong": "Zood behtar beshi", "why": "-in with shomaa. -i is informal." }]
+    }
+  ],
+
+  "dialogues": [
+    {
+      "id": "rp-doctor-visit",
+      "title": "At the doctor's",
+      "scene": "You tell a doctor what is wrong.",
+      "level": "u51l4",
+      "nodes": [
+        { "id": "start", "t": "narr", "text": "You sit down in the doctor's surgery. She looks up from her notes.", "next": "h1" },
+        { "id": "h1", "t": "host", "rom": "Salaam. Chi shode? Kojaa dard mikone?", "en": "Hello. What's wrong? Where does it hurt?", "fa": "سلام. چی شده؟ کجا درد میکنه؟", "next": "c1" },
+        {
+          "id": "c1",
+          "t": "choose",
+          "prompt": "Say your stomach hurts and you feel nauseous.",
+          "options": [
+            { "rom": "Shekam-am dard mikone. Tahavvo daaram.", "grade": "best", "say": "Right." },
+            { "rom": "Shekam-am dard miyaad. Tahavvo hastam.", "grade": "bad", "say": "A body part aches with dard mikone, and you have nausea: daaram." },
+            { "rom": "Shekam-am khoob-e.", "grade": "bad", "say": "That says your stomach is fine." }
+          ],
+          "next": "h2"
+        },
+        { "id": "h2", "t": "host", "rom": "Az key shoroo shod?", "en": "Since when?", "fa": "از کی شروع شد؟", "next": "t1" },
+        {
+          "id": "t1",
+          "t": "type",
+          "prompt": "Say since yesterday.",
+          "target": "Az dirooz.",
+          "accept": ["Az dirooz shoroo shod", "Az dirooz shab"],
+          "en": "Since yesterday.",
+          "fa": "از دیروز.",
+          "faAccept": ["از دیروز شروع شد"],
+          "next": "h3"
+        },
+        { "id": "h3", "t": "host", "rom": "Moayene mikonam. Nosskhe midam. Roozi do baar bokhorin.", "en": "I'll examine you. I'll give you a prescription. Take it twice a day.", "fa": "معاینه میکنم. نسخه میدم. روزی دو بار بخورین.", "next": "c2" },
+        {
+          "id": "c2",
+          "t": "choose",
+          "prompt": "Ask if there are side effects.",
+          "options": [
+            { "rom": "Avaarez daare?", "grade": "best", "say": "Right." },
+            { "rom": "Avaarez daarin?", "grade": "bad", "say": "Daarin is you. The medicine is a thing: daare." },
+            { "rom": "Avaarez nemikhaam.", "grade": "bad", "say": "That says I don't want side effects. You asked if it has them." }
+          ],
+          "next": "end"
+        },
+        { "id": "end", "t": "end", "text": "You described the problem, said how long, and asked the right question. A full consultation." }
+      ]
+    },
+    {
+      "id": "rp-hospital-visit",
+      "title": "Visiting someone in hospital",
+      "scene": "You visit a relative recovering from an operation.",
+      "level": "u51l5",
+      "nodes": [
+        { "id": "start", "t": "narr", "text": "You visit an older relative in hospital. She is propped up on pillows.", "next": "h1" },
+        { "id": "h1", "t": "host", "rom": "Salaam! Kheli lotf kardin umadin.", "en": "Hello! It was very kind of you to come.", "fa": "سلام! خیلی لطف کردین اومدین.", "next": "c1" },
+        {
+          "id": "c1",
+          "t": "choose",
+          "prompt": "Answer, and ask how she is.",
+          "options": [
+            { "rom": "Ghaabel nadaare. Haal-e shomaa chetore?", "grade": "best", "say": "Right." },
+            { "rom": "Eshkaal nadaare. Haal-e shomaa chetore?", "grade": "bad", "say": "Eshkaal nadaare answers sorry. She thanked you." },
+            { "rom": "Haal-e man chetore?", "grade": "bad", "say": "That asks how I am. She's the patient." }
+          ],
+          "next": "h2"
+        },
+        { "id": "h2", "t": "host", "rom": "Behtar-am. Amal bood, vali bi-khatar bood.", "en": "I'm better. There was an operation, but it was safe.", "fa": "بهترم. عمل بود، ولی بی خطر بود.", "next": "t1" },
+        {
+          "id": "t1",
+          "t": "type",
+          "prompt": "Wish her to get better soon.",
+          "target": "Zood behtar beshin.",
+          "accept": ["Khodaa shafaa bede", "Inshaallaah zood behtar beshin"],
+          "en": "Get better soon.",
+          "fa": "زود بهتر بشین.",
+          "faAccept": ["خدا شفا بده", "انشاالله زود بهتر بشین", "زود بهتر بشید"],
+          "next": "h3"
+        },
+        { "id": "h3", "t": "host", "rom": "Mersi. Salaam beresoonin.", "en": "Thank you. Give my regards.", "fa": "مرسی. سلام برسونین.", "next": "c2" },
+        {
+          "id": "c2",
+          "t": "choose",
+          "prompt": "Reply and take your leave.",
+          "options": [
+            { "rom": "Cheshm. Baa ejaaze, miram.", "grade": "best", "say": "Right." },
+            { "rom": "Cheshm. Bemoonin.", "grade": "bad", "say": "Bemoonin is stay, the host's line." },
+            { "rom": "Eshkaal nadaare.", "grade": "bad", "say": "That answers sorry." }
+          ],
+          "next": "end"
+        },
+        { "id": "end", "t": "end", "text": "A bedside visit done kindly: a question, a wish and a courteous goodbye." }
+      ]
+    }
+  ]
+}

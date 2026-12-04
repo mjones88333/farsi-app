@@ -1,0 +1,237 @@
+{
+  "id": "u52",
+  "title": "Wellbeing and healthy living",
+  "blurb": "Feelings and stress, diet, traditional remedies, habits and exercise, and the stages of life.",
+  "review": true,
+  "grammar": [
+    {
+      "id": "g-feelings-states",
+      "title": "Feelings and states",
+      "body": "A feeling uses *daaram* for what you have: *Esteres daaram* (I'm stressed), *Tars daaram* (I'm afraid). An adjective uses *hastam*: *Asabaani hastam* (I'm angry).\n\nFamilies tend to answer worry with comfort: *Ghosse nakhor* (don't grieve), *Aaraamesh daashte baash* (stay calm). With elders, *Ghosse nakhorin.*\n\nGood news about feelings: *Khoshhaal-am* (I'm glad)."
+    },
+    {
+      "id": "g-home-remedies",
+      "title": "Home remedies",
+      "body": "A cold is treated at home first. The usual steps are *damnoosh* (a herbal infusion), *asal* (honey), *zanjebil* (ginger), *limoo* and *aab-e garm* (warm water).\n\nTo an elder, *Damnoosh-e giyaahi bokhorin* (have a herbal tea). Relatives will offer these before they call the doctor."
+    }
+  ],
+  "items": {
+    "bi-khaabi": { "rom": "bi-khaabi", "en": "insomnia", "fa": "بی خوابی", "faAccept": ["بی‌خوابی", "بیخوابی"] },
+    "esteres": { "rom": "esteres", "en": "stress", "fa": "استرس" },
+    "aaraamesh": { "rom": "aaraamesh", "en": "calm, peace", "fa": "آرامش" },
+    "ghosse": { "rom": "ghosse", "en": "grief, worry", "fa": "غصه" },
+    "khoshhaali": { "rom": "khoshhaali", "en": "happiness, gladness", "fa": "خوشحالی" },
+    "tars": { "rom": "tars", "en": "fear", "fa": "ترس" },
+    "asabaani": { "rom": "asabaani", "en": "angry", "fa": "عصبانی" },
+
+    "regim": { "rom": "regim", "en": "diet (weight loss)", "fa": "رژیم" },
+    "kalori": { "rom": "kalori", "en": "calorie", "fa": "کالری" },
+    "vitaamin": { "rom": "vitaamin", "en": "vitamin", "fa": "ویتامین" },
+    "porotein": { "rom": "porotein", "en": "protein", "fa": "پروتئین" },
+    "chaaghi": { "rom": "chaaghi", "en": "being overweight", "fa": "چاقی" },
+    "ghand-e-khoon": { "rom": "ghand-e khoon", "en": "blood sugar", "fa": "قند خون" },
+    "sabzijaat": { "rom": "sabzijaat", "en": "vegetables", "fa": "سبزیجات" },
+
+    "damnoosh": { "rom": "damnoosh", "en": "herbal infusion", "fa": "دمنوش" },
+    "giyaah": { "rom": "giyaah", "en": "plant", "fa": "گیاه" },
+    "giyaahi": { "rom": "giyaahi", "en": "herbal, plant-based", "fa": "گیاهی" },
+    "asal": { "rom": "asal", "en": "honey", "fa": "عسل" },
+    "zanjebil": { "rom": "zanjebil", "en": "ginger", "fa": "زنجبیل" },
+    "limoo": { "rom": "limoo", "en": "lemon", "fa": "لیمو" },
+    "aab-e-garm": { "rom": "aab-e garm", "en": "warm water", "fa": "آب گرم" },
+
+    "sigaar": { "rom": "sigaar", "en": "cigarette", "fa": "سیگار" },
+    "sigaari": { "rom": "sigaari", "en": "smoker", "fa": "سیگاری" },
+    "tark": { "rom": "tark", "en": "leaving, quitting", "fa": "ترک", "note": "*Tark mikonam* is I quit." },
+    "shenaa": { "rom": "shenaa", "en": "swimming", "fa": "شنا" },
+    "davidan": { "rom": "davidan", "en": "running", "fa": "دویدن" },
+    "tamrin": { "rom": "tamrin", "en": "exercise, practice", "fa": "تمرین" },
+    "baashgaah": { "rom": "baashgaah", "en": "gym, club", "fa": "باشگاه" },
+
+    "salmand": { "rom": "salmand", "en": "elderly", "fa": "سالمند" },
+    "javaani": { "rom": "javaani", "en": "youth", "fa": "جوانی" },
+    "piri": { "rom": "piri", "en": "old age", "fa": "پیری" },
+    "kodak": { "rom": "kodak", "en": "child", "fa": "کودک" },
+    "nowjavaan": { "rom": "nowjavaan", "en": "teenager", "fa": "نوجوان" },
+    "bozorgsaal": { "rom": "bozorgsaal", "en": "adult", "fa": "بزرگسال" },
+    "baardaari": { "rom": "baardaari", "en": "pregnancy", "fa": "بارداری" }
+  },
+
+  "lessons": [
+    {
+      "id": "u52l1",
+      "title": "Feelings",
+      "intro": "Stress, calm, worry, fear, anger, and being glad.",
+      "teach": ["bi-khaabi", "esteres", "aaraamesh", "ghosse", "khoshhaali", "tars", "asabaani"],
+      "sentences": [
+        { "id": "u52l1s1", "rom": "Bi-khaabi daaram.", "en": "I can't sleep.", "fa": "بی خوابی دارم.", "faAccept": ["بی‌خوابی دارم"] },
+        { "id": "u52l1s2", "rom": "Esteres daaram.", "en": "I'm stressed.", "fa": "استرس دارم." },
+        { "id": "u52l1s3", "rom": "Aaraamesh mikhaam.", "en": "I want some peace.", "fa": "آرامش میخوام.", "faAccept": ["آرامش می‌خوام"] },
+        { "id": "u52l1s4", "rom": "Ghosse nakhorin.", "en": "Don't grieve.", "fa": "غصه نخورین.", "faAccept": ["غصه نخورید"] },
+        { "id": "u52l1s5", "rom": "Khoshhaali-ye shomaa kheli khoob-e.", "en": "Your happiness is good to see.", "fa": "خوشحالی شما خیلی خوبه.", "faAccept": ["خوشحالی شما خیلی خوب است"] },
+        { "id": "u52l1s6", "rom": "Tars daaram.", "en": "I'm afraid.", "fa": "ترس دارم." },
+        { "id": "u52l1s7", "rom": "Asabaani hastam.", "en": "I'm angry.", "fa": "عصبانی هستم.", "faAccept": ["عصبانیم"] }
+      ],
+      "contrasts": [{ "prompt": "Tell an elder not to worry.", "right": "Ghosse nakhorin", "wrong": "Ghosse bokhorin", "why": "Na- makes it negative: don't." }]
+    },
+    {
+      "id": "u52l2",
+      "title": "Diet and food science",
+      "intro": "Diet, calories, vitamins, protein and sugar.",
+      "teach": ["regim", "kalori", "vitaamin", "porotein", "chaaghi", "ghand-e-khoon", "sabzijaat"],
+      "sentences": [
+        { "id": "u52l2s1", "rom": "Regim daaram.", "en": "I'm on a diet.", "fa": "رژیم دارم." },
+        { "id": "u52l2s2", "rom": "Kalori ziyaad-e.", "en": "It has a lot of calories.", "fa": "کالری زیاده.", "faAccept": ["کالری زیاد است"] },
+        { "id": "u52l2s3", "rom": "Vitaamin mikhoram.", "en": "I take vitamins.", "fa": "ویتامین میخورم.", "faAccept": ["ویتامین می‌خورم"] },
+        { "id": "u52l2s4", "rom": "Porotein laazem-e.", "en": "Protein is necessary.", "fa": "پروتئین لازمه.", "faAccept": ["پروتئین لازم است"] },
+        { "id": "u52l2s5", "rom": "Chaaghi khatar daare.", "en": "Obesity is a risk.", "fa": "چاقی خطر داره.", "faAccept": ["چاقی خطر دارد"] },
+        { "id": "u52l2s6", "rom": "Ghand-e khoon-am baalaa-st.", "en": "My blood sugar is high.", "fa": "قند خونم بالاست.", "faAccept": ["قند خونم بالا است"] },
+        { "id": "u52l2s7", "rom": "Sabzijaat bokhorin.", "en": "Eat vegetables.", "fa": "سبزیجات بخورین.", "faAccept": ["سبزیجات بخورید"] }
+      ],
+      "contrasts": [{ "prompt": "Say \"I'm on a diet\".", "right": "Regim daaram", "wrong": "Regim hastam", "why": "You have a diet: daaram." }]
+    },
+    {
+      "id": "u52l3",
+      "title": "Home remedies",
+      "intro": "Herbal teas, honey, ginger and lemon: the first line of treatment.",
+      "teach": ["damnoosh", "giyaah", "giyaahi", "asal", "zanjebil", "limoo", "aab-e-garm"],
+      "sentences": [
+        { "id": "u52l3s1", "rom": "Damnoosh mikhoram.", "en": "I'm having a herbal tea.", "fa": "دمنوش میخورم.", "faAccept": ["دمنوش می‌خورم"] },
+        { "id": "u52l3s2", "rom": "In giyaah khoobe.", "en": "This plant is good.", "fa": "این گیاه خوبه.", "faAccept": ["این گیاه خوب است"] },
+        { "id": "u52l3s3", "rom": "Daaroo-ye giyaahi daaram.", "en": "I have a herbal remedy.", "fa": "داروی گیاهی دارم." },
+        { "id": "u52l3s4", "rom": "Asal bokhor.", "en": "Have some honey. (informal)", "fa": "عسل بخور." },
+        { "id": "u52l3s5", "rom": "Zanjebil khoob-e.", "en": "Ginger is good.", "fa": "زنجبیل خوبه.", "faAccept": ["زنجبیل خوب است"] },
+        { "id": "u52l3s6", "rom": "Limoo ezaafe konin.", "en": "Add lemon.", "fa": "لیمو اضافه کنین.", "faAccept": ["لیمو اضافه کنید"] },
+        { "id": "u52l3s7", "rom": "Aab-e garm bokhorin.", "en": "Drink warm water.", "fa": "آب گرم بخورین.", "faAccept": ["آب گرم بخورید"] }
+      ],
+      "contrasts": [{ "prompt": "Tell an elder to drink warm water.", "right": "Aab-e garm bokhorin", "wrong": "Aab-e garm bokhor", "why": "Bokhor is informal. With elders, bokhorin." }]
+    },
+    {
+      "id": "u52l4",
+      "title": "Habits and exercise",
+      "intro": "Smoking, quitting, swimming, running, the gym.",
+      "teach": ["sigaar", "sigaari", "tark", "shenaa", "davidan", "tamrin", "baashgaah"],
+      "sentences": [
+        { "id": "u52l4s1", "rom": "Sigaar mamnoo-e.", "en": "Smoking is forbidden.", "fa": "سیگار ممنوعه.", "faAccept": ["سیگار ممنوع است"] },
+        { "id": "u52l4s2", "rom": "Un sigaari-e.", "en": "He's a smoker. / She's a smoker.", "fa": "اون سیگاریه.", "faAccept": ["او سیگاری است"] },
+        { "id": "u52l4s3", "rom": "Sigaar tark kardam.", "en": "I quit smoking.", "fa": "سیگار ترک کردم." },
+        { "id": "u52l4s4", "rom": "Shenaa doost daaram.", "en": "I like swimming.", "fa": "شنا دوست دارم." },
+        { "id": "u52l4s5", "rom": "Davidan mikonam.", "en": "I run.", "fa": "دویدن میکنم.", "faAccept": ["می‌دوم", "دویدن می‌کنم"] },
+        { "id": "u52l4s6", "rom": "Tamrin mikonam.", "en": "I'm training.", "fa": "تمرین میکنم.", "faAccept": ["تمرین می‌کنم"] },
+        { "id": "u52l4s7", "rom": "Baashgaah miram.", "en": "I go to the gym.", "fa": "باشگاه میرم.", "faAccept": ["باشگاه می‌روم"] }
+      ],
+      "contrasts": [{ "prompt": "Say \"I quit smoking\".", "right": "Sigaar tark kardam", "wrong": "Sigaar tark mikhoram", "why": "Kardam is I did. Mikhoram is I eat." }]
+    },
+    {
+      "id": "u52l5",
+      "title": "Stages of life",
+      "intro": "Child, teenager, adult, elderly, and the youth and old age in between.",
+      "teach": ["salmand", "javaani", "piri", "kodak", "nowjavaan", "bozorgsaal", "baardaari"],
+      "sentences": [
+        { "id": "u52l5s1", "rom": "Un salmand-e.", "en": "He's elderly. / She's elderly.", "fa": "اون سالمنده.", "faAccept": ["او سالمند است"] },
+        { "id": "u52l5s2", "rom": "Javaani khoob-e.", "en": "Youth is good.", "fa": "جوانی خوبه.", "faAccept": ["جوانی خوب است"] },
+        { "id": "u52l5s3", "rom": "Piri sakht-e.", "en": "Old age is hard.", "fa": "پیری سخته.", "faAccept": ["پیری سخت است"] },
+        { "id": "u52l5s4", "rom": "Kodak khaabide-s.", "en": "The child is asleep.", "fa": "کودک خوابیده‌ست.", "faAccept": ["کودک خوابیده است"] },
+        { "id": "u52l5s5", "rom": "Nowjavaan-e man shookh-e.", "en": "My teenager is funny.", "fa": "نوجوان منه شوخه.", "faAccept": ["نوجوان من شوخ است"] },
+        { "id": "u52l5s6", "rom": "Bozorgsaal hastam.", "en": "I'm an adult.", "fa": "بزرگسال هستم.", "faAccept": ["بزرگسالم"] },
+        { "id": "u52l5s7", "rom": "Baardaari mobaarak.", "en": "Congratulations on the pregnancy.", "fa": "بارداری مبارک.", "faAccept": ["بارداری مبارک باشه"] }
+      ],
+      "contrasts": [{ "prompt": "Say \"the child is asleep\".", "right": "Kodak khaabide-s", "wrong": "Kodak bidaar-e", "why": "Khaabide is asleep. Bidaar is awake." }]
+    }
+  ],
+
+  "dialogues": [
+    {
+      "id": "rp-cant-sleep",
+      "title": "I can't sleep",
+      "scene": "A relative notices you look tired.",
+      "level": "u52l3",
+      "nodes": [
+        { "id": "start", "t": "narr", "text": "A relative sees you rubbing your eyes at breakfast.", "next": "h1" },
+        { "id": "h1", "t": "host", "rom": "Khaste hastin! Dishab khoob khaabidin?", "en": "You look tired! Did you sleep well last night?", "fa": "خسته هستین! دیشب خوب خوابیدین؟", "next": "c1" },
+        {
+          "id": "c1",
+          "t": "choose",
+          "prompt": "Say you couldn't sleep.",
+          "options": [
+            { "rom": "Na, bi-khaabi daashtam.", "grade": "best", "say": "Right. I had insomnia." },
+            { "rom": "Na, bi-khaabi daaram.", "grade": "ok", "say": "Present tense; it says it's ongoing." },
+            { "rom": "Baleh, kheli khoob khaabidam.", "grade": "bad", "say": "That says you slept very well." }
+          ],
+          "next": "h2"
+        },
+        { "id": "h2", "t": "host", "rom": "Damnoosh-e giyaahi bokhorin. Zanjebil ham mikhaayin?", "en": "Have a herbal tea. Do you want ginger too?", "fa": "دمنوش گیاهی بخورین. زنجبیل هم میخواین؟", "next": "t1" },
+        {
+          "id": "t1",
+          "t": "type",
+          "prompt": "Say yes please, with a little honey.",
+          "target": "Baleh, lotfan, baa ye kam asal.",
+          "accept": ["Baleh, ye kam asal ham mishe", "Baleh, baa asal"],
+          "en": "Yes please, with a little honey.",
+          "fa": "بله، لطفا، با یه کم عسل.",
+          "faAccept": ["بله، با عسل", "بله، یه کم عسل هم میشه"],
+          "next": "h3"
+        },
+        { "id": "h3", "t": "host", "rom": "Esteres daarin? Ghosse nakhorin.", "en": "Are you stressed? Don't worry.", "fa": "استرس دارین؟ غصه نخورین.", "next": "c2" },
+        {
+          "id": "c2",
+          "t": "choose",
+          "prompt": "Reassure her.",
+          "options": [
+            { "rom": "Na, mersi. Behtar misham.", "grade": "best", "say": "Right. No thanks, I'll feel better." },
+            { "rom": "Baleh, kheli esteres daaram.", "grade": "ok", "say": "True perhaps, but it prolongs the worry." },
+            { "rom": "Na, mersi. Khaabaalu nistam.", "grade": "bad", "say": "That says you aren't sleepy. You are." }
+          ],
+          "next": "end"
+        },
+        { "id": "end", "t": "end", "text": "She offered a remedy, you took it and reassured her. Standard morning-after-a-bad-night." }
+      ]
+    },
+    {
+      "id": "rp-quit-smoking",
+      "title": "Quitting smoking",
+      "scene": "An uncle asks whether you smoke.",
+      "level": "u52l4",
+      "nodes": [
+        { "id": "start", "t": "narr", "text": "An uncle at the table pushes an ashtray towards you.", "next": "h1" },
+        { "id": "h1", "t": "host", "rom": "Shomaa sigaari hastin?", "en": "Are you a smoker?", "fa": "شما سیگاری هستین؟", "next": "c1" },
+        {
+          "id": "c1",
+          "t": "choose",
+          "prompt": "Say no, you quit.",
+          "options": [
+            { "rom": "Na, sigaar tark kardam.", "grade": "best", "say": "Right. No, I quit." },
+            { "rom": "Na, sigaar tark mikonam.", "grade": "ok", "say": "That says I'm quitting. You already did." },
+            { "rom": "Baleh, sigaar doost daaram.", "grade": "bad", "say": "That says yes, I like cigarettes." }
+          ],
+          "next": "h2"
+        },
+        { "id": "h2", "t": "host", "rom": "Aafarin! Mazze-ash chetor bood?", "en": "Well done! How was that?", "fa": "آفرین! مزه اش چطور بود؟", "next": "t1" },
+        {
+          "id": "t1",
+          "t": "type",
+          "prompt": "Say it was hard, but good for your health.",
+          "target": "Sakht bood, vali baraaye salaamati khoob-e.",
+          "accept": ["Sakht bood vali khoob bood"],
+          "en": "It was hard, but it's good for my health.",
+          "fa": "سخت بود، ولی برای سلامتی خوبه.",
+          "faAccept": ["سخت بود ولی خوب بود", "سخت بود، ولی برای سلامتی خوب است"],
+          "next": "h3"
+        },
+        { "id": "h3", "t": "host", "rom": "Ghavi hastin! Man ham tark mikonam.", "en": "You're strong! I'll quit too.", "fa": "قوی هستین! من هم ترک میکنم.", "next": "c2" },
+        {
+          "id": "c2",
+          "t": "choose",
+          "prompt": "Encourage him.",
+          "options": [
+            { "rom": "Hatman mitoonin! Movafagh baashin.", "grade": "best", "say": "Right. You can do it. Good luck." },
+            { "rom": "Hatman mitoonam!", "grade": "bad", "say": "That says I can. He's the one quitting." },
+            { "rom": "Nemitoonin.", "grade": "bad", "say": "That says you can't. Not encouraging." }
+          ],
+          "next": "end"
+        },
+        { "id": "end", "t": "end", "text": "You told your story and encouraged him. A good turn in a family chat." }
+      ]
+    }
+  ]
+}
