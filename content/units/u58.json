@@ -1,0 +1,196 @@
+{
+  "id": "u58",
+  "title": "Renting and building life",
+  "blurb": "Renting a flat, heating and cooling, damp and cleaning, small repairs, and the rules of a shared building.",
+  "review": true,
+  "grammar": [
+    {
+      "id": "g-rent",
+      "title": "Rent and deposit",
+      "body": "Iranian rentals often use a deposit called *rahn* or *vadie* that you get back when you leave, plus a monthly rent. Ask *Rahn chande?* (How much is the deposit?) and *Ejaare chande?* (How much is the rent?).\n\nThe landlord is the *saahebkhaane*. The word literally means owner of the house."
+    },
+    {
+      "id": "g-shared-building",
+      "title": "Shared buildings",
+      "body": "In a block, residents share costs called *shahriye* (building fees) and decide things together. Say *Hame moshtarak-e* (it is shared by all) for anything communal. A complaint starts politely: *Bebakhshid, ye moshkel hast...* (Excuse me, there is a problem...)."
+    }
+  ],
+  "items": {
+    "saahebkhaane": { "rom": "saahebkhaane", "en": "landlord", "fa": "صاحبخانه", "faAccept": ["صاحب خانه", "صاحب‌خانه"] },
+    "rahn": { "rom": "rahn", "en": "deposit (rental)", "fa": "رهن" },
+    "vadie": { "rom": "vadie", "en": "deposit", "fa": "ودیعه" },
+    "sanad": { "rom": "sanad", "en": "deed, official document", "fa": "سند" },
+    "negahbaan": { "rom": "negahbaan", "en": "caretaker, guard", "fa": "نگهبان" },
+    "interkom": { "rom": "interkom", "en": "intercom", "fa": "اینترکام" },
+    "moshtarak": { "rom": "moshtarak", "en": "shared", "fa": "مشترک" },
+
+    "shofaazh": { "rom": "shofaazh", "en": "radiator heating", "fa": "شوفاژ" },
+    "kooler": { "rom": "kooler", "en": "air cooler", "fa": "کولر" },
+    "sarmaayesh": { "rom": "sarmaayesh", "en": "cooling", "fa": "سرمایش" },
+    "garmaayesh": { "rom": "garmaayesh", "en": "heating", "fa": "گرمایش" },
+    "shishe": { "rom": "shishe", "en": "glass, bottle", "fa": "شیشه" },
+    "saghf": { "rom": "saghf", "en": "ceiling", "fa": "سقف" },
+    "rotoobat": { "rom": "rotoobat", "en": "damp, humidity", "fa": "رطوبت" },
+
+    "satl": { "rom": "satl", "en": "bucket", "fa": "سطل" },
+    "raftoroob": { "rom": "raftoroob", "en": "sweeping", "fa": "رفت و روب", "faAccept": ["رفتوروب", "رفت‌و‌روب"] },
+    "gardgiri": { "rom": "gardgiri", "en": "dusting", "fa": "گردگیری" },
+    "lakke": { "rom": "lakke", "en": "stain", "fa": "لکه" },
+    "bokhaar": { "rom": "bokhaar", "en": "steam", "fa": "بخار" },
+    "badbo": { "rom": "badbo", "en": "smelly", "fa": "بدبو" },
+    "shostoshoo": { "rom": "shostoshoo", "en": "washing", "fa": "شستشو" },
+
+    "kaashi": { "rom": "kaashi", "en": "tile", "fa": "کاشی" },
+    "kaabinet": { "rom": "kaabinet", "en": "cabinet", "fa": "کابینت" },
+    "labe": { "rom": "labe", "en": "edge", "fa": "لبه" },
+    "sifon": { "rom": "sifon", "en": "drain trap", "fa": "سیفون" },
+    "shekaaf": { "rom": "shekaaf", "en": "crack, gap", "fa": "شکاف" },
+    "rangkaari": { "rom": "rangkaari", "en": "painting (walls)", "fa": "رنگکاری", "faAccept": ["رنگ کاری"] },
+    "pashe": { "rom": "pashe", "en": "mosquito", "fa": "پشه" },
+
+    "khalaaf": { "rom": "khalaaf", "en": "violation", "fa": "خلاف" },
+    "paarkbaan": { "rom": "paarkbaan", "en": "parking attendant", "fa": "پارکبان" },
+    "masooliyat": { "rom": "masooliyat", "en": "responsibility", "fa": "مسئولیت", "faAccept": ["مسؤولیت"] },
+    "ghavaanin": { "rom": "ghavaanin", "en": "rules, laws", "fa": "قوانین" },
+    "saaken": { "rom": "saaken", "en": "resident", "fa": "ساکن" },
+    "taghsim": { "rom": "taghsim", "en": "dividing, sharing out", "fa": "تقسیم" },
+    "shahriye": { "rom": "shahriye", "en": "building fee", "fa": "شهریه" }
+  },
+  "lessons": [
+    {
+      "id": "u58l1",
+      "title": "Renting a flat",
+      "intro": "The landlord, the deposit and what comes with the building.",
+      "teach": ["saahebkhaane", "rahn", "vadie", "sanad", "negahbaan", "interkom", "moshtarak"],
+      "sentences": [
+        { "id": "u58l1s1", "rom": "Saahebkhaane kojaast?", "en": "Where is the landlord?", "fa": "صاحبخانه کجاست؟" },
+        { "id": "u58l1s2", "rom": "Rahn chande?", "en": "How much is the deposit?", "fa": "رهن چنده؟", "faAccept": ["رهن چند است؟"] },
+        { "id": "u58l1s3", "rom": "Negahbaan daarim.", "en": "We have a caretaker.", "fa": "نگهبان داریم." },
+        { "id": "u58l1s4", "rom": "Hayaat moshtarak-e.", "en": "The courtyard is shared.", "fa": "حیاط مشترکه.", "faAccept": ["حیاط مشترک است"] }
+      ],
+      "contrasts": [{ "prompt": "Ask how much the deposit is.", "right": "Rahn chande?", "wrong": "Rahn kojaast?", "why": "Chande asks how much. Kojaast asks where." }]
+    },
+    {
+      "id": "u58l2",
+      "title": "Heating and cooling",
+      "intro": "Radiators, coolers, windows and damp.",
+      "teach": ["shofaazh", "kooler", "sarmaayesh", "garmaayesh", "shishe", "saghf", "rotoobat"],
+      "sentences": [
+        { "id": "u58l2s1", "rom": "Shofaazh kaar nemikone.", "en": "The heating isn't working.", "fa": "شوفاژ کار نمیکنه.", "faAccept": ["شوفاژ کار نمی‌کند"] },
+        { "id": "u58l2s2", "rom": "Kooler roshan-e.", "en": "The cooler is on.", "fa": "کولر روشنه.", "faAccept": ["کولر روشن است"] },
+        { "id": "u58l2s3", "rom": "Shishe shekast.", "en": "The glass broke.", "fa": "شیشه شکست." },
+        { "id": "u58l2s4", "rom": "Saghf rotoobat daare.", "en": "The ceiling has damp.", "fa": "سقف رطوبت داره.", "faAccept": ["سقف رطوبت دارد"] }
+      ],
+      "contrasts": [{ "prompt": "Say \"the cooler is on\".", "right": "Kooler roshan-e", "wrong": "Kooler khaamoosh-e", "why": "Roshan is on. Khaamoosh is off." }]
+    },
+    {
+      "id": "u58l3",
+      "title": "Cleaning and damp",
+      "intro": "Sweeping, dusting, stains and smells.",
+      "teach": ["satl", "raftoroob", "gardgiri", "lakke", "bokhaar", "badbo", "shostoshoo"],
+      "sentences": [
+        { "id": "u58l3s1", "rom": "Satl kojaast?", "en": "Where is the bucket?", "fa": "سطل کجاست؟" },
+        { "id": "u58l3s2", "rom": "Raftoroob mikonam.", "en": "I'll sweep.", "fa": "رفتوروب میکنم.", "faAccept": ["رفت و روب میکنم", "رفتوروب می‌کنم"] },
+        { "id": "u58l3s3", "rom": "Lakke paak nashod.", "en": "The stain didn't come out.", "fa": "لکه پاک نشد." },
+        { "id": "u58l3s4", "rom": "Inja badbo-ye.", "en": "It smells bad here.", "fa": "اینجا بدبوئه.", "faAccept": ["اینجا بدبو است", "اینجا بدبوئه"] }
+      ],
+      "contrasts": [{ "prompt": "Say \"the stain didn't come out\".", "right": "Lakke paak nashod", "wrong": "Lakke paak shod", "why": "Nashod is it didn't. Shod is it did." }]
+    },
+    {
+      "id": "u58l4",
+      "title": "Small repairs",
+      "intro": "Tiles, cabinets, drains and cracks.",
+      "teach": ["kaashi", "kaabinet", "labe", "sifon", "shekaaf", "rangkaari", "pashe"],
+      "sentences": [
+        { "id": "u58l4s1", "rom": "Kaashi shekaaf daare.", "en": "The tile has a crack.", "fa": "کاشی شکاف داره.", "faAccept": ["کاشی شکاف دارد"] },
+        { "id": "u58l4s2", "rom": "Hamoom nashti daare.", "en": "The bathroom has a leak.", "fa": "حمام نشتی داره.", "faAccept": ["حمام نشتی دارد"] },
+        { "id": "u58l4s3", "rom": "Kaabinet-o baaz konin.", "en": "Open the cabinet.", "fa": "کابینتو باز کنین.", "faAccept": ["کابینت را باز کنید"] },
+        { "id": "u58l4s4", "rom": "Rangkaari laazem-e.", "en": "It needs painting.", "fa": "رنگکاری لازمه.", "faAccept": ["رنگکاری لازم است"] }
+      ],
+      "contrasts": [{ "prompt": "Say \"the bathroom has a leak\".", "right": "Hamoom nashti daare", "wrong": "Hamoom nashti nadaare", "why": "Nadaare means it has none." }]
+    },
+    {
+      "id": "u58l5",
+      "title": "Rules of the building",
+      "intro": "Residents, fees, parking and responsibilities.",
+      "teach": ["khalaaf", "paarkbaan", "masooliyat", "ghavaanin", "saaken", "taghsim", "shahriye"],
+      "sentences": [
+        { "id": "u58l5s1", "rom": "Shahriye chande?", "en": "How much is the building fee?", "fa": "شهریه چنده؟", "faAccept": ["شهریه چند است؟"] },
+        { "id": "u58l5s2", "rom": "Saaken-haa jam shodan.", "en": "The residents gathered.", "fa": "ساکن ها جمع شدن.", "faAccept": ["ساکن‌ها جمع شدن", "ساکنها جمع شدن"] },
+        { "id": "u58l5s3", "rom": "Inja khalaaf-e.", "en": "This is not allowed here.", "fa": "اینجا خلافه.", "faAccept": ["اینجا خلاف است"] },
+        { "id": "u58l5s4", "rom": "In masooliyat-e shomaast.", "en": "This is your responsibility.", "fa": "این مسئولیت شماست.", "faAccept": ["این مسؤولیت شماست"] }
+      ],
+      "contrasts": [{ "prompt": "Say \"this is not allowed here\".", "right": "Inja khalaaf-e", "wrong": "Inja khaali-ye", "why": "Khalaaf is against the rules. Khaali is empty." }]
+    }
+  ],
+  "dialogues": [
+    {
+      "id": "rp-rent-flat",
+      "title": "Viewing a flat",
+      "scene": "You meet a landlord to see a flat.",
+      "level": "u58l1",
+      "nodes": [
+        { "id": "start", "t": "narr", "text": "The landlord shows you the flat.", "next": "h1" },
+        { "id": "h1", "t": "host", "rom": "Salaam. In haal-e. Negahbaan daarim, hayaat moshtarak-e.", "en": "Hello. This is the living room. We have a caretaker, and the courtyard is shared.", "fa": "سلام. این هال. نگهبان داریم، حیاط مشترکه.", "next": "c1" },
+        {
+          "id": "c1",
+          "t": "choose",
+          "prompt": "Ask how much the deposit is.",
+          "options": [
+            { "rom": "Rahn chande?", "grade": "best", "say": "Right." },
+            { "rom": "Rahn kojaast?", "grade": "bad", "say": "That asks where the deposit is." },
+            { "rom": "Rahn nemikhaam.", "grade": "bad", "say": "That says you don't want a deposit." }
+          ],
+          "next": "h2"
+        },
+        { "id": "h2", "t": "host", "rom": "Rahn bist meelyoon-e.", "en": "The deposit is twenty million.", "fa": "رهن بیست میلیونه.", "next": "t1" },
+        {
+          "id": "t1",
+          "t": "type",
+          "prompt": "Ask if the heating works.",
+          "target": "Shofaazh kaar mikone?",
+          "accept": ["Shofaazh khoobe?", "Shofaazh kaar mikone"],
+          "en": "Does the heating work?",
+          "fa": "شوفاژ کار میکنه؟",
+          "faAccept": ["شوفاژ کار می‌کند؟"],
+          "next": "end"
+        },
+        { "id": "end", "t": "end", "text": "The landlord turns the radiator on to show you. It is warm." }
+      ]
+    },
+    {
+      "id": "rp-building-meeting",
+      "title": "A building meeting",
+      "scene": "The residents gather about the shared fees.",
+      "level": "u58l5",
+      "nodes": [
+        { "id": "start", "t": "narr", "text": "The residents gather in the hall.", "next": "h1" },
+        { "id": "h1", "t": "host", "rom": "Shahriye baraaye in maah bist hezaar-e.", "en": "The building fee for this month is twenty thousand.", "fa": "شهریه برای این ماه بیست هزاره.", "next": "c1" },
+        {
+          "id": "c1",
+          "t": "choose",
+          "prompt": "Ask what the fee covers.",
+          "options": [
+            { "rom": "Shahriye baraaye chi-ye?", "grade": "best", "say": "Right." },
+            { "rom": "Shahriye kojaast?", "grade": "bad", "say": "That asks where the fee is." },
+            { "rom": "Khalaaf-e.", "grade": "bad", "say": "That says it's against the rules." }
+          ],
+          "next": "h2"
+        },
+        { "id": "h2", "t": "host", "rom": "Baraaye nezaafat va negahbaan.", "en": "For cleaning and the caretaker.", "fa": "برای نظافت و نگهبان.", "next": "t1" },
+        {
+          "id": "t1",
+          "t": "type",
+          "prompt": "Say that's fine.",
+          "target": "Eshkaal nadaare.",
+          "accept": ["Mashkel nadaare", "Moshkel nadaare"],
+          "en": "No problem.",
+          "fa": "اشکال نداره.",
+          "faAccept": ["اشکال ندارد"],
+          "next": "end"
+        },
+        { "id": "end", "t": "end", "text": "The residents agree and the meeting ends." }
+      ]
+    }
+  ]
+}
