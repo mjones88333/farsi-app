@@ -1,0 +1,619 @@
+{
+  "id": "u56",
+  "title": "Video calls, shows and settings",
+  "blurb": "Calling relatives on video, watching series with subtitles, handling files and fixing settings.",
+  "review": true,
+  "grammar": [
+    {
+      "id": "g-tech-shode",
+      "title": "Things that happened to a device",
+      "body": "Add *shod* to a noun to say it became that: *Ghat' shod* (it cut out), *Nasb shod* (it installed), *Hazf shod* (it was deleted). The doer isn't named, which suits a call that dropped or a file that vanished.\n\nTo say you did it, use *kardam*: *Nasb kardam* (I installed it)."
+    },
+    {
+      "id": "g-tv-talk",
+      "title": "Talking about a show",
+      "body": "Ask *Ghesmat-e chandom-e?* (which episode is it?) and *Zirnevis daare?* (does it have subtitles?). Say *Pakhsh mishe* for it plays or is broadcast, and *Zende-s* for it's live."
+    }
+  ],
+  "items": {
+    "viidiyo": {
+      "rom": "viidiyo",
+      "en": "video",
+      "fa": "ویدیو"
+    },
+    "mikrofon": {
+      "rom": "mikrofon",
+      "en": "microphone",
+      "fa": "میکروفون"
+    },
+    "zendeh": {
+      "rom": "zendeh",
+      "en": "live",
+      "fa": "زنده"
+    },
+    "serial": {
+      "rom": "serial",
+      "en": "TV series",
+      "fa": "سریال"
+    },
+    "zirnevis": {
+      "rom": "zirnevis",
+      "en": "subtitles",
+      "fa": "زیرنویس"
+    },
+    "dobleh": {
+      "rom": "dobleh",
+      "en": "dubbed",
+      "fa": "دوبله"
+    },
+    "tabligh": {
+      "rom": "tabligh",
+      "en": "advertisement",
+      "fa": "تبلیغ"
+    },
+    "pishnamaayesh": {
+      "rom": "pishnamaayesh",
+      "en": "preview",
+      "fa": "پیش نمایش",
+      "faAccept": [
+        "پیشنمایش",
+        "پیش‌نمایش"
+      ]
+    },
+    "fayl": {
+      "rom": "fayl",
+      "en": "file",
+      "fa": "فایل"
+    },
+    "pooshe": {
+      "rom": "pooshe",
+      "en": "folder",
+      "fa": "پوشه"
+    },
+    "bargozaari": {
+      "rom": "bargozaari",
+      "en": "uploading",
+      "fa": "بارگذاری"
+    },
+    "hazf": {
+      "rom": "hazf",
+      "en": "deletion",
+      "fa": "حذف"
+    },
+    "nasb": {
+      "rom": "nasb",
+      "en": "installation",
+      "fa": "نصب"
+    },
+    "tanzimaat": {
+      "rom": "tanzimaat",
+      "en": "settings",
+      "fa": "تنظیمات"
+    },
+    "hajm": {
+      "rom": "hajm",
+      "en": "volume, size",
+      "fa": "حجم"
+    },
+    "dastresi": {
+      "rom": "dastresi",
+      "en": "access",
+      "fa": "دسترسی"
+    },
+    "roshanaayi": {
+      "rom": "roshanaayi",
+      "en": "brightness",
+      "fa": "روشنایی"
+    },
+    "bolandgoo": {
+      "rom": "bolandgoo",
+      "en": "speaker",
+      "fa": "بلندگو"
+    },
+    "maanitor": {
+      "rom": "maanitor",
+      "en": "monitor",
+      "fa": "مانیتور"
+    },
+    "nemaayesh": {
+      "rom": "nemaayesh",
+      "en": "show, display",
+      "fa": "نمایش"
+    },
+    "kaarghardaan": {
+      "rom": "kaarghardaan",
+      "en": "director",
+      "fa": "کارگردان"
+    },
+    "taghyir": {
+      "rom": "taghyir",
+      "en": "change",
+      "fa": "تغییر"
+    },
+    "hariim": {
+      "rom": "hariim",
+      "en": "privacy zone, boundary",
+      "fa": "حریم"
+    },
+    "khosoosi": {
+      "rom": "khosoosi",
+      "en": "private",
+      "fa": "خصوصی"
+    },
+    "amniyat": {
+      "rom": "amniyat",
+      "en": "security",
+      "fa": "امنیت"
+    },
+    "hoshdaar": {
+      "rom": "hoshdaar",
+      "en": "warning",
+      "fa": "هشدار"
+    },
+    "mohtavaa": {
+      "rom": "mohtavaa",
+      "en": "content",
+      "fa": "محتوا"
+    },
+    "faa'al": {
+      "rom": "faa'al",
+      "en": "active",
+      "fa": "فعال"
+    },
+    "eshterak": {
+      "rom": "eshterak",
+      "en": "subscription",
+      "fa": "اشتراک"
+    },
+    "nashr": {
+      "rom": "nashr",
+      "en": "publishing, spreading",
+      "fa": "نشر"
+    },
+    "baazgardaani": {
+      "rom": "baazgardaani",
+      "en": "restoring",
+      "fa": "بازگردانی"
+    }
+  },
+  "lessons": [
+    {
+      "id": "u56l1",
+      "title": "Video calls",
+      "intro": "What you say when the picture or sound breaks up.",
+      "teach": [
+        "viidiyo",
+        "mikrofon",
+        "zendeh",
+        "bolandgoo",
+        "maanitor"
+      ],
+      "sentences": [
+        {
+          "id": "u56l1s1",
+          "rom": "Tasvir ghat' shod.",
+          "en": "The picture cut out.",
+          "fa": "تصویر قطع شد."
+        },
+        {
+          "id": "u56l1s2",
+          "rom": "Mikrofon-am vasl nist.",
+          "en": "My microphone isn't connected.",
+          "fa": "میکروفونم وصل نیست."
+        },
+        {
+          "id": "u56l1s3",
+          "rom": "Viidiyo pakhsh mishe.",
+          "en": "The video plays.",
+          "fa": "ویدیو پخش میشه.",
+          "faAccept": [
+            "ویدیو پخش می‌شود"
+          ]
+        },
+        {
+          "id": "u56l1s4",
+          "rom": "Zendeh-s.",
+          "en": "It's live.",
+          "fa": "زنده‌ست.",
+          "faAccept": [
+            "زنده است"
+          ]
+        },
+        {
+          "id": "u56l1s5",
+          "rom": "Bolandgoo kaar nemikone.",
+          "en": "The speaker doesn't work.",
+          "fa": "بلندگو کار نمیکنه.",
+          "faAccept": [
+            "بلندگو کار نمی‌کند"
+          ]
+        }
+      ],
+      "contrasts": [
+        {
+          "prompt": "Say \"the picture cut out\".",
+          "right": "Tasvir ghat' shod",
+          "wrong": "Tasvir vasl shod",
+          "why": "Ghat' is cut. Vasl is connected."
+        }
+      ]
+    },
+    {
+      "id": "u56l2",
+      "title": "Series and subtitles",
+      "intro": "Episodes, subtitles, dubbing and adverts.",
+      "teach": [
+        "serial",
+        "zirnevis",
+        "dobleh",
+        "tabligh",
+        "pishnamaayesh",
+        "nemaayesh",
+        "kaarghardaan"
+      ],
+      "sentences": [
+        {
+          "id": "u56l2s1",
+          "rom": "Serial tamaashaa mikonam.",
+          "en": "I'm watching a series.",
+          "fa": "سریال تماشا میکنم.",
+          "faAccept": [
+            "سریال تماشا می‌کنم"
+          ]
+        },
+        {
+          "id": "u56l2s2",
+          "rom": "Zirnevis daare?",
+          "en": "Does it have subtitles?",
+          "fa": "زیرنویس داره؟",
+          "faAccept": [
+            "زیرنویس دارد؟"
+          ]
+        },
+        {
+          "id": "u56l2s3",
+          "rom": "In dobleh-s.",
+          "en": "This one is dubbed.",
+          "fa": "این دوبله‌ست.",
+          "faAccept": [
+            "این دوبله است"
+          ]
+        },
+        {
+          "id": "u56l2s4",
+          "rom": "Tabligh khaste-konande-s.",
+          "en": "The advert is tiring.",
+          "fa": "تبلیغ خسته‌کننده‌ست.",
+          "faAccept": [
+            "تبلیغ خسته کننده است"
+          ]
+        }
+      ],
+      "contrasts": [
+        {
+          "prompt": "Ask if it has subtitles.",
+          "right": "Zirnevis daare?",
+          "wrong": "Zirnevis chande?",
+          "why": "Daare asks has it. Chande asks how much."
+        }
+      ]
+    },
+    {
+      "id": "u56l3",
+      "title": "Files and updates",
+      "intro": "Files, folders, attachments, uploads and installs.",
+      "teach": [
+        "fayl",
+        "pooshe",
+        "bargozaari",
+        "hazf",
+        "nasb",
+        "baazgardaani"
+      ],
+      "sentences": [
+        {
+          "id": "u56l3s1",
+          "rom": "Fayl-o peyvast kardam.",
+          "en": "I attached the file.",
+          "fa": "فایلو پیوست کردم.",
+          "faAccept": [
+            "فایل را پیوست کردم"
+          ]
+        },
+        {
+          "id": "u56l3s2",
+          "rom": "Pooshe khaali-ye.",
+          "en": "The folder is empty.",
+          "fa": "پوشه خالیه.",
+          "faAccept": [
+            "پوشه خالی است"
+          ]
+        },
+        {
+          "id": "u56l3s3",
+          "rom": "Nasb shod.",
+          "en": "It installed.",
+          "fa": "نصب شد."
+        },
+        {
+          "id": "u56l3s4",
+          "rom": "Baazgardaani laazem-e.",
+          "en": "It needs restoring.",
+          "fa": "بازگردانی لازمه.",
+          "faAccept": [
+            "بازگردانی لازم است"
+          ]
+        }
+      ],
+      "contrasts": [
+        {
+          "prompt": "Say \"it installed\".",
+          "right": "Nasb shod",
+          "wrong": "Hazf shod",
+          "why": "Nasb is install. Hazf is delete."
+        }
+      ]
+    },
+    {
+      "id": "u56l4",
+      "title": "Settings",
+      "intro": "Volume, battery, brightness and permissions.",
+      "teach": [
+        "tanzimaat",
+        "hajm",
+        "dastresi",
+        "roshanaayi",
+        "nashr",
+        "taghyir"
+      ],
+      "sentences": [
+        {
+          "id": "u56l4s1",
+          "rom": "Tanzimaat-o baaz konin.",
+          "en": "Open the settings.",
+          "fa": "تنظیماتو باز کنین.",
+          "faAccept": [
+            "تنظیمات را باز کنید"
+          ]
+        },
+        {
+          "id": "u56l4s2",
+          "rom": "Baatri khaali shod.",
+          "en": "The battery ran out.",
+          "fa": "باتری خالی شد."
+        },
+        {
+          "id": "u56l4s3",
+          "rom": "Roshanaayi kam-e.",
+          "en": "The brightness is low.",
+          "fa": "روشنایی کمه.",
+          "faAccept": [
+            "روشنایی کم است"
+          ]
+        },
+        {
+          "id": "u56l4s4",
+          "rom": "Zang nemizane.",
+          "en": "It doesn't ring.",
+          "fa": "زنگ نمیزنه.",
+          "faAccept": [
+            "زنگ نمی‌زند"
+          ]
+        }
+      ],
+      "contrasts": [
+        {
+          "prompt": "Say \"the battery ran out\".",
+          "right": "Baatri khaali shod",
+          "wrong": "Baatri vasl shod",
+          "why": "Khaali is empty. Vasl is connected."
+        }
+      ]
+    },
+    {
+      "id": "u56l5",
+      "title": "Privacy and subscriptions",
+      "intro": "Warnings, private settings and paying for a service.",
+      "teach": [
+        "hariim",
+        "khosoosi",
+        "amniyat",
+        "hoshdaar",
+        "mohtavaa",
+        "faa'al",
+        "eshterak"
+      ],
+      "sentences": [
+        {
+          "id": "u56l5s1",
+          "rom": "Hesaab-am khosoosi-ye.",
+          "en": "My account is private.",
+          "fa": "حسابم خصوصیه.",
+          "faAccept": [
+            "حسابم خصوصی است"
+          ]
+        },
+        {
+          "id": "u56l5s2",
+          "rom": "Hoshdaar daad.",
+          "en": "It gave a warning.",
+          "fa": "هشدار داد."
+        },
+        {
+          "id": "u56l5s3",
+          "rom": "Eshterak-am faa'al-e.",
+          "en": "My subscription is active.",
+          "fa": "اشتراکم فعاله.",
+          "faAccept": [
+            "اشتراکم فعال است"
+          ]
+        },
+        {
+          "id": "u56l5s4",
+          "rom": "Amniyat mohem-e.",
+          "en": "Security matters.",
+          "fa": "امنیت مهمه.",
+          "faAccept": [
+            "امنیت مهم است"
+          ]
+        }
+      ],
+      "contrasts": [
+        {
+          "prompt": "Say \"my account is private\".",
+          "right": "Hesaab-am khosoosi-ye",
+          "wrong": "Hesaab-am khaali-ye",
+          "why": "Khosoosi is private. Khaali is empty."
+        }
+      ]
+    }
+  ],
+  "dialogues": [
+    {
+      "id": "rp-video-call",
+      "title": "A video call drops",
+      "scene": "You are on a video call with an aunt and the picture freezes.",
+      "level": "u56l1",
+      "nodes": [
+        {
+          "id": "start",
+          "t": "narr",
+          "text": "Your aunt calls on video. Then the picture freezes.",
+          "next": "h1"
+        },
+        {
+          "id": "h1",
+          "t": "host",
+          "rom": "Tasvir ghat' shod! Mikrofon-am vasl-e?",
+          "en": "The picture cut out! Is my microphone connected?",
+          "fa": "تصویر قطع شد! میکروفونم وصله؟",
+          "next": "c1"
+        },
+        {
+          "id": "c1",
+          "t": "choose",
+          "prompt": "Tell her the picture cut out on your side.",
+          "options": [
+            {
+              "rom": "Tasvir ghat' shod.",
+              "grade": "best",
+              "say": "Right."
+            },
+            {
+              "rom": "Zendeh-s.",
+              "grade": "bad",
+              "say": "That says it's live."
+            },
+            {
+              "rom": "Hazf shod.",
+              "grade": "bad",
+              "say": "That says it was deleted."
+            }
+          ],
+          "next": "h2"
+        },
+        {
+          "id": "h2",
+          "t": "host",
+          "rom": "Dobaare zang bezan.",
+          "en": "Ring again.",
+          "fa": "دوباره زنگ بزن.",
+          "next": "t1"
+        },
+        {
+          "id": "t1",
+          "t": "type",
+          "prompt": "Say you'll ring again.",
+          "target": "Dobaare zang mizanam.",
+          "accept": [
+            "Zang mizanam"
+          ],
+          "en": "I'll ring again.",
+          "fa": "دوباره زنگ میزنم.",
+          "faAccept": [
+            "دوباره زنگ می‌زنم"
+          ],
+          "next": "end"
+        },
+        {
+          "id": "end",
+          "t": "end",
+          "text": "The call comes back and your aunt is on screen."
+        }
+      ]
+    },
+    {
+      "id": "rp-subtitles",
+      "title": "Choosing a show",
+      "scene": "An uncle wants to watch a series with you.",
+      "level": "u56l2",
+      "nodes": [
+        {
+          "id": "start",
+          "t": "narr",
+          "text": "Your uncle puts on a series.",
+          "next": "h1"
+        },
+        {
+          "id": "h1",
+          "t": "host",
+          "rom": "In serial-e jaaleb-e. Tamaashaa mikoni?",
+          "en": "This series is interesting. Will you watch it?",
+          "fa": "این سریال جالبه. تماشا میکنی؟",
+          "next": "c1"
+        },
+        {
+          "id": "c1",
+          "t": "choose",
+          "prompt": "Ask if it has subtitles.",
+          "options": [
+            {
+              "rom": "Zirnevis daare?",
+              "grade": "best",
+              "say": "Right."
+            },
+            {
+              "rom": "Zirnevis chande?",
+              "grade": "bad",
+              "say": "Chande asks the price."
+            },
+            {
+              "rom": "Tabligh daare?",
+              "grade": "bad",
+              "say": "That asks if it has adverts."
+            }
+          ],
+          "next": "h2"
+        },
+        {
+          "id": "h2",
+          "t": "host",
+          "rom": "Na, dobleh-s.",
+          "en": "No, it's dubbed.",
+          "fa": "نه، دوبله‌ست.",
+          "next": "t1"
+        },
+        {
+          "id": "t1",
+          "t": "type",
+          "prompt": "Say it's fine, you'll watch it.",
+          "target": "Eshkaal nadaare, tamaashaa mikonam.",
+          "accept": [
+            "Eshkaal nadaare, tamaashaa mikonam"
+          ],
+          "en": "No problem, I'll watch it.",
+          "fa": "اشکال نداره، تماشا میکنم.",
+          "faAccept": [
+            "اشکال ندارد، تماشا می‌کنم"
+          ],
+          "next": "end"
+        },
+        {
+          "id": "end",
+          "t": "end",
+          "text": "You settle in for the first episode."
+        }
+      ]
+    }
+  ]
+}
