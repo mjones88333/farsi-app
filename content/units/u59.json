@@ -1,0 +1,196 @@
+{
+  "id": "u59",
+  "title": "Community and giving",
+  "blurb": "Charity and volunteering, gifts and generosity, clubs and groups, gratitude, and community gatherings.",
+  "review": true,
+  "grammar": [
+    {
+      "id": "g-giving-phrases",
+      "title": "Offering and refusing help politely",
+      "body": "Offer help with *Komak mikhaay?* or the polite *Komak mikhaayn?* (Do you want help?). Accept with *Merci, lotf daarid* and decline with *Mamnoon, khodam anjaam midam* (Thanks, I'll do it myself).\n\nGenerosity vocabulary shows up often among relatives: *sakhaavat* (generosity), *mehmoon-navaazi* (hospitality)."
+    },
+    {
+      "id": "g-thanks-levels",
+      "title": "Levels of thanks",
+      "body": "*Mersi* is casual. *Mamnoon* is more careful. *Ghadrdaanim* is warmer still, said to an elder or when someone went out of their way. *Sepaasgozaaram* is formal and written. Pair a thank-you with *Lotf kardin* (you were kind)."
+    }
+  ],
+  "items": {
+    "khayriye": { "rom": "khayriye", "en": "charity", "fa": "خیریه" },
+    "daavtalab": { "rom": "daavtalab", "en": "volunteer", "fa": "داوطلب" },
+    "ehsaan": { "rom": "ehsaan", "en": "charity, kindness", "fa": "احسان" },
+    "dastgiri": { "rom": "dastgiri", "en": "helping someone out", "fa": "دستگیری" },
+    "hamyaari": { "rom": "hamyaari", "en": "mutual help", "fa": "همیاری" },
+    "nikookaari": { "rom": "nikookaari", "en": "doing good", "fa": "نیکوکاری" },
+    "kheyr": { "rom": "kheyr", "en": "good, blessing", "fa": "خیر" },
+
+    "sandoogh": { "rom": "sandoogh", "en": "box, fund", "fa": "صندوق" },
+    "ehdaa": { "rom": "ehdaa", "en": "donating", "fa": "اهدا" },
+    "bakhshesh": { "rom": "bakhshesh", "en": "forgiving, giving", "fa": "بخشش" },
+    "sakhaavat": { "rom": "sakhaavat", "en": "generosity", "fa": "سخاوت" },
+    "hamdeli": { "rom": "hamdeli", "en": "sympathy, solidarity", "fa": "همدلی" },
+    "ghorbaani": { "rom": "ghorbaani", "en": "sacrifice, offering", "fa": "قربانی" },
+    "hemmat": { "rom": "hemmat", "en": "effort, generosity of spirit", "fa": "همت" },
+
+    "anjoman": { "rom": "anjoman", "en": "society, association", "fa": "انجمن" },
+    "taavoni": { "rom": "taavoni", "en": "cooperative", "fa": "تعاونی" },
+    "sazemaan": { "rom": "saazemaan", "en": "organisation", "fa": "سازمان" },
+    "bonyaad": { "rom": "bonyaad", "en": "foundation", "fa": "بنیاد" },
+    "mosharekat": { "rom": "mosharekat", "en": "participation", "fa": "مشارکت" },
+    "hemaayat": { "rom": "hemaayat", "en": "support", "fa": "حمایت" },
+    "sarparast": { "rom": "sarparast", "en": "guardian, supervisor", "fa": "سرپرست" },
+
+    "ghadrdaani": { "rom": "ghadrdaani", "en": "appreciation", "fa": "قدردانی" },
+    "sepaasgozaari": { "rom": "sepaasgozaari", "en": "gratitude", "fa": "سپاسگزاری" },
+    "samimiyat": { "rom": "samimiyat", "en": "warmth, sincerity", "fa": "صمیمیت" },
+    "tavaazo": { "rom": "tavaazo", "en": "humility", "fa": "تواضع" },
+    "eftekhaar": { "rom": "eftekhaar", "en": "pride, honour", "fa": "افتخار" },
+    "gozasht": { "rom": "gozasht", "en": "forgiveness, leniency", "fa": "گذشت" },
+    "bordbaari": { "rom": "bordbaari", "en": "patience, tolerance", "fa": "بردباری" },
+
+    "raay": { "rom": "raay", "en": "vote", "fa": "رأی", "faAccept": ["رای"] },
+    "ejtemaa": { "rom": "ejtemaa", "en": "gathering, society", "fa": "اجتماع" },
+    "dowrehami": { "rom": "dowrehami", "en": "informal get-together", "fa": "دورهمی" },
+    "farhang": { "rom": "farhang", "en": "culture", "fa": "فرهنگ" },
+    "sedaaghat": { "rom": "sedaaghat", "en": "honesty", "fa": "صداقت" },
+    "niyaazmand": { "rom": "niyaazmand", "en": "in need", "fa": "نیازمند" },
+    "mahroom": { "rom": "mahroom", "en": "deprived", "fa": "محروم" }
+  },
+  "lessons": [
+    {
+      "id": "u59l1",
+      "title": "Helping others",
+      "intro": "Charity, volunteering and doing good.",
+      "teach": ["khayriye", "daavtalab", "ehsaan", "dastgiri", "hamyaari", "nikookaari", "kheyr"],
+      "sentences": [
+        { "id": "u59l1s1", "rom": "Khayriye komak mikone.", "en": "The charity helps.", "fa": "خیریه کمک میکنه.", "faAccept": ["خیریه کمک می‌کند"] },
+        { "id": "u59l1s2", "rom": "Man daavtalab-am.", "en": "I'm a volunteer.", "fa": "من داوطلبم.", "faAccept": ["من داوطلب هستم"] },
+        { "id": "u59l1s3", "rom": "Kaar-e kheyr-e.", "en": "It is a good deed.", "fa": "کار خیره.", "faAccept": ["کار خیر است"] },
+        { "id": "u59l1s4", "rom": "Hamyaari khoob-e.", "en": "Helping each other is good.", "fa": "همیاری خوبه.", "faAccept": ["همیاری خوب است"] }
+      ],
+      "contrasts": [{ "prompt": "Say \"I'm a volunteer\".", "right": "Man daavtalab-am", "wrong": "Man niyaazmand-am", "why": "Daavtalab is a volunteer. Niyaazmand is in need." }]
+    },
+    {
+      "id": "u59l2",
+      "title": "Giving and generosity",
+      "intro": "Donations, gifts and generosity.",
+      "teach": ["sandoogh", "ehdaa", "bakhshesh", "sakhaavat", "hamdeli", "ghorbaani", "hemmat"],
+      "sentences": [
+        { "id": "u59l2s1", "rom": "Sandoogh-e khayriye inja-st.", "en": "The charity box is here.", "fa": "صندوق خیریه اینجاست." },
+        { "id": "u59l2s2", "rom": "Sakhaavat-e shomaa ghashang-e.", "en": "Your generosity is lovely.", "fa": "سخاوت شما قشنگه.", "faAccept": ["سخاوت شما قشنگ است"] },
+        { "id": "u59l2s3", "rom": "Ehdaa kardam.", "en": "I donated.", "fa": "اهدا کردم." },
+        { "id": "u59l2s4", "rom": "Hamdeli laazem-e.", "en": "Solidarity is needed.", "fa": "همدلی لازمه.", "faAccept": ["همدلی لازم است"] }
+      ],
+      "contrasts": [{ "prompt": "Say \"I donated\".", "right": "Ehdaa kardam", "wrong": "Ehdaa mikonam", "why": "Kardam is past. Mikonam is I do or will do." }]
+    },
+    {
+      "id": "u59l3",
+      "title": "Groups and associations",
+      "intro": "Clubs, societies and organisations.",
+      "teach": ["anjoman", "taavoni", "sazemaan", "bonyaad", "mosharekat", "hemaayat", "sarparast"],
+      "sentences": [
+        { "id": "u59l3s1", "rom": "Anjoman jalase daare.", "en": "The association has a meeting.", "fa": "انجمن جلسه داره.", "faAccept": ["انجمن جلسه دارد"] },
+        { "id": "u59l3s2", "rom": "Mosharekat kardam.", "en": "I took part.", "fa": "مشارکت کردم." },
+        { "id": "u59l3s3", "rom": "Hemaayat-e shomaa laazem-e.", "en": "We need your support.", "fa": "حمایت شما لازمه.", "faAccept": ["حمایت شما لازم است"] },
+        { "id": "u59l3s4", "rom": "Sarparast-e maa kiye?", "en": "Who is our supervisor?", "fa": "سرپرست ما کیه؟", "faAccept": ["سرپرست ما کیست؟"] }
+      ],
+      "contrasts": [{ "prompt": "Say \"I took part\".", "right": "Mosharekat kardam", "wrong": "Mosharekat nadaaram", "why": "Nadaaram means I don't have." }]
+    },
+    {
+      "id": "u59l4",
+      "title": "Gratitude and character",
+      "intro": "Thanks, humility and patience.",
+      "teach": ["ghadrdaani", "sepaasgozaari", "samimiyat", "tavaazo", "eftekhaar", "gozasht", "bordbaari"],
+      "sentences": [
+        { "id": "u59l4s1", "rom": "Ghadrdaanim.", "en": "We are grateful.", "fa": "قدردانیم." },
+        { "id": "u59l4s2", "rom": "Sepaasgozaaram.", "en": "I am thankful.", "fa": "سپاسگزارم." },
+        { "id": "u59l4s3", "rom": "Eftekhaar daaram.", "en": "It is an honour.", "fa": "افتخار دارم." },
+        { "id": "u59l4s4", "rom": "Samimiyat-e shomaa ghashang-e.", "en": "Your warmth is lovely.", "fa": "صمیمیت شما قشنگه.", "faAccept": ["صمیمیت شما قشنگ است"] }
+      ],
+      "contrasts": [{ "prompt": "Say it is an honour.", "right": "Eftekhaar daaram", "wrong": "Eftekhaar nadaaram", "why": "Nadaaram means I don't have it." }]
+    },
+    {
+      "id": "u59l5",
+      "title": "Gatherings and society",
+      "intro": "Votes, get-togethers, culture and honesty.",
+      "teach": ["raay", "ejtemaa", "dowrehami", "farhang", "sedaaghat", "niyaazmand", "mahroom"],
+      "sentences": [
+        { "id": "u59l5s1", "rom": "Dowrehami daarim.", "en": "We're having a get-together.", "fa": "دورهمی داریم." },
+        { "id": "u59l5s2", "rom": "Raay midam.", "en": "I'll vote.", "fa": "رأی میدم.", "faAccept": ["رای میدم", "رأی می‌دهم"] },
+        { "id": "u59l5s3", "rom": "Farhang-e maa ghashang-e.", "en": "Our culture is lovely.", "fa": "فرهنگ ما قشنگه.", "faAccept": ["فرهنگ ما قشنگ است"] },
+        { "id": "u59l5s4", "rom": "Sedaaghat mohem-e.", "en": "Honesty matters.", "fa": "صداقت مهمه.", "faAccept": ["صداقت مهم است"] }
+      ],
+      "contrasts": [{ "prompt": "Say \"we're having a get-together\".", "right": "Dowrehami daarim", "wrong": "Dowrehami nadaarim", "why": "Nadaarim means we don't have one." }]
+    }
+  ],
+  "dialogues": [
+    {
+      "id": "rp-charity",
+      "title": "Helping at a charity",
+      "scene": "A relative invites you to volunteer.",
+      "level": "u59l1",
+      "nodes": [
+        { "id": "start", "t": "narr", "text": "An aunt asks you to join a charity day.", "next": "h1" },
+        { "id": "h1", "t": "host", "rom": "Khayriye daavtalab laazem daare. Miyaay?", "en": "The charity needs volunteers. Will you come?", "fa": "خیریه داوطلب لازم داره. میای؟", "next": "c1" },
+        {
+          "id": "c1",
+          "t": "choose",
+          "prompt": "Say yes, you'll be a volunteer.",
+          "options": [
+            { "rom": "Baleh, man daavtalab misham.", "grade": "best", "say": "Right. I'll be a volunteer." },
+            { "rom": "Man niyaazmand-am.", "grade": "bad", "say": "That says I'm in need." },
+            { "rom": "Nemiyaam.", "grade": "bad", "say": "That says I won't come." }
+          ],
+          "next": "h2"
+        },
+        { "id": "h2", "t": "host", "rom": "Kaar-e kheyr-e. Ghadrdaanim.", "en": "It's a good deed. We're grateful.", "fa": "کار خیره. قدردانیم.", "next": "t1" },
+        {
+          "id": "t1",
+          "t": "type",
+          "prompt": "Say it's an honour.",
+          "target": "Eftekhaar daaram.",
+          "accept": ["Eftekhaar daaram.", "Baa eftekhaar"],
+          "en": "It's an honour.",
+          "fa": "افتخار دارم.",
+          "faAccept": ["افتخار دارم"],
+          "next": "end"
+        },
+        { "id": "end", "t": "end", "text": "You help pack boxes all afternoon." }
+      ]
+    },
+    {
+      "id": "rp-thanks",
+      "title": "Thanking an elder",
+      "scene": "An older neighbour helped with your move.",
+      "level": "u59l4",
+      "nodes": [
+        { "id": "start", "t": "narr", "text": "The neighbour carried your boxes upstairs.", "next": "h1" },
+        { "id": "h1", "t": "host", "rom": "Ghaabel-i nadaare.", "en": "It was nothing.", "fa": "قابلی نداره.", "next": "c1" },
+        {
+          "id": "c1",
+          "t": "choose",
+          "prompt": "Thank them warmly.",
+          "options": [
+            { "rom": "Ghadrdaanim, lotf kardin.", "grade": "best", "say": "Right. Warm and polite." },
+            { "rom": "Khodaahaafez.", "grade": "bad", "say": "That says goodbye." },
+            { "rom": "Mersi.", "grade": "ok", "say": "Fine, but a little casual for an elder." }
+          ],
+          "next": "h2"
+        },
+        { "id": "h2", "t": "host", "rom": "Salaamat baashin.", "en": "Stay well.", "fa": "سلامت باشین.", "next": "t1" },
+        {
+          "id": "t1",
+          "t": "type",
+          "prompt": "Say you'll see them again.",
+          "target": "Baaz ham mibinamet.",
+          "accept": ["Baaz ham mibinimet", "Baaz mibinamet"],
+          "en": "I'll see you again.",
+          "fa": "باز هم میبینمت.",
+          "faAccept": ["باز هم می‌بینمت"],
+          "next": "end"
+        },
+        { "id": "end", "t": "end", "text": "The neighbour waves from the stairs." }
+      ]
+    }
+  ]
+}
