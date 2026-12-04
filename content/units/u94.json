@@ -1,0 +1,605 @@
+{
+  "id": "u94",
+  "title": "Proverbs: people and character",
+  "blurb": "What elders say about friends, enemies, pride and fairness, and how to answer a proverb with another.",
+  "review": true,
+  "grammar": [
+    {
+      "id": "g-proverb-form",
+      "title": "How proverbs sound",
+      "body": "Proverbs use the old written verb forms: *miresad*, *nadaarad*, *ast*. Elders say them with a smile and a pause. A short reply is usually a nod and *Dorost migin* (you are right)."
+    },
+    {
+      "id": "g-proverb-answer",
+      "title": "Answering a proverb",
+      "body": "You do not need a proverb back. *Aaare, khodaa-hafez-e sokhan-e shomaa* is too heavy. Try *Che sokhan-e ghashangi* (what a fine saying) or ask *Maani-ash chi-e?* (what does it mean?)."
+    }
+  ],
+  "items": {
+    "javaanmard": {
+      "rom": "javaanmard",
+      "en": "generous, noble man",
+      "fa": "جوانمرد"
+    },
+    "javaanmardi": {
+      "rom": "javaanmardi",
+      "en": "chivalry, generosity",
+      "fa": "جوانمردی"
+    },
+    "mardaanegi": {
+      "rom": "mardaanegi",
+      "en": "manliness, courage",
+      "fa": "مردانگی"
+    },
+    "paarsaa": {
+      "rom": "paarsaa",
+      "en": "pious, upright",
+      "fa": "پارسا"
+    },
+    "pakdaman": {
+      "rom": "pakdaman",
+      "en": "chaste, honourable",
+      "fa": "پاکدامن"
+    },
+    "rastkaar": {
+      "rom": "rastkaar",
+      "en": "honest",
+      "fa": "راستکار"
+    },
+    "forutan": {
+      "rom": "forutan",
+      "en": "humble",
+      "fa": "فروتن"
+    },
+    "foruteni": {
+      "rom": "foruteni",
+      "en": "humility",
+      "fa": "فروتنی"
+    },
+    "nakhvat": {
+      "rom": "nakhvat",
+      "en": "arrogance",
+      "fa": "نخوت"
+    },
+    "rahm": {
+      "rom": "rahm",
+      "en": "mercy",
+      "fa": "رحم"
+    },
+    "sotam": {
+      "rom": "sotam",
+      "en": "oppression, cruelty",
+      "fa": "ستم"
+    },
+    "zaalem": {
+      "rom": "zaalem",
+      "en": "unjust, tyrant",
+      "fa": "ظالم"
+    },
+    "mazlum": {
+      "rom": "mazlum",
+      "en": "wronged",
+      "fa": "مظلوم"
+    },
+    "sotamgar": {
+      "rom": "sotamgar",
+      "en": "oppressor",
+      "fa": "ستمگر"
+    },
+    "dadkhaah": {
+      "rom": "dadkhaah",
+      "en": "plaintiff",
+      "fa": "دادخواه"
+    },
+    "davaari": {
+      "rom": "davaari",
+      "en": "judgment",
+      "fa": "داوری"
+    },
+    "doshman": {
+      "rom": "doshman",
+      "en": "enemy",
+      "fa": "دشمن"
+    },
+    "rafigh": {
+      "rom": "rafigh",
+      "en": "companion, comrade",
+      "fa": "رفیق"
+    },
+    "yaar": {
+      "rom": "yaar",
+      "en": "friend, helper",
+      "fa": "یار"
+    },
+    "khasis": {
+      "rom": "khasis",
+      "en": "stingy",
+      "fa": "خسیس"
+    },
+    "bakhshandegi": {
+      "rom": "bakhshandegi",
+      "en": "generosity",
+      "fa": "بخشندگی"
+    },
+    "gharibi": {
+      "rom": "gharibi",
+      "en": "being a stranger",
+      "fa": "غریبی"
+    },
+    "ghaaleb": {
+      "rom": "ghaaleb",
+      "en": "dominant, mould",
+      "fa": "غالب"
+    },
+    "dostdaar": {
+      "rom": "dostdaar",
+      "en": "fond, devoted",
+      "fa": "دوستدار"
+    },
+    "darbaari": {
+      "rom": "darbaari",
+      "en": "courtier",
+      "fa": "درباری"
+    },
+    "nan": {
+      "rom": "nan",
+      "en": "bread",
+      "fa": "نان"
+    },
+    "gandom": {
+      "rom": "gandom",
+      "en": "wheat",
+      "fa": "گندم"
+    },
+    "khushe": {
+      "rom": "khushe",
+      "en": "ear (of corn), bunch",
+      "fa": "خوشه"
+    },
+    "jooy": {
+      "rom": "jooy",
+      "en": "stream, brook",
+      "fa": "جوی"
+    },
+    "darvaaze": {
+      "rom": "darvaaze",
+      "en": "gate",
+      "fa": "دروازه"
+    },
+    "lagad": {
+      "rom": "lagad",
+      "en": "kick",
+      "fa": "لگد"
+    },
+    "pishgiri": {
+      "rom": "pishgiri",
+      "en": "prevention",
+      "fa": "پیشگیری"
+    },
+    "darmaan": {
+      "rom": "darmaan",
+      "en": "cure, treatment",
+      "fa": "درمان"
+    }
+  },
+  "lessons": [
+    {
+      "id": "u94l1",
+      "title": "Noble character",
+      "intro": "Words for a good person.",
+      "teach": [
+        "javaanmard",
+        "javaanmardi",
+        "mardaanegi",
+        "paarsaa",
+        "pakdaman",
+        "rastkaar",
+        "forutan"
+      ],
+      "sentences": [
+        {
+          "id": "u94l1s1",
+          "rom": "Un javaanmard-e.",
+          "en": "He is a noble man.",
+          "fa": "اون جوانمردیه."
+        },
+        {
+          "id": "u94l1s2",
+          "rom": "Mardaanegi karde.",
+          "en": "He has acted bravely.",
+          "fa": "مردانگی کرده."
+        },
+        {
+          "id": "u94l1s3",
+          "rom": "Paarsaa-st.",
+          "en": "He is upright.",
+          "fa": "پارساست."
+        },
+        {
+          "id": "u94l1s4",
+          "rom": "Rastkaar baash.",
+          "en": "Be honest.",
+          "fa": "راستکار باش."
+        },
+        {
+          "id": "u94l1s5",
+          "rom": "Forutan-e.",
+          "en": "He is humble.",
+          "fa": "فروتنه."
+        }
+      ],
+      "contrasts": [
+        {
+          "prompt": "Say \"be honest\".",
+          "right": "Rastkaar baash",
+          "wrong": "Doroogh begoo",
+          "why": "Doroogh begoo means tell a lie."
+        }
+      ]
+    },
+    {
+      "id": "u94l2",
+      "title": "Pride and fault",
+      "intro": "Humility, mercy and cruelty.",
+      "teach": [
+        "foruteni",
+        "nakhvat",
+        "rahm",
+        "sotam",
+        "zaalem",
+        "mazlum",
+        "sotamgar"
+      ],
+      "sentences": [
+        {
+          "id": "u94l2s1",
+          "rom": "Foruteni khoob-e.",
+          "en": "Humility is good.",
+          "fa": "فروتنی خوبه."
+        },
+        {
+          "id": "u94l2s2",
+          "rom": "Nakhvat khoob nist.",
+          "en": "Arrogance is not good.",
+          "fa": "نخوت خوب نیست."
+        },
+        {
+          "id": "u94l2s3",
+          "rom": "Rahm kon.",
+          "en": "Show mercy.",
+          "fa": "رحم کن."
+        },
+        {
+          "id": "u94l2s4",
+          "rom": "Un mazlum-e.",
+          "en": "He is wronged.",
+          "fa": "اون مظلومه."
+        },
+        {
+          "id": "u94l2s5",
+          "rom": "Zaalem nabaash.",
+          "en": "Do not be unjust.",
+          "fa": "ظالم نباش."
+        }
+      ],
+      "contrasts": [
+        {
+          "prompt": "Say \"show mercy\".",
+          "right": "Rahm kon",
+          "wrong": "Rahm nakon",
+          "why": "Nakon means do not."
+        }
+      ]
+    },
+    {
+      "id": "u94l3",
+      "title": "Friends and enemies",
+      "intro": "Who to trust.",
+      "teach": [
+        "dadkhaah",
+        "davaari",
+        "doshman",
+        "rafigh",
+        "yaar",
+        "khasis",
+        "bakhshandegi"
+      ],
+      "sentences": [
+        {
+          "id": "u94l3s1",
+          "rom": "Doshman-e daanaa behtar az dost-e naadaan ast.",
+          "en": "A wise enemy is better than a foolish friend.",
+          "fa": "دشمن دانا بهتر از دوست نادان است."
+        },
+        {
+          "id": "u94l3s2",
+          "rom": "Un rafigh-e man-e.",
+          "en": "He is my comrade.",
+          "fa": "اون رفیق منه."
+        },
+        {
+          "id": "u94l3s3",
+          "rom": "Yaar-e man baash.",
+          "en": "Be my companion.",
+          "fa": "یار من باش."
+        },
+        {
+          "id": "u94l3s4",
+          "rom": "Khasis nist.",
+          "en": "He is not stingy.",
+          "fa": "خسیس نیست."
+        },
+        {
+          "id": "u94l3s5",
+          "rom": "Davaari kon.",
+          "en": "Judge it.",
+          "fa": "داوری کن."
+        }
+      ],
+      "contrasts": [
+        {
+          "prompt": "Say \"he is not stingy\".",
+          "right": "Khasis nist",
+          "wrong": "Khasis hast",
+          "why": "Hast means he is."
+        }
+      ]
+    },
+    {
+      "id": "u94l4",
+      "title": "Everyday sayings",
+      "intro": "Proverbs that use plain things.",
+      "teach": [
+        "gharibi",
+        "ghaaleb",
+        "dostdaar",
+        "darbaari",
+        "nan",
+        "gandom"
+      ],
+      "sentences": [
+        {
+          "id": "u94l4s1",
+          "rom": "Yek dast sedaa nadaarad.",
+          "en": "One hand makes no sound.",
+          "fa": "یک دست صدا ندارد."
+        },
+        {
+          "id": "u94l4s2",
+          "rom": "Aab-e rafte be jooy baaz nemigarde.",
+          "en": "Water that has gone does not come back to the stream.",
+          "fa": "آب رفته به جوی باز نمیگرده."
+        },
+        {
+          "id": "u94l4s3",
+          "rom": "Nan-e gandom khoob-e.",
+          "en": "Wheat bread is good.",
+          "fa": "نان گندم خوبه."
+        },
+        {
+          "id": "u94l4s4",
+          "rom": "Dostdaar-e shomaa hastam.",
+          "en": "I am your devoted friend.",
+          "fa": "دوستدار شما هستم."
+        },
+        {
+          "id": "u94l4s5",
+          "rom": "Gharibi sakht-e.",
+          "en": "Being a stranger is hard.",
+          "fa": "غریبی سخته."
+        }
+      ],
+      "contrasts": [
+        {
+          "prompt": "Say \"wheat bread is good\".",
+          "right": "Nan-e gandom khoob-e",
+          "wrong": "Nan-e gandom bad-e",
+          "why": "Bad-e means bad."
+        }
+      ]
+    },
+    {
+      "id": "u94l5",
+      "title": "Prevention and cure",
+      "intro": "Sensible sayings.",
+      "teach": [
+        "khushe",
+        "jooy",
+        "darvaaze",
+        "lagad",
+        "pishgiri",
+        "darmaan"
+      ],
+      "sentences": [
+        {
+          "id": "u94l5s1",
+          "rom": "Pishgiri behtar az darmaan-e.",
+          "en": "Prevention is better than cure.",
+          "fa": "پیشگیری بهتر از درمانه."
+        },
+        {
+          "id": "u94l5s2",
+          "rom": "Yek goosh dar, yek goosh darvaaze.",
+          "en": "In one ear and out the other.",
+          "fa": "یک گوش در، یک گوش دروازه."
+        },
+        {
+          "id": "u94l5s3",
+          "rom": "Lagad nazan.",
+          "en": "Do not kick.",
+          "fa": "لگد نزن."
+        },
+        {
+          "id": "u94l5s4",
+          "rom": "Khushe-ye gandom.",
+          "en": "An ear of wheat.",
+          "fa": "خوشه گندم."
+        },
+        {
+          "id": "u94l5s5",
+          "rom": "Jooy-e aab.",
+          "en": "A stream of water.",
+          "fa": "جوی آب."
+        }
+      ],
+      "contrasts": [
+        {
+          "prompt": "Say \"do not kick\".",
+          "right": "Lagad nazan",
+          "wrong": "Lagad bezan",
+          "why": "Bezan means hit."
+        }
+      ]
+    }
+  ],
+  "dialogues": [
+    {
+      "id": "rp-proverb-elder",
+      "title": "An elder quotes a proverb",
+      "scene": "Your grandfather-in-law says a proverb at the table.",
+      "level": "u94l3",
+      "nodes": [
+        {
+          "id": "start",
+          "t": "narr",
+          "text": "He raises a finger and smiles.",
+          "next": "h1"
+        },
+        {
+          "id": "h1",
+          "t": "host",
+          "rom": "Doshman-e daanaa behtar az dost-e naadaan ast.",
+          "en": "A wise enemy is better than a foolish friend.",
+          "fa": "دشمن دانا بهتر از دوست نادان است.",
+          "next": "c1"
+        },
+        {
+          "id": "c1",
+          "t": "choose",
+          "prompt": "Reply respectfully.",
+          "options": [
+            {
+              "rom": "Che sokhan-e ghashangi. Maani-ash ro mikhaam beporsam.",
+              "grade": "best",
+              "say": "Right. Respectful curiosity."
+            },
+            {
+              "rom": "Doroogh-e, doshman hamishe bad-e!",
+              "grade": "bad",
+              "say": "Arguing with the elder over his proverb is rude."
+            },
+            {
+              "rom": "Hmm.",
+              "grade": "ok",
+              "say": "Not wrong, just flat."
+            }
+          ],
+          "next": "h2"
+        },
+        {
+          "id": "h2",
+          "t": "host",
+          "rom": "Yek dast sedaa nadaarad, pesaram.",
+          "en": "One hand makes no sound, my son.",
+          "fa": "یک دست صدا ندارد، پسرم.",
+          "next": "t1"
+        },
+        {
+          "id": "t1",
+          "t": "type",
+          "prompt": "Say \"be honest\".",
+          "target": "Rastkaar baash.",
+          "accept": [
+            "Rastkaar baashim",
+            "Man rastkaar hastam"
+          ],
+          "en": "Be honest.",
+          "fa": "راستکار باش.",
+          "faAccept": [
+            "راستکار باش"
+          ],
+          "next": "end"
+        },
+        {
+          "id": "end",
+          "t": "end",
+          "text": "He pats your shoulder."
+        }
+      ]
+    },
+    {
+      "id": "rp-proverb-cure",
+      "title": "Good advice",
+      "scene": "An aunt gives you advice about health.",
+      "level": "u94l5",
+      "nodes": [
+        {
+          "id": "start",
+          "t": "narr",
+          "text": "She holds a cup of tea.",
+          "next": "h1"
+        },
+        {
+          "id": "h1",
+          "t": "host",
+          "rom": "Pishgiri behtar az darmaan-e.",
+          "en": "Prevention is better than cure.",
+          "fa": "پیشگیری بهتر از درمانه.",
+          "next": "c1"
+        },
+        {
+          "id": "c1",
+          "t": "choose",
+          "prompt": "Answer.",
+          "options": [
+            {
+              "rom": "Dorost migin. Tashakkor, khaale.",
+              "grade": "best",
+              "say": "Right. Agree and thank her."
+            },
+            {
+              "rom": "Darmaan laazem nist, khodam midoonam.",
+              "grade": "bad",
+              "say": "Dismissive of her care."
+            },
+            {
+              "rom": "Aare.",
+              "grade": "ok",
+              "say": "Short."
+            }
+          ],
+          "next": "h2"
+        },
+        {
+          "id": "h2",
+          "t": "host",
+          "rom": "Gandom khoob-e. Nan-e gandom bekhor.",
+          "en": "Wheat is good. Eat wheat bread.",
+          "fa": "گندم خوبه. نان گندم بخور.",
+          "next": "t1"
+        },
+        {
+          "id": "t1",
+          "t": "type",
+          "prompt": "Say \"prevention is better than cure\".",
+          "target": "Pishgiri behtar az darmaan-e.",
+          "accept": [
+            "Pishgiri behtar az darmaan ast",
+            "Pishgiri behtar-e"
+          ],
+          "en": "Prevention is better than cure.",
+          "fa": "پیشگیری بهتر از درمانه.",
+          "faAccept": [
+            "پیشگیری بهتر از درمانه"
+          ],
+          "next": "end"
+        },
+        {
+          "id": "end",
+          "t": "end",
+          "text": "She smiles and passes the bread."
+        }
+      ]
+    }
+  ]
+}

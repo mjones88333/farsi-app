@@ -1,0 +1,605 @@
+{
+  "id": "u95",
+  "title": "Proverbs: patience and wisdom",
+  "blurb": "Sayings about effort, learning and caution, the kind an elder uses to end an argument kindly.",
+  "review": true,
+  "grammar": [
+    {
+      "id": "g-proverb-wise",
+      "title": "Wisdom sayings",
+      "body": "Many sayings have two halves joined by a comma: *Sabr talkh ast, vali bar-e shirin daarad* (patience is bitter, but its fruit is sweet). Say the first half, pause, then the second."
+    },
+    {
+      "id": "g-proverb-imper",
+      "title": "Advice in the imperative",
+      "body": "Advice proverbs use a negative imperative: *Aajele nakon* (do not rush), *Gaafel nashow* (do not be careless). The written form often has *ma-*: *Maa-baash* (do not be)."
+    }
+  ],
+  "items": {
+    "taaghat": {
+      "rom": "taaghat",
+      "en": "strength, endurance",
+      "fa": "طاقت"
+    },
+    "ranj": {
+      "rom": "ranj",
+      "en": "toil, suffering",
+      "fa": "رنج"
+    },
+    "ganj": {
+      "rom": "ganj",
+      "en": "treasure",
+      "fa": "گنج"
+    },
+    "nik": {
+      "rom": "nik",
+      "en": "good, virtuous",
+      "fa": "نیک"
+    },
+    "bonyaan": {
+      "rom": "bonyaan",
+      "en": "foundation",
+      "fa": "بنیان"
+    },
+    "paayeh": {
+      "rom": "paaye",
+      "en": "base, grade",
+      "fa": "پایه"
+    },
+    "paayegaah": {
+      "rom": "paayegaah",
+      "en": "base, station",
+      "fa": "پایگاه"
+    },
+    "shamshir": {
+      "rom": "shamshir",
+      "en": "sword",
+      "fa": "شمشیر"
+    },
+    "kamaan": {
+      "rom": "kamaan",
+      "en": "bow",
+      "fa": "کمان"
+    },
+    "tir": {
+      "rom": "tir",
+      "en": "arrow",
+      "fa": "تیر"
+    },
+    "separ": {
+      "rom": "separ",
+      "en": "shield",
+      "fa": "سپر"
+    },
+    "zaabet": {
+      "rom": "zaabet",
+      "en": "recorder, officer",
+      "fa": "ضابط"
+    },
+    "noghsaan": {
+      "rom": "noghsaan",
+      "en": "loss, defect",
+      "fa": "نقصان"
+    },
+    "daanaayi": {
+      "rom": "daanaayi",
+      "en": "wisdom",
+      "fa": "دانایی"
+    },
+    "naadaani": {
+      "rom": "naadaani",
+      "en": "ignorance",
+      "fa": "نادانی"
+    },
+    "naadaan": {
+      "rom": "naadaan",
+      "en": "ignorant",
+      "fa": "نادان"
+    },
+    "aamukhtan": {
+      "rom": "aamukhtan",
+      "en": "to learn",
+      "fa": "آموختن"
+    },
+    "aamuzgaar": {
+      "rom": "aamuzgaar",
+      "en": "teacher",
+      "fa": "آموزگار"
+    },
+    "shaagerd": {
+      "rom": "shaagerd",
+      "en": "pupil, apprentice",
+      "fa": "شاگرد"
+    },
+    "hushyaar": {
+      "rom": "hushyaar",
+      "en": "alert, sharp",
+      "fa": "هوشیار"
+    },
+    "gaafel": {
+      "rom": "gaafel",
+      "en": "careless, unaware",
+      "fa": "غافل"
+    },
+    "ghaflat": {
+      "rom": "ghaflat",
+      "en": "negligence",
+      "fa": "غفلت"
+    },
+    "khabardaar": {
+      "rom": "khabardaar",
+      "en": "aware, careful",
+      "fa": "خبردار"
+    },
+    "mohtaat": {
+      "rom": "mohtaat",
+      "en": "cautious",
+      "fa": "محتاط"
+    },
+    "shetaab": {
+      "rom": "shetaab",
+      "en": "haste",
+      "fa": "شتاب"
+    },
+    "ajale": {
+      "rom": "ajale",
+      "en": "hurry",
+      "fa": "عجله"
+    },
+    "samar": {
+      "rom": "samar",
+      "en": "fruit, result",
+      "fa": "ثمر"
+    },
+    "zakhm": {
+      "rom": "zakhm",
+      "en": "wound",
+      "fa": "زخم"
+    },
+    "marham": {
+      "rom": "marham",
+      "en": "ointment, balm",
+      "fa": "مرهم"
+    },
+    "tabib": {
+      "rom": "tabib",
+      "en": "doctor, healer",
+      "fa": "طبیب"
+    },
+    "dandaan": {
+      "rom": "dandaan",
+      "en": "tooth",
+      "fa": "دندان"
+    },
+    "asiyaab": {
+      "rom": "asiyaab",
+      "en": "mill",
+      "fa": "آسیاب"
+    },
+    "saakhtan": {
+      "rom": "saakhtan",
+      "en": "to build, to put up with",
+      "fa": "ساختن"
+    }
+  },
+  "lessons": [
+    {
+      "id": "u95l1",
+      "title": "Effort and foundation",
+      "intro": "Words for work and its base.",
+      "teach": [
+        "taaghat",
+        "ranj",
+        "ganj",
+        "nik",
+        "bonyaan",
+        "paayeh",
+        "paayegaah"
+      ],
+      "sentences": [
+        {
+          "id": "u95l1s1",
+          "rom": "Ganj bi ranj miyassar nemishavad.",
+          "en": "Treasure is not won without toil.",
+          "fa": "گنج بی رنج میسر نمیشود."
+        },
+        {
+          "id": "u95l1s2",
+          "rom": "Taaghat daari?",
+          "en": "Can you bear it?",
+          "fa": "طاقت داری؟"
+        },
+        {
+          "id": "u95l1s3",
+          "rom": "Kaar-e nik.",
+          "en": "A good deed.",
+          "fa": "کار نیک."
+        },
+        {
+          "id": "u95l1s4",
+          "rom": "Paaye-ye khaane mohem-e.",
+          "en": "The base of a house matters.",
+          "fa": "پایه خانه مهمه."
+        },
+        {
+          "id": "u95l1s5",
+          "rom": "Bonyaan-e mohkam.",
+          "en": "A firm foundation.",
+          "fa": "بنیان محکم."
+        }
+      ],
+      "contrasts": [
+        {
+          "prompt": "Say \"can you bear it?\".",
+          "right": "Taaghat daari",
+          "wrong": "Taaghat nadaari",
+          "why": "Nadaari means you do not have."
+        }
+      ]
+    },
+    {
+      "id": "u95l2",
+      "title": "Weapons and defence",
+      "intro": "Images of fighting in sayings.",
+      "teach": [
+        "shamshir",
+        "kamaan",
+        "tir",
+        "separ",
+        "zaabet",
+        "noghsaan"
+      ],
+      "sentences": [
+        {
+          "id": "u95l2s1",
+          "rom": "Shamshir tiz-e.",
+          "en": "The sword is sharp.",
+          "fa": "شمشیر تیزه."
+        },
+        {
+          "id": "u95l2s2",
+          "rom": "Tir-o kamaan.",
+          "en": "Bow and arrow.",
+          "fa": "تیر و کمان."
+        },
+        {
+          "id": "u95l2s3",
+          "rom": "Separ bede.",
+          "en": "Hand over the shield.",
+          "fa": "سپر بده."
+        },
+        {
+          "id": "u95l2s4",
+          "rom": "Zaabet gozaaresh daad.",
+          "en": "The officer reported.",
+          "fa": "ضابط گزارش داد."
+        },
+        {
+          "id": "u95l2s5",
+          "rom": "Noghsaan nadaare.",
+          "en": "There is no loss.",
+          "fa": "نقصان نداره."
+        }
+      ],
+      "contrasts": [
+        {
+          "prompt": "Say \"bow and arrow\".",
+          "right": "Tir-o kamaan",
+          "wrong": "Tir-o shamshir",
+          "why": "Shamshir means sword."
+        }
+      ]
+    },
+    {
+      "id": "u95l3",
+      "title": "Learning and wisdom",
+      "intro": "Teachers, pupils and ignorance.",
+      "teach": [
+        "daanaayi",
+        "naadaani",
+        "naadaan",
+        "aamukhtan",
+        "aamuzgaar",
+        "shaagerd",
+        "hushyaar"
+      ],
+      "sentences": [
+        {
+          "id": "u95l3s1",
+          "rom": "Daanaayi behtar az servat-e.",
+          "en": "Wisdom is better than wealth.",
+          "fa": "دانایی بهتر از ثروته."
+        },
+        {
+          "id": "u95l3s2",
+          "rom": "Naadaani sakht-e.",
+          "en": "Ignorance is hard.",
+          "fa": "نادانی سخته."
+        },
+        {
+          "id": "u95l3s3",
+          "rom": "Aamukhtan khoob-e.",
+          "en": "Learning is good.",
+          "fa": "آموختن خوبه."
+        },
+        {
+          "id": "u95l3s4",
+          "rom": "Aamuzgaar-e man mehrabun-e.",
+          "en": "My teacher is kind.",
+          "fa": "آموزگار من مهربونه."
+        },
+        {
+          "id": "u95l3s5",
+          "rom": "Hushyaar baash.",
+          "en": "Stay sharp.",
+          "fa": "هوشیار باش."
+        }
+      ],
+      "contrasts": [
+        {
+          "prompt": "Say \"learning is good\".",
+          "right": "Aamukhtan khoob-e",
+          "wrong": "Aamukhtan bad-e",
+          "why": "Bad-e means bad."
+        }
+      ]
+    },
+    {
+      "id": "u95l4",
+      "title": "Be careful",
+      "intro": "Haste and care.",
+      "teach": [
+        "gaafel",
+        "ghaflat",
+        "khabardaar",
+        "mohtaat",
+        "shetaab",
+        "ajale"
+      ],
+      "sentences": [
+        {
+          "id": "u95l4s1",
+          "rom": "Gaafel nashow.",
+          "en": "Do not be careless.",
+          "fa": "غافل نشو."
+        },
+        {
+          "id": "u95l4s2",
+          "rom": "Ghaflat kardam.",
+          "en": "I was negligent.",
+          "fa": "غفلت کردم."
+        },
+        {
+          "id": "u95l4s3",
+          "rom": "Khabardaar baash.",
+          "en": "Be careful.",
+          "fa": "خبردار باش."
+        },
+        {
+          "id": "u95l4s4",
+          "rom": "Mohtaat ranandegi kon.",
+          "en": "Drive cautiously.",
+          "fa": "محتاط رانندگی کن."
+        },
+        {
+          "id": "u95l4s5",
+          "rom": "Aajele nakon.",
+          "en": "Do not rush.",
+          "fa": "عجله نکن."
+        }
+      ],
+      "contrasts": [
+        {
+          "prompt": "Say \"do not rush\".",
+          "right": "Ajale nakon",
+          "wrong": "Ajale kon",
+          "why": "Kon means do."
+        }
+      ]
+    },
+    {
+      "id": "u95l5",
+      "title": "Fruit and healing",
+      "intro": "What patience brings.",
+      "teach": [
+        "samar",
+        "zakhm",
+        "marham",
+        "tabib",
+        "dandaan",
+        "asiyaab",
+        "saakhtan"
+      ],
+      "sentences": [
+        {
+          "id": "u95l5s1",
+          "rom": "Sabr talkh ast, vali bar-e shirin daarad.",
+          "en": "Patience is bitter, but its fruit is sweet.",
+          "fa": "صبر تلخ است ولی بر شیرین دارد."
+        },
+        {
+          "id": "u95l5s2",
+          "rom": "Zakhm-e kohne.",
+          "en": "An old wound.",
+          "fa": "زخم کهنه."
+        },
+        {
+          "id": "u95l5s3",
+          "rom": "Marham-e khoobi-e.",
+          "en": "It is a good ointment.",
+          "fa": "مرهم خوبیه."
+        },
+        {
+          "id": "u95l5s4",
+          "rom": "Tabib-e mehrabun.",
+          "en": "A kind doctor.",
+          "fa": "طبیب مهربون."
+        },
+        {
+          "id": "u95l5s5",
+          "rom": "Asiyaab-e sabr.",
+          "en": "The mill of patience.",
+          "fa": "آسیاب صبر."
+        }
+      ],
+      "contrasts": [
+        {
+          "prompt": "Say \"a kind doctor\".",
+          "right": "Tabib-e mehrabun",
+          "wrong": "Tabib-e naamehrabun",
+          "why": "Naa means not."
+        }
+      ]
+    }
+  ],
+  "dialogues": [
+    {
+      "id": "rp-wise-patience",
+      "title": "A saying about patience",
+      "scene": "Your mother-in-law says a saying when you are impatient.",
+      "level": "u95l5",
+      "nodes": [
+        {
+          "id": "start",
+          "t": "narr",
+          "text": "You are waiting for something to arrive.",
+          "next": "h1"
+        },
+        {
+          "id": "h1",
+          "t": "host",
+          "rom": "Sabr talkh ast, vali bar-e shirin daarad.",
+          "en": "Patience is bitter, but its fruit is sweet.",
+          "fa": "صبر تلخ است ولی بر شیرین دارد.",
+          "next": "c1"
+        },
+        {
+          "id": "c1",
+          "t": "choose",
+          "prompt": "Respond.",
+          "options": [
+            {
+              "rom": "Dorost migin. Taaghat daaram, motashakkeram.",
+              "grade": "best",
+              "say": "Right. Gracious."
+            },
+            {
+              "rom": "Man shetaab daaram, ajale daaram!",
+              "grade": "bad",
+              "say": "That ignores her gentle advice."
+            },
+            {
+              "rom": "Aare.",
+              "grade": "ok",
+              "say": "Short but fine."
+            }
+          ],
+          "next": "h2"
+        },
+        {
+          "id": "h2",
+          "t": "host",
+          "rom": "Aajele nakon, aziz-e man.",
+          "en": "Do not rush, my dear.",
+          "fa": "عجله نکن، عزیز من.",
+          "next": "t1"
+        },
+        {
+          "id": "t1",
+          "t": "type",
+          "prompt": "Say \"do not rush\".",
+          "target": "Aajele nakon.",
+          "accept": [
+            "Ajale nakon",
+            "Aajele nemikonam"
+          ],
+          "en": "Do not rush.",
+          "fa": "عجله نکن.",
+          "faAccept": [
+            "عجله نکن"
+          ],
+          "next": "end"
+        },
+        {
+          "id": "end",
+          "t": "end",
+          "text": "She smiles and pours you tea."
+        }
+      ]
+    },
+    {
+      "id": "rp-wise-learn",
+      "title": "Praising a teacher",
+      "scene": "A cousin tells you about her teacher.",
+      "level": "u95l3",
+      "nodes": [
+        {
+          "id": "start",
+          "t": "narr",
+          "text": "She shows you a school photo.",
+          "next": "h1"
+        },
+        {
+          "id": "h1",
+          "t": "host",
+          "rom": "Aamuzgaar-e man daanaa-st.",
+          "en": "My teacher is wise.",
+          "fa": "آموزگار من داناست.",
+          "next": "c1"
+        },
+        {
+          "id": "c1",
+          "t": "choose",
+          "prompt": "Compliment.",
+          "options": [
+            {
+              "rom": "Daanaayi behtar az servat-e. Aamukhtan ghashang-e.",
+              "grade": "best",
+              "say": "Right. A fitting reply."
+            },
+            {
+              "rom": "Naadaani behtar-e!",
+              "grade": "bad",
+              "say": "Rude, and disrespects learning."
+            },
+            {
+              "rom": "Khoob.",
+              "grade": "ok",
+              "say": "Brief."
+            }
+          ],
+          "next": "h2"
+        },
+        {
+          "id": "h2",
+          "t": "host",
+          "rom": "Shaagerd-e hushyaari hastam.",
+          "en": "I am a sharp pupil.",
+          "fa": "شاگرد هوشیاری هستم.",
+          "next": "t1"
+        },
+        {
+          "id": "t1",
+          "t": "type",
+          "prompt": "Say \"stay sharp\".",
+          "target": "Hushyaar baash.",
+          "accept": [
+            "Hushyaar baashi",
+            "Hushyaar baash, aziz"
+          ],
+          "en": "Stay sharp.",
+          "fa": "هوشیار باش.",
+          "faAccept": [
+            "هوشیار باش"
+          ],
+          "next": "end"
+        },
+        {
+          "id": "end",
+          "t": "end",
+          "text": "She smiles proudly."
+        }
+      ]
+    }
+  ]
+}

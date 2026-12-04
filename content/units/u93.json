@@ -1,0 +1,605 @@
+{
+  "id": "u93",
+  "title": "Idioms from the body",
+  "blurb": "Heart, head, hand and tongue: the compound words and phrases Farsi builds from the body.",
+  "review": true,
+  "grammar": [
+    {
+      "id": "g-idiom-compound",
+      "title": "Body compounds",
+      "body": "Farsi builds adjectives from a body part plus a word: *del* (heart) gives *del-sard* (discouraged), *del-garm* (encouraged). *Khoon* (blood) gives *khoon-garm* (friendly) and *khoon-sard* (calm)."
+    },
+    {
+      "id": "g-idiom-literal",
+      "title": "Idioms are not literal",
+      "body": "An idiom means what speakers use it for, not what the words say. *Sar-be-hava* is not \"head to the air\"; it is absent-minded. Learn each as one block."
+    }
+  ],
+  "items": {
+    "del-sard": {
+      "rom": "del-sard",
+      "en": "discouraged",
+      "fa": "دلسرد"
+    },
+    "del-garm": {
+      "rom": "del-garm",
+      "en": "encouraged",
+      "fa": "دلگرم"
+    },
+    "del-neshin": {
+      "rom": "del-neshin",
+      "en": "pleasant, heartfelt",
+      "fa": "دلنشین"
+    },
+    "del-pazir": {
+      "rom": "del-pazir",
+      "en": "pleasing",
+      "fa": "دل‌پذیر"
+    },
+    "del-bastan": {
+      "rom": "del-bastan",
+      "en": "to become attached",
+      "fa": "دل‌بستن"
+    },
+    "del-baakhtan": {
+      "rom": "del-baakhtan",
+      "en": "to fall in love",
+      "fa": "دل‌باختن"
+    },
+    "del-kandan": {
+      "rom": "del-kandan",
+      "en": "to let go",
+      "fa": "دل‌کندن"
+    },
+    "sar-be-hava": {
+      "rom": "sar-be-hava",
+      "en": "absent-minded",
+      "fa": "سربه‌هوا"
+    },
+    "sar-be-zir": {
+      "rom": "sar-be-zir",
+      "en": "quiet, modest",
+      "fa": "سربه‌زیر"
+    },
+    "cheshm-be-raah": {
+      "rom": "cheshm-be-raah",
+      "en": "waiting eagerly",
+      "fa": "چشم‌به‌راه"
+    },
+    "goosh-be-zang": {
+      "rom": "goosh-be-zang",
+      "en": "alert, on call",
+      "fa": "گوش‌به‌زنگ"
+    },
+    "cheshmet-roshan": {
+      "rom": "cheshmet-roshan",
+      "en": "congratulations",
+      "fa": "چشمت‌روشن"
+    },
+    "khaak-bar-sar": {
+      "rom": "khaak-bar-sar",
+      "en": "oh dear (alas)",
+      "fa": "خاک‌بر‌سر"
+    },
+    "zabaan-daraaz": {
+      "rom": "zabaan-daraaz",
+      "en": "sharp-tongued",
+      "fa": "زبان‌دراز"
+    },
+    "khoon-garm": {
+      "rom": "khoon-garm",
+      "en": "friendly, warm",
+      "fa": "خونگرم"
+    },
+    "khoon-sard": {
+      "rom": "khoon-sard",
+      "en": "calm, cool-headed",
+      "fa": "خونسرد"
+    },
+    "sang-del": {
+      "rom": "sang-del",
+      "en": "hard-hearted",
+      "fa": "سنگدل"
+    },
+    "narm-del": {
+      "rom": "narm-del",
+      "en": "soft-hearted",
+      "fa": "نرم‌دل"
+    },
+    "ghalb-paak": {
+      "rom": "ghalb-paak",
+      "en": "pure-hearted",
+      "fa": "قلب‌پاک"
+    },
+    "tang-dast": {
+      "rom": "tang-dast",
+      "en": "poor, hard up",
+      "fa": "تنگدست"
+    },
+    "dast-baaz": {
+      "rom": "dast-baaz",
+      "en": "generous",
+      "fa": "دست‌باز"
+    },
+    "dast-e-kam": {
+      "rom": "dast-e-kam",
+      "en": "at least",
+      "fa": "دست‌کم"
+    },
+    "dast-paache": {
+      "rom": "dast-paache",
+      "en": "flustered",
+      "fa": "دستپاچه"
+    },
+    "dast-gir": {
+      "rom": "dast-gir",
+      "en": "helping, rescuing",
+      "fa": "دستگیر"
+    },
+    "dast-yaar": {
+      "rom": "dast-yaar",
+      "en": "assistant",
+      "fa": "دستیار"
+    },
+    "dast-band": {
+      "rom": "dast-band",
+      "en": "bracelet, handcuff",
+      "fa": "دستبند"
+    },
+    "paa-berahne": {
+      "rom": "paa-berahne",
+      "en": "barefoot",
+      "fa": "پابرهنه"
+    },
+    "dar-be-dar": {
+      "rom": "dar-be-dar",
+      "en": "wandering, homeless",
+      "fa": "دربدر"
+    },
+    "ruzgaar": {
+      "rom": "ruzgaar",
+      "en": "times, fate",
+      "fa": "روزگار"
+    },
+    "bad-bakht": {
+      "rom": "bad-bakht",
+      "en": "unlucky, wretched",
+      "fa": "بدبخت"
+    },
+    "roo-sefid": {
+      "rom": "roo-sefid",
+      "en": "honoured, proud",
+      "fa": "روسفید"
+    },
+    "rooye-siyaah": {
+      "rom": "rooye-siyaah",
+      "en": "disgraced",
+      "fa": "روسیاه"
+    },
+    "sar-shab": {
+      "rom": "sar-shab",
+      "en": "early evening",
+      "fa": "سرشب"
+    }
+  },
+  "lessons": [
+    {
+      "id": "u93l1",
+      "title": "The heart",
+      "intro": "Compounds with del.",
+      "teach": [
+        "del-sard",
+        "del-garm",
+        "del-neshin",
+        "del-pazir",
+        "del-bastan",
+        "del-baakhtan",
+        "del-kandan"
+      ],
+      "sentences": [
+        {
+          "id": "u93l1s1",
+          "rom": "Del-garm shodam.",
+          "en": "I was encouraged.",
+          "fa": "دلگرم شدم."
+        },
+        {
+          "id": "u93l1s2",
+          "rom": "Del-sard nashin.",
+          "en": "Do not be discouraged.",
+          "fa": "دلسرد نشین."
+        },
+        {
+          "id": "u93l1s3",
+          "rom": "Harf-e del-neshini bood.",
+          "en": "It was a pleasant thing to say.",
+          "fa": "حرف دلنشینی بود."
+        },
+        {
+          "id": "u93l1s4",
+          "rom": "Be un del-bast.",
+          "en": "He became attached to her.",
+          "fa": "به اون دل بست."
+        },
+        {
+          "id": "u93l1s5",
+          "rom": "Del-kandan sakht-e.",
+          "en": "Letting go is hard.",
+          "fa": "دل کندن سخته."
+        }
+      ],
+      "contrasts": [
+        {
+          "prompt": "Say \"do not be discouraged\".",
+          "right": "Del-sard nashin",
+          "wrong": "Del-garm nashin",
+          "why": "Del-garm means encouraged."
+        }
+      ]
+    },
+    {
+      "id": "u93l2",
+      "title": "Head, eye and ear",
+      "intro": "Compounds with sar, cheshm and goosh.",
+      "teach": [
+        "sar-be-hava",
+        "sar-be-zir",
+        "cheshm-be-raah",
+        "goosh-be-zang",
+        "cheshmet-roshan",
+        "khaak-bar-sar"
+      ],
+      "sentences": [
+        {
+          "id": "u93l2s1",
+          "rom": "Un sar-be-hava-st.",
+          "en": "He is absent-minded.",
+          "fa": "اون سربه‌هواست."
+        },
+        {
+          "id": "u93l2s2",
+          "rom": "Un sar-be-zir-e.",
+          "en": "He is quiet and modest.",
+          "fa": "اون سربه‌زیره."
+        },
+        {
+          "id": "u93l2s3",
+          "rom": "Cheshm-be-raah-et hastam.",
+          "en": "I am waiting for you.",
+          "fa": "چشم‌به‌راهت هستم."
+        },
+        {
+          "id": "u93l2s4",
+          "rom": "Goosh-be-zang baash.",
+          "en": "Stay on call.",
+          "fa": "گوش‌به‌زنگ باش."
+        },
+        {
+          "id": "u93l2s5",
+          "rom": "Cheshmet-roshan!",
+          "en": "Congratulations!",
+          "fa": "چشمت‌روشن!"
+        }
+      ],
+      "contrasts": [
+        {
+          "prompt": "Say \"congratulations\".",
+          "right": "Cheshmet-roshan",
+          "wrong": "Cheshmet-siyaah",
+          "why": "Siyaah means black."
+        }
+      ]
+    },
+    {
+      "id": "u93l3",
+      "title": "Tongue and blood",
+      "intro": "Describing temperament.",
+      "teach": [
+        "zabaan-daraaz",
+        "khoon-garm",
+        "khoon-sard",
+        "sang-del",
+        "narm-del",
+        "ghalb-paak",
+        "tang-dast"
+      ],
+      "sentences": [
+        {
+          "id": "u93l3s1",
+          "rom": "Zabaan-daraaz-e.",
+          "en": "He is sharp-tongued.",
+          "fa": "زبان‌درازه."
+        },
+        {
+          "id": "u93l3s2",
+          "rom": "Khoon-garm-e.",
+          "en": "He is warm.",
+          "fa": "خونگرمه."
+        },
+        {
+          "id": "u93l3s3",
+          "rom": "Khoon-sard baash.",
+          "en": "Stay calm.",
+          "fa": "خونسرد باش."
+        },
+        {
+          "id": "u93l3s4",
+          "rom": "Narm-del-e.",
+          "en": "He is soft-hearted.",
+          "fa": "نرم‌دله."
+        },
+        {
+          "id": "u93l3s5",
+          "rom": "Tang-dast-e.",
+          "en": "He is hard up.",
+          "fa": "تنگدسته."
+        }
+      ],
+      "contrasts": [
+        {
+          "prompt": "Say \"stay calm\".",
+          "right": "Khoon-sard baash",
+          "wrong": "Khoon-garm baash",
+          "why": "Khoon-garm means friendly."
+        }
+      ]
+    },
+    {
+      "id": "u93l4",
+      "title": "Hands and feet",
+      "intro": "Compounds with dast and paa.",
+      "teach": [
+        "dast-baaz",
+        "dast-e-kam",
+        "dast-paache",
+        "dast-gir",
+        "dast-yaar",
+        "dast-band",
+        "paa-berahne"
+      ],
+      "sentences": [
+        {
+          "id": "u93l4s1",
+          "rom": "Dast-baaz-e.",
+          "en": "He is generous.",
+          "fa": "دست‌بازه."
+        },
+        {
+          "id": "u93l4s2",
+          "rom": "Dast-e-kam yek saa'at.",
+          "en": "At least an hour.",
+          "fa": "دست‌کم یک ساعت."
+        },
+        {
+          "id": "u93l4s3",
+          "rom": "Dast-paache shodam.",
+          "en": "I got flustered.",
+          "fa": "دستپاچه شدم."
+        },
+        {
+          "id": "u93l4s4",
+          "rom": "Dast-yaar daari?",
+          "en": "Do you have an assistant?",
+          "fa": "دستیار داری؟"
+        },
+        {
+          "id": "u93l4s5",
+          "rom": "Paa-berahne raft.",
+          "en": "He went barefoot.",
+          "fa": "پابرهنه رفت."
+        }
+      ],
+      "contrasts": [
+        {
+          "prompt": "Say \"he is generous\".",
+          "right": "Dast-baaz-e",
+          "wrong": "Dast-paache-e",
+          "why": "Dast-paache means flustered."
+        }
+      ]
+    },
+    {
+      "id": "u93l5",
+      "title": "Fortune and times",
+      "intro": "Luck and the way of the world.",
+      "teach": [
+        "dar-be-dar",
+        "ruzgaar",
+        "bad-bakht",
+        "roo-sefid",
+        "rooye-siyaah",
+        "sar-shab"
+      ],
+      "sentences": [
+        {
+          "id": "u93l5s1",
+          "rom": "Dar-be-dar shod.",
+          "en": "He wandered homeless.",
+          "fa": "دربدر شد."
+        },
+        {
+          "id": "u93l5s2",
+          "rom": "Ruzgaar-e sakhti-e.",
+          "en": "Times are hard.",
+          "fa": "روزگار سختیه."
+        },
+        {
+          "id": "u93l5s3",
+          "rom": "Bad-bakht-e.",
+          "en": "He is wretched.",
+          "fa": "بدبخته."
+        },
+        {
+          "id": "u93l5s4",
+          "rom": "Roo-sefid shodi.",
+          "en": "You came out honoured.",
+          "fa": "روسفید شدی."
+        },
+        {
+          "id": "u93l5s5",
+          "rom": "Sar-shab miyaam.",
+          "en": "I am coming in the early evening.",
+          "fa": "سرشب میام."
+        }
+      ],
+      "contrasts": [
+        {
+          "prompt": "Say \"times are hard\".",
+          "right": "Ruzgaar sakht-e",
+          "wrong": "Ruzgaar khoob-e",
+          "why": "Khoob means good."
+        }
+      ]
+    }
+  ],
+  "dialogues": [
+    {
+      "id": "rp-idiom-heart",
+      "title": "Cheering up a friend",
+      "scene": "A friend has been discouraged after a setback.",
+      "level": "u93l1",
+      "nodes": [
+        {
+          "id": "start",
+          "t": "narr",
+          "text": "She sighs over the tea.",
+          "next": "h1"
+        },
+        {
+          "id": "h1",
+          "t": "host",
+          "rom": "Del-sard shodam. Hamash sakht-e.",
+          "en": "I am discouraged. It is all hard.",
+          "fa": "دلسرد شدم. همش سخته.",
+          "next": "c1"
+        },
+        {
+          "id": "c1",
+          "t": "choose",
+          "prompt": "Encourage her.",
+          "options": [
+            {
+              "rom": "Del-sard nashoo. Man baahaat hastam, del-garm baash.",
+              "grade": "best",
+              "say": "Right. Warm and steady."
+            },
+            {
+              "rom": "Bad-bakht-i, che kaari mishe kard!",
+              "grade": "bad",
+              "say": "Calling her wretched hurts."
+            },
+            {
+              "rom": "Hmm.",
+              "grade": "ok",
+              "say": "Not enough."
+            }
+          ],
+          "next": "h2"
+        },
+        {
+          "id": "h2",
+          "t": "host",
+          "rom": "Mersi, khoon-garm-i.",
+          "en": "Thanks, you are warm.",
+          "fa": "مرسی، خونگرمی.",
+          "next": "t1"
+        },
+        {
+          "id": "t1",
+          "t": "type",
+          "prompt": "Say \"congratulations\".",
+          "target": "Cheshmet-roshan!",
+          "accept": [
+            "Cheshmet roshan",
+            "Cheshmet-roshan, aziz"
+          ],
+          "en": "Congratulations!",
+          "fa": "چشمت‌روشن!",
+          "faAccept": [
+            "چشمت‌روشن"
+          ],
+          "next": "end"
+        },
+        {
+          "id": "end",
+          "t": "end",
+          "text": "She smiles for the first time."
+        }
+      ]
+    },
+    {
+      "id": "rp-idiom-temper",
+      "title": "Describing people",
+      "scene": "Two relatives are described to you before a visit.",
+      "level": "u93l3",
+      "nodes": [
+        {
+          "id": "start",
+          "t": "narr",
+          "text": "Your sister-in-law is briefing you.",
+          "next": "h1"
+        },
+        {
+          "id": "h1",
+          "t": "host",
+          "rom": "Amoo zabaan-daraaz-e, vali narm-del-e.",
+          "en": "Uncle is sharp-tongued but soft-hearted.",
+          "fa": "عمو زبان‌درازه، ولی نرم‌دله.",
+          "next": "c1"
+        },
+        {
+          "id": "c1",
+          "t": "choose",
+          "prompt": "Respond.",
+          "options": [
+            {
+              "rom": "Khoon-sard misham. Khoon-garm hastan, na?",
+              "grade": "best",
+              "say": "Right. Calm and open."
+            },
+            {
+              "rom": "Sang-del-e, nemiram!",
+              "grade": "bad",
+              "say": "Judging him before you meet him."
+            },
+            {
+              "rom": "Mohem nist.",
+              "grade": "ok",
+              "say": "A little cold."
+            }
+          ],
+          "next": "h2"
+        },
+        {
+          "id": "h2",
+          "t": "host",
+          "rom": "Aare, dast-baaz-e ham hast.",
+          "en": "Yes, and he is generous too.",
+          "fa": "آره، دست‌بازه هم هست.",
+          "next": "t1"
+        },
+        {
+          "id": "t1",
+          "t": "type",
+          "prompt": "Say \"I got flustered\".",
+          "target": "Dast-paache shodam.",
+          "accept": [
+            "Man dast-paache shodam",
+            "Dast-paache misham"
+          ],
+          "en": "I got flustered.",
+          "fa": "دستپاچه شدم.",
+          "faAccept": [
+            "دستپاچه شدم"
+          ],
+          "next": "end"
+        },
+        {
+          "id": "end",
+          "t": "end",
+          "text": "You feel ready for the visit."
+        }
+      ]
+    }
+  ]
+}
