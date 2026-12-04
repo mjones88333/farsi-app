@@ -1,0 +1,206 @@
+{
+  "id": "u77",
+  "title": "Luck, superstition and legends",
+  "blurb": "Omens and the evil eye, magic and charms, legendary creatures, spirits and angels, and dreams and fears.",
+  "review": true,
+  "grammar": [
+    {
+      "id": "g-luck-eye",
+      "title": "Warding off the evil eye",
+      "body": "After praising something, many people add *Chesh-m nakhore* or *Mashallah* so the praise does not bring bad luck: *Che ghashang! Mashaallaah!* Burning wild rue (*esfand*) is another habit, especially at gatherings.\n\nThis is a custom to be polite about, not argue with."
+    },
+    {
+      "id": "g-luck-ke",
+      "title": "People say: *migan ke...*",
+      "body": "To report a belief use *migan ke* (they say that): *Migan ke in bad-shogun-e* (they say this is bad luck). To doubt it: *Man baavar nadaaram* (I do not believe it)."
+    }
+  ],
+  "items": {
+    "cheshmzakhm": { "rom": "cheshmzakhm", "en": "evil eye", "fa": "چشم‌زخم" },
+    "shogun": { "rom": "shogun", "en": "good omen", "fa": "شگون" },
+    "badshogun": { "rom": "badshogun", "en": "bad omen", "fa": "بدشگون" },
+    "khoshghadam": { "rom": "khoshghadam", "en": "bringing good luck", "fa": "خوش‌قدم" },
+    "nahs": { "rom": "nahs", "en": "unlucky", "fa": "نحس" },
+    "taabir": { "rom": "taabir", "en": "interpretation (of a dream)", "fa": "تعبیر" },
+    "falgir": { "rom": "falgir", "en": "fortune teller", "fa": "فالگیر" },
+
+    "jaadoo": { "rom": "jaadoo", "en": "magic", "fa": "جادو" },
+    "jaadoogar": { "rom": "jaadoogar", "en": "magician, sorcerer", "fa": "جادوگر" },
+    "tilism": { "rom": "tilism", "en": "talisman, spell", "fa": "طلسم" },
+    "doaanevis": { "rom": "doaanevis", "en": "writer of prayer charms", "fa": "دعانویس" },
+    "tavassol": { "rom": "tavassol", "en": "plea to a saint", "fa": "توسل" },
+    "khorafaat": { "rom": "khorafaat", "en": "superstition", "fa": "خرافات" },
+    "tavahom": { "rom": "tavahom", "en": "delusion, imagination", "fa": "توهم" },
+
+    "ostoore": { "rom": "ostoore", "en": "myth", "fa": "اسطوره" },
+    "dev": { "rom": "dev", "en": "demon, giant", "fa": "دیو" },
+    "azhdahaa": { "rom": "azhdahaa", "en": "dragon", "fa": "اژدها" },
+    "parri": { "rom": "parri", "en": "fairy", "fa": "پری" },
+    "homaa": { "rom": "homaa", "en": "Huma (mythic bird)", "fa": "هما" },
+    "jen": { "rom": "jen", "en": "jinn", "fa": "جن" },
+    "shaytaan": { "rom": "shaytaan", "en": "devil, rascal", "fa": "شیطان" },
+
+    "farshte": { "rom": "farshte", "en": "angel", "fa": "فرشته" },
+    "shayaatin": { "rom": "shayaatin", "en": "devils", "fa": "شیاطین" },
+    "aatashgaah": { "rom": "aatashgaah", "en": "fire temple", "fa": "آتشگاه" },
+    "mannat": { "rom": "mannat", "en": "vow", "fa": "منت" },
+    "taavil": { "rom": "taavil", "en": "interpretation", "fa": "تأویل" },
+
+    "kaaboos": { "rom": "kaaboos", "en": "nightmare", "fa": "کابوس" },
+    "rooh": { "rom": "rooh", "en": "spirit, soul", "fa": "روح" },
+    "shabah": { "rom": "shabah", "en": "ghost", "fa": "شبح" },
+    "tarsnaak": { "rom": "tarsnaak", "en": "scary", "fa": "ترسناک" },
+    "vahshat": { "rom": "vahshat", "en": "terror, panic", "fa": "وحشت" },
+    "raaz": { "rom": "raaz", "en": "secret", "fa": "راز" }
+  },
+  "lessons": [
+    {
+      "id": "u77l1",
+      "title": "Omens and luck",
+      "intro": "Good and bad signs, and being well-omened.",
+      "teach": ["cheshmzakhm", "shogun", "badshogun", "khoshghadam", "nahs", "taabir", "falgir"],
+      "sentences": [
+        { "id": "u77l1s1", "rom": "Migan in badshogun-e.", "en": "They say this is bad luck.", "fa": "میگن این بدشگونه." },
+        { "id": "u77l1s2", "rom": "To khoshghadam-i.", "en": "You bring good luck.", "fa": "تو خوش‌قدمی." },
+        { "id": "u77l1s3", "rom": "Taabir-e in khaab chi-e?", "en": "What does this dream mean?", "fa": "تعبیر این خواب چیه؟" },
+        { "id": "u77l1s4", "rom": "Cheshmzakhm nakhore.", "en": "May it not get the evil eye.", "fa": "چشم‌زخم نخوره." }
+      ],
+      "contrasts": [
+        { "prompt": "Say \"you bring good luck\".", "right": "To khoshghadam-i", "wrong": "To nahs-i", "why": "Nahs means unlucky." }
+      ]
+    },
+    {
+      "id": "u77l2",
+      "title": "Magic and charms",
+      "intro": "Charms, spells and what people believe.",
+      "teach": ["jaadoo", "jaadoogar", "tilism", "doaanevis", "tavassol", "khorafaat", "tavahom"],
+      "sentences": [
+        { "id": "u77l2s1", "rom": "Be jaadoo baavar nadaaram.", "en": "I do not believe in magic.", "fa": "به جادو باور ندارم." },
+        { "id": "u77l2s2", "rom": "In khorafaat-e.", "en": "This is superstition.", "fa": "این خرافاته." },
+        { "id": "u77l2s3", "rom": "Maadar-bozorgam doaanevis raft.", "en": "My grandmother went to a charm writer.", "fa": "مادربزرگم دعانویس رفت." },
+        { "id": "u77l2s4", "rom": "Tavahom nazan.", "en": "Do not imagine things.", "fa": "توهم نزن." }
+      ],
+      "contrasts": [
+        { "prompt": "Say \"I do not believe in magic\".", "right": "Be jaadoo baavar nadaaram", "wrong": "Be jaadoo baavar daaram", "why": "Daaram means I do believe." }
+      ]
+    },
+    {
+      "id": "u77l3",
+      "title": "Legendary creatures",
+      "intro": "Giants, dragons, fairies and the bird of fortune.",
+      "teach": ["ostoore", "dev", "azhdahaa", "parri", "homaa", "jen", "shaytaan"],
+      "sentences": [
+        { "id": "u77l3s1", "rom": "In ostoore-ye ghadimi-e.", "en": "This is an old myth.", "fa": "این اسطوره قدیمیه." },
+        { "id": "u77l3s2", "rom": "Rostam azhdahaa ro koosht.", "en": "Rostam killed the dragon.", "fa": "رستم اژدها رو کشت." },
+        { "id": "u77l3s3", "rom": "Parri kheyli ghashang bood.", "en": "The fairy was very beautiful.", "fa": "پری خیلی قشنگ بود." },
+        { "id": "u77l3s4", "rom": "Bachche-haa shaytoon-an.", "en": "The children are little rascals.", "fa": "بچه‌ها شیطونن." }
+      ],
+      "contrasts": [
+        { "prompt": "Say \"this is an old myth\".", "right": "In ostoore ghadimi-e", "wrong": "In ostoore jadid-e", "why": "Jadid means new." }
+      ]
+    },
+    {
+      "id": "u77l4",
+      "title": "Angels and temples",
+      "intro": "Good and evil spirits, and an old fire temple.",
+      "teach": ["farshte", "shayaatin", "aatashgaah", "mannat", "taavil"],
+      "sentences": [
+        { "id": "u77l4s1", "rom": "Farshte-haa negahbaan-e maa-an.", "en": "Angels are our guardians.", "fa": "فرشته‌ها نگهبان ما هستن." },
+        { "id": "u77l4s2", "rom": "Aatashgaah-e Yazd ro didam.", "en": "I saw the fire temple of Yazd.", "fa": "آتشگاه یزد رو دیدم." },
+        { "id": "u77l4s3", "rom": "Mannat kardam.", "en": "I made a vow.", "fa": "منت کردم." }
+      ],
+      "contrasts": [
+        { "prompt": "Say \"I made a vow\".", "right": "Mannat kardam", "wrong": "Mannat khordam", "why": "Khordam means I ate." }
+      ]
+    },
+    {
+      "id": "u77l5",
+      "title": "Dreams and fear",
+      "intro": "Nightmares and things that go bump.",
+      "teach": ["kaaboos", "rooh", "shabah", "tarsnaak", "vahshat", "raaz"],
+      "sentences": [
+        { "id": "u77l5s1", "rom": "Kaaboos didam.", "en": "I had a nightmare.", "fa": "کابوس دیدم." },
+        { "id": "u77l5s2", "rom": "In film tarsnaak-e.", "en": "This film is scary.", "fa": "این فیلم ترسناکه." },
+        { "id": "u77l5s3", "rom": "Vahshat kardam.", "en": "I panicked.", "fa": "وحشت کردم." },
+        { "id": "u77l5s4", "rom": "Yek raaz daaram.", "en": "I have a secret.", "fa": "یه راز دارم." }
+      ],
+      "contrasts": [
+        { "prompt": "Say \"I had a nightmare\".", "right": "Kaaboos didam", "wrong": "Kaaboos khordam", "why": "Khordam means I ate. Dreams are seen: didan." }
+      ]
+    }
+  ],
+  "dialogues": [
+    {
+      "id": "rp-evil-eye",
+      "title": "Praise with a blessing",
+      "scene": "You admire a baby and add the protective words.",
+      "level": "u77l1",
+      "nodes": [
+        { "id": "start", "t": "narr", "text": "A cousin shows you her baby.", "next": "h1" },
+        { "id": "h1", "t": "host", "rom": "Bebin, che ghashang-e!", "en": "Look, how beautiful!", "fa": "ببین، چه قشنگه!", "next": "c1" },
+        { "id": "c1", "t": "choose", "prompt": "Say it well.", "options": [
+          { "rom": "Mashaallaah! Cheshmzakhm nakhore.", "grade": "best", "say": "Right. Mashallah! May he not get the evil eye." },
+          { "rom": "Nahs-e.", "grade": "bad", "say": "That says he is unlucky, a horrible thing to say." },
+          { "rom": "Aare.", "grade": "ok", "say": "Fine but add the protective word." }
+        ], "next": "h2" },
+        { "id": "h2", "t": "host", "rom": "Mersi! To khoshghadam-i.", "en": "Thanks! You bring good luck.", "fa": "مرسی! تو خوش‌قدمی.", "next": "t1" },
+        { "id": "t1", "t": "type", "prompt": "Say it is nothing.", "target": "Ghaabel nadaare.", "accept": ["Ghaabel nadaare", "Ghaabel-e nadaare"], "en": "It is nothing.", "fa": "قابل نداره.", "faAccept": ["قابل ندارد"], "next": "end" },
+        { "id": "end", "t": "end", "text": "She hands you the baby." }
+      ]
+    },
+    {
+      "id": "rp-dream-talk",
+      "title": "A strange dream",
+      "scene": "A grandmother has had a nightmare.",
+      "level": "u77l5",
+      "nodes": [
+        { "id": "start", "t": "narr", "text": "Your wife's grandmother looks worried.", "next": "h1" },
+        { "id": "h1", "t": "host", "rom": "Kaaboos didam. Kheyli vahshat kardam.", "en": "I had a nightmare. I panicked a lot.", "fa": "کابوس دیدم. خیلی وحشت کردم.", "next": "c1" },
+        { "id": "c1", "t": "choose", "prompt": "Comfort her.", "options": [
+          { "rom": "Negaraan nabaash, faghat khaab bood.", "grade": "best", "say": "Right. Do not worry, it was only a dream." },
+          { "rom": "Shabah did-i!", "grade": "bad", "say": "That says you saw a ghost, which frightens her." },
+          { "rom": "Aare.", "grade": "ok", "say": "Fine but flat." }
+        ], "next": "h2" },
+        { "id": "h2", "t": "host", "rom": "Taabir-e in khaab chi-e?", "en": "What does this dream mean?", "fa": "تعبیر این خواب چیه؟", "next": "t1" },
+        { "id": "t1", "t": "type", "prompt": "Say you do not know.", "target": "Nemidoonam.", "accept": ["Nemidoonam", "Man nemidoonam"], "en": "I do not know.", "fa": "نمیدونم.", "faAccept": ["نمی‌دانم", "من نمیدونم"], "next": "end" },
+        { "id": "end", "t": "end", "text": "She laughs and pats your hand." }
+      ]
+    },
+    {
+      "id": "rp-legend-tale",
+      "title": "An old legend",
+      "scene": "A grandfather tells a story about a dragon.",
+      "level": "u77l3",
+      "nodes": [
+        { "id": "start", "t": "narr", "text": "Your grandfather-in-law settles into his chair.", "next": "h1" },
+        { "id": "h1", "t": "host", "rom": "In ostoore-ye ghadimi-e. Rostam azhdahaa ro koosht.", "en": "This is an old myth. Rostam killed the dragon.", "fa": "این اسطوره قدیمیه. رستم اژدها رو کشت.", "next": "c1" },
+        { "id": "c1", "t": "choose", "prompt": "React.", "options": [
+          { "rom": "Waaay! Behtar-e baghiyash ro begi.", "grade": "best", "say": "Right. Wow! Please tell the rest." },
+          { "rom": "Khorafaat-e.", "grade": "bad", "say": "That calls his story nonsense." },
+          { "rom": "Aare.", "grade": "ok", "say": "Fine but flat." }
+        ], "next": "h2" },
+        { "id": "h2", "t": "host", "rom": "Parri ham bood. Kheyli ghashang bood.", "en": "There was a fairy too. She was very beautiful.", "fa": "پری هم بود. خیلی قشنگ بود.", "next": "t1" },
+        { "id": "t1", "t": "type", "prompt": "Say it is a lovely story.", "target": "Ghesse-ye ghashangi-e.", "accept": ["Ghesse-ye ghashangi-e", "Ghesse ghashangi-e"], "en": "It is a lovely story.", "fa": "قصه قشنگیه.", "faAccept": ["قصه قشنگی است"], "next": "end" },
+        { "id": "end", "t": "end", "text": "He grins and continues." }
+      ]
+    },
+    {
+      "id": "rp-superstition-chat",
+      "title": "Do you believe it?",
+      "scene": "A cousin asks what you think of superstitions.",
+      "level": "u77l2",
+      "nodes": [
+        { "id": "start", "t": "narr", "text": "A cousin brings out an old charm.", "next": "h1" },
+        { "id": "h1", "t": "host", "rom": "In tilism-e. Be jaadoo baavar daari?", "en": "This is a charm. Do you believe in magic?", "fa": "این طلسمه. به جادو باور داری؟", "next": "c1" },
+        { "id": "c1", "t": "choose", "prompt": "Answer politely.", "options": [
+          { "rom": "Nemidoonam, vali ghashang-e.", "grade": "best", "say": "Right. I do not know, but it is lovely." },
+          { "rom": "Khorafaat-e!", "grade": "bad", "say": "Too blunt, and it insults his belief." },
+          { "rom": "Aare.", "grade": "ok", "say": "Fine, but it commits you." }
+        ], "next": "h2" },
+        { "id": "h2", "t": "host", "rom": "Maadar-bozorgam bahsh baavar daare.", "en": "My grandmother believes in it.", "fa": "مادربزرگم بهش باور داره.", "next": "t1" },
+        { "id": "t1", "t": "type", "prompt": "Say you respect it.", "target": "Ehteraam daaram.", "accept": ["Ehteraam daaram", "Ehteraam mizaaram"], "en": "I respect it.", "fa": "احترام دارم.", "faAccept": ["احترام دارم"], "next": "end" },
+        { "id": "end", "t": "end", "text": "He smiles and puts the charm away." }
+      ]
+    }
+  ]
+}
