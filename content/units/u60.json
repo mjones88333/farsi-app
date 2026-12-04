@@ -1,0 +1,123 @@
+{
+  "id": "u60",
+  "title": "Checkpoint 5: a day in the city",
+  "blurb": "Units 41 to 59 in one go. A 30-question check, then a long scene about moving into a flat and a quick one about helping a relative, with no hints.",
+  "checkpointUnit": true,
+  "review": true,
+  "grammar": [],
+  "items": {},
+  "lessons": [
+    {
+      "id": "u60check",
+      "title": "Checkpoint 5: the quiz",
+      "checkpoint": { "covers": ["u41","u42","u43","u44","u45","u46","u47","u48","u49","u50","u51","u52","u53","u54","u55","u56","u57","u58","u59"], "size": 30, "pass": 0.8 },
+      "intro": "Thirty questions from everything in Units 41 to 59. You need 80% to pass. Miss one and it comes back at the end of the check. After it, try the two scenes below, which give no hints."
+    }
+  ],
+  "dialogues": [
+    {
+      "id": "rp-new-flat-5",
+      "title": "Moving into a new flat",
+      "scene": "You view a flat, ask about the deposit and the heating, then report a leak. No hints.",
+      "level": "u59l5",
+      "nodes": [
+        { "id": "start", "t": "narr", "text": "The landlord opens the door of a flat and lets you in.", "next": "h1" },
+        { "id": "h1", "t": "host", "rom": "Salaam. Befarmaayin. Negahbaan daarim, hayaat moshtarak-e.", "en": "Hello. Come in. We have a caretaker, and the courtyard is shared.", "fa": "سلام. بفرمایین. نگهبان داریم، حیاط مشترکه.", "next": "t1" },
+        {
+          "id": "t1",
+          "t": "type",
+          "prompt": "Ask how much the deposit is.",
+          "target": "Rahn chande?",
+          "accept": ["Rahn chand mishe?", "Rahn chande, lotfan?"],
+          "en": "How much is the deposit?",
+          "fa": "رهن چنده؟",
+          "faAccept": ["رهن چند است؟", "رهن چند میشه؟"],
+          "next": "h2"
+        },
+        { "id": "h2", "t": "host", "rom": "Rahn bist meelyoon-e.", "en": "The deposit is twenty million.", "fa": "رهن بیست میلیونه.", "next": "c1" },
+        {
+          "id": "c1",
+          "t": "choose",
+          "prompt": "Say you'll think about it.",
+          "options": [
+            { "rom": "Fekr mikonam, mersi.", "grade": "best", "say": "Right. I'll think, thanks." },
+            { "rom": "Baleh, mikharam.", "grade": "ok", "say": "That commits you on the spot, before you've seen the heating." },
+            { "rom": "Rahn kojaast?", "grade": "bad", "say": "That asks where the deposit is." }
+          ],
+          "next": "h3"
+        },
+        { "id": "h3", "t": "host", "rom": "Bebinin, in shofaazh-e.", "en": "Look, this is the heating.", "fa": "ببینین، این شوفاژه.", "next": "t2" },
+        {
+          "id": "t2",
+          "t": "type",
+          "prompt": "Ask if it works.",
+          "target": "Kaar mikone?",
+          "accept": ["Shofaazh kaar mikone?", "In kaar mikone?"],
+          "en": "Does it work?",
+          "fa": "کار میکنه؟",
+          "faAccept": ["شوفاژ کار میکنه؟", "کار می‌کند؟"],
+          "next": "h4"
+        },
+        { "id": "h4", "t": "host", "rom": "Baleh. Vali hamoom nashti daare.", "en": "Yes. But the bathroom has a leak.", "fa": "بله. ولی حمام نشتی داره.", "next": "c2" },
+        {
+          "id": "c2",
+          "t": "choose",
+          "prompt": "Ask when it will be fixed.",
+          "options": [
+            { "rom": "Key dorost mishe?", "grade": "best", "say": "Right. When will it be fixed?" },
+            { "rom": "Hamoom kojaast?", "grade": "bad", "say": "That asks where the bathroom is. You are standing in it." },
+            { "rom": "Nashti khoobe.", "grade": "bad", "say": "That says the leak is good." }
+          ],
+          "next": "h5"
+        },
+        { "id": "h5", "t": "host", "rom": "Fardaa ostaa miyaad.", "en": "The tradesman comes tomorrow.", "fa": "فردا استاد میاد.", "next": "t3" },
+        {
+          "id": "t3",
+          "t": "type",
+          "prompt": "Thank him warmly.",
+          "target": "Ghadrdaanim, lotf kardin.",
+          "accept": ["Kheli mamnoon, lotf kardin", "Mamnoon, lotf kardin"],
+          "en": "Thank you, you were kind.",
+          "fa": "قدردانیم، لطف کردین.",
+          "faAccept": ["ممنون، لطف کردین", "خیلی ممنون، لطف کردین"],
+          "next": "end"
+        },
+        { "id": "end", "t": "end", "text": "You shake hands. The flat is yours if you want it." }
+      ]
+    },
+    {
+      "id": "rp-phone-help-5",
+      "title": "Helping a relative with her phone",
+      "scene": "Your mother-in-law's phone is stuck. No hints.",
+      "level": "u59l5",
+      "nodes": [
+        { "id": "start", "t": "narr", "text": "She holds out her phone and looks worried.", "next": "h1" },
+        { "id": "h1", "t": "host", "rom": "Gooshi ghofl shode. Mishe komak konin?", "en": "The phone is locked. Could you help?", "fa": "گوشی قفل شده. میشه کمک کنین؟", "next": "c1" },
+        {
+          "id": "c1",
+          "t": "choose",
+          "prompt": "Say yes, politely.",
+          "options": [
+            { "rom": "Cheshm, mibinam.", "grade": "best", "say": "Right. Of course, I'll look." },
+            { "rom": "Nemishe.", "grade": "bad", "say": "That says it's not possible." },
+            { "rom": "Gooshi kojaast?", "grade": "bad", "say": "She's holding it." }
+          ],
+          "next": "h2"
+        },
+        { "id": "h2", "t": "host", "rom": "Ramz-am-o faraamoosh kardam.", "en": "I forgot my password.", "fa": "رمزمو فراموش کردم.", "next": "t1" },
+        {
+          "id": "t1",
+          "t": "type",
+          "prompt": "Say you'll reset it.",
+          "target": "Reset mikonam.",
+          "accept": ["Man reset mikonam", "Reset mikonam, cheshm"],
+          "en": "I'll reset it.",
+          "fa": "ریست میکنم.",
+          "faAccept": ["من ریست میکنم", "ریست می‌کنم"],
+          "next": "end"
+        },
+        { "id": "end", "t": "end", "text": "The phone opens. She smiles." }
+      ]
+    }
+  ]
+}
