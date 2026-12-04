@@ -1,0 +1,195 @@
+{
+  "id": "u63",
+  "title": "Homeland, moving abroad and language",
+  "blurb": "Homeland and belonging, migration, papers and embassies, village and city, dialects and translation.",
+  "review": true,
+  "grammar": [
+    {
+      "id": "g-since-for",
+      "title": "How long you have lived somewhere",
+      "body": "Say *Az ... inja-am* for since: *Az dah saal pish inja-am* (I've been here for ten years). The present tense carries the meaning, unlike English: Farsi does not need a separate perfect tense.\n\nSay *Ghorbat* for living far from home, a word with a wistful feel."
+    },
+    {
+      "id": "g-origin",
+      "title": "Where someone is from",
+      "body": "*Asl-e man az Mashhad-e* (My roots are from Mashhad). *Asl* is the original place. For where you grew up say *Bozorg shodam* (I grew up) plus the city."
+    }
+  ],
+  "items": {
+    "vatan": { "rom": "vatan", "en": "homeland", "fa": "وطن" },
+    "mihan": { "rom": "mihan", "en": "homeland (poetic)", "fa": "میهن" },
+    "ghorbat": { "rom": "ghorbat", "en": "living far from home", "fa": "غربت" },
+    "parcham": { "rom": "parcham", "en": "flag", "fa": "پرچم" },
+    "sarood": { "rom": "sarood", "en": "anthem, hymn", "fa": "سرود" },
+    "neshaan": { "rom": "neshaan", "en": "badge, sign", "fa": "نشان" },
+    "shahrvand": { "rom": "shahrvand", "en": "citizen", "fa": "شهروند" },
+
+    "mohaajerat": { "rom": "mohaajerat", "en": "migration", "fa": "مهاجرت" },
+    "mohaajer": { "rom": "mohaajer", "en": "migrant", "fa": "مهاجر" },
+    "panaahande": { "rom": "panaahande", "en": "refugee", "fa": "پناهنده" },
+    "jamiyat": { "rom": "jamiyat", "en": "population", "fa": "جمعیت" },
+    "koch": { "rom": "koch", "en": "moving, migration", "fa": "کوچ" },
+    "tabeiyat": { "rom": "tabe'iyat", "en": "nationality", "fa": "تابعیت" },
+    "ravaabet": { "rom": "ravaabet", "en": "relations", "fa": "روابط" },
+
+    "sefaarat": { "rom": "sefaarat", "en": "embassy", "fa": "سفارت" },
+    "konsulgari": { "rom": "konsulgari", "en": "consulate", "fa": "کنسولگری" },
+    "viza": { "rom": "viza", "en": "visa", "fa": "ویزا" },
+    "eghaamat": { "rom": "eghaamat", "en": "residence", "fa": "اقامت" },
+    "madaarek": { "rom": "madaarek", "en": "documents (plural)", "fa": "مدارک" },
+    "moraajee": { "rom": "moraajee", "en": "visiting an office", "fa": "مراجعه" },
+    "manshe": { "rom": "manshe", "en": "origin", "fa": "منشأ", "faAccept": ["منشا"] },
+
+    "roostaa": { "rom": "roostaa", "en": "village", "fa": "روستا" },
+    "roostaayi": { "rom": "roostaayi", "en": "rural, villager", "fa": "روستایی" },
+    "shahri": { "rom": "shahri", "en": "urban, city person", "fa": "شهری" },
+    "baadiye": { "rom": "baadiye", "en": "countryside, desert edge", "fa": "بادیه" },
+    "ashaayeri": { "rom": "ashaayeri", "en": "nomadic", "fa": "عشایری" },
+    "nezaam": { "rom": "nezaam", "en": "system, order", "fa": "نظام" },
+
+    "lahje": { "rom": "lahje", "en": "accent", "fa": "لهجه" },
+    "gooyesh": { "rom": "gooyesh", "en": "dialect", "fa": "گویش" },
+    "doozabaane": { "rom": "doozabaane", "en": "bilingual", "fa": "دوزبانه" },
+    "tarjome": { "rom": "tarjome", "en": "translation", "fa": "ترجمه" },
+    "motarjem": { "rom": "motarjem", "en": "translator", "fa": "مترجم" },
+    "vaazhe": { "rom": "vaazhe", "en": "word (formal)", "fa": "واژه" },
+    "dastoor": { "rom": "dastoor", "en": "grammar, order", "fa": "دستور" }
+  },
+  "lessons": [
+    {
+      "id": "u63l1",
+      "title": "Homeland and belonging",
+      "intro": "Homeland, flag, anthem and citizens.",
+      "teach": ["vatan", "mihan", "ghorbat", "parcham", "sarood", "neshaan", "shahrvand"],
+      "sentences": [
+        { "id": "u63l1s1", "rom": "Vatan-e man Iraan-e.", "en": "My homeland is Iran.", "fa": "وطن من ایرانه.", "faAccept": ["وطن من ایران است"] },
+        { "id": "u63l1s2", "rom": "Ghorbat sakht-e.", "en": "Living far from home is hard.", "fa": "غربت سخته.", "faAccept": ["غربت سخت است"] },
+        { "id": "u63l1s3", "rom": "Parcham ghashang-e.", "en": "The flag is lovely.", "fa": "پرچم قشنگه.", "faAccept": ["پرچم قشنگ است"] },
+        { "id": "u63l1s4", "rom": "Man shahrvand-am.", "en": "I'm a citizen.", "fa": "من شهروندم.", "faAccept": ["من شهروند هستم"] }
+      ],
+      "contrasts": [{ "prompt": "Say \"living far from home is hard\".", "right": "Ghorbat sakht-e", "wrong": "Ghorbat sard-e", "why": "Sakht is hard. Sard is cold." }]
+    },
+    {
+      "id": "u63l2",
+      "title": "Migration",
+      "intro": "Moving countries, nationality and relations.",
+      "teach": ["mohaajerat", "mohaajer", "panaahande", "jamiyat", "koch", "tabeiyat", "ravaabet"],
+      "sentences": [
+        { "id": "u63l2s1", "rom": "Mohaajerat kardan.", "en": "They emigrated.", "fa": "مهاجرت کردن." },
+        { "id": "u63l2s2", "rom": "Jamiyat ziyaad shode.", "en": "The population has grown.", "fa": "جمعیت زیاد شده." },
+        { "id": "u63l2s3", "rom": "Tabe'iyat-e shomaa chiye?", "en": "What's your nationality?", "fa": "تابعیت شما چیه؟", "faAccept": ["تابعیت شما چیست؟"] },
+        { "id": "u63l2s4", "rom": "Ravaabet khoob-e.", "en": "Relations are good.", "fa": "روابط خوبه.", "faAccept": ["روابط خوب است"] }
+      ],
+      "contrasts": [{ "prompt": "Say \"they emigrated\".", "right": "Mohaajerat kardan", "wrong": "Mohaajerat nakardan", "why": "Na- makes it negative." }]
+    },
+    {
+      "id": "u63l3",
+      "title": "Papers and embassies",
+      "intro": "Visas, consulates, residence and documents.",
+      "teach": ["sefaarat", "konsulgari", "viza", "eghaamat", "madaarek", "moraajee", "manshe"],
+      "sentences": [
+        { "id": "u63l3s1", "rom": "Viza gereftam.", "en": "I got a visa.", "fa": "ویزا گرفتم." },
+        { "id": "u63l3s2", "rom": "Sefaarat kojaast?", "en": "Where is the embassy?", "fa": "سفارت کجاست؟" },
+        { "id": "u63l3s3", "rom": "Madaarek-am kaamel-e.", "en": "My documents are complete.", "fa": "مدارکم کامله.", "faAccept": ["مدارکم کامل است"] },
+        { "id": "u63l3s4", "rom": "Eghaamat daaram.", "en": "I have residence.", "fa": "اقامت دارم." }
+      ],
+      "contrasts": [{ "prompt": "Ask where the embassy is.", "right": "Sefaarat kojaast?", "wrong": "Sefaarat chande?", "why": "Kojaast asks where. Chande asks how much." }]
+    },
+    {
+      "id": "u63l4",
+      "title": "Village and city",
+      "intro": "Rural and urban life, nomads and the countryside.",
+      "teach": ["roostaa", "roostaayi", "shahri", "baadiye", "ashaayeri", "nezaam"],
+      "sentences": [
+        { "id": "u63l4s1", "rom": "Roostaa aarum-e.", "en": "The village is quiet.", "fa": "روستا آرومه.", "faAccept": ["روستا آرام است"] },
+        { "id": "u63l4s2", "rom": "Man shahri-am.", "en": "I'm a city person.", "fa": "من شهریم.", "faAccept": ["من شهری هستم"] },
+        { "id": "u63l4s3", "rom": "Zendegi-ye ashaayeri sakht-e.", "en": "Nomadic life is hard.", "fa": "زندگی عشایری سخته.", "faAccept": ["زندگی عشایری سخت است"] },
+        { "id": "u63l4s4", "rom": "Baadiye bozorg-e.", "en": "The countryside is huge.", "fa": "بادیه بزرگه.", "faAccept": ["بادیه بزرگ است"] }
+      ],
+      "contrasts": [{ "prompt": "Say \"I'm a city person\".", "right": "Man shahri-am", "wrong": "Man roostaayi-am", "why": "Shahri is city. Roostaayi is village." }]
+    },
+    {
+      "id": "u63l5",
+      "title": "Dialects and translation",
+      "intro": "Accents, dialects, translators and words.",
+      "teach": ["lahje", "gooyesh", "doozabaane", "tarjome", "motarjem", "vaazhe", "dastoor"],
+      "sentences": [
+        { "id": "u63l5s1", "rom": "Lahje-ye shomaa ghashang-e.", "en": "Your accent is lovely.", "fa": "لهجه شما قشنگه.", "faAccept": ["لهجه ی شما قشنگ است"] },
+        { "id": "u63l5s2", "rom": "Man doozabaane-am.", "en": "I'm bilingual.", "fa": "من دوزبانه ام.", "faAccept": ["من دوزبانهام", "من دوزبانه هستم"] },
+        { "id": "u63l5s3", "rom": "Motarjem laazem daaram.", "en": "I need a translator.", "fa": "مترجم لازم دارم." },
+        { "id": "u63l5s4", "rom": "In vaazhe chi maani daare?", "en": "What does this word mean?", "fa": "این واژه چی معنی داره؟", "faAccept": ["این واژه چه معنی دارد؟"] }
+      ],
+      "contrasts": [{ "prompt": "Say \"I need a translator\".", "right": "Motarjem laazem daaram", "wrong": "Motarjem laazem nadaaram", "why": "Nadaaram means I don't have." }]
+    }
+  ],
+  "dialogues": [
+    {
+      "id": "rp-embassy",
+      "title": "At the consulate",
+      "scene": "You hand in papers for a relative's visa.",
+      "level": "u63l3",
+      "nodes": [
+        { "id": "start", "t": "narr", "text": "You stand at the consulate window with a folder.", "next": "h1" },
+        { "id": "h1", "t": "host", "rom": "Madaarek-etoon kaamel-e?", "en": "Are your documents complete?", "fa": "مدارکتون کامله؟", "next": "c1" },
+        {
+          "id": "c1",
+          "t": "choose",
+          "prompt": "Say they are complete.",
+          "options": [
+            { "rom": "Baleh, madaarek-am kaamel-e.", "grade": "best", "say": "Right." },
+            { "rom": "Na, viza nadaaram.", "grade": "bad", "say": "That says you don't have a visa. That's what you're applying for." },
+            { "rom": "Sefaarat kojaast?", "grade": "bad", "say": "You are already in the consulate." }
+          ],
+          "next": "h2"
+        },
+        { "id": "h2", "t": "host", "rom": "Tabe'iyat-e shomaa chiye?", "en": "What's your nationality?", "fa": "تابعیت شما چیه؟", "next": "t1" },
+        {
+          "id": "t1",
+          "t": "type",
+          "prompt": "Say you are a citizen of your own country.",
+          "target": "Man shahrvand-am.",
+          "accept": ["Shahrvand-am", "Man shahrvand hastam"],
+          "en": "I'm a citizen.",
+          "fa": "من شهروندم.",
+          "faAccept": ["من شهروند هستم"],
+          "next": "end"
+        },
+        { "id": "end", "t": "end", "text": "The clerk stamps the form." }
+      ]
+    },
+    {
+      "id": "rp-accent",
+      "title": "Talking about accents",
+      "scene": "An aunt asks about your accent.",
+      "level": "u63l5",
+      "nodes": [
+        { "id": "start", "t": "narr", "text": "Your aunt listens to you for a while.", "next": "h1" },
+        { "id": "h1", "t": "host", "rom": "Lahje-ye shomaa ghashang-e. Doozabaane-in?", "en": "Your accent is lovely. Are you bilingual?", "fa": "لهجه شما قشنگه. دوزبانه این؟", "next": "c1" },
+        {
+          "id": "c1",
+          "t": "choose",
+          "prompt": "Say not yet, you're learning Farsi.",
+          "options": [
+            { "rom": "Na, hanuz faarsi yaad migiram.", "grade": "best", "say": "Right. Not yet, I'm still learning." },
+            { "rom": "Baleh, kheli khoob-am.", "grade": "bad", "say": "Too bold. You'd be overclaiming." },
+            { "rom": "Lahje nadaaram.", "grade": "bad", "say": "That says I have no accent." }
+          ],
+          "next": "h2"
+        },
+        { "id": "h2", "t": "host", "rom": "Aafarin! Dast-e shomaa dard nakone.", "en": "Well done! Bless your hand.", "fa": "آفرین! دست شما درد نکنه.", "next": "t1" },
+        {
+          "id": "t1",
+          "t": "type",
+          "prompt": "Thank her.",
+          "target": "Ghadrdaanim, lotf daarin.",
+          "accept": ["Mersi, lotf daarin", "Kheli mamnoon"],
+          "en": "Thank you, you're kind.",
+          "fa": "قدردانیم، لطف دارین.",
+          "faAccept": ["مرسی، لطف دارین", "خیلی ممنون"],
+          "next": "end"
+        },
+        { "id": "end", "t": "end", "text": "She smiles and fills your teacup." }
+      ]
+    }
+  ]
+}
