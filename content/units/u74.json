@@ -1,0 +1,205 @@
+{
+  "id": "u74",
+  "title": "Engagement, weddings and babies",
+  "blurb": "Proposals and engagement, dowry and wedding customs, a new baby, hard times in a marriage, and life with children.",
+  "review": true,
+  "grammar": [
+    {
+      "id": "g-life-congrats",
+      "title": "Congratulating and consoling",
+      "body": "For good news say *Mobaarak baashe* (congratulations). For a baby: *Ghadam-esh mobaarak* (may his arrival be blessed). For wedding news: *Be saalhaa-ye baad* (to many years more).\n\nFor sad news say *Sarat salaamat* (may you be well) or *Khodaa sabr bede*."
+    },
+    {
+      "id": "g-life-tamaam",
+      "title": "Talking about someone's news",
+      "body": "Use the plain past with *shode*: *Naamzad shode* (she is engaged), *Haamele-ast* (she is expecting), *Talaagh gerefte* (he got divorced). The ending *-e* after a vowel becomes *-ast* in writing but sounds the same in speech."
+    }
+  ],
+  "items": {
+    "khaastegaar": { "rom": "khaastegaar", "en": "suitor", "fa": "خواستگار" },
+    "naamzad": { "rom": "naamzad", "en": "fiance or fiancee", "fa": "نامزد" },
+    "naamzadi": { "rom": "naamzadi", "en": "engagement", "fa": "نامزدی" },
+    "shirini-khoran": { "rom": "shirini-khoran", "en": "engagement sweets party", "fa": "شیرینی‌خوران" },
+    "halghe": { "rom": "halghe", "en": "ring", "fa": "حلقه" },
+    "payvand": { "rom": "payvand", "en": "bond, union", "fa": "پیوند" },
+    "daste-gol": { "rom": "daste-gol", "en": "bouquet", "fa": "دسته‌گل" },
+
+    "mahriye": { "rom": "mahriye", "en": "bride's marriage portion", "fa": "مهریه" },
+    "jahaaz": { "rom": "jahaaz", "en": "bride's household goods", "fa": "جهیزیه" },
+    "taghdim": { "rom": "taghdim", "en": "presenting", "fa": "تقدیم" },
+    "sarvat": { "rom": "sarvat", "en": "wealth", "fa": "ثروت" },
+    "tavakkol": { "rom": "tavakkol", "en": "trusting in God", "fa": "توکل" },
+    "nesbat": { "rom": "nesbat", "en": "relation, ratio", "fa": "نسبت" },
+    "shaahed": { "rom": "shaahed", "en": "witness", "fa": "شاهد" },
+
+    "haamele": { "rom": "haamele", "en": "pregnant", "fa": "حامله" },
+    "zaayemaan": { "rom": "zaayemaan", "en": "childbirth", "fa": "زایمان" },
+    "shirkhaar": { "rom": "shirkhaar", "en": "nursing baby", "fa": "شیرخوار" },
+    "aghighe": { "rom": "aghighe", "en": "newborn sacrifice rite", "fa": "عقیقه" },
+    "naamgozaari": { "rom": "naamgozaari", "en": "naming", "fa": "نامگذاری" },
+    "gahvaare": { "rom": "gahvaare", "en": "cradle", "fa": "گهواره" },
+    "laalaayi": { "rom": "laalaayi", "en": "lullaby", "fa": "لالایی" },
+
+    "jodaayi": { "rom": "jodaayi", "en": "separation", "fa": "جدایی" },
+    "talaagh": { "rom": "talaagh", "en": "divorce", "fa": "طلاق" },
+    "vasiyat": { "rom": "vasiyat", "en": "will, bequest", "fa": "وصیت" },
+    "ersh": { "rom": "ersh", "en": "inheritance", "fa": "ارث" },
+    "yekrang": { "rom": "yekrang", "en": "sincere, open", "fa": "یکرنگ" },
+    "maghroor": { "rom": "maghroor", "en": "proud, arrogant", "fa": "مغرور" },
+
+    "farzand": { "rom": "farzand", "en": "child (formal)", "fa": "فرزند" },
+    "aaghoosh": { "rom": "aaghoosh", "en": "embrace, arms", "fa": "آغوش" },
+    "aroosak": { "rom": "aroosak", "en": "doll", "fa": "عروسک" },
+    "bachegi": { "rom": "bachegi", "en": "childhood", "fa": "بچگی" }
+  },
+  "lessons": [
+    {
+      "id": "u74l1",
+      "title": "Proposal and engagement",
+      "intro": "From a suitor's visit to the engagement party.",
+      "teach": ["khaastegaar", "naamzad", "naamzadi", "shirini-khoran", "halghe", "payvand", "daste-gol"],
+      "sentences": [
+        { "id": "u74l1s1", "rom": "Yek khaastegaar umad.", "en": "A suitor came.", "fa": "یه خواستگار اومد." },
+        { "id": "u74l1s2", "rom": "Naamzad shodan.", "en": "They got engaged.", "fa": "نامزد شدن." },
+        { "id": "u74l1s3", "rom": "Jashn-e naamzadi dar shirini-khoran bood.", "en": "The engagement party was a sweets party.", "fa": "جشن نامزدی شیرینی‌خوران بود." },
+        { "id": "u74l1s4", "rom": "Halghe-ash ghashang-e.", "en": "Her ring is beautiful.", "fa": "حلقه‌اش قشنگه." }
+      ],
+      "contrasts": [
+        { "prompt": "Say \"they got engaged\".", "right": "Naamzad shodan", "wrong": "Naamzad nashodan", "why": "Nashodan means they did not." }
+      ]
+    },
+    {
+      "id": "u74l2",
+      "title": "Wedding customs",
+      "intro": "Dowry, witnesses and the customs families discuss.",
+      "teach": ["mahriye", "jahaaz", "taghdim", "sarvat", "tavakkol", "nesbat", "shaahed"],
+      "sentences": [
+        { "id": "u74l2s1", "rom": "Mahriye-ash chand-e?", "en": "How much is her marriage portion?", "fa": "مهریه‌اش چنده؟" },
+        { "id": "u74l2s2", "rom": "Jahaaz-e aroos kaamel shod.", "en": "The bride's household goods are complete.", "fa": "جهیزیه عروس کامل شد." },
+        { "id": "u74l2s3", "rom": "Do shaahed daarim.", "en": "We have two witnesses.", "fa": "دو شاهد داریم." },
+        { "id": "u74l2s4", "rom": "Tavakkol be Khodaa.", "en": "Trusting in God.", "fa": "توکل به خدا." }
+      ],
+      "contrasts": [
+        { "prompt": "Say \"we have two witnesses\".", "right": "Do shaahed daarim", "wrong": "Do shaahed nadaarim", "why": "Nadaarim means we have none." }
+      ]
+    },
+    {
+      "id": "u74l3",
+      "title": "A new baby",
+      "intro": "Pregnancy, birth, naming and lullabies.",
+      "teach": ["haamele", "zaayemaan", "shirkhaar", "aghighe", "naamgozaari", "gahvaare", "laalaayi"],
+      "sentences": [
+        { "id": "u74l3s1", "rom": "Haamele-ast.", "en": "She is pregnant.", "fa": "حامله‌ست." },
+        { "id": "u74l3s2", "rom": "Zaayemaan kheyli sakht bood.", "en": "The birth was very hard.", "fa": "زایمان خیلی سخت بود." },
+        { "id": "u74l3s3", "rom": "Shirkhaar-e maa saaket-e.", "en": "Our baby is quiet.", "fa": "شیرخوار ما ساکته." },
+        { "id": "u74l3s4", "rom": "Laalaayi mikhoonam.", "en": "I sing a lullaby.", "fa": "لالایی میخونم." }
+      ],
+      "contrasts": [
+        { "prompt": "Say \"I sing a lullaby\".", "right": "Laalaayi mikhoonam", "wrong": "Laalaayi mikhoram", "why": "Mikhoram means I eat." }
+      ]
+    },
+    {
+      "id": "u74l4",
+      "title": "Hard times",
+      "intro": "Separation, inheritance and plain-speaking.",
+      "teach": ["jodaayi", "talaagh", "vasiyat", "ersh", "yekrang", "maghroor"],
+      "sentences": [
+        { "id": "u74l4s1", "rom": "Talaagh gerefte.", "en": "He got divorced.", "fa": "طلاق گرفته." },
+        { "id": "u74l4s2", "rom": "Jodaayi sakht-e.", "en": "Separation is hard.", "fa": "جدایی سخته." },
+        { "id": "u74l4s3", "rom": "Pedar-bozorgam vasiyat kard.", "en": "My grandfather left a will.", "fa": "پدربزرگم وصیت کرد." },
+        { "id": "u74l4s4", "rom": "Un kheyli maghroor-e.", "en": "He is very proud.", "fa": "اون خیلی مغروره." }
+      ],
+      "contrasts": [
+        { "prompt": "Say \"he got divorced\".", "right": "Talaagh gerefte", "wrong": "Talaagh khorde", "why": "Talaagh gereftan is the verb. Khordan is to eat." }
+      ]
+    },
+    {
+      "id": "u74l5",
+      "title": "Children",
+      "intro": "Children, childhood and toys.",
+      "teach": ["farzand", "aaghoosh", "aroosak", "bachegi"],
+      "sentences": [
+        { "id": "u74l5s1", "rom": "Do farzand daaram.", "en": "I have two children.", "fa": "دو فرزند دارم." },
+        { "id": "u74l5s2", "rom": "Bachegi-am dar Mashhad bood.", "en": "My childhood was in Mashhad.", "fa": "بچگی‌ام در مشهد بود." },
+        { "id": "u74l5s3", "rom": "Aroosak mikhaad.", "en": "She wants a doll.", "fa": "عروسک میخواد." }
+      ],
+      "contrasts": [
+        { "prompt": "Say \"I have two children\".", "right": "Do farzand daaram", "wrong": "Do farzand daare", "why": "Daare is he or she has." }
+      ]
+    }
+  ],
+  "dialogues": [
+    {
+      "id": "rp-engagement-news",
+      "title": "Engagement news",
+      "scene": "A cousin tells you she is engaged.",
+      "level": "u74l1",
+      "nodes": [
+        { "id": "start", "t": "narr", "text": "A cousin shows you a ring.", "next": "h1" },
+        { "id": "h1", "t": "host", "rom": "Naamzad shodam! In halghe-am-e.", "en": "I got engaged! This is my ring.", "fa": "نامزد شدم! این حلقه‌امه.", "next": "c1" },
+        { "id": "c1", "t": "choose", "prompt": "Congratulate her.", "options": [
+          { "rom": "Mobaarak baashe! Halghe-at ghashang-e.", "grade": "best", "say": "Right. Congratulations! Your ring is beautiful." },
+          { "rom": "Talaagh gerefti?", "grade": "bad", "say": "That asks if she got divorced, a terrible slip." },
+          { "rom": "Mersi.", "grade": "ok", "say": "Polite but she shared news." }
+        ], "next": "h2" },
+        { "id": "h2", "t": "host", "rom": "Shirini-khoran hafte-ye baad-e. Miyaai?", "en": "The sweets party is next week. Will you come?", "fa": "شیرینی‌خوران هفته بعده. میای؟", "next": "t1" },
+        { "id": "t1", "t": "type", "prompt": "Say yes, of course.", "target": "Aare, hatman miyaam.", "accept": ["Aare hatman miyaam", "Hatman miyaam"], "en": "Yes, of course I will come.", "fa": "آره، حتما میام.", "faAccept": ["آره حتما میام", "حتما میام"], "next": "end" },
+        { "id": "end", "t": "end", "text": "She squeezes your hand." }
+      ]
+    },
+    {
+      "id": "rp-new-baby",
+      "title": "A new baby",
+      "scene": "You visit a relative with a newborn.",
+      "level": "u74l3",
+      "nodes": [
+        { "id": "start", "t": "narr", "text": "You arrive with flowers and sweets.", "next": "h1" },
+        { "id": "h1", "t": "host", "rom": "Befarmaayin. Shirkhaar-e maa khaabide.", "en": "Please come in. Our baby is asleep.", "fa": "بفرمایین. شیرخوار ما خوابیده.", "next": "c1" },
+        { "id": "c1", "t": "choose", "prompt": "Respond.", "options": [
+          { "rom": "Mobaarak baashe! Aahesteh sohbat mikonam.", "grade": "best", "say": "Right. Congratulations! I will speak quietly." },
+          { "rom": "Laalaayi mikhoonam!", "grade": "bad", "say": "Singing now would wake the baby." },
+          { "rom": "Mersi.", "grade": "ok", "say": "Polite but flat." }
+        ], "next": "h2" },
+        { "id": "h2", "t": "host", "rom": "Esm-esh ro mikhaaym ye roozi bezaarim.", "en": "We want to name him one day soon.", "fa": "اسمش رو میخوایم یه روزی بذاریم.", "next": "t1" },
+        { "id": "t1", "t": "type", "prompt": "Wish him blessing.", "target": "Ghadam-esh mobaarak.", "accept": ["Ghadam-esh mobaarak", "Ghadamesh mobaarak"], "en": "May his arrival be blessed.", "fa": "قدمش مبارک.", "faAccept": ["قدمش مبارک"], "next": "end" },
+        { "id": "end", "t": "end", "text": "She smiles and brings tea." }
+      ]
+    },
+    {
+      "id": "rp-wedding-prep",
+      "title": "Wedding planning",
+      "scene": "An aunt talks about preparing for a wedding.",
+      "level": "u74l2",
+      "nodes": [
+        { "id": "start", "t": "narr", "text": "An aunt sits you down at the table.", "next": "h1" },
+        { "id": "h1", "t": "host", "rom": "Jahaaz-e aroos kaamel shod. Do shaahed ham daarim.", "en": "The bride's goods are complete. We have two witnesses too.", "fa": "جهیزیه عروس کامل شد. دو شاهد هم داریم.", "next": "c1" },
+        { "id": "c1", "t": "choose", "prompt": "React.", "options": [
+          { "rom": "Aafarin! Kheyli khoob shod.", "grade": "best", "say": "Right. Bravo! That went well." },
+          { "rom": "Mahriye chand-e?", "grade": "bad", "say": "Asking the amount out loud is nosy." },
+          { "rom": "Aare.", "grade": "ok", "say": "Fine but short." }
+        ], "next": "h2" },
+        { "id": "h2", "t": "host", "rom": "Tavakkol be Khodaa, hame chiz dorost mishe.", "en": "Trusting in God, everything will be fine.", "fa": "توکل به خدا، همه چیز درست میشه.", "next": "t1" },
+        { "id": "t1", "t": "type", "prompt": "Agree, God willing.", "target": "Inshaallaah.", "accept": ["Inshaallaah"], "en": "God willing.", "fa": "ان شاءالله.", "faAccept": ["انشاالله", "ان شاء الله"], "next": "end" },
+        { "id": "end", "t": "end", "text": "She pours you more tea." }
+      ]
+    },
+    {
+      "id": "rp-sad-news",
+      "title": "Hard news",
+      "scene": "A friend tells you about a separation.",
+      "level": "u74l4",
+      "nodes": [
+        { "id": "start", "t": "narr", "text": "A friend looks tired and quiet.", "next": "h1" },
+        { "id": "h1", "t": "host", "rom": "Jodaayi sakht-e. Talaagh gereftam.", "en": "Separation is hard. I got divorced.", "fa": "جدایی سخته. طلاق گرفتم.", "next": "c1" },
+        { "id": "c1", "t": "choose", "prompt": "Respond.", "options": [
+          { "rom": "Motaassefam. Sarat salaamat.", "grade": "best", "say": "Right. I am sorry. May you be well." },
+          { "rom": "Mobaarak baashe!", "grade": "bad", "say": "That congratulates him, an awful mistake." },
+          { "rom": "Nemidoonam.", "grade": "ok", "say": "Honest but cold." }
+        ], "next": "h2" },
+        { "id": "h2", "t": "host", "rom": "Mersi, to yekrang-i.", "en": "Thanks, you are sincere.", "fa": "مرسی، تو یکرنگی.", "next": "t1" },
+        { "id": "t1", "t": "type", "prompt": "Offer your help.", "target": "Har chi laazem daari, begoo.", "accept": ["Har chi laazem daari begoo", "Har chi laazem bood begoo"], "en": "Whatever you need, tell me.", "fa": "هر چی لازم داری، بگو.", "faAccept": ["هر چی لازم داری بگو"], "next": "end" },
+        { "id": "end", "t": "end", "text": "He nods gratefully." }
+      ]
+    }
+  ]
+}
