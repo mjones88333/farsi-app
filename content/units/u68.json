@@ -1,0 +1,206 @@
+{
+  "id": "u68",
+  "title": "Monuments and heritage",
+  "blurb": "Old buildings, caravanserais and bazaars, digging up the past, protecting heritage, and visiting a site with a guide.",
+  "review": true,
+  "grammar": [
+    {
+      "id": "g-heritage-passive",
+      "title": "Saying it was built: *saakhte shode*",
+      "body": "To say something was built, add *shode* to the participle: *saakhte shode* (it was built), *sabt shode* (it was registered). Add the year or ruler: *Dar zamaan-e Shaah Abbaas saakhte shode* (it was built in the time of Shah Abbas).\n\nIn speech people often just say *ino saakhtan* (they built this), with no named builder."
+    },
+    {
+      "id": "g-heritage-age",
+      "title": "How old is it?",
+      "body": "Ask *In chand saal-e?* (How many years is this?) or *Chand saal pish saakhte shode?* (How many years ago was it built?). Answer *Hezaar saal-e* (it is a thousand years)."
+    }
+  ],
+  "items": {
+    "bana": { "rom": "bana", "en": "building, structure", "fa": "بنا" },
+    "sotoon": { "rom": "sotoon", "en": "column", "fa": "ستون" },
+    "monaare": { "rom": "monaare", "en": "minaret", "fa": "مناره" },
+    "mehraab": { "rom": "mehraab", "en": "prayer niche", "fa": "محراب" },
+    "boorj": { "rom": "boorj", "en": "tower", "fa": "برج" },
+    "hesaar": { "rom": "hesaar", "en": "enclosure wall", "fa": "حصار" },
+    "kataabe": { "rom": "kataabe", "en": "inscription", "fa": "کتیبه" },
+
+    "kaarvaansaraa": { "rom": "kaarvaansaraa", "en": "caravanserai", "fa": "کاروانسرا" },
+    "timche": { "rom": "timche", "en": "covered bazaar hall", "fa": "تیمچه" },
+    "aab-anbaar": { "rom": "aab-anbaar", "en": "water reservoir", "fa": "آب‌انبار" },
+    "baadgir": { "rom": "baadgir", "en": "wind catcher", "fa": "بادگیر" },
+    "aramgaah": { "rom": "aramgaah", "en": "tomb, resting place", "fa": "آرامگاه" },
+    "maghbare": { "rom": "maghbare", "en": "mausoleum", "fa": "مقبره" },
+    "panaahgaah": { "rom": "panaahgaah", "en": "shelter", "fa": "پناهگاه" },
+
+    "kaavosh": { "rom": "kaavosh", "en": "excavation", "fa": "کاوش" },
+    "bastaanshenaas": { "rom": "bastaanshenaas", "en": "archaeologist", "fa": "باستان‌شناس" },
+    "kooze": { "rom": "kooze", "en": "clay jug", "fa": "کوزه" },
+    "sangnevesht": { "rom": "sangnevesht", "en": "stone inscription", "fa": "سنگ‌نوشته" },
+    "tarmim": { "rom": "tarmim", "en": "restoration", "fa": "ترمیم" },
+    "bazsaazi": { "rom": "bazsaazi", "en": "rebuilding", "fa": "بازسازی" },
+    "tappe": { "rom": "tappe", "en": "hill, mound", "fa": "تپه" },
+
+    "meraas": { "rom": "meraas", "en": "heritage, inheritance", "fa": "میراث" },
+    "jahaani": { "rom": "jahaani", "en": "world, global", "fa": "جهانی" },
+    "yoonesko": { "rom": "yoonesko", "en": "UNESCO", "fa": "یونسکو" },
+    "gardeshgari": { "rom": "gardeshgari", "en": "tourism", "fa": "گردشگری" },
+    "sabt": { "rom": "sabt", "en": "registration", "fa": "ثبت" },
+    "khaaraabe": { "rom": "khaaraabe", "en": "ruin", "fa": "خرابه" },
+
+    "vorudi": { "rom": "vorudi", "en": "entrance", "fa": "ورودی" },
+    "tamaashaagar": { "rom": "tamaashaagar", "en": "spectator, visitor", "fa": "تماشاگر" },
+    "raahnamaa": { "rom": "raahnamaa", "en": "guide", "fa": "راهنما" },
+    "gardeshgar": { "rom": "gardeshgar", "en": "tourist", "fa": "گردشگر" }
+  },
+  "lessons": [
+    {
+      "id": "u68l1",
+      "title": "Parts of old buildings",
+      "intro": "Columns, minarets, towers and inscriptions.",
+      "teach": ["bana", "sotoon", "monaare", "mehraab", "boorj", "hesaar", "kataabe"],
+      "sentences": [
+        { "id": "u68l1s1", "rom": "In bana kheyli ghadimi-e.", "en": "This building is very old.", "fa": "این بنا خیلی قدیمیه." },
+        { "id": "u68l1s2", "rom": "Sotoon-haash kheyli boland-e.", "en": "Its columns are very tall.", "fa": "ستون‌هاش خیلی بلنده." },
+        { "id": "u68l1s3", "rom": "Roo-ye in kataabe chi neveshte?", "en": "What is written on this inscription?", "fa": "روی این کتیبه چی نوشته؟" },
+        { "id": "u68l1s4", "rom": "Boorj-e Milaad kheyli bozorg-e.", "en": "Milad Tower is very big.", "fa": "برج میلاد خیلی بزرگه." }
+      ],
+      "contrasts": [
+        { "prompt": "Say \"its columns are tall\".", "right": "Sotoon-haash boland-e", "wrong": "Sotoon-haash kootaah-e", "why": "Kootaah means short." }
+      ]
+    },
+    {
+      "id": "u68l2",
+      "title": "The old city",
+      "intro": "Caravanserais, reservoirs, wind catchers and tombs.",
+      "teach": ["kaarvaansaraa", "timche", "aab-anbaar", "baadgir", "aramgaah", "maghbare", "panaahgaah"],
+      "sentences": [
+        { "id": "u68l2s1", "rom": "In kaarvaansaraa hezaar saal-e.", "en": "This caravanserai is a thousand years old.", "fa": "این کاروانسرا هزار ساله." },
+        { "id": "u68l2s2", "rom": "Baadgir-e Yazd mashhoor-e.", "en": "The wind catchers of Yazd are famous.", "fa": "بادگیر یزد مشهوره." },
+        { "id": "u68l2s3", "rom": "Aramgaah-e Haafez ro didi?", "en": "Have you seen Hafez's tomb?", "fa": "آرامگاه حافظ رو دیدی؟" },
+        { "id": "u68l2s4", "rom": "Aab-anbaar zir-e zamin-e.", "en": "The reservoir is underground.", "fa": "آب‌انبار زیر زمینه." }
+      ],
+      "contrasts": [
+        { "prompt": "Ask \"Have you seen the tomb?\"", "right": "Aramgaah ro didi", "wrong": "Aramgaah ro mikhori", "why": "Mikhori means do you eat." }
+      ]
+    },
+    {
+      "id": "u68l3",
+      "title": "Digging up the past",
+      "intro": "Archaeologists, finds and restoration.",
+      "teach": ["kaavosh", "bastaanshenaas", "kooze", "sangnevesht", "tarmim", "bazsaazi", "tappe"],
+      "sentences": [
+        { "id": "u68l3s1", "rom": "Bastaanshenaas-haa kaavosh mikonan.", "en": "The archaeologists are excavating.", "fa": "باستان‌شناس‌ها کاوش میکنن." },
+        { "id": "u68l3s2", "rom": "Yek kooze-ye ghadimi peydaa kardan.", "en": "They found an old clay jug.", "fa": "یه کوزه قدیمی پیدا کردن." },
+        { "id": "u68l3s3", "rom": "Tarmim-e in bana saal-haa tool keshid.", "en": "Restoring this building took years.", "fa": "ترمیم این بنا سال‌ها طول کشید." },
+        { "id": "u68l3s4", "rom": "Un tappe-ye ghadimi-e.", "en": "That is an ancient mound.", "fa": "اون تپه قدیمیه." }
+      ],
+      "contrasts": [
+        { "prompt": "Say \"they found a jug\".", "right": "Kooze peydaa kardan", "wrong": "Kooze gom kardan", "why": "Gom kardan means they lost it." }
+      ]
+    },
+    {
+      "id": "u68l4",
+      "title": "Protecting heritage",
+      "intro": "Registration, UNESCO and tourism.",
+      "teach": ["meraas", "jahaani", "yoonesko", "gardeshgari", "sabt", "khaaraabe"],
+      "sentences": [
+        { "id": "u68l4s1", "rom": "In bana sabt-e jahaani shode.", "en": "This building has been registered as a world site.", "fa": "این بنا ثبت جهانی شده." },
+        { "id": "u68l4s2", "rom": "Yoonesko az in meraas mohaafezat mikone.", "en": "UNESCO protects this heritage.", "fa": "یونسکو از این میراث محافظت میکنه." },
+        { "id": "u68l4s3", "rom": "Gardeshgari kheyli mohem-e.", "en": "Tourism is very important.", "fa": "گردشگری خیلی مهمه." },
+        { "id": "u68l4s4", "rom": "Un khaaraabe ghadimi-e.", "en": "That ruin is ancient.", "fa": "اون خرابه قدیمیه." }
+      ],
+      "contrasts": [
+        { "prompt": "Say \"tourism is important\".", "right": "Gardeshgari mohem-e", "wrong": "Gardeshgari mamnoo-e", "why": "Mamnoo means forbidden." }
+      ]
+    },
+    {
+      "id": "u68l5",
+      "title": "Visiting with a guide",
+      "intro": "At the entrance, with visitors and a guide.",
+      "teach": ["vorudi", "tamaashaagar", "raahnamaa", "gardeshgar"],
+      "sentences": [
+        { "id": "u68l5s1", "rom": "Vorudi kojaast?", "en": "Where is the entrance?", "fa": "ورودی کجاست؟" },
+        { "id": "u68l5s2", "rom": "Raahnamaa daarin?", "en": "Do you have a guide?", "fa": "راهنما دارین؟" },
+        { "id": "u68l5s3", "rom": "Inja kheyli gardeshgar miyaad.", "en": "Many tourists come here.", "fa": "اینجا خیلی گردشگر میاد." },
+        { "id": "u68l5s4", "rom": "Tamaashaagar-haa aaraam raah miran.", "en": "The visitors walk quietly.", "fa": "تماشاگرها آروم راه میرن." }
+      ],
+      "contrasts": [
+        { "prompt": "Ask \"Where is the entrance?\"", "right": "Vorudi kojaast", "wrong": "Vorudi chiye", "why": "Kojaast asks where. Chiye asks what." }
+      ]
+    }
+  ],
+  "dialogues": [
+    {
+      "id": "rp-old-site-tour",
+      "title": "A tour with a guide",
+      "scene": "A guide shows you an old caravanserai.",
+      "level": "u68l2",
+      "nodes": [
+        { "id": "start", "t": "narr", "text": "Your father-in-law takes you to see an old caravanserai.", "next": "h1" },
+        { "id": "h1", "t": "host", "rom": "In kaarvaansaraa hezaar saal-e.", "en": "This caravanserai is a thousand years old.", "fa": "این کاروانسرا هزار ساله.", "next": "c1" },
+        { "id": "c1", "t": "choose", "prompt": "React.", "options": [
+          { "rom": "Waaay! Kheyli ghadimi-e.", "grade": "best", "say": "Right. Wow, it is very old." },
+          { "rom": "Aab-anbaar zir-e zamin-e.", "grade": "ok", "say": "True but it does not respond to him." },
+          { "rom": "Kaarvaansaraa ro mikhoram.", "grade": "bad", "say": "That says I buy or eat it." }
+        ], "next": "h2" },
+        { "id": "h2", "t": "host", "rom": "Raahnamaa daarin?", "en": "Do you have a guide?", "fa": "راهنما دارین؟", "next": "t1" },
+        { "id": "t1", "t": "type", "prompt": "Say you do not have a guide.", "target": "Raahnamaa nadaaram.", "accept": ["Raahnamaa nadaaram", "Na, raahnamaa nadaaram"], "en": "I do not have a guide.", "fa": "راهنما ندارم.", "faAccept": ["راهنما ندارم"], "next": "end" },
+        { "id": "end", "t": "end", "text": "He waves over a guide near the gate." }
+      ]
+    },
+    {
+      "id": "rp-dig-news",
+      "title": "News of a dig",
+      "scene": "An uncle tells you about an archaeological find.",
+      "level": "u68l3",
+      "nodes": [
+        { "id": "start", "t": "narr", "text": "Your uncle looks up from the newspaper.", "next": "h1" },
+        { "id": "h1", "t": "host", "rom": "Bastaanshenaas-haa yek kooze-ye ghadimi peydaa kardan.", "en": "Archaeologists found an old clay jug.", "fa": "باستان‌شناس‌ها یه کوزه قدیمی پیدا کردن.", "next": "c1" },
+        { "id": "c1", "t": "choose", "prompt": "Show interest.", "options": [
+          { "rom": "Jaddi? Kojaa peydaa kardan?", "grade": "best", "say": "Right. Really? Where did they find it?" },
+          { "rom": "Kooze nadaaram.", "grade": "bad", "say": "That says I do not have a jug, which misses the point." },
+          { "rom": "Khoobe.", "grade": "ok", "say": "Fine but flat. Ask a question." }
+        ], "next": "h2" },
+        { "id": "h2", "t": "host", "rom": "Un tappe-ye ghadimi-e kaavosh mikonan.", "en": "They are excavating that ancient mound.", "fa": "اون تپه قدیمی رو کاوش میکنن.", "next": "t1" },
+        { "id": "t1", "t": "type", "prompt": "Say it is very interesting.", "target": "Kheyli jaaleb-e.", "accept": ["Kheyli jaaleb-e", "Kheyli jaaleb e"], "en": "It is very interesting.", "fa": "خیلی جالبه.", "faAccept": ["خیلی جالب است"], "next": "end" },
+        { "id": "end", "t": "end", "text": "He grins and reads you the next paragraph." }
+      ]
+    },
+    {
+      "id": "rp-site-visit",
+      "title": "At the entrance",
+      "scene": "You ask for the entrance of a heritage site.",
+      "level": "u68l5",
+      "nodes": [
+        { "id": "start", "t": "narr", "text": "You arrive at a big site and find a man by a gate.", "next": "h1" },
+        { "id": "h1", "t": "host", "rom": "Befarmaayin. Chikaar daarin?", "en": "Please. What do you need?", "fa": "بفرمایین. چیکار دارین؟", "next": "c1" },
+        { "id": "c1", "t": "choose", "prompt": "Ask where the entrance is.", "options": [
+          { "rom": "Bebakhshid, vorudi kojaast?", "grade": "best", "say": "Right. Excuse me, where is the entrance?" },
+          { "rom": "Vorudi nist.", "grade": "bad", "say": "That says there is no entrance." },
+          { "rom": "Raahnamaa.", "grade": "ok", "say": "A single word. It sounds curt." }
+        ], "next": "h2" },
+        { "id": "h2", "t": "host", "rom": "Un tarafe. Kheyli gardeshgar miyaad.", "en": "Over there. Many tourists come.", "fa": "اون طرفه. خیلی گردشگر میاد.", "next": "t1" },
+        { "id": "t1", "t": "type", "prompt": "Thank him.", "target": "Mersi, khodaa-haafez.", "accept": ["Mersi khodaa-haafez", "Mersi", "Mamnoon"], "en": "Thank you, goodbye.", "fa": "مرسی، خداحافظ.", "faAccept": ["ممنون", "مرسی"], "next": "end" },
+        { "id": "end", "t": "end", "text": "You walk toward the gate." }
+      ]
+    },
+    {
+      "id": "rp-world-site",
+      "title": "A world heritage site",
+      "scene": "A cousin explains why a place matters.",
+      "level": "u68l4",
+      "nodes": [
+        { "id": "start", "t": "narr", "text": "A cousin points at a sign on the wall.", "next": "h1" },
+        { "id": "h1", "t": "host", "rom": "In bana sabt-e jahaani shode.", "en": "This building is registered as a world site.", "fa": "این بنا ثبت جهانی شده.", "next": "c1" },
+        { "id": "c1", "t": "choose", "prompt": "Respond.", "options": [
+          { "rom": "Kheyli mohem-e. Gardeshgari ham kheyli mishe.", "grade": "best", "say": "Right. Important, and good for tourism too." },
+          { "rom": "Khaaraabe-ye.", "grade": "bad", "say": "That calls it a ruin, which is rude." },
+          { "rom": "Aare.", "grade": "ok", "say": "Fine but short." }
+        ], "next": "h2" },
+        { "id": "h2", "t": "host", "rom": "Yoonesko az in meraas mohaafezat mikone.", "en": "UNESCO protects this heritage.", "fa": "یونسکو از این میراث محافظت میکنه.", "next": "t1" },
+        { "id": "t1", "t": "type", "prompt": "Say it is important for Iran.", "target": "Baraaye Iraan mohem-e.", "accept": ["Baraaye Iraan mohem-e", "Baraaye Iraan mohemme"], "en": "It is important for Iran.", "fa": "برای ایران مهمه.", "faAccept": ["برای ایران مهم است"], "next": "end" },
+        { "id": "end", "t": "end", "text": "She nods and takes a photo of the sign." }
+      ]
+    }
+  ]
+}
