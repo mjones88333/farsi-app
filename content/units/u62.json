@@ -1,0 +1,184 @@
+{
+  "id": "u62",
+  "title": "Energy and the environment",
+  "blurb": "Fuel and power, waste and recycling, land and water, climate, and looking after nature.",
+  "review": true,
+  "grammar": [
+    {
+      "id": "g-should-shoud",
+      "title": "Saying what should be done",
+      "body": "Use *bayad* plus the short verb for should: *Bayad sarfejooyi konim* (We should save energy). Use *nabayad* for should not: *Nabayad aab ro hadar bedim* (We shouldn't waste water).\n\nIn speech *bayad* often sits at the front of the sentence, and the verb stays in its present-tense subjunctive form."
+    },
+    {
+      "id": "g-cause",
+      "title": "Because and so",
+      "body": "*Chon* means because, *pas* means so. *Chon khoshksaali-ye, aab kam-e* (Because there is a drought, water is short). Say the cause first and the result second, as in English."
+    }
+  ],
+  "items": {
+    "sookht": { "rom": "sookht", "en": "fuel", "fa": "سوخت" },
+    "naft": { "rom": "naft", "en": "oil", "fa": "نفت" },
+    "nirooghaah": { "rom": "nirooghaah", "en": "power plant", "fa": "نیروگاه" },
+    "khorshidi": { "rom": "khorshidi", "en": "solar", "fa": "خورشیدی" },
+    "tajdidpazir": { "rom": "tajdidpazir", "en": "renewable", "fa": "تجدیدپذیر" },
+    "sarfejooyi": { "rom": "sarfejooyi", "en": "saving, economy", "fa": "صرفه جویی", "faAccept": ["صرفه‌جویی", "صرفهجویی"] },
+    "tolid": { "rom": "tolid", "en": "production", "fa": "تولید" },
+
+    "baazyaaft": { "rom": "baazyaaft", "en": "recycling", "fa": "بازیافت" },
+    "pelaastik": { "rom": "pelaastik", "en": "plastic", "fa": "پلاستیک" },
+    "kaghaz": { "rom": "kaghaz", "en": "paper", "fa": "کاغذ" },
+    "pasmaande": { "rom": "pasmaande", "en": "waste, leftovers", "fa": "پسماند" },
+    "dod": { "rom": "dod", "en": "smoke", "fa": "دود" },
+    "ghobaar": { "rom": "ghobaar", "en": "dust", "fa": "غبار" },
+    "kharaabi": { "rom": "kharaabi", "en": "damage, ruin", "fa": "خرابی" },
+
+    "khoshksaali": { "rom": "khoshksaali", "en": "drought", "fa": "خشکسالی" },
+    "rudkhaane": { "rom": "rudkhaane", "en": "river", "fa": "رودخانه" },
+    "koohestaan": { "rom": "koohestaan", "en": "mountain range", "fa": "کوهستان" },
+    "shen": { "rom": "shen", "en": "sand", "fa": "شن" },
+    "zamin": { "rom": "zamin", "en": "earth, land", "fa": "زمین" },
+    "sayyaare": { "rom": "sayyaare", "en": "planet", "fa": "سیاره" },
+    "madan": { "rom": "madan", "en": "mine", "fa": "معدن" },
+
+    "eghlim": { "rom": "eghlim", "en": "climate", "fa": "اقلیم" },
+    "yakhbandaan": { "rom": "yakhbandaan", "en": "freezing spell", "fa": "یخبندان" },
+    "gardobaad": { "rom": "gardobaad", "en": "whirlwind", "fa": "گردباد" },
+    "khoshk": { "rom": "khoshk", "en": "dry", "fa": "خشک" },
+    "tar": { "rom": "tar", "en": "wet, fresh", "fa": "تر" },
+    "saayeh": { "rom": "saayeh", "en": "shade, shadow", "fa": "سایه" },
+    "tabiati": { "rom": "tabiati", "en": "natural", "fa": "طبیعی" },
+
+    "hefazat": { "rom": "hefazat", "en": "protection", "fa": "حفاظت" },
+    "nesl": { "rom": "nesl", "en": "generation", "fa": "نسل" },
+    "tabiat": { "rom": "tabiat", "en": "nature", "fa": "طبیعت" },
+    "manzare": { "rom": "manzare", "en": "view, scenery", "fa": "منظره" },
+    "negahdaari": { "rom": "negahdaari", "en": "upkeep, keeping", "fa": "نگهداری" },
+    "pakizegi": { "rom": "pakizegi", "en": "cleanliness", "fa": "پاکیزگی" },
+    "sanaati": { "rom": "sanaati", "en": "industrial", "fa": "صنعتی" }
+  },
+  "lessons": [
+    {
+      "id": "u62l1",
+      "title": "Fuel and power",
+      "intro": "Oil, solar power and saving energy.",
+      "teach": ["sookht", "naft", "nirooghaah", "khorshidi", "tajdidpazir", "sarfejooyi", "tolid"],
+      "sentences": [
+        { "id": "u62l1s1", "rom": "Naft gooroon-e.", "en": "Oil is expensive.", "fa": "نفت گرونه.", "faAccept": ["نفت گران است"] },
+        { "id": "u62l1s2", "rom": "Bayad sarfejooyi konim.", "en": "We should save energy.", "fa": "باید صرفه جویی کنیم.", "faAccept": ["باید صرفه‌جویی کنیم", "باید صرفهجویی کنیم"] },
+        { "id": "u62l1s3", "rom": "Energi-ye khorshidi khoob-e.", "en": "Solar energy is good.", "fa": "انرژی خورشیدی خوبه.", "faAccept": ["انرژی خورشیدی خوب است"] },
+        { "id": "u62l1s4", "rom": "Nirooghaah khaamoosh shod.", "en": "The power plant shut down.", "fa": "نیروگاه خاموش شد." }
+      ],
+      "contrasts": [{ "prompt": "Say \"we should save energy\".", "right": "Bayad sarfejooyi konim", "wrong": "Nabayad sarfejooyi konim", "why": "Nabayad means should not." }]
+    },
+    {
+      "id": "u62l2",
+      "title": "Waste and recycling",
+      "intro": "Plastic, paper, smoke and dust.",
+      "teach": ["baazyaaft", "pelaastik", "kaghaz", "pasmaande", "dod", "ghobaar", "kharaabi"],
+      "sentences": [
+        { "id": "u62l2s1", "rom": "Kaghaz baazyaaft mikonim.", "en": "We recycle paper.", "fa": "کاغذ بازیافت میکنیم.", "faAccept": ["کاغذ بازیافت می‌کنیم"] },
+        { "id": "u62l2s2", "rom": "Pelaastik ziyaad-e.", "en": "There is a lot of plastic.", "fa": "پلاستیک زیاده.", "faAccept": ["پلاستیک زیاد است"] },
+        { "id": "u62l2s3", "rom": "Dod mikhoone.", "en": "The smoke stings.", "fa": "دود میخونه." },
+        { "id": "u62l2s4", "rom": "Hava por-e ghobaar-e.", "en": "The air is full of dust.", "fa": "هوا پر غباره.", "faAccept": ["هوا پر غبار است"] }
+      ],
+      "contrasts": [{ "prompt": "Say \"we recycle paper\".", "right": "Kaghaz baazyaaft mikonim", "wrong": "Kaghaz baazyaaft nemikonim", "why": "Nemikonim means we don't." }]
+    },
+    {
+      "id": "u62l3",
+      "title": "Land and water",
+      "intro": "Drought, rivers, mountains and the planet.",
+      "teach": ["khoshksaali", "rudkhaane", "koohestaan", "shen", "zamin", "sayyaare", "madan"],
+      "sentences": [
+        { "id": "u62l3s1", "rom": "Khoshksaali shode.", "en": "There's a drought.", "fa": "خشکسالی شده." },
+        { "id": "u62l3s2", "rom": "Rudkhaane khoshk shod.", "en": "The river dried up.", "fa": "رودخانه خشک شد." },
+        { "id": "u62l3s3", "rom": "Koohestaan ghashang-e.", "en": "The mountains are beautiful.", "fa": "کوهستان قشنگه.", "faAccept": ["کوهستان قشنگ است"] },
+        { "id": "u62l3s4", "rom": "Zamin sayyaare-ye maa-st.", "en": "Earth is our planet.", "fa": "زمین سیاره ماست.", "faAccept": ["زمین سیاره ی ماست"] }
+      ],
+      "contrasts": [{ "prompt": "Say \"the river dried up\".", "right": "Rudkhaane khoshk shod", "wrong": "Rudkhaane tar shod", "why": "Khoshk is dry. Tar is wet." }]
+    },
+    {
+      "id": "u62l4",
+      "title": "Climate",
+      "intro": "Dry spells, freezing spells and natural change.",
+      "teach": ["eghlim", "yakhbandaan", "gardobaad", "khoshk", "tar", "saayeh", "tabiati"],
+      "sentences": [
+        { "id": "u62l4s1", "rom": "Eghlim aavaaz mishe.", "en": "The climate is changing.", "fa": "اقلیم عوض میشه.", "faAccept": ["اقلیم عوض می‌شود"] },
+        { "id": "u62l4s2", "rom": "Yakhbandaan shod.", "en": "There was a freeze.", "fa": "یخبندان شد." },
+        { "id": "u62l4s3", "rom": "Saayeh khonak-e.", "en": "The shade is cool.", "fa": "سایه خنکه.", "faAccept": ["سایه خنک است"] },
+        { "id": "u62l4s4", "rom": "In tabiati-ye.", "en": "This is natural.", "fa": "این طبیعیه.", "faAccept": ["این طبیعی است"] }
+      ],
+      "contrasts": [{ "prompt": "Say \"the climate is changing\".", "right": "Eghlim aavaaz mishe", "wrong": "Eghlim aavaaz shod", "why": "Mishe is happening. Shod is past." }]
+    },
+    {
+      "id": "u62l5",
+      "title": "Looking after nature",
+      "intro": "Protection, generations and keeping places clean.",
+      "teach": ["hefazat", "nesl", "tabiat", "manzare", "negahdaari", "pakizegi", "sanaati"],
+      "sentences": [
+        { "id": "u62l5s1", "rom": "Tabiat-ro dooset daaram.", "en": "I love nature.", "fa": "طبیعتو دوست دارم.", "faAccept": ["طبیعت را دوست دارم"] },
+        { "id": "u62l5s2", "rom": "Hefazat laazem-e.", "en": "Protection is needed.", "fa": "حفاظت لازمه.", "faAccept": ["حفاظت لازم است"] },
+        { "id": "u62l5s3", "rom": "Manzare ghashang-e.", "en": "The view is beautiful.", "fa": "منظره قشنگه.", "faAccept": ["منظره قشنگ است"] },
+        { "id": "u62l5s4", "rom": "Nesl-e aayande.", "en": "The next generation.", "fa": "نسل آینده." }
+      ],
+      "contrasts": [{ "prompt": "Say \"I love nature\".", "right": "Tabiat-ro dooset daaram", "wrong": "Tabiat-ro dooset nadaaram", "why": "Nadaaram means I don't." }]
+    }
+  ],
+  "dialogues": [
+    {
+      "id": "rp-recycling",
+      "title": "Sorting the rubbish",
+      "scene": "A neighbour asks what goes in the recycling bin.",
+      "level": "u62l2",
+      "nodes": [
+        { "id": "start", "t": "narr", "text": "Your neighbour stands at the bins with a bag.", "next": "h1" },
+        { "id": "h1", "t": "host", "rom": "Kaghaz va pelaastik baazyaaft mishe?", "en": "Can paper and plastic be recycled?", "fa": "کاغذ و پلاستیک بازیافت میشه؟", "next": "c1" },
+        {
+          "id": "c1",
+          "t": "choose",
+          "prompt": "Say yes, both.",
+          "options": [
+            { "rom": "Baleh, har do baazyaaft mishe.", "grade": "best", "say": "Right. Yes, both can be recycled." },
+            { "rom": "Na, hich kodoom nemishe.", "grade": "bad", "say": "That says neither can." },
+            { "rom": "Dod mikhoone.", "grade": "bad", "say": "That says the smoke stings. Not an answer." }
+          ],
+          "next": "h2"
+        },
+        { "id": "h2", "t": "host", "rom": "Merci. Bayad sarfejooyi ham bokonim.", "en": "Thanks. We should save energy too.", "fa": "مرسی. باید صرفه جویی هم بکنیم.", "next": "t1" },
+        {
+          "id": "t1",
+          "t": "type",
+          "prompt": "Say you agree.",
+          "target": "Hagh baa shomaast.",
+          "accept": ["Hagh baa shomaast", "Mowaafegham"],
+          "en": "You're right.",
+          "fa": "حق با شماست.",
+          "faAccept": ["حق با شماست", "موافقم"],
+          "next": "end"
+        },
+        { "id": "end", "t": "end", "text": "You sort the bins together." }
+      ]
+    },
+    {
+      "id": "rp-save-energy",
+      "title": "Saving energy at home",
+      "scene": "A relative notices the heating is on in an empty room.",
+      "level": "u62l1",
+      "nodes": [
+        { "id": "start", "t": "narr", "text": "Your father-in-law points at the radiator.", "next": "h1" },
+        { "id": "h1", "t": "host", "rom": "Sookht gooroon-e. Bayad sarfejooyi konim.", "en": "Fuel is expensive. We should save energy.", "fa": "سوخت گرونه. باید صرفه جویی کنیم.", "next": "c1" },
+        {
+          "id": "c1",
+          "t": "choose",
+          "prompt": "Agree and offer to turn it off.",
+          "options": [
+            { "rom": "Baleh, khaamoosh mikonam.", "grade": "best", "say": "Right. Yes, I'll turn it off." },
+            { "rom": "Roshan mikonam.", "grade": "bad", "say": "That says you'll turn it on." },
+            { "rom": "Nemikhaam.", "grade": "bad", "say": "That says you don't want to." }
+          ],
+          "next": "end"
+        },
+        { "id": "end", "t": "end", "text": "The room cools slowly. He nods." }
+      ]
+    }
+  ]
+}
