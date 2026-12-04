@@ -1,0 +1,727 @@
+{
+  "id": "u72",
+  "title": "Learning and studying",
+  "blurb": "Learning a language, asking and explaining, memory and effort, reading and writing, and school projects.",
+  "review": true,
+  "grammar": [
+    {
+      "id": "g-learn-ask",
+      "title": "Asking someone to repeat or explain",
+      "body": "Use *Dobaare begoo* (say it again), *Aahesteh-tar* (slower) and *Yaani chi?* (what does that mean?). To check you got it: *Doroste?* (is that right?).\n\nTo ask for an example: *Ye mesaal bezan* (give an example)."
+    },
+    {
+      "id": "g-learn-tamum",
+      "title": "I'm learning: *daaram yaad migiram*",
+      "body": "The present continuous uses *daaram* + verb: *Daaram yaad migiram* (I am learning). To say you are studying Farsi: *Daaram Faarsi mikhoonam*.\n\nTo say you do not know: *Nemidoonam*. To say you forgot: *Yaadam rafte*."
+    }
+  ],
+  "items": {
+    "vaazhenaame": {
+      "rom": "vaazhenaame",
+      "en": "dictionary",
+      "fa": "واژه‌نامه"
+    },
+    "loghat": {
+      "rom": "loghat",
+      "en": "vocabulary word",
+      "fa": "لغت"
+    },
+    "jomle": {
+      "rom": "jomle",
+      "en": "sentence",
+      "fa": "جمله"
+    },
+    "kelame": {
+      "rom": "kelame",
+      "en": "word",
+      "fa": "کلمه"
+    },
+    "talaffoz": {
+      "rom": "talaffoz",
+      "en": "pronunciation",
+      "fa": "تلفظ"
+    },
+    "emlaa": {
+      "rom": "emlaa",
+      "en": "spelling",
+      "fa": "املا"
+    },
+    "estesnaa": {
+      "rom": "estesnaa",
+      "en": "exception",
+      "fa": "استثنا"
+    },
+    "soaal": {
+      "rom": "soaal",
+      "en": "question",
+      "fa": "سوال"
+    },
+    "pasokh": {
+      "rom": "pasokh",
+      "en": "answer",
+      "fa": "پاسخ"
+    },
+    "tozih": {
+      "rom": "tozih",
+      "en": "explanation",
+      "fa": "توضیح"
+    },
+    "tashrih": {
+      "rom": "tashrih",
+      "en": "detailed account",
+      "fa": "تشریح"
+    },
+    "mesaal": {
+      "rom": "mesaal",
+      "en": "example",
+      "fa": "مثال"
+    },
+    "ebhaam": {
+      "rom": "ebhaam",
+      "en": "vagueness",
+      "fa": "ابهام"
+    },
+    "khollaase": {
+      "rom": "khollaase",
+      "en": "summary",
+      "fa": "خلاصه"
+    },
+    "haafeze": {
+      "rom": "haafeze",
+      "en": "memory",
+      "fa": "حافظه"
+    },
+    "mororr": {
+      "rom": "mororr",
+      "en": "review",
+      "fa": "مرور"
+    },
+    "tamarkoz": {
+      "rom": "tamarkoz",
+      "en": "concentration",
+      "fa": "تمرکز"
+    },
+    "roshd": {
+      "rom": "roshd",
+      "en": "growth",
+      "fa": "رشد"
+    },
+    "estedaad": {
+      "rom": "estedaad",
+      "en": "talent",
+      "fa": "استعداد"
+    },
+    "zerangi": {
+      "rom": "zerangi",
+      "en": "cleverness",
+      "fa": "زیرکی"
+    },
+    "koshesh": {
+      "rom": "koshesh",
+      "en": "effort",
+      "fa": "کوشش"
+    },
+    "enshaa": {
+      "rom": "enshaa",
+      "en": "essay",
+      "fa": "انشا"
+    },
+    "motaale'e": {
+      "rom": "motaale'e",
+      "en": "study, reading",
+      "fa": "مطالعه"
+    },
+    "ghalam": {
+      "rom": "ghalam",
+      "en": "pen, pencil",
+      "fa": "قلم"
+    },
+    "paaksaaz": {
+      "rom": "paaksaaz",
+      "en": "eraser",
+      "fa": "پاک‌کن"
+    },
+    "kaarbarg": {
+      "rom": "kaarbarg",
+      "en": "worksheet",
+      "fa": "کاربرگ"
+    },
+    "fehrest": {
+      "rom": "fehrest",
+      "en": "list, index",
+      "fa": "فهرست"
+    },
+    "haashie": {
+      "rom": "haashie",
+      "en": "margin",
+      "fa": "حاشیه"
+    },
+    "moarrefi": {
+      "rom": "moarrefi",
+      "en": "introduction",
+      "fa": "معرفی"
+    },
+    "mozoo": {
+      "rom": "mozoo",
+      "en": "topic",
+      "fa": "موضوع"
+    },
+    "jadval": {
+      "rom": "jadval",
+      "en": "table, chart",
+      "fa": "جدول"
+    },
+    "kaarvarz": {
+      "rom": "kaarvarz",
+      "en": "trainee",
+      "fa": "کارورز"
+    },
+    "tanbali": {
+      "rom": "tanbali",
+      "en": "laziness",
+      "fa": "تنبلی"
+    }
+  },
+  "lessons": [
+    {
+      "id": "u72l1",
+      "title": "Words and language",
+      "intro": "Words, sentences, spelling and pronunciation.",
+      "teach": [
+        "vaazhenaame",
+        "loghat",
+        "jomle",
+        "kelame",
+        "talaffoz",
+        "emlaa",
+        "estesnaa"
+      ],
+      "sentences": [
+        {
+          "id": "u72l1s1",
+          "rom": "Vaazhenaame daari?",
+          "en": "Do you have a dictionary?",
+          "fa": "واژه‌نامه داری؟"
+        },
+        {
+          "id": "u72l1s2",
+          "rom": "In kelame yaani chi?",
+          "en": "What does this word mean?",
+          "fa": "این کلمه یعنی چی؟"
+        },
+        {
+          "id": "u72l1s3",
+          "rom": "Talaffoz-et kheyli khoob-e.",
+          "en": "Your pronunciation is very good.",
+          "fa": "تلفظت خیلی خوبه."
+        },
+        {
+          "id": "u72l1s4",
+          "rom": "Har ghaaede estesnaa daare.",
+          "en": "Every rule has an exception.",
+          "fa": "هر قاعده استثنا داره."
+        }
+      ],
+      "contrasts": [
+        {
+          "prompt": "Say \"your pronunciation is good\".",
+          "right": "Talaffoz-et khoob-e",
+          "wrong": "Talaffoz-et gerun-e",
+          "why": "Gerun means expensive."
+        }
+      ]
+    },
+    {
+      "id": "u72l2",
+      "title": "Questions and explanations",
+      "intro": "Asking, answering and checking you understood.",
+      "teach": [
+        "soaal",
+        "pasokh",
+        "tozih",
+        "tashrih",
+        "mesaal",
+        "ebhaam",
+        "khollaase"
+      ],
+      "sentences": [
+        {
+          "id": "u72l2s1",
+          "rom": "Yek soaal daaram.",
+          "en": "I have a question.",
+          "fa": "یه سوال دارم."
+        },
+        {
+          "id": "u72l2s2",
+          "rom": "Pasokh-e in soaal chi-e?",
+          "en": "What is the answer to this question?",
+          "fa": "پاسخ این سوال چیه؟"
+        },
+        {
+          "id": "u72l2s3",
+          "rom": "Ye mesaal bezan, lotfan.",
+          "en": "Give an example, please.",
+          "fa": "یه مثال بزن، لطفا."
+        },
+        {
+          "id": "u72l2s4",
+          "rom": "Mishe tozih bedi?",
+          "en": "Can you explain?",
+          "fa": "میشه توضیح بدی؟"
+        }
+      ],
+      "contrasts": [
+        {
+          "prompt": "Say \"I have a question\".",
+          "right": "Yek soaal daaram",
+          "wrong": "Yek soaal nadaaram",
+          "why": "Nadaaram means I do not have one."
+        }
+      ]
+    },
+    {
+      "id": "u72l3",
+      "title": "Memory and effort",
+      "intro": "What helps you learn: focus, review, practice.",
+      "teach": [
+        "haafeze",
+        "mororr",
+        "tamarkoz",
+        "roshd",
+        "estedaad",
+        "zerangi",
+        "koshesh"
+      ],
+      "sentences": [
+        {
+          "id": "u72l3s1",
+          "rom": "Haafeze-am khoob-e.",
+          "en": "My memory is good.",
+          "fa": "حافظه‌ام خوبه."
+        },
+        {
+          "id": "u72l3s2",
+          "rom": "Mororr mikonam.",
+          "en": "I review.",
+          "fa": "مرور میکنم."
+        },
+        {
+          "id": "u72l3s3",
+          "rom": "Tamarkoz nadaaram.",
+          "en": "I cannot concentrate.",
+          "fa": "تمرکز ندارم."
+        },
+        {
+          "id": "u72l3s4",
+          "rom": "Estedaad va koshesh laazem-e.",
+          "en": "Talent and effort are needed.",
+          "fa": "استعداد و کوشش لازمه."
+        }
+      ],
+      "contrasts": [
+        {
+          "prompt": "Say \"I review\".",
+          "right": "Mororr mikonam",
+          "wrong": "Mororr nemikonam",
+          "why": "Nemikonam means I do not."
+        }
+      ]
+    },
+    {
+      "id": "u72l4",
+      "title": "Reading and writing",
+      "intro": "Essays, pens and margins.",
+      "teach": [
+        "enshaa",
+        "motaale'e",
+        "ghalam",
+        "paaksaaz",
+        "kaarbarg",
+        "fehrest",
+        "haashie"
+      ],
+      "sentences": [
+        {
+          "id": "u72l4s1",
+          "rom": "Enshaa minevisam.",
+          "en": "I write an essay.",
+          "fa": "انشا مینویسم."
+        },
+        {
+          "id": "u72l4s2",
+          "rom": "Motaale'e doost daaram.",
+          "en": "I like reading.",
+          "fa": "مطالعه دوست دارم."
+        },
+        {
+          "id": "u72l4s3",
+          "rom": "Ghalam-e man koo?",
+          "en": "Where is my pen?",
+          "fa": "قلم من کو؟"
+        },
+        {
+          "id": "u72l4s4",
+          "rom": "Dar haashie yaaddaasht nevesht.",
+          "en": "He wrote a note in the margin.",
+          "fa": "در حاشیه یادداشت نوشت."
+        }
+      ],
+      "contrasts": [
+        {
+          "prompt": "Say \"I like reading\".",
+          "right": "Motaale'e doost daaram",
+          "wrong": "Motaale'e doost nadaaram",
+          "why": "Nadaaram means I do not like it."
+        }
+      ]
+    },
+    {
+      "id": "u72l5",
+      "title": "Projects and presentations",
+      "intro": "Topics, tables and talking about your work.",
+      "teach": [
+        "moarrefi",
+        "mozoo",
+        "jadval",
+        "kaarvarz",
+        "tanbali"
+      ],
+      "sentences": [
+        {
+          "id": "u72l5s1",
+          "rom": "Mozoo-ye proje chi-e?",
+          "en": "What is the project topic?",
+          "fa": "موضوع پروژه چیه؟"
+        },
+        {
+          "id": "u72l5s2",
+          "rom": "Yek jadval keshidam.",
+          "en": "I drew a table.",
+          "fa": "یه جدول کشیدم."
+        },
+        {
+          "id": "u72l5s3",
+          "rom": "Moarrefi-ye khodam ro neveshtam.",
+          "en": "I wrote my own introduction.",
+          "fa": "معرفی خودم رو نوشتم."
+        },
+        {
+          "id": "u72l5s4",
+          "rom": "Tanbali nakon!",
+          "en": "Do not be lazy!",
+          "fa": "تنبلی نکن!"
+        }
+      ],
+      "contrasts": [
+        {
+          "prompt": "Say \"do not be lazy\".",
+          "right": "Tanbali nakon",
+          "wrong": "Tanbali bekon",
+          "why": "Nakon is do not. Bekon tells him to be lazy."
+        }
+      ]
+    }
+  ],
+  "dialogues": [
+    {
+      "id": "rp-farsi-lesson",
+      "title": "A Farsi lesson",
+      "scene": "Your mother-in-law gives you a word lesson.",
+      "level": "u72l1",
+      "nodes": [
+        {
+          "id": "start",
+          "t": "narr",
+          "text": "Your mother-in-law sits next to you with a dictionary.",
+          "next": "h1"
+        },
+        {
+          "id": "h1",
+          "t": "host",
+          "rom": "Vaazhenaame daari? In kelame ro bekhoon.",
+          "en": "Do you have a dictionary? Read this word.",
+          "fa": "واژه‌نامه داری؟ این کلمه رو بخون.",
+          "next": "c1"
+        },
+        {
+          "id": "c1",
+          "t": "choose",
+          "prompt": "Respond.",
+          "options": [
+            {
+              "rom": "Yaani chi? Mishe tozih bedi?",
+              "grade": "best",
+              "say": "Right. What does it mean? Could you explain?"
+            },
+            {
+              "rom": "Nemikhaam.",
+              "grade": "bad",
+              "say": "That says I do not want to, which is rude to a teacher."
+            },
+            {
+              "rom": "Aare.",
+              "grade": "ok",
+              "say": "Fine but you must engage."
+            }
+          ],
+          "next": "h2"
+        },
+        {
+          "id": "h2",
+          "t": "host",
+          "rom": "Yaani 'ketaab'. Talaffoz-et kheyli khoob-e!",
+          "en": "It means 'book'. Your pronunciation is very good!",
+          "fa": "یعنی کتاب. تلفظت خیلی خوبه!",
+          "next": "t1"
+        },
+        {
+          "id": "t1",
+          "t": "type",
+          "prompt": "Thank her.",
+          "target": "Mersi, kheyli lotf daari.",
+          "accept": [
+            "Mersi kheyli lotf daari",
+            "Mersi, lotf daari",
+            "Mersi"
+          ],
+          "en": "Thank you, you are very kind.",
+          "fa": "مرسی، خیلی لطف داری.",
+          "faAccept": [
+            "ممنون",
+            "مرسی"
+          ],
+          "next": "end"
+        },
+        {
+          "id": "end",
+          "t": "end",
+          "text": "She smiles and flips to a new page."
+        }
+      ]
+    },
+    {
+      "id": "rp-ask-explain",
+      "title": "I have a question",
+      "scene": "A cousin explains a rule.",
+      "level": "u72l2",
+      "nodes": [
+        {
+          "id": "start",
+          "t": "narr",
+          "text": "A cousin explains a rule and sees your face.",
+          "next": "h1"
+        },
+        {
+          "id": "h1",
+          "t": "host",
+          "rom": "Soaal daari?",
+          "en": "Do you have a question?",
+          "fa": "سوال داری؟",
+          "next": "c1"
+        },
+        {
+          "id": "c1",
+          "t": "choose",
+          "prompt": "Respond.",
+          "options": [
+            {
+              "rom": "Aare, mishe ye mesaal bezani?",
+              "grade": "best",
+              "say": "Right. Yes, can you give an example?"
+            },
+            {
+              "rom": "Soaal nadaaram, khodaa-haafez.",
+              "grade": "bad",
+              "say": "That says you do not have a question and ends the talk."
+            },
+            {
+              "rom": "Nemidoonam.",
+              "grade": "ok",
+              "say": "Honest but ask for an example."
+            }
+          ],
+          "next": "h2"
+        },
+        {
+          "id": "h2",
+          "t": "host",
+          "rom": "Maslan, 'man miram'. Doroste?",
+          "en": "For example, 'I go'. Is that right?",
+          "fa": "مثلا، من میرم. درسته؟",
+          "next": "t1"
+        },
+        {
+          "id": "t1",
+          "t": "type",
+          "prompt": "Say you understood.",
+          "target": "Fahmidam, mersi.",
+          "accept": [
+            "Fahmidam mersi",
+            "Fahmidam",
+            "Fahmidam, mamnoon"
+          ],
+          "en": "I understood, thanks.",
+          "fa": "فهمیدم، مرسی.",
+          "faAccept": [
+            "فهمیدم ممنون",
+            "فهمیدم"
+          ],
+          "next": "end"
+        },
+        {
+          "id": "end",
+          "t": "end",
+          "text": "She grins and goes to the next rule."
+        }
+      ]
+    },
+    {
+      "id": "rp-study-habits",
+      "title": "Studying",
+      "scene": "A friend asks how you study.",
+      "level": "u72l3",
+      "nodes": [
+        {
+          "id": "start",
+          "t": "narr",
+          "text": "A friend sees your notebook.",
+          "next": "h1"
+        },
+        {
+          "id": "h1",
+          "t": "host",
+          "rom": "Chejoori dars mikhooni? Haafeze-at khoob-e?",
+          "en": "How do you study? Is your memory good?",
+          "fa": "چجوری درس میخونی؟ حافظه‌ات خوبه؟",
+          "next": "c1"
+        },
+        {
+          "id": "c1",
+          "t": "choose",
+          "prompt": "Answer honestly.",
+          "options": [
+            {
+              "rom": "Mororr mikonam. Tamarkoz kheyli mohem-e.",
+              "grade": "best",
+              "say": "Right. I review. Focus is very important."
+            },
+            {
+              "rom": "Hich vaght dars nemikhoonam.",
+              "grade": "bad",
+              "say": "That says you never study, which is a bad answer here."
+            },
+            {
+              "rom": "Aare.",
+              "grade": "ok",
+              "say": "Fine but flat."
+            }
+          ],
+          "next": "h2"
+        },
+        {
+          "id": "h2",
+          "t": "host",
+          "rom": "Estedaad ham laazem-e.",
+          "en": "Talent is needed too.",
+          "fa": "استعداد هم لازمه.",
+          "next": "t1"
+        },
+        {
+          "id": "t1",
+          "t": "type",
+          "prompt": "Say effort matters more.",
+          "target": "Koshesh mohem-tar-e.",
+          "accept": [
+            "Koshesh mohem-tar-e",
+            "Koshesh mohemtare"
+          ],
+          "en": "Effort is more important.",
+          "fa": "کوشش مهم‌تره.",
+          "faAccept": [
+            "کوشش مهم تر است"
+          ],
+          "next": "end"
+        },
+        {
+          "id": "end",
+          "t": "end",
+          "text": "He nods and says you are right."
+        }
+      ]
+    },
+    {
+      "id": "rp-project-help",
+      "title": "A school project",
+      "scene": "A niece asks for help with a project.",
+      "level": "u72l5",
+      "nodes": [
+        {
+          "id": "start",
+          "t": "narr",
+          "text": "Your niece spreads papers on the floor.",
+          "next": "h1"
+        },
+        {
+          "id": "h1",
+          "t": "host",
+          "rom": "Mozoo-ye proje ro nemidoonam. Komak mikoni?",
+          "en": "I do not know the project topic. Will you help?",
+          "fa": "موضوع پروژه رو نمیدونم. کمک میکنی؟",
+          "next": "c1"
+        },
+        {
+          "id": "c1",
+          "t": "choose",
+          "prompt": "Respond.",
+          "options": [
+            {
+              "rom": "Aare! Avval jadval bekesh.",
+              "grade": "best",
+              "say": "Right. Yes! First draw a table."
+            },
+            {
+              "rom": "Tanbali kon!",
+              "grade": "bad",
+              "say": "That tells her to be lazy, a joke that misfires."
+            },
+            {
+              "rom": "Nemidoonam.",
+              "grade": "ok",
+              "say": "Honest but she asked for help."
+            }
+          ],
+          "next": "h2"
+        },
+        {
+          "id": "h2",
+          "t": "host",
+          "rom": "Moarrefi ro chejoori benevisam?",
+          "en": "How do I write the introduction?",
+          "fa": "معرفی رو چجوری بنویسم؟",
+          "next": "t1"
+        },
+        {
+          "id": "t1",
+          "t": "type",
+          "prompt": "Say start with one sentence.",
+          "target": "Baa yek jomle shoroo kon.",
+          "accept": [
+            "Baa yek jomle shoroo kon",
+            "Baa ye jomle shoroo kon"
+          ],
+          "en": "Start with one sentence.",
+          "fa": "با یه جمله شروع کن.",
+          "faAccept": [
+            "با یک جمله شروع کن"
+          ],
+          "next": "end"
+        },
+        {
+          "id": "end",
+          "t": "end",
+          "text": "She starts writing at once."
+        }
+      ]
+    }
+  ]
+}
