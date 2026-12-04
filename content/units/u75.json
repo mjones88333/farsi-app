@@ -1,0 +1,205 @@
+{
+  "id": "u75",
+  "title": "Choices and life lessons",
+  "blurb": "Taking a chance, effort and results, regret and fate, freedom and duty, and luck with money.",
+  "review": true,
+  "grammar": [
+    {
+      "id": "g-advice-agar",
+      "title": "If I were you: *agar man jaat boodam*",
+      "body": "For advice, start with *Agar man jaat boodam* (if I were in your place) and then use *mi-* verb: *Agar man jaat boodam, mipazirroftam* (if I were you, I would accept). In speech, *Man jaat bashi...* is rare. Say *Be nazaram...* (in my opinion) instead."
+    },
+    {
+      "id": "g-advice-regret",
+      "title": "Regret: *kaash*",
+      "body": "*Kaash* means 'if only': *Kaash bishtar talaash mikardam* (if only I had tried harder). It stands alone: *Kaash!*. Add *dige* for 'oh well': *Kaash, dige kaari nemishe kard.*"
+    }
+  ],
+  "items": {
+    "forsat": { "rom": "forsat", "en": "opportunity", "fa": "فرصت" },
+    "risk": { "rom": "risk", "en": "risk", "fa": "ریسک" },
+    "jorat": { "rom": "jorat", "en": "daring", "fa": "جرات" },
+    "tarsoo": { "rom": "tarsoo", "en": "timid, fearful", "fa": "ترسو" },
+    "shojaa'": { "rom": "shojaa'", "en": "brave", "fa": "شجاع" },
+    "shojaat": { "rom": "shojaat", "en": "courage", "fa": "شجاعت" },
+    "tardid": { "rom": "tardid", "en": "doubt, hesitation", "fa": "تردید" },
+
+    "talaash": { "rom": "talaash", "en": "effort", "fa": "تلاش" },
+    "pooshtkaar": { "rom": "pooshtkaar", "en": "perseverance", "fa": "پشتکار" },
+    "dastaavard": { "rom": "dastaavard", "en": "achievement", "fa": "دستاورد" },
+    "ebrat": { "rom": "ebrat", "en": "lesson, warning", "fa": "عبرت" },
+    "nokte": { "rom": "nokte", "en": "point, tip", "fa": "نکته" },
+    "ravesh": { "rom": "ravesh", "en": "method", "fa": "روش" },
+    "shive": { "rom": "shive", "en": "manner, style", "fa": "شیوه" },
+
+    "pashimaan": { "rom": "pashimaan", "en": "regretful", "fa": "پشیمان" },
+    "pashimaani": { "rom": "pashimaani", "en": "regret", "fa": "پشیمانی" },
+    "sarnevesht": { "rom": "sarnevesht", "en": "fate", "fa": "سرنوشت" },
+    "ghanaat": { "rom": "ghanaat", "en": "contentment", "fa": "قناعت" },
+    "zaaf": { "rom": "zaaf", "en": "weakness", "fa": "ضعف" },
+    "ghodrat": { "rom": "ghodrat", "en": "power", "fa": "قدرت" },
+    "arzesh": { "rom": "arzesh", "en": "value", "fa": "ارزش" },
+
+    "azaadi": { "rom": "azaadi", "en": "freedom", "fa": "آزادی" },
+    "esteghlaal": { "rom": "esteghlaal", "en": "independence", "fa": "استقلال" },
+    "ehtiyaaj": { "rom": "ehtiyaaj", "en": "need", "fa": "احتیاج" },
+    "lozoom": { "rom": "lozoom", "en": "necessity", "fa": "لزوم" },
+    "paayebandi": { "rom": "paayebandi", "en": "commitment", "fa": "پایبندی" },
+    "aghide": { "rom": "aghide", "en": "belief", "fa": "عقیده" },
+
+    "shans": { "rom": "shans", "en": "luck, chance", "fa": "شانس" },
+    "gharz": { "rom": "gharz", "en": "loan", "fa": "قرض" },
+    "sarmaaye": { "rom": "sarmaaye", "en": "capital, savings", "fa": "سرمایه" },
+    "tabaadol": { "rom": "tabaadol", "en": "exchange, trade-off", "fa": "تبادل" }
+  },
+  "lessons": [
+    {
+      "id": "u75l1",
+      "title": "Taking a chance",
+      "intro": "Opportunities, risk and nerve.",
+      "teach": ["forsat", "risk", "jorat", "tarsoo", "shojaa'", "shojaat", "tardid"],
+      "sentences": [
+        { "id": "u75l1s1", "rom": "Yek forsat-e khoob daari.", "en": "You have a good opportunity.", "fa": "یه فرصت خوب داری." },
+        { "id": "u75l1s2", "rom": "Risk daare, vali meyarzeh.", "en": "It is risky but worth it.", "fa": "ریسک داره، ولی میارزه." },
+        { "id": "u75l1s3", "rom": "Jorat daari.", "en": "You are daring.", "fa": "جرات داری." },
+        { "id": "u75l1s4", "rom": "Tardid nakon.", "en": "Do not hesitate.", "fa": "تردید نکن." }
+      ],
+      "contrasts": [
+        { "prompt": "Say \"do not hesitate\".", "right": "Tardid nakon", "wrong": "Tardid bekon", "why": "Bekon tells him to hesitate." }
+      ]
+    },
+    {
+      "id": "u75l2",
+      "title": "Effort and results",
+      "intro": "What makes people get ahead.",
+      "teach": ["talaash", "pooshtkaar", "dastaavard", "ebrat", "nokte", "ravesh", "shive"],
+      "sentences": [
+        { "id": "u75l2s1", "rom": "Talaash mikonam.", "en": "I try hard.", "fa": "تلاش میکنم." },
+        { "id": "u75l2s2", "rom": "Pooshtkaar daari.", "en": "You are persistent.", "fa": "پشتکار داری." },
+        { "id": "u75l2s3", "rom": "In nokte kheyli mohem-e.", "en": "This point is very important.", "fa": "این نکته خیلی مهمه." },
+        { "id": "u75l2s4", "rom": "Ravesh-e to khoob-e.", "en": "Your method is good.", "fa": "روش تو خوبه." }
+      ],
+      "contrasts": [
+        { "prompt": "Say \"you are persistent\".", "right": "Pooshtkaar daari", "wrong": "Pooshtkaar nadaari", "why": "Nadaari means you have none." }
+      ]
+    },
+    {
+      "id": "u75l3",
+      "title": "Regret and fate",
+      "intro": "What you cannot change and what you can.",
+      "teach": ["pashimaan", "pashimaani", "sarnevesht", "ghanaat", "zaaf", "ghodrat", "arzesh"],
+      "sentences": [
+        { "id": "u75l3s1", "rom": "Pashimaan-am.", "en": "I regret it.", "fa": "پشیمانم." },
+        { "id": "u75l3s2", "rom": "Kaash bishtar talaash mikardam.", "en": "If only I had tried harder.", "fa": "کاش بیشتر تلاش میکردم." },
+        { "id": "u75l3s3", "rom": "Sarnevesht-e maa in bood.", "en": "That was our fate.", "fa": "سرنوشت ما این بود." },
+        { "id": "u75l3s4", "rom": "Ghanaat kheyli arzesh daare.", "en": "Contentment is worth a lot.", "fa": "قناعت خیلی ارزش داره." }
+      ],
+      "contrasts": [
+        { "prompt": "Say \"I regret it\".", "right": "Pashimaan-am", "wrong": "Pashimaan nistam", "why": "Nistam means I am not." }
+      ]
+    },
+    {
+      "id": "u75l4",
+      "title": "Freedom and duty",
+      "intro": "What you owe and what you want.",
+      "teach": ["azaadi", "esteghlaal", "ehtiyaaj", "lozoom", "paayebandi", "aghide"],
+      "sentences": [
+        { "id": "u75l4s1", "rom": "Azaadi mohem-e.", "en": "Freedom is important.", "fa": "آزادی مهمه." },
+        { "id": "u75l4s2", "rom": "Be paayebandi be ghol-am daaram.", "en": "I am committed to my promise.", "fa": "به قولم پایبندم." },
+        { "id": "u75l4s3", "rom": "In aghide-ye man-e.", "en": "This is my belief.", "fa": "این عقیده منه." },
+        { "id": "u75l4s4", "rom": "Lozoomi nadaare.", "en": "It is not necessary.", "fa": "لزومی نداره." }
+      ],
+      "contrasts": [
+        { "prompt": "Say \"freedom is important\".", "right": "Azaadi mohem-e", "wrong": "Azaadi mamnoo-e", "why": "Mamnoo means forbidden." }
+      ]
+    },
+    {
+      "id": "u75l5",
+      "title": "Luck and money",
+      "intro": "Chance and savings.",
+      "teach": ["shans", "gharz", "sarmaaye", "tabaadol"],
+      "sentences": [
+        { "id": "u75l5s1", "rom": "Shans aavordam.", "en": "I was lucky.", "fa": "شانس آوردم." },
+        { "id": "u75l5s2", "rom": "Gharz nemigiram.", "en": "I do not take a loan.", "fa": "قرض نمیگیرم." },
+        { "id": "u75l5s3", "rom": "Sarmaaye daari?", "en": "Do you have savings?", "fa": "سرمایه داری؟" }
+      ],
+      "contrasts": [
+        { "prompt": "Say \"I was lucky\".", "right": "Shans aavordam", "wrong": "Shans khordam", "why": "Khordam means I ate." }
+      ]
+    }
+  ],
+  "dialogues": [
+    {
+      "id": "rp-job-chance",
+      "title": "A chance to take",
+      "scene": "A brother-in-law asks if he should take a risk.",
+      "level": "u75l1",
+      "nodes": [
+        { "id": "start", "t": "narr", "text": "Your brother-in-law paces the room.", "next": "h1" },
+        { "id": "h1", "t": "host", "rom": "Yek forsat daaram. Vali risk daare. Chikaar konam?", "en": "I have an opportunity. But it is risky. What should I do?", "fa": "یه فرصت دارم. ولی ریسک داره. چیکار کنم؟", "next": "c1" },
+        { "id": "c1", "t": "choose", "prompt": "Advise him.", "options": [
+          { "rom": "Be nazaram jorat daari. Tardid nakon.", "grade": "best", "say": "Right. I think you have nerve. Do not hesitate." },
+          { "rom": "Tarsoo baash.", "grade": "bad", "say": "That tells him to be a coward." },
+          { "rom": "Nemidoonam.", "grade": "ok", "say": "Honest but he wants a view." }
+        ], "next": "h2" },
+        { "id": "h2", "t": "host", "rom": "Mersi. Be to etemaad daaram.", "en": "Thanks. I trust you.", "fa": "مرسی. به تو اعتماد دارم.", "next": "t1" },
+        { "id": "t1", "t": "type", "prompt": "Wish him luck.", "target": "Movafagh baashi.", "accept": ["Movafagh baashi", "Movafagh baash"], "en": "Good luck.", "fa": "موفق باشی.", "faAccept": ["موفق باشی"], "next": "end" },
+        { "id": "end", "t": "end", "text": "He nods and picks up the phone." }
+      ]
+    },
+    {
+      "id": "rp-regret-talk",
+      "title": "A talk about regret",
+      "scene": "An uncle talks about an old decision.",
+      "level": "u75l3",
+      "nodes": [
+        { "id": "start", "t": "narr", "text": "Your uncle looks out at the garden.", "next": "h1" },
+        { "id": "h1", "t": "host", "rom": "Kaash bishtar talaash mikardam. Pashimaan-am.", "en": "If only I had tried harder. I regret it.", "fa": "کاش بیشتر تلاش میکردم. پشیمانم.", "next": "c1" },
+        { "id": "c1", "t": "choose", "prompt": "Comfort him.", "options": [
+          { "rom": "Sarnevesht in bood. Hamishe forsat hast.", "grade": "best", "say": "Right. It was fate. There is always a chance." },
+          { "rom": "Dorost migi, ghalat kardi.", "grade": "bad", "say": "That agrees he was wrong, which is unkind." },
+          { "rom": "Aare.", "grade": "ok", "say": "Fine but cold." }
+        ], "next": "h2" },
+        { "id": "h2", "t": "host", "rom": "Shaayad dorost migi.", "en": "Maybe you are right.", "fa": "شاید درست میگی.", "next": "t1" },
+        { "id": "t1", "t": "type", "prompt": "Say contentment is valuable.", "target": "Ghanaat arzesh daare.", "accept": ["Ghanaat arzesh daare", "Ghanaat kheyli arzesh daare"], "en": "Contentment is valuable.", "fa": "قناعت ارزش داره.", "faAccept": ["قناعت ارزش دارد"], "next": "end" },
+        { "id": "end", "t": "end", "text": "He smiles slowly." }
+      ]
+    },
+    {
+      "id": "rp-effort-advice",
+      "title": "Advice on effort",
+      "scene": "A nephew asks how to succeed.",
+      "level": "u75l2",
+      "nodes": [
+        { "id": "start", "t": "narr", "text": "Your nephew sits down with a notebook.", "next": "h1" },
+        { "id": "h1", "t": "host", "rom": "Chejoori movafagh beshim? Ravesh-e khoob chi-e?", "en": "How do we succeed? What is a good method?", "fa": "چجوری موفق بشیم؟ روش خوب چیه؟", "next": "c1" },
+        { "id": "c1", "t": "choose", "prompt": "Advise him.", "options": [
+          { "rom": "Talaash kon. Pooshtkaar mohem-e.", "grade": "best", "say": "Right. Try hard. Persistence matters." },
+          { "rom": "Tanbali kon.", "grade": "bad", "say": "That tells him to be lazy." },
+          { "rom": "Nemidoonam.", "grade": "ok", "say": "Honest but he wants advice." }
+        ], "next": "h2" },
+        { "id": "h2", "t": "host", "rom": "Yek nokte-ye mohem-e digar?", "en": "Another important point?", "fa": "یه نکته مهم دیگه؟", "next": "t1" },
+        { "id": "t1", "t": "type", "prompt": "Say do not give up.", "target": "Naaomid nasho.", "accept": ["Naaomid nasho"], "en": "Do not lose hope.", "fa": "ناامید نشو.", "faAccept": ["ناامید نشو"], "next": "end" },
+        { "id": "end", "t": "end", "text": "He writes it down." }
+      ]
+    },
+    {
+      "id": "rp-money-luck",
+      "title": "Money and luck",
+      "scene": "A cousin asks about a loan.",
+      "level": "u75l5",
+      "nodes": [
+        { "id": "start", "t": "narr", "text": "A cousin brings up money after dinner.", "next": "h1" },
+        { "id": "h1", "t": "host", "rom": "Gharz begiram yaa sarmaaye bezaaram?", "en": "Should I take a loan or put in savings?", "fa": "قرض بگیرم یا سرمایه بذارم؟", "next": "c1" },
+        { "id": "c1", "t": "choose", "prompt": "Advise.", "options": [
+          { "rom": "Be nazaram gharz nagir.", "grade": "best", "say": "Right. I think do not take a loan." },
+          { "rom": "Shans aavordi!", "grade": "bad", "say": "That says you got lucky, which does not answer." },
+          { "rom": "Nemidoonam.", "grade": "ok", "say": "Honest but unhelpful." }
+        ], "next": "h2" },
+        { "id": "h2", "t": "host", "rom": "Chera?", "en": "Why?", "fa": "چرا؟", "next": "t1" },
+        { "id": "t1", "t": "type", "prompt": "Say it is risky.", "target": "Risk daare.", "accept": ["Risk daare", "Kheyli risk daare"], "en": "It is risky.", "fa": "ریسک داره.", "faAccept": ["ریسک دارد"], "next": "end" },
+        { "id": "end", "t": "end", "text": "He thinks and nods." }
+      ]
+    }
+  ]
+}
