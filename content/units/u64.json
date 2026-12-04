@@ -1,0 +1,183 @@
+{
+  "id": "u64",
+  "title": "Science and discoveries",
+  "blurb": "Science and research, inventions and technology, data, space, and school subjects.",
+  "review": true,
+  "grammar": [
+    {
+      "id": "g-science-passive",
+      "title": "Was discovered, was invented",
+      "body": "Farsi forms the passive with *shod*: *Kashf shod* (it was discovered), *Ekhterae shod* (it was invented). The doer is usually left out or added with *tavasot-e* (by): *tavasot-e daaneshmand-e Irooni* (by an Iranian scientist).\n\nThis is the standard way news and textbooks report discoveries."
+    },
+    {
+      "id": "g-measure-words",
+      "title": "Size and measure",
+      "body": "Ask *Ertefaa-sh chande?* (How tall is it?) and *Masaahat-esh chande?* (What is its area?). Spoken Farsi uses *chande* for the number, as for prices."
+    }
+  ],
+  "items": {
+    "elm": { "rom": "elm", "en": "science, knowledge", "fa": "علم" },
+    "daanesh": { "rom": "daanesh", "en": "knowledge", "fa": "دانش" },
+    "daaneshmand": { "rom": "daaneshmand", "en": "scientist, scholar", "fa": "دانشمند" },
+    "pazhoohesh": { "rom": "pazhoohesh", "en": "research", "fa": "پژوهش" },
+    "pazhooheshgar": { "rom": "pazhooheshgar", "en": "researcher", "fa": "پژوهشگر" },
+    "aazmaayeshgaah": { "rom": "aazmaayeshgaah", "en": "laboratory", "fa": "آزمایشگاه" },
+    "kashf": { "rom": "kashf", "en": "discovery", "fa": "کشف" },
+
+    "ekhterae": { "rom": "ekhterae", "en": "invention", "fa": "اختراع" },
+    "nazarie": { "rom": "nazarie", "en": "theory", "fa": "نظریه" },
+    "fanaavari": { "rom": "fanaavari", "en": "technology", "fa": "فناوری" },
+    "mohandesi": { "rom": "mohandesi", "en": "engineering", "fa": "مهندسی" },
+    "robot": { "rom": "robot", "en": "robot", "fa": "ربات" },
+    "hooshmand": { "rom": "hooshmand", "en": "smart", "fa": "هوشمند" },
+    "raayaane": { "rom": "raayaane", "en": "computer", "fa": "رایانه" },
+
+    "dade": { "rom": "daade", "en": "data", "fa": "داده" },
+    "etelaat": { "rom": "etelaat", "en": "information", "fa": "اطلاعات" },
+    "pardaazesh": { "rom": "pardaazesh", "en": "processing", "fa": "پردازش" },
+    "fanni": { "rom": "fanni", "en": "technical", "fa": "فنی" },
+    "feshaar": { "rom": "feshaar", "en": "pressure", "fa": "فشار" },
+    "niroo": { "rom": "niroo", "en": "force, power", "fa": "نیرو" },
+    "masaahat": { "rom": "masaahat", "en": "area", "fa": "مساحت" },
+
+    "fazaanavard": { "rom": "fazaanavard", "en": "astronaut", "fa": "فضانورد" },
+    "mahvare": { "rom": "maahvaare", "en": "satellite", "fa": "ماهواره" },
+    "setaare": { "rom": "setaare", "en": "star", "fa": "ستاره" },
+    "kahkeshaan": { "rom": "kahkeshaan", "en": "galaxy", "fa": "کهکشان" },
+    "teleskop": { "rom": "teleskop", "en": "telescope", "fa": "تلسکوپ" },
+    "arz": { "rom": "arz", "en": "width, latitude", "fa": "عرض" },
+    "ertefaa": { "rom": "ertefaa", "en": "height", "fa": "ارتفاع" },
+
+    "shimi": { "rom": "shimi", "en": "chemistry", "fa": "شیمی" },
+    "fizik": { "rom": "fizik", "en": "physics", "fa": "فیزیک" },
+    "riyaazi": { "rom": "riyaazi", "en": "mathematics", "fa": "ریاضی" },
+    "molekool": { "rom": "molekool", "en": "molecule", "fa": "مولکول" },
+    "zarre": { "rom": "zarre", "en": "particle", "fa": "ذره" },
+    "aatom": { "rom": "aatom", "en": "atom", "fa": "اتم" }
+  },
+  "lessons": [
+    {
+      "id": "u64l1",
+      "title": "Science and research",
+      "intro": "Scientists, labs, research and discovery.",
+      "teach": ["elm", "daanesh", "daaneshmand", "pazhoohesh", "pazhooheshgar", "aazmaayeshgaah", "kashf"],
+      "sentences": [
+        { "id": "u64l1s1", "rom": "Daaneshmand kashf kard.", "en": "The scientist made a discovery.", "fa": "دانشمند کشف کرد." },
+        { "id": "u64l1s2", "rom": "Pazhoohesh tamoom shod.", "en": "The research finished.", "fa": "پژوهش تموم شد.", "faAccept": ["پژوهش تمام شد"] },
+        { "id": "u64l1s3", "rom": "Aazmaayeshgaah baaz-e.", "en": "The lab is open.", "fa": "آزمایشگاه بازه.", "faAccept": ["آزمایشگاه باز است"] },
+        { "id": "u64l1s4", "rom": "Elm mohem-e.", "en": "Science matters.", "fa": "علم مهمه.", "faAccept": ["علم مهم است"] }
+      ],
+      "contrasts": [{ "prompt": "Say \"the research finished\".", "right": "Pazhoohesh tamoom shod", "wrong": "Pazhoohesh shoroo shod", "why": "Tamoom is ended. Shoroo is began." }]
+    },
+    {
+      "id": "u64l2",
+      "title": "Inventions and technology",
+      "intro": "Theories, engineering, robots and computers.",
+      "teach": ["ekhterae", "nazarie", "fanaavari", "mohandesi", "robot", "hooshmand", "raayaane"],
+      "sentences": [
+        { "id": "u64l2s1", "rom": "Ekhterae jaaleb-e.", "en": "The invention is interesting.", "fa": "اختراع جالبه.", "faAccept": ["اختراع جالب است"] },
+        { "id": "u64l2s2", "rom": "Mohandesi doost daaram.", "en": "I like engineering.", "fa": "مهندسی دوست دارم." },
+        { "id": "u64l2s3", "rom": "Robot kaar mikone.", "en": "The robot works.", "fa": "ربات کار میکنه.", "faAccept": ["ربات کار می‌کند"] },
+        { "id": "u64l2s4", "rom": "Raayaane hooshmand-e.", "en": "The computer is smart.", "fa": "رایانه هوشمنده.", "faAccept": ["رایانه هوشمند است"] }
+      ],
+      "contrasts": [{ "prompt": "Say \"the robot works\".", "right": "Robot kaar mikone", "wrong": "Robot kaar nemikone", "why": "Nemikone means it doesn't work." }]
+    },
+    {
+      "id": "u64l3",
+      "title": "Data and measures",
+      "intro": "Information, processing, pressure and area.",
+      "teach": ["dade", "etelaat", "pardaazesh", "fanni", "feshaar", "niroo", "masaahat"],
+      "sentences": [
+        { "id": "u64l3s1", "rom": "Etelaat daaram.", "en": "I have information.", "fa": "اطلاعات دارم." },
+        { "id": "u64l3s2", "rom": "Masaahat-esh chande?", "en": "What's its area?", "fa": "مساحتش چنده؟", "faAccept": ["مساحتش چند است؟"] },
+        { "id": "u64l3s3", "rom": "Feshaar zyaad-e.", "en": "The pressure is high.", "fa": "فشار زیاده.", "faAccept": ["فشار زیاد است"] },
+        { "id": "u64l3s4", "rom": "Moshkel-e fanni daare.", "en": "It has a technical fault.", "fa": "مشکل فنی داره.", "faAccept": ["مشکل فنی دارد"] }
+      ],
+      "contrasts": [{ "prompt": "Ask what the area is.", "right": "Masaahat-esh chande?", "wrong": "Masaahat-esh kojaast?", "why": "Chande asks how much. Kojaast asks where." }]
+    },
+    {
+      "id": "u64l4",
+      "title": "Space",
+      "intro": "Astronauts, satellites, stars and telescopes.",
+      "teach": ["fazaanavard", "mahvare", "setaare", "kahkeshaan", "teleskop", "arz", "ertefaa"],
+      "sentences": [
+        { "id": "u64l4s1", "rom": "Setaare-haa roshan-an.", "en": "The stars are bright.", "fa": "ستاره ها روشنن.", "faAccept": ["ستاره‌ها روشنن", "ستاره‌ها روشن هستند"] },
+        { "id": "u64l4s2", "rom": "Maahvaare paraide.", "en": "The satellite launched.", "fa": "ماهواره پرید." },
+        { "id": "u64l4s3", "rom": "Fazaanavard bargasht.", "en": "The astronaut came back.", "fa": "فضانورد برگشت." },
+        { "id": "u64l4s4", "rom": "Teleskop daaram.", "en": "I have a telescope.", "fa": "تلسکوپ دارم." }
+      ],
+      "contrasts": [{ "prompt": "Say \"the astronaut came back\".", "right": "Fazaanavard bargasht", "wrong": "Fazaanavard raft", "why": "Bargasht is came back. Raft is went." }]
+    },
+    {
+      "id": "u64l5",
+      "title": "School science",
+      "intro": "Chemistry, physics, maths and the smallest things.",
+      "teach": ["shimi", "fizik", "riyaazi", "molekool", "zarre", "aatom"],
+      "sentences": [
+        { "id": "u64l5s1", "rom": "Riyaazi sakht-e.", "en": "Maths is hard.", "fa": "ریاضی سخته.", "faAccept": ["ریاضی سخت است"] },
+        { "id": "u64l5s2", "rom": "Fizik dooset daari?", "en": "Do you like physics?", "fa": "فیزیک دوست داری؟" },
+        { "id": "u64l5s3", "rom": "Shimi aasoon-e.", "en": "Chemistry is easy.", "fa": "شیمی آسونه.", "faAccept": ["شیمی آسان است"] },
+        { "id": "u64l5s4", "rom": "Aatom kuchik-e.", "en": "An atom is small.", "fa": "اتم کوچیکه.", "faAccept": ["اتم کوچک است"] }
+      ],
+      "contrasts": [{ "prompt": "Say \"maths is hard\".", "right": "Riyaazi sakht-e", "wrong": "Riyaazi aasoon-e", "why": "Sakht is hard. Aasoon is easy." }]
+    }
+  ],
+  "dialogues": [
+    {
+      "id": "rp-homework-help",
+      "title": "Homework help",
+      "scene": "A young cousin asks for help with maths and science.",
+      "level": "u64l5",
+      "nodes": [
+        { "id": "start", "t": "narr", "text": "Your cousin brings a textbook to the table.", "next": "h1" },
+        { "id": "h1", "t": "host", "rom": "Riyaazi sakht-e! Komak mikoni?", "en": "Maths is hard! Will you help?", "fa": "ریاضی سخته! کمک میکنی؟", "next": "c1" },
+        {
+          "id": "c1",
+          "t": "choose",
+          "prompt": "Say yes, show me.",
+          "options": [
+            { "rom": "Cheshm, neshoon bede.", "grade": "best", "say": "Right. Of course, show me." },
+            { "rom": "Nemidoonam, man fizik doost daaram.", "grade": "ok", "say": "True maybe, but it doesn't answer the request." },
+            { "rom": "Na, shimi aasoon-e.", "grade": "bad", "say": "That changes the subject to chemistry." }
+          ],
+          "next": "h2"
+        },
+        { "id": "h2", "t": "host", "rom": "In soaal-o nemifahmam.", "en": "I don't understand this question.", "fa": "این سوالو نمیفهمم.", "next": "t1" },
+        {
+          "id": "t1",
+          "t": "type",
+          "prompt": "Say let's look at it together.",
+          "target": "Baa ham mibinim.",
+          "accept": ["Baa ham negah mikonim", "Baa ham mibinimesh"],
+          "en": "Let's look at it together.",
+          "fa": "با هم میبینیم.",
+          "faAccept": ["با هم می‌بینیم"],
+          "next": "end"
+        },
+        { "id": "end", "t": "end", "text": "You work through the problem. She grins." }
+      ]
+    },
+    {
+      "id": "rp-star-gazing",
+      "title": "Looking at the stars",
+      "scene": "A cousin lets you use a telescope.",
+      "level": "u64l4",
+      "nodes": [
+        { "id": "start", "t": "narr", "text": "On the roof at night, a cousin sets up a telescope.", "next": "h1" },
+        { "id": "h1", "t": "host", "rom": "Teleskop daaram. Setaare-haa roshan-an.", "en": "I have a telescope. The stars are bright.", "fa": "تلسکوپ دارم. ستاره ها روشنن.", "next": "c1" },
+        {
+          "id": "c1",
+          "t": "choose",
+          "prompt": "Ask to look.",
+          "options": [
+            { "rom": "Mishe man ham bebinam?", "grade": "best", "say": "Right. Could I look too?" },
+            { "rom": "Teleskop chande?", "grade": "bad", "say": "That asks the price." },
+            { "rom": "Na, nemikhaam.", "grade": "bad", "say": "That declines." }
+          ],
+          "next": "end"
+        },
+        { "id": "end", "t": "end", "text": "You see a tiny bright point. Saturn, he says." }
+      ]
+    }
+  ]
+}
