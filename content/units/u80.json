@@ -1,0 +1,268 @@
+{
+  "id": "u80",
+  "title": "Checkpoint 6: the quiz",
+  "blurb": "A thirty-question check on Units 61 to 79, then two scenes with no hints.",
+  "checkpointUnit": true,
+  "review": true,
+  "grammar": [],
+  "items": {},
+  "lessons": [
+    {
+      "id": "u80check",
+      "title": "Checkpoint 6: the quiz",
+      "checkpoint": {
+        "covers": [
+          "u61",
+          "u62",
+          "u63",
+          "u64",
+          "u65",
+          "u66",
+          "u67",
+          "u68",
+          "u69",
+          "u70",
+          "u71",
+          "u72",
+          "u73",
+          "u74",
+          "u75",
+          "u76",
+          "u77",
+          "u78",
+          "u79"
+        ],
+        "size": 30,
+        "pass": 0.8
+      },
+      "intro": "Thirty questions from everything in Units 61 to 79. You need 80% to pass. Miss one and it comes back at the end of the check. After it, try the two scenes below, which give no hints."
+    }
+  ],
+  "dialogues": [
+    {
+      "id": "rp-family-evening-6",
+      "title": "An evening with the family",
+      "scene": "You arrive as a guest, answer a line of poetry, and admire an old building. No hints.",
+      "level": "u76l5",
+      "nodes": [
+        {
+          "id": "start",
+          "t": "narr",
+          "text": "Your wife's grandmother opens the door.",
+          "next": "h1"
+        },
+        {
+          "id": "h1",
+          "t": "host",
+          "rom": "Khosh umadin! Befarmaayin tu.",
+          "en": "Welcome! Please come in.",
+          "fa": "خوش اومدین! بفرمایین تو.",
+          "next": "t1"
+        },
+        {
+          "id": "t1",
+          "t": "type",
+          "prompt": "Thank her and say you did not come empty-handed.",
+          "target": "Mersi. Dastkhaali nayoomadam.",
+          "accept": [
+            "Mersi, dastkhaali nayoomadam",
+            "Dastkhaali nayoomadam"
+          ],
+          "en": "Thanks. I did not come empty-handed.",
+          "fa": "مرسی. دست‌خالی نیومدم.",
+          "faAccept": [
+            "دست‌خالی نیومدم"
+          ],
+          "next": "h2"
+        },
+        {
+          "id": "h2",
+          "t": "host",
+          "rom": "Divaan-e Haafez daaram. In beyt ghashang-e.",
+          "en": "I have Hafez's poems. This verse is beautiful.",
+          "fa": "دیوان حافظ دارم. این بیت قشنگه.",
+          "next": "c1"
+        },
+        {
+          "id": "c1",
+          "t": "choose",
+          "prompt": "Respond warmly.",
+          "options": [
+            {
+              "rom": "Aafarin! Kheyli ghashang bood.",
+              "grade": "best",
+              "say": "Right. Bravo, it was beautiful."
+            },
+            {
+              "rom": "Ghaafiye nadaare.",
+              "grade": "bad",
+              "say": "That says it has no rhyme, which is rude."
+            },
+            {
+              "rom": "Mikhaam bekhaabam.",
+              "grade": "bad",
+              "say": "That says I want to sleep."
+            }
+          ],
+          "next": "h3"
+        },
+        {
+          "id": "h3",
+          "t": "host",
+          "rom": "In kaarvaansaraa hezaar saal-e.",
+          "en": "This caravanserai is a thousand years old.",
+          "fa": "این کاروانسرا هزار ساله.",
+          "next": "c2"
+        },
+        {
+          "id": "c2",
+          "t": "choose",
+          "prompt": "React to the age.",
+          "options": [
+            {
+              "rom": "Waaay! Kheyli ghadimi-e.",
+              "grade": "best",
+              "say": "Right. Wow, it is very old."
+            },
+            {
+              "rom": "Kaarvaansaraa ro mikhoram.",
+              "grade": "bad",
+              "say": "That says I buy or eat it."
+            },
+            {
+              "rom": "Aab-anbaar zir-e zamin-e.",
+              "grade": "ok",
+              "say": "True but not a reply."
+            }
+          ],
+          "next": "h4"
+        },
+        {
+          "id": "h4",
+          "t": "host",
+          "rom": "Noosh-e jaan!",
+          "en": "Bon appetit!",
+          "fa": "نوش جان!",
+          "next": "t2"
+        },
+        {
+          "id": "t2",
+          "t": "type",
+          "prompt": "Thank the cook.",
+          "target": "Dast-e shomaa dard nakone.",
+          "accept": [
+            "Mamnoon, dast-e shomaa dard nakone",
+            "Dast-e shomaa dard nakone"
+          ],
+          "en": "May your hand not hurt.",
+          "fa": "دست شما درد نکنه.",
+          "faAccept": [
+            "ممنون دست شما درد نکنه"
+          ],
+          "next": "end"
+        },
+        {
+          "id": "end",
+          "t": "end",
+          "text": "She smiles and refills your plate."
+        }
+      ]
+    },
+    {
+      "id": "rp-friend-news-6",
+      "title": "A friend's news",
+      "scene": "A friend tells you about an engagement and asks for advice. No hints.",
+      "level": "u75l5",
+      "nodes": [
+        {
+          "id": "start",
+          "t": "narr",
+          "text": "A friend calls you aside after the party.",
+          "next": "h1"
+        },
+        {
+          "id": "h1",
+          "t": "host",
+          "rom": "Naamzad shodam! In halghe-am-e.",
+          "en": "I got engaged! This is my ring.",
+          "fa": "نامزد شدم! این حلقه‌امه.",
+          "next": "c1"
+        },
+        {
+          "id": "c1",
+          "t": "choose",
+          "prompt": "Congratulate her.",
+          "options": [
+            {
+              "rom": "Mobaarak baashe! Halghe-at ghashang-e.",
+              "grade": "best",
+              "say": "Right. Congratulations! Your ring is beautiful."
+            },
+            {
+              "rom": "Talaagh gerefti?",
+              "grade": "bad",
+              "say": "That asks if she got divorced, a terrible slip."
+            },
+            {
+              "rom": "Mersi.",
+              "grade": "ok",
+              "say": "Polite but she shared news."
+            }
+          ],
+          "next": "h2"
+        },
+        {
+          "id": "h2",
+          "t": "host",
+          "rom": "Yek raahnamaayi laazem daaram. Risk daare?",
+          "en": "I need some advice. Is it risky?",
+          "fa": "یه راهنمایی لازم دارم. ریسک داره؟",
+          "next": "c2"
+        },
+        {
+          "id": "c2",
+          "t": "choose",
+          "prompt": "Advise her.",
+          "options": [
+            {
+              "rom": "Be nazaram jorat daari. Tardid nakon.",
+              "grade": "best",
+              "say": "Right. I think you have nerve. Do not hesitate."
+            },
+            {
+              "rom": "Tarsoo baash.",
+              "grade": "bad",
+              "say": "That tells her to be a coward."
+            },
+            {
+              "rom": "Nemidoonam.",
+              "grade": "ok",
+              "say": "Honest but she wants a view."
+            }
+          ],
+          "next": "t1"
+        },
+        {
+          "id": "t1",
+          "t": "type",
+          "prompt": "Wish her luck.",
+          "target": "Movafagh baashi.",
+          "accept": [
+            "Movafagh baashi"
+          ],
+          "en": "Good luck.",
+          "fa": "موفق باشی.",
+          "faAccept": [
+            "موفق باشی"
+          ],
+          "next": "end"
+        },
+        {
+          "id": "end",
+          "t": "end",
+          "text": "She hugs you."
+        }
+      ]
+    }
+  ]
+}
