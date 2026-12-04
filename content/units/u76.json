@@ -1,0 +1,729 @@
+{
+  "id": "u76",
+  "title": "Customs and manners",
+  "blurb": "Old customs and honor, greeting and seeing off guests, hospitality and sweets, mourning and pilgrim titles, and family names.",
+  "review": true,
+  "grammar": [
+    {
+      "id": "g-custom-reply",
+      "title": "Answering a compliment the polite way",
+      "body": "Say *Ghaabel nadaare* (it is nothing) or *Ghorbaan-e shomaa* (at your service) when thanked. When someone offers food, the reply is *Noosh-e jaan* (may it do you good), said to the person eating.\n\nFor a host: *Dast-e shomaa dard nakone* (may your hand not hurt) after a good meal."
+    },
+    {
+      "id": "g-custom-saying",
+      "title": "A custom stated: *rasm-e*",
+      "body": "Say a custom with *rasm-e ... ast* or just *Rasm-e*: *Rasm-e ke mehmoon ro bedraghe konan* (the custom is to see the guest off). Say *In sonnat-e* for 'this is a tradition'."
+    }
+  ],
+  "items": {
+    "rasm": {
+      "rom": "rasm",
+      "en": "custom",
+      "fa": "رسم"
+    },
+    "rasoom": {
+      "rom": "rasoom",
+      "en": "customs, rites",
+      "fa": "رسوم"
+    },
+    "sonnat": {
+      "rom": "sonnat",
+      "en": "tradition",
+      "fa": "سنت"
+    },
+    "mo'adab": {
+      "rom": "mo'adab",
+      "en": "polite, well-mannered",
+      "fa": "مؤدب"
+    },
+    "sharaafat": {
+      "rom": "sharaafat",
+      "en": "honor, nobility",
+      "fa": "شرافت"
+    },
+    "hayaa": {
+      "rom": "hayaa",
+      "en": "modesty",
+      "fa": "حیا"
+    },
+    "estaghbaal": {
+      "rom": "estaghbaal",
+      "en": "welcome, reception",
+      "fa": "استقبال"
+    },
+    "pishvaaz": {
+      "rom": "pishvaaz",
+      "en": "going out to meet someone",
+      "fa": "پیشواز"
+    },
+    "bedrooghe": {
+      "rom": "bedrooghe",
+      "en": "seeing off",
+      "fa": "بدرقه"
+    },
+    "rubusi": {
+      "rom": "rubusi",
+      "en": "kissing greeting",
+      "fa": "روبوسی"
+    },
+    "dastkhaali": {
+      "rom": "dastkhaali",
+      "en": "empty-handed",
+      "fa": "دست‌خالی"
+    },
+    "sarzadan": {
+      "rom": "sarzadan",
+      "en": "dropping in",
+      "fa": "سرزدن"
+    },
+    "sarkeshi": {
+      "rom": "sarkeshi",
+      "en": "checking in on",
+      "fa": "سرکشی"
+    },
+    "mehmaannavaazi": {
+      "rom": "mehmaannavaazi",
+      "en": "hospitality",
+      "fa": "مهمان‌نوازی"
+    },
+    "noosh-e-jaan": {
+      "rom": "noosh-e-jaan",
+      "en": "bon appetit (may it nourish you)",
+      "fa": "نوش جان"
+    },
+    "golaab": {
+      "rom": "golaab",
+      "en": "rose water",
+      "fa": "گلاب"
+    },
+    "esfand": {
+      "rom": "esfand",
+      "en": "wild rue (burned against the evil eye)",
+      "fa": "اسفند"
+    },
+    "ghalyaan": {
+      "rom": "ghalyaan",
+      "en": "water pipe",
+      "fa": "قلیان"
+    },
+    "halvaa": {
+      "rom": "halvaa",
+      "en": "halva",
+      "fa": "حلوا"
+    },
+    "aashereshte": {
+      "rom": "aashereshte",
+      "en": "noodle soup",
+      "fa": "آش‌رشته"
+    },
+    "fateheh": {
+      "rom": "fateheh",
+      "en": "prayer for the dead",
+      "fa": "فاتحه"
+    },
+    "khatm": {
+      "rom": "khatm",
+      "en": "memorial gathering",
+      "fa": "ختم"
+    },
+    "rowzeh": {
+      "rom": "rowzeh",
+      "en": "mourning recital",
+      "fa": "روضه"
+    },
+    "ta'ziye": {
+      "rom": "ta'ziye",
+      "en": "passion play",
+      "fa": "تعزیه"
+    },
+    "tabarok": {
+      "rom": "tabarok",
+      "en": "blessed (shared food)",
+      "fa": "تبرک"
+    },
+    "hajji": {
+      "rom": "hajji",
+      "en": "pilgrim title (hajji)",
+      "fa": "حاجی"
+    },
+    "mashhadi": {
+      "rom": "mashhadi",
+      "en": "Mashhadi (title for one who visited the shrine)",
+      "fa": "مشهدی"
+    },
+    "tayefe": {
+      "rom": "tayefe",
+      "en": "clan, extended family",
+      "fa": "طایفه"
+    },
+    "asil": {
+      "rom": "asil",
+      "en": "of noble family",
+      "fa": "اصیل"
+    },
+    "nejaabat": {
+      "rom": "nejaabat",
+      "en": "decency",
+      "fa": "نجابت"
+    },
+    "niyaaz": {
+      "rom": "niyaaz",
+      "en": "votive offering",
+      "fa": "نیاز"
+    },
+    "khastegi": {
+      "rom": "khastegi",
+      "en": "tiredness",
+      "fa": "خستگی"
+    },
+    "ghorbaan": {
+      "rom": "ghorbaan",
+      "en": "at your service (ghorbaan-e shomaa)",
+      "fa": "قربان"
+    },
+    "tahniat": {
+      "rom": "tahniat",
+      "en": "congratulations (formal)",
+      "fa": "تهنیت"
+    }
+  },
+  "lessons": [
+    {
+      "id": "u76l1",
+      "title": "Customs and good name",
+      "intro": "What is done, and what is not done.",
+      "teach": [
+        "rasm",
+        "rasoom",
+        "sonnat",
+        "mo'adab",
+        "sharaafat",
+        "hayaa"
+      ],
+      "sentences": [
+        {
+          "id": "u76l1s1",
+          "rom": "In rasm-e maa-st.",
+          "en": "This is our custom.",
+          "fa": "این رسم ماست."
+        },
+        {
+          "id": "u76l1s2",
+          "rom": "Bachche-ye mo'adabi-e.",
+          "en": "He is a well-mannered child.",
+          "fa": "بچه مودبیه."
+        },
+        {
+          "id": "u76l1s3",
+          "rom": "Aaberoo-ye khaanevaade mohem-e.",
+          "en": "The family's good name is important.",
+          "fa": "آبروی خانواده مهمه."
+        },
+        {
+          "id": "u76l1s4",
+          "rom": "Sonnat-haa ro doost daaram.",
+          "en": "I like traditions.",
+          "fa": "سنت‌ها رو دوست دارم."
+        }
+      ],
+      "contrasts": [
+        {
+          "prompt": "Say \"he is well-mannered\".",
+          "right": "Mo'adab-e",
+          "wrong": "Biadab-e",
+          "why": "Biadab means rude."
+        }
+      ]
+    },
+    {
+      "id": "u76l2",
+      "title": "Welcoming and seeing off",
+      "intro": "How guests are received and sent on their way.",
+      "teach": [
+        "estaghbaal",
+        "pishvaaz",
+        "bedrooghe",
+        "rubusi",
+        "dastkhaali",
+        "sarzadan",
+        "sarkeshi"
+      ],
+      "sentences": [
+        {
+          "id": "u76l2s1",
+          "rom": "Estaghbaal-e garmi daashtan.",
+          "en": "They gave a warm welcome.",
+          "fa": "استقبال گرمی داشتن."
+        },
+        {
+          "id": "u76l2s2",
+          "rom": "Dastkhaali nayaa.",
+          "en": "Do not come empty-handed.",
+          "fa": "دست‌خالی نیا."
+        },
+        {
+          "id": "u76l2s3",
+          "rom": "Mehmoon ro bedrooghe kardim.",
+          "en": "We saw the guest off.",
+          "fa": "مهمون رو بدرقه کردیم."
+        },
+        {
+          "id": "u76l2s4",
+          "rom": "Be shomaa sar mizanam.",
+          "en": "I will drop in on you.",
+          "fa": "به شما سر میزنم."
+        }
+      ],
+      "contrasts": [
+        {
+          "prompt": "Say \"do not come empty-handed\".",
+          "right": "Dastkhaali nayaa",
+          "wrong": "Dastkhaali biya",
+          "why": "Biya means come."
+        }
+      ]
+    },
+    {
+      "id": "u76l3",
+      "title": "Hospitality",
+      "intro": "What a host puts out and what you say.",
+      "teach": [
+        "mehmaannavaazi",
+        "noosh-e-jaan",
+        "golaab",
+        "esfand",
+        "ghalyaan",
+        "halvaa",
+        "aashereshte"
+      ],
+      "sentences": [
+        {
+          "id": "u76l3s1",
+          "rom": "Mehmaannavaazi-ye Irooni mashhoor-e.",
+          "en": "Iranian hospitality is famous.",
+          "fa": "مهمان‌نوازی ایرانی مشهوره."
+        },
+        {
+          "id": "u76l3s2",
+          "rom": "Noosh-e jaan!",
+          "en": "Bon appetit!",
+          "fa": "نوش جان!"
+        },
+        {
+          "id": "u76l3s3",
+          "rom": "Aashereshte pokhtam.",
+          "en": "I made noodle soup.",
+          "fa": "آش‌رشته پختم."
+        },
+        {
+          "id": "u76l3s4",
+          "rom": "Esfand dood kard.",
+          "en": "She burned wild rue.",
+          "fa": "اسفند دود کرد."
+        }
+      ],
+      "contrasts": [
+        {
+          "prompt": "Say \"bon appetit\".",
+          "right": "Noosh-e jaan",
+          "wrong": "Noosh-e dast",
+          "why": "Noosh-e jaan is the standard wish."
+        }
+      ]
+    },
+    {
+      "id": "u76l4",
+      "title": "Mourning and titles",
+      "intro": "What you hear at religious gatherings and what people are called.",
+      "teach": [
+        "fateheh",
+        "khatm",
+        "rowzeh",
+        "ta'ziye",
+        "tabarok",
+        "hajji",
+        "mashhadi"
+      ],
+      "sentences": [
+        {
+          "id": "u76l4s1",
+          "rom": "Fateheh mikhoonam.",
+          "en": "I recite the Fatiha.",
+          "fa": "فاتحه میخونم."
+        },
+        {
+          "id": "u76l4s2",
+          "rom": "Majles-e khatm-e.",
+          "en": "It is a memorial gathering.",
+          "fa": "مجلس ختمه."
+        },
+        {
+          "id": "u76l4s3",
+          "rom": "Mashhadi Hasan pedar-e shohar-am-e.",
+          "en": "Mashhadi Hasan is my husband's father.",
+          "fa": "مشهدی حسن پدر شوهرمه."
+        },
+        {
+          "id": "u76l4s4",
+          "rom": "Hajji tabarok daad.",
+          "en": "Hajji gave blessed food.",
+          "fa": "حاجی تبرک داد."
+        }
+      ],
+      "contrasts": [
+        {
+          "prompt": "Say \"I recite the Fatiha\".",
+          "right": "Fateheh mikhoonam",
+          "wrong": "Fateheh mikhoram",
+          "why": "Mikhoram means I eat."
+        }
+      ]
+    },
+    {
+      "id": "u76l5",
+      "title": "Family name and politeness",
+      "intro": "Clan, decency and the polite formulas.",
+      "teach": [
+        "tayefe",
+        "asil",
+        "nejaabat",
+        "niyaaz",
+        "khastegi",
+        "ghorbaan",
+        "tahniat"
+      ],
+      "sentences": [
+        {
+          "id": "u76l5s1",
+          "rom": "Tayefe-ye maa bozorg-e.",
+          "en": "Our clan is big.",
+          "fa": "طایفه ما بزرگه."
+        },
+        {
+          "id": "u76l5s2",
+          "rom": "Khastegi dar kard.",
+          "en": "It relieved the tiredness.",
+          "fa": "خستگی در کرد."
+        },
+        {
+          "id": "u76l5s3",
+          "rom": "Ghorbaan-e shomaa.",
+          "en": "At your service.",
+          "fa": "قربان شما."
+        },
+        {
+          "id": "u76l5s4",
+          "rom": "Tahniat migam.",
+          "en": "I offer congratulations.",
+          "fa": "تهنیت میگم."
+        }
+      ],
+      "contrasts": [
+        {
+          "prompt": "Say \"at your service\".",
+          "right": "Ghorbaan-e shomaa",
+          "wrong": "Ghorbaan-e man",
+          "why": "Ghorbaan-e shomaa offers service to the other; ghorbaan-e man flips it."
+        }
+      ]
+    }
+  ],
+  "dialogues": [
+    {
+      "id": "rp-guest-arrive",
+      "title": "Arriving as a guest",
+      "scene": "You arrive at a relative's home with a gift.",
+      "level": "u76l2",
+      "nodes": [
+        {
+          "id": "start",
+          "t": "narr",
+          "text": "Your mother-in-law opens the door.",
+          "next": "h1"
+        },
+        {
+          "id": "h1",
+          "t": "host",
+          "rom": "Khosh umadin! Befarmaayin tu.",
+          "en": "Welcome! Please come in.",
+          "fa": "خوش اومدین! بفرمایین تو.",
+          "next": "c1"
+        },
+        {
+          "id": "c1",
+          "t": "choose",
+          "prompt": "Respond.",
+          "options": [
+            {
+              "rom": "Mersi. Dastkhaali nayoomadam.",
+              "grade": "best",
+              "say": "Right. Thanks. I did not come empty-handed."
+            },
+            {
+              "rom": "Dastkhaali umadam.",
+              "grade": "bad",
+              "say": "That says you came empty-handed."
+            },
+            {
+              "rom": "Salaam.",
+              "grade": "ok",
+              "say": "Fine but warmer is better."
+            }
+          ],
+          "next": "h2"
+        },
+        {
+          "id": "h2",
+          "t": "host",
+          "rom": "Che zahmati keshidin!",
+          "en": "What trouble you took!",
+          "fa": "چه زحمتی کشیدین!",
+          "next": "t1"
+        },
+        {
+          "id": "t1",
+          "t": "type",
+          "prompt": "Say it is nothing.",
+          "target": "Ghaabel nadaare.",
+          "accept": [
+            "Ghaabel nadaare",
+            "Ghaabel-e nadaare"
+          ],
+          "en": "It is nothing.",
+          "fa": "قابل نداره.",
+          "faAccept": [
+            "قابل ندارد"
+          ],
+          "next": "end"
+        },
+        {
+          "id": "end",
+          "t": "end",
+          "text": "She leads you to the sitting room."
+        }
+      ]
+    },
+    {
+      "id": "rp-meal-wishes",
+      "title": "At the meal",
+      "scene": "The family sits for a meal.",
+      "level": "u76l3",
+      "nodes": [
+        {
+          "id": "start",
+          "t": "narr",
+          "text": "The host brings out a big pot.",
+          "next": "h1"
+        },
+        {
+          "id": "h1",
+          "t": "host",
+          "rom": "Aashereshte pokhtam. Befarmaayin.",
+          "en": "I made noodle soup. Please eat.",
+          "fa": "آش‌رشته پختم. بفرمایین.",
+          "next": "c1"
+        },
+        {
+          "id": "c1",
+          "t": "choose",
+          "prompt": "Respond.",
+          "options": [
+            {
+              "rom": "Dast-e shomaa dard nakone! Kheyli khoshmaze-e.",
+              "grade": "best",
+              "say": "Right. May your hand not hurt. It is delicious."
+            },
+            {
+              "rom": "Aashereshte nemikhaam.",
+              "grade": "bad",
+              "say": "That refuses her food outright."
+            },
+            {
+              "rom": "Mersi.",
+              "grade": "ok",
+              "say": "Fine but short."
+            }
+          ],
+          "next": "h2"
+        },
+        {
+          "id": "h2",
+          "t": "host",
+          "rom": "Noosh-e jaan!",
+          "en": "Bon appetit!",
+          "fa": "نوش جان!",
+          "next": "t1"
+        },
+        {
+          "id": "t1",
+          "t": "type",
+          "prompt": "Thank her warmly.",
+          "target": "Mamnoon, dast-e shomaa dard nakone.",
+          "accept": [
+            "Mamnoon dast-e shomaa dard nakone",
+            "Dast-e shomaa dard nakone"
+          ],
+          "en": "Thanks, may your hand not hurt.",
+          "fa": "ممنون، دست شما درد نکنه.",
+          "faAccept": [
+            "دست شما درد نکنه"
+          ],
+          "next": "end"
+        },
+        {
+          "id": "end",
+          "t": "end",
+          "text": "She smiles and refills your plate."
+        }
+      ]
+    },
+    {
+      "id": "rp-condolence-visit",
+      "title": "A memorial gathering",
+      "scene": "You attend a khatm with your father-in-law.",
+      "level": "u76l4",
+      "nodes": [
+        {
+          "id": "start",
+          "t": "narr",
+          "text": "The family greets people at the door.",
+          "next": "h1"
+        },
+        {
+          "id": "h1",
+          "t": "host",
+          "rom": "Majles-e khatm-e. Befarmaayin.",
+          "en": "It is a memorial gathering. Please come in.",
+          "fa": "مجلس ختمه. بفرمایین.",
+          "next": "c1"
+        },
+        {
+          "id": "c1",
+          "t": "choose",
+          "prompt": "Respond.",
+          "options": [
+            {
+              "rom": "Sarat salaamat. Fateheh mikhoonam.",
+              "grade": "best",
+              "say": "Right. May you be well. I recite the Fatiha."
+            },
+            {
+              "rom": "Mobaarak baashe!",
+              "grade": "bad",
+              "say": "Congratulations at a mourning is a serious slip."
+            },
+            {
+              "rom": "Mersi.",
+              "grade": "ok",
+              "say": "Polite but this needs condolences."
+            }
+          ],
+          "next": "h2"
+        },
+        {
+          "id": "h2",
+          "t": "host",
+          "rom": "Mashhadi Hasan tabarok daad.",
+          "en": "Mashhadi Hasan gave blessed food.",
+          "fa": "مشهدی حسن تبرک داد.",
+          "next": "t1"
+        },
+        {
+          "id": "t1",
+          "t": "type",
+          "prompt": "Wish him well.",
+          "target": "Khodaa rahmat konad.",
+          "accept": [
+            "Khodaa rahmat konad",
+            "Khodaa rahmat kone"
+          ],
+          "en": "May God have mercy.",
+          "fa": "خدا رحمت کند.",
+          "faAccept": [
+            "خدا رحمت کنه"
+          ],
+          "next": "end"
+        },
+        {
+          "id": "end",
+          "t": "end",
+          "text": "He nods and moves to the next guest."
+        }
+      ]
+    },
+    {
+      "id": "rp-drop-in",
+      "title": "Dropping in",
+      "scene": "An aunt asks you to visit.",
+      "level": "u76l2",
+      "nodes": [
+        {
+          "id": "start",
+          "t": "narr",
+          "text": "An aunt calls with an invitation.",
+          "next": "h1"
+        },
+        {
+          "id": "h1",
+          "t": "host",
+          "rom": "Sar nazadi! Biya sar bezan.",
+          "en": "You have not dropped in! Come and drop in.",
+          "fa": "سر نزدی! بیا سر بزن.",
+          "next": "c1"
+        },
+        {
+          "id": "c1",
+          "t": "choose",
+          "prompt": "Answer.",
+          "options": [
+            {
+              "rom": "Hatman, in hafte sar mizanam.",
+              "grade": "best",
+              "say": "Right. Of course, I will drop in this week."
+            },
+            {
+              "rom": "Nemiyaam.",
+              "grade": "bad",
+              "say": "That says I will not come."
+            },
+            {
+              "rom": "Nemidoonam.",
+              "grade": "ok",
+              "say": "Honest but vague."
+            }
+          ],
+          "next": "h2"
+        },
+        {
+          "id": "h2",
+          "t": "host",
+          "rom": "Ghorbaan-e shomaa. Montazer-am.",
+          "en": "At your service. I am waiting.",
+          "fa": "قربان شما. منتظرم.",
+          "next": "t1"
+        },
+        {
+          "id": "t1",
+          "t": "type",
+          "prompt": "Say goodbye politely.",
+          "target": "Khodaa-haafez, ghorbaan-e shomaa.",
+          "accept": [
+            "Khodaa-haafez ghorbaan-e shomaa",
+            "Khodaa-haafez"
+          ],
+          "en": "Goodbye.",
+          "fa": "خداحافظ، قربان شما.",
+          "faAccept": [
+            "خداحافظ"
+          ],
+          "next": "end"
+        },
+        {
+          "id": "end",
+          "t": "end",
+          "text": "She hangs up happily."
+        }
+      ]
+    }
+  ]
+}
