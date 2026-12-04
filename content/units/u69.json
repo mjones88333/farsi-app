@@ -1,0 +1,737 @@
+{
+  "id": "u69",
+  "title": "Animals",
+  "blurb": "Pets and farm animals, wild animals, birds, small creatures, and talking about how they live.",
+  "review": true,
+  "grammar": [
+    {
+      "id": "g-animal-sound",
+      "title": "Animal sounds and plain plurals",
+      "body": "Farsi makes a plural with *-haa*: *gorbe-haa* (cats), *parande-haa* (birds). After a number the noun stays singular: *se ta gorbe* (three cats). Animals often take the counter *ta*: *do ta sag* (two dogs).\n\nTo say what an animal does, use the present: *Gorbe miyaad* (the cat comes), *Sag pas mikone* (the dog barks)."
+    },
+    {
+      "id": "g-animal-pet",
+      "title": "Talking about your pet",
+      "body": "Ask *Heyvaan-e khoonegi daari?* (Do you have a pet?). Answer *Aare, ye gorbe daaram* (yes, I have a cat). For the name: *Esm-esh Mooshi-e* (its name is Mooshi)."
+    }
+  ],
+  "items": {
+    "gorbe": {
+      "rom": "gorbe",
+      "en": "cat",
+      "fa": "گربه"
+    },
+    "sag": {
+      "rom": "sag",
+      "en": "dog",
+      "fa": "سگ"
+    },
+    "asb": {
+      "rom": "asb",
+      "en": "horse",
+      "fa": "اسب"
+    },
+    "boz": {
+      "rom": "boz",
+      "en": "goat",
+      "fa": "بز"
+    },
+    "khar": {
+      "rom": "khar",
+      "en": "donkey",
+      "fa": "خر"
+    },
+    "shotor": {
+      "rom": "shotor",
+      "en": "camel",
+      "fa": "شتر"
+    },
+    "khoroos": {
+      "rom": "khoroos",
+      "en": "rooster",
+      "fa": "خروس"
+    },
+    "khers": {
+      "rom": "khers",
+      "en": "bear",
+      "fa": "خرس"
+    },
+    "rooba": {
+      "rom": "rooba",
+      "en": "fox",
+      "fa": "روباه"
+    },
+    "gorg": {
+      "rom": "gorg",
+      "en": "wolf",
+      "fa": "گرگ"
+    },
+    "palang": {
+      "rom": "palang",
+      "en": "leopard",
+      "fa": "پلنگ"
+    },
+    "ahoo": {
+      "rom": "ahoo",
+      "en": "deer, gazelle",
+      "fa": "آهو"
+    },
+    "fil": {
+      "rom": "fil",
+      "en": "elephant",
+      "fa": "فیل"
+    },
+    "meymoon": {
+      "rom": "meymoon",
+      "en": "monkey",
+      "fa": "میمون"
+    },
+    "parande": {
+      "rom": "parande",
+      "en": "bird",
+      "fa": "پرنده"
+    },
+    "ordak": {
+      "rom": "ordak",
+      "en": "duck",
+      "fa": "اردک"
+    },
+    "ghoo": {
+      "rom": "ghoo",
+      "en": "swan",
+      "fa": "قو"
+    },
+    "oghaab": {
+      "rom": "oghaab",
+      "en": "eagle",
+      "fa": "عقاب"
+    },
+    "kabootar": {
+      "rom": "kabootar",
+      "en": "pigeon",
+      "fa": "کبوتر"
+    },
+    "gonjeshk": {
+      "rom": "gonjeshk",
+      "en": "sparrow",
+      "fa": "گنجشک"
+    },
+    "laaklaak": {
+      "rom": "laaklaak",
+      "en": "stork",
+      "fa": "لکلک"
+    },
+    "maar": {
+      "rom": "maar",
+      "en": "snake",
+      "fa": "مار"
+    },
+    "moosh": {
+      "rom": "moosh",
+      "en": "mouse",
+      "fa": "موش"
+    },
+    "khargoosh": {
+      "rom": "khargoosh",
+      "en": "rabbit",
+      "fa": "خرگوش"
+    },
+    "zanboor": {
+      "rom": "zanboor",
+      "en": "bee, wasp",
+      "fa": "زنبور"
+    },
+    "moorche": {
+      "rom": "moorche",
+      "en": "ant",
+      "fa": "مورچه"
+    },
+    "makhi": {
+      "rom": "makhi",
+      "en": "fly",
+      "fa": "مگس"
+    },
+    "aghrab": {
+      "rom": "aghrab",
+      "en": "scorpion",
+      "fa": "عقرب"
+    },
+    "heyvaan": {
+      "rom": "heyvaan",
+      "en": "animal",
+      "fa": "حیوان"
+    },
+    "vahshi": {
+      "rom": "vahshi",
+      "en": "wild",
+      "fa": "وحشی"
+    },
+    "ahli": {
+      "rom": "ahli",
+      "en": "domestic, tame",
+      "fa": "اهلی"
+    },
+    "loone": {
+      "rom": "loone",
+      "en": "nest, den",
+      "fa": "لانه"
+    },
+    "baal": {
+      "rom": "baal",
+      "en": "wing",
+      "fa": "بال"
+    },
+    "dom": {
+      "rom": "dom",
+      "en": "tail",
+      "fa": "دم"
+    },
+    "pashm": {
+      "rom": "pashm",
+      "en": "wool, fur",
+      "fa": "پشم"
+    }
+  },
+  "lessons": [
+    {
+      "id": "u69l1",
+      "title": "Pets and farm animals",
+      "intro": "The animals you meet at a relative's home or village.",
+      "teach": [
+        "gorbe",
+        "sag",
+        "asb",
+        "boz",
+        "khar",
+        "shotor",
+        "khoroos"
+      ],
+      "sentences": [
+        {
+          "id": "u69l1s1",
+          "rom": "Ye gorbe daaram.",
+          "en": "I have a cat.",
+          "fa": "یه گربه دارم."
+        },
+        {
+          "id": "u69l1s2",
+          "rom": "Sag-e hamsaaye pas mikone.",
+          "en": "The neighbor's dog is barking.",
+          "fa": "سگ همسایه پاس میکنه."
+        },
+        {
+          "id": "u69l1s3",
+          "rom": "Dar roostaa asb va boz daarim.",
+          "en": "In the village we have horses and goats.",
+          "fa": "در روستا اسب و بز داریم."
+        },
+        {
+          "id": "u69l1s4",
+          "rom": "Khoroos sobh zood bidaar mishe.",
+          "en": "The rooster wakes up early in the morning.",
+          "fa": "خروس صبح زود بیدار میشه."
+        }
+      ],
+      "contrasts": [
+        {
+          "prompt": "Say \"I have a cat\".",
+          "right": "Ye gorbe daaram",
+          "wrong": "Ye gorbe nadaaram",
+          "why": "Nadaaram means I do not have one."
+        }
+      ]
+    },
+    {
+      "id": "u69l2",
+      "title": "Wild animals",
+      "intro": "What lives in the mountains, forests and zoos.",
+      "teach": [
+        "khers",
+        "rooba",
+        "gorg",
+        "palang",
+        "ahoo",
+        "fil",
+        "meymoon"
+      ],
+      "sentences": [
+        {
+          "id": "u69l2s1",
+          "rom": "Khers dar jangal zendegi mikone.",
+          "en": "The bear lives in the forest.",
+          "fa": "خرس در جنگل زندگی میکنه."
+        },
+        {
+          "id": "u69l2s2",
+          "rom": "Rooba kheyli zerang-e.",
+          "en": "The fox is very clever.",
+          "fa": "روباه خیلی زرنگه."
+        },
+        {
+          "id": "u69l2s3",
+          "rom": "Dar baagh-e vahsh fil didam.",
+          "en": "I saw an elephant at the zoo.",
+          "fa": "در باغ وحش فیل دیدم."
+        },
+        {
+          "id": "u69l2s4",
+          "rom": "Meymoon-haa kheyli baazi-gooshan.",
+          "en": "Monkeys are very playful.",
+          "fa": "میمون‌ها خیلی بازی‌گوشن."
+        }
+      ],
+      "contrasts": [
+        {
+          "prompt": "Say \"the fox is clever\".",
+          "right": "Rooba zerang-e",
+          "wrong": "Rooba sard-e",
+          "why": "Sard means cold."
+        }
+      ]
+    },
+    {
+      "id": "u69l3",
+      "title": "Birds",
+      "intro": "Birds in the garden, the sky and the proverbs.",
+      "teach": [
+        "parande",
+        "ordak",
+        "ghoo",
+        "oghaab",
+        "kabootar",
+        "gonjeshk",
+        "laaklaak"
+      ],
+      "sentences": [
+        {
+          "id": "u69l3s1",
+          "rom": "Parande-haa ro doost daaram.",
+          "en": "I like birds.",
+          "fa": "پرنده‌ها رو دوست دارم."
+        },
+        {
+          "id": "u69l3s2",
+          "rom": "Kabootar-haa roo-ye bom neshaste-and.",
+          "en": "The pigeons are sitting on the roof.",
+          "fa": "کبوترها روی بوم نشسته‌اند."
+        },
+        {
+          "id": "u69l3s3",
+          "rom": "Oghaab kheyli boland parvaaz mikone.",
+          "en": "The eagle flies very high.",
+          "fa": "عقاب خیلی بلند پرواز میکنه."
+        },
+        {
+          "id": "u69l3s4",
+          "rom": "Laaklaak-haa be shahr-e maa umadan.",
+          "en": "The storks have come to our city.",
+          "fa": "لکلک‌ها به شهر ما اومدن."
+        }
+      ],
+      "contrasts": [
+        {
+          "prompt": "Say \"the eagle flies high\".",
+          "right": "Oghaab boland parvaaz mikone",
+          "wrong": "Oghaab boland mikhoone",
+          "why": "Mikhoone means reads or sings; birds fly: parvaaz mikone."
+        }
+      ]
+    },
+    {
+      "id": "u69l4",
+      "title": "Small creatures",
+      "intro": "Snakes, mice, bees, and what you shoo away.",
+      "teach": [
+        "maar",
+        "moosh",
+        "khargoosh",
+        "zanboor",
+        "moorche",
+        "makhi",
+        "aghrab"
+      ],
+      "sentences": [
+        {
+          "id": "u69l4s1",
+          "rom": "Maar ro didam, tarsidam.",
+          "en": "I saw a snake and got scared.",
+          "fa": "مار رو دیدم، ترسیدم."
+        },
+        {
+          "id": "u69l4s2",
+          "rom": "Zanboor mikhaad nish bezane.",
+          "en": "The bee wants to sting.",
+          "fa": "زنبور میخواد نیش بزنه."
+        },
+        {
+          "id": "u69l4s3",
+          "rom": "Khargoosh-haa sabzi mikhoran.",
+          "en": "Rabbits eat greens.",
+          "fa": "خرگوش‌ها سبزی میخورن."
+        },
+        {
+          "id": "u69l4s4",
+          "rom": "Moorche-haa kheyli kaar mikonan.",
+          "en": "Ants work very hard.",
+          "fa": "مورچه‌ها خیلی کار میکنن."
+        }
+      ],
+      "contrasts": [
+        {
+          "prompt": "Say \"I saw a snake\".",
+          "right": "Maar ro didam",
+          "wrong": "Maar ro khordam",
+          "why": "Khordam means I ate."
+        }
+      ]
+    },
+    {
+      "id": "u69l5",
+      "title": "How animals live",
+      "intro": "Wild and tame, nests, wings and tails.",
+      "teach": [
+        "heyvaan",
+        "vahshi",
+        "ahli",
+        "loone",
+        "baal",
+        "dom",
+        "pashm"
+      ],
+      "sentences": [
+        {
+          "id": "u69l5s1",
+          "rom": "Heyvaan-e khoonegi daari?",
+          "en": "Do you have a pet?",
+          "fa": "حیوان خانگی داری؟"
+        },
+        {
+          "id": "u69l5s2",
+          "rom": "Gorg heyvaan-e vahshi-e.",
+          "en": "The wolf is a wild animal.",
+          "fa": "گرگ حیوان وحشیه."
+        },
+        {
+          "id": "u69l5s3",
+          "rom": "Parande loone daare.",
+          "en": "The bird has a nest.",
+          "fa": "پرنده لانه داره."
+        },
+        {
+          "id": "u69l5s4",
+          "rom": "Dom-esh boland-e.",
+          "en": "Its tail is long.",
+          "fa": "دمش بلنده."
+        }
+      ],
+      "contrasts": [
+        {
+          "prompt": "Say \"the wolf is wild\".",
+          "right": "Gorg vahshi-e",
+          "wrong": "Gorg ahli-e",
+          "why": "Ahli means tame."
+        }
+      ]
+    }
+  ],
+  "dialogues": [
+    {
+      "id": "rp-pet-chat",
+      "title": "Talking about a pet",
+      "scene": "A cousin shows you her cat.",
+      "level": "u69l5",
+      "nodes": [
+        {
+          "id": "start",
+          "t": "narr",
+          "text": "A cousin holds up a cat and smiles.",
+          "next": "h1"
+        },
+        {
+          "id": "h1",
+          "t": "host",
+          "rom": "In gorbe-ye man-e. Heyvaan-e khoonegi daari?",
+          "en": "This is my cat. Do you have a pet?",
+          "fa": "این گربه منه. حیوان خانگی داری؟",
+          "next": "c1"
+        },
+        {
+          "id": "c1",
+          "t": "choose",
+          "prompt": "Answer her.",
+          "options": [
+            {
+              "rom": "Na, vali gorbe ro doost daaram.",
+              "grade": "best",
+              "say": "Right. No, but I like cats."
+            },
+            {
+              "rom": "Gorbe mikhoram.",
+              "grade": "bad",
+              "say": "That says I eat or buy a cat. Do not say this."
+            },
+            {
+              "rom": "Aare.",
+              "grade": "ok",
+              "say": "Only if you do. Add which animal."
+            }
+          ],
+          "next": "h2"
+        },
+        {
+          "id": "h2",
+          "t": "host",
+          "rom": "Esm-esh Mooshi-e. Kheyli aaraam-e.",
+          "en": "Its name is Mooshi. It is very calm.",
+          "fa": "اسمش موشیه. خیلی آرومه.",
+          "next": "t1"
+        },
+        {
+          "id": "t1",
+          "t": "type",
+          "prompt": "Say it is very cute.",
+          "target": "Kheyli ghashang-e.",
+          "accept": [
+            "Kheyli ghashang-e",
+            "Kheyli ghashange",
+            "Kheyli naaze"
+          ],
+          "en": "It is very pretty.",
+          "fa": "خیلی قشنگه.",
+          "faAccept": [
+            "خیلی قشنگ است"
+          ],
+          "next": "end"
+        },
+        {
+          "id": "end",
+          "t": "end",
+          "text": "She hands you the cat."
+        }
+      ]
+    },
+    {
+      "id": "rp-zoo-trip",
+      "title": "At the zoo",
+      "scene": "A nephew points at the animals.",
+      "level": "u69l2",
+      "nodes": [
+        {
+          "id": "start",
+          "t": "narr",
+          "text": "Your nephew pulls your hand toward a cage.",
+          "next": "h1"
+        },
+        {
+          "id": "h1",
+          "t": "host",
+          "rom": "Bebin! Fil! Kheyli bozorg-e.",
+          "en": "Look! An elephant! It is very big.",
+          "fa": "ببین! فیل! خیلی بزرگه.",
+          "next": "c1"
+        },
+        {
+          "id": "c1",
+          "t": "choose",
+          "prompt": "Reply.",
+          "options": [
+            {
+              "rom": "Aare, kheyli bozorg-e!",
+              "grade": "best",
+              "say": "Right. Yes, very big."
+            },
+            {
+              "rom": "Fil-o mikhoram.",
+              "grade": "bad",
+              "say": "That says I eat it, which is silly."
+            },
+            {
+              "rom": "Khoobe.",
+              "grade": "ok",
+              "say": "Fine but flat for a child."
+            }
+          ],
+          "next": "h2"
+        },
+        {
+          "id": "h2",
+          "t": "host",
+          "rom": "Meymoon ro doost daari?",
+          "en": "Do you like monkeys?",
+          "fa": "میمون رو دوست داری؟",
+          "next": "t1"
+        },
+        {
+          "id": "t1",
+          "t": "type",
+          "prompt": "Say monkeys are playful.",
+          "target": "Meymoon-haa baazi-gooshan.",
+          "accept": [
+            "Meymoon-haa baazi-gooshan",
+            "Meymoon baazigoosh e"
+          ],
+          "en": "Monkeys are playful.",
+          "fa": "میمون‌ها بازی‌گوشن.",
+          "faAccept": [
+            "میمون ها بازی گوشند"
+          ],
+          "next": "end"
+        },
+        {
+          "id": "end",
+          "t": "end",
+          "text": "He laughs and runs to the next cage."
+        }
+      ]
+    },
+    {
+      "id": "rp-village-animals",
+      "title": "At the village",
+      "scene": "A grandfather shows you his animals.",
+      "level": "u69l1",
+      "nodes": [
+        {
+          "id": "start",
+          "t": "narr",
+          "text": "Your wife's grandfather opens the barn door.",
+          "next": "h1"
+        },
+        {
+          "id": "h1",
+          "t": "host",
+          "rom": "Asb va boz daarim. Sag ham daarim.",
+          "en": "We have horses and goats. We have a dog too.",
+          "fa": "اسب و بز داریم. سگ هم داریم.",
+          "next": "c1"
+        },
+        {
+          "id": "c1",
+          "t": "choose",
+          "prompt": "Respond.",
+          "options": [
+            {
+              "rom": "Kheyli ghashang-e! Asb ro doost daaram.",
+              "grade": "best",
+              "say": "Right. Very nice, I like horses."
+            },
+            {
+              "rom": "Khar-haa kojaan?",
+              "grade": "ok",
+              "say": "A fair question, but you did not acknowledge his animals."
+            },
+            {
+              "rom": "Sag ro nemikhaam!",
+              "grade": "bad",
+              "say": "That rejects his dog in his own home."
+            }
+          ],
+          "next": "h2"
+        },
+        {
+          "id": "h2",
+          "t": "host",
+          "rom": "Khoroos sobh zood bidaar mishe.",
+          "en": "The rooster wakes up early.",
+          "fa": "خروس صبح زود بیدار میشه.",
+          "next": "t1"
+        },
+        {
+          "id": "t1",
+          "t": "type",
+          "prompt": "Say you will wake up early too.",
+          "target": "Man ham zood bidaar misham.",
+          "accept": [
+            "Man ham zood bidaar misham",
+            "Ham zood bidaar misham"
+          ],
+          "en": "I will wake up early too.",
+          "fa": "من هم زود بیدار میشم.",
+          "faAccept": [
+            "من هم زود بیدار می‌شوم",
+            "هم زود بیدار میشم"
+          ],
+          "next": "end"
+        },
+        {
+          "id": "end",
+          "t": "end",
+          "text": "He laughs and offers you fresh milk."
+        }
+      ]
+    },
+    {
+      "id": "rp-garden-birds",
+      "title": "Birds in the garden",
+      "scene": "An aunt points out birds.",
+      "level": "u69l3",
+      "nodes": [
+        {
+          "id": "start",
+          "t": "narr",
+          "text": "Your aunt stops watering the plants and points up.",
+          "next": "h1"
+        },
+        {
+          "id": "h1",
+          "t": "host",
+          "rom": "Bebin, laaklaak umad!",
+          "en": "Look, a stork has come!",
+          "fa": "ببین، لکلک اومد!",
+          "next": "c1"
+        },
+        {
+          "id": "c1",
+          "t": "choose",
+          "prompt": "React.",
+          "options": [
+            {
+              "rom": "Waaay! Kheyli ghashang-e.",
+              "grade": "best",
+              "say": "Right. Wow, very pretty."
+            },
+            {
+              "rom": "Moosh-e?",
+              "grade": "bad",
+              "say": "That asks if it is a mouse."
+            },
+            {
+              "rom": "Aare.",
+              "grade": "ok",
+              "say": "Fine but short."
+            }
+          ],
+          "next": "h2"
+        },
+        {
+          "id": "h2",
+          "t": "host",
+          "rom": "Parande-haa ro doost daari?",
+          "en": "Do you like birds?",
+          "fa": "پرنده‌ها رو دوست داری؟",
+          "next": "t1"
+        },
+        {
+          "id": "t1",
+          "t": "type",
+          "prompt": "Say you like birds.",
+          "target": "Parande-haa ro doost daaram.",
+          "accept": [
+            "Parande-haa ro doost daaram",
+            "Parande doost daaram"
+          ],
+          "en": "I like birds.",
+          "fa": "پرنده‌ها رو دوست دارم.",
+          "faAccept": [
+            "پرنده ها را دوست دارم"
+          ],
+          "next": "end"
+        },
+        {
+          "id": "end",
+          "t": "end",
+          "text": "She smiles and hands you the watering can."
+        }
+      ]
+    }
+  ]
+}
