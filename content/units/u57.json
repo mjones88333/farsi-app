@@ -1,0 +1,611 @@
+{
+  "id": "u57",
+  "title": "Post, repairs and offices",
+  "blurb": "Sending a parcel, calling a repairman, using a tailor or dry cleaner, and getting through an office.",
+  "review": true,
+  "grammar": [
+    {
+      "id": "g-service-asks",
+      "title": "Asking a tradesman for a job",
+      "body": "Describe the problem first, then ask: *Lule nashti dare. Mishe biyaan?* (The pipe is leaking. Could you come?). *Chand vaght tool mikeshe?* asks how long it takes, and *Chande?* asks the price.\n\nAddress a tradesman as *ostaa* (master). It is polite and common."
+    },
+    {
+      "id": "g-queue-words",
+      "title": "Queues and forms",
+      "body": "In an office you take a *nobat* (turn) and wait in the *saf* (queue). Staff ask for your *madrak* (document) and an *emzaa* (signature). *Shomaare-ye shomaa chand-e?* asks which number you hold."
+    }
+  ],
+  "items": {
+    "marsule": {
+      "rom": "marsule",
+      "en": "parcel",
+      "fa": "مرسوله"
+    },
+    "kod-posti": {
+      "rom": "kod-e posti",
+      "en": "postcode",
+      "fa": "کد پستی"
+    },
+    "lule": {
+      "rom": "lule",
+      "en": "pipe",
+      "fa": "لوله"
+    },
+    "fiyuz": {
+      "rom": "fiyuz",
+      "en": "fuse",
+      "fa": "فیوز"
+    },
+    "tool-keshidan": {
+      "rom": "tool keshid",
+      "en": "it took (time)",
+      "fa": "طول کشید"
+    },
+    "aaraayeshgaah": {
+      "rom": "aaraayeshgaah",
+      "en": "hair salon",
+      "fa": "آرایشگاه"
+    },
+    "khayyaat": {
+      "rom": "khayyaat",
+      "en": "tailor",
+      "fa": "خیاط"
+    },
+    "andaaze": {
+      "rom": "andaaze",
+      "en": "size, measurement",
+      "fa": "اندازه"
+    },
+    "khoshkshooyi": {
+      "rom": "khoshkshooyi",
+      "en": "dry cleaner",
+      "fa": "خشکشویی",
+      "faAccept": [
+        "خشک شویی",
+        "خشک‌شویی"
+      ]
+    },
+    "otoo": {
+      "rom": "otoo",
+      "en": "iron",
+      "fa": "اتو"
+    },
+    "dokht": {
+      "rom": "dookht",
+      "en": "sewing",
+      "fa": "دوخت"
+    },
+    "kootaah-kardan": {
+      "rom": "kootaah kardan",
+      "en": "shortening",
+      "fa": "کوتاه کردن"
+    },
+    "form": {
+      "rom": "form",
+      "en": "form",
+      "fa": "فرم"
+    },
+    "saf": {
+      "rom": "saf",
+      "en": "queue",
+      "fa": "صف"
+    },
+    "bastebandi": {
+      "rom": "bastebandi",
+      "en": "packaging",
+      "fa": "بسته بندی",
+      "faAccept": [
+        "بسته‌بندی",
+        "بستهبندی"
+      ]
+    },
+    "peygiri": {
+      "rom": "peygiri",
+      "en": "tracking, follow-up",
+      "fa": "پیگیری"
+    },
+    "sim": {
+      "rom": "sim",
+      "en": "wire",
+      "fa": "سیم"
+    },
+    "kopi": {
+      "rom": "kopi",
+      "en": "photocopy",
+      "fa": "کپی"
+    },
+    "barge": {
+      "rom": "barge",
+      "en": "slip, sheet",
+      "fa": "برگه"
+    },
+    "bolvaar": {
+      "rom": "bolvaar",
+      "en": "boulevard",
+      "fa": "بلوار"
+    },
+    "otobaan": {
+      "rom": "otobaan",
+      "en": "motorway",
+      "fa": "اتوبان"
+    },
+    "shiir": {
+      "rom": "gheyche",
+      "en": "scissors",
+      "fa": "قیچی"
+    },
+    "meter": {
+      "rom": "metr",
+      "en": "tape measure",
+      "fa": "متر"
+    },
+    "chakosh": {
+      "rom": "chakosh",
+      "en": "hammer",
+      "fa": "چکش"
+    },
+    "ghafe": {
+      "rom": "daftarche",
+      "en": "notebook",
+      "fa": "دفترچه"
+    },
+    "zarf2": {
+      "rom": "paakat",
+      "en": "envelope",
+      "fa": "پاکت"
+    },
+    "koopon": {
+      "rom": "koopon",
+      "en": "coupon, ticket",
+      "fa": "کوپن"
+    },
+    "pooshesh": {
+      "rom": "pooshesh",
+      "en": "cover, coverage",
+      "fa": "پوشش"
+    },
+    "mojavvez": {
+      "rom": "mojavvez",
+      "en": "licence, permit",
+      "fa": "مجوز"
+    },
+    "dastgaah": {
+      "rom": "dastgaah",
+      "en": "machine, device",
+      "fa": "دستگاه"
+    }
+  },
+  "lessons": [
+    {
+      "id": "u57l1",
+      "title": "The post office",
+      "intro": "Sending a parcel and writing an address.",
+      "teach": [
+        "marsule",
+        "kod-posti",
+        "bastebandi",
+        "peygiri",
+        "zarf2",
+        "koopon"
+      ],
+      "sentences": [
+        {
+          "id": "u57l1s1",
+          "rom": "Marsule daaram.",
+          "en": "I have a parcel.",
+          "fa": "مرسوله دارم."
+        },
+        {
+          "id": "u57l1s2",
+          "rom": "Kod-e posti chand-e?",
+          "en": "What's the postcode?",
+          "fa": "کد پستی چنده؟",
+          "faAccept": [
+            "کد پستی چند است؟"
+          ]
+        },
+        {
+          "id": "u57l1s3",
+          "rom": "Girande kiye?",
+          "en": "Who is the recipient?",
+          "fa": "گیرنده کیه؟",
+          "faAccept": [
+            "گیرنده کیست؟"
+          ]
+        },
+        {
+          "id": "u57l1s4",
+          "rom": "Tambr laazem-e.",
+          "en": "It needs a stamp.",
+          "fa": "تمبر لازمه.",
+          "faAccept": [
+            "تمبر لازم است"
+          ]
+        }
+      ],
+      "contrasts": [
+        {
+          "prompt": "Ask who the recipient is.",
+          "right": "Girande kiye?",
+          "wrong": "Girande kojaast?",
+          "why": "Kiye asks who. Kojaast asks where."
+        }
+      ]
+    },
+    {
+      "id": "u57l2",
+      "title": "Plumber and electrician",
+      "intro": "Describing a fault and asking someone to come.",
+      "teach": [
+        "lule",
+        "fiyuz",
+        "sim",
+        "tool-keshidan",
+        "shiir",
+        "chakosh",
+        "dastgaah"
+      ],
+      "sentences": [
+        {
+          "id": "u57l2s1",
+          "rom": "Ostaa, lule nashti daare.",
+          "en": "Master, the pipe is leaking.",
+          "fa": "استاد، لوله نشتی داره.",
+          "faAccept": [
+            "استاد، لوله نشتی دارد"
+          ]
+        },
+        {
+          "id": "u57l2s2",
+          "rom": "Fiyuz pariid.",
+          "en": "The fuse blew.",
+          "fa": "فیوز پرید."
+        },
+        {
+          "id": "u57l2s3",
+          "rom": "Barghkaar umad.",
+          "en": "The electrician came.",
+          "fa": "برقکار اومد.",
+          "faAccept": [
+            "برقکار آمد"
+          ]
+        },
+        {
+          "id": "u57l2s4",
+          "rom": "Chand vaght tool mikeshe?",
+          "en": "How long will it take?",
+          "fa": "چند وقت طول میکشه؟",
+          "faAccept": [
+            "چند وقت طول می‌کشد؟"
+          ]
+        }
+      ],
+      "contrasts": [
+        {
+          "prompt": "Say \"the fuse blew\".",
+          "right": "Fiyuz pariid",
+          "wrong": "Fiyuz umad",
+          "why": "Pariid is blew or jumped. Umad is came."
+        }
+      ]
+    },
+    {
+      "id": "u57l3",
+      "title": "Salon, tailor and dry cleaner",
+      "intro": "Getting hair cut, clothes altered and shirts pressed.",
+      "teach": [
+        "aaraayeshgaah",
+        "khayyaat",
+        "andaaze",
+        "khoshkshooyi",
+        "otoo",
+        "dokht",
+        "kootaah-kardan"
+      ],
+      "sentences": [
+        {
+          "id": "u57l3s1",
+          "rom": "Aaraayeshgaah miram.",
+          "en": "I'm going to the salon.",
+          "fa": "آرایشگاه میرم.",
+          "faAccept": [
+            "آرایشگاه می‌روم"
+          ]
+        },
+        {
+          "id": "u57l3s2",
+          "rom": "Khayyaat andaaze migire.",
+          "en": "The tailor takes measurements.",
+          "fa": "خیاط اندازه میگیره.",
+          "faAccept": [
+            "خیاط اندازه می‌گیرد"
+          ]
+        },
+        {
+          "id": "u57l3s3",
+          "rom": "Khoshkshooyi baazes?",
+          "en": "Is the dry cleaner open?",
+          "fa": "خشکشویی بازه؟",
+          "faAccept": [
+            "خشکشویی باز است؟"
+          ]
+        },
+        {
+          "id": "u57l3s4",
+          "rom": "Kootaah kardan mikhaam.",
+          "en": "I want it shortened.",
+          "fa": "کوتاه کردن میخوام.",
+          "faAccept": [
+            "کوتاه کردن می‌خواهم"
+          ]
+        }
+      ],
+      "contrasts": [
+        {
+          "prompt": "Say \"I want it shortened\".",
+          "right": "Kootaah kardan mikhaam",
+          "wrong": "Kootaah kardam",
+          "why": "Mikham is I want. Kardam is I did."
+        }
+      ]
+    },
+    {
+      "id": "u57l4",
+      "title": "Offices and forms",
+      "intro": "Queues, documents, signatures and stamps.",
+      "teach": [
+        "form",
+        "saf",
+        "kopi",
+        "barge",
+        "ghafe",
+        "meter",
+        "mojavvez"
+      ],
+      "sentences": [
+        {
+          "id": "u57l4s1",
+          "rom": "Edaare saat-e chand baaz mishe?",
+          "en": "What time does the office open?",
+          "fa": "اداره ساعت چند باز میشه؟",
+          "faAccept": [
+            "اداره ساعت چند باز می‌شود؟"
+          ]
+        },
+        {
+          "id": "u57l4s2",
+          "rom": "Madrak daaram.",
+          "en": "I have the document.",
+          "fa": "مدرک دارم."
+        },
+        {
+          "id": "u57l4s3",
+          "rom": "Inja-ro emzaa konin.",
+          "en": "Sign here.",
+          "fa": "اینجا رو امضا کنین.",
+          "faAccept": [
+            "اینجا را امضا کنید"
+          ]
+        },
+        {
+          "id": "u57l4s4",
+          "rom": "Nobat-e shomaa shod.",
+          "en": "It's your turn.",
+          "fa": "نوبت شما شد."
+        }
+      ],
+      "contrasts": [
+        {
+          "prompt": "Say \"it's your turn\".",
+          "right": "Nobat-e shomaa shod",
+          "wrong": "Saf-e shomaa shod",
+          "why": "Nobat is a turn. Saf is the queue itself."
+        }
+      ]
+    },
+    {
+      "id": "u57l5",
+      "title": "Finding your way around",
+      "intro": "Crossroads, squares, side streets and car parks.",
+      "teach": [
+        "bolvaar",
+        "otobaan",
+        "pooshesh"
+      ],
+      "sentences": [
+        {
+          "id": "u57l5s1",
+          "rom": "Mahalle-ye maa aarum-e.",
+          "en": "Our neighbourhood is quiet.",
+          "fa": "محله ما آرومه.",
+          "faAccept": [
+            "محله ی ما آرام است"
+          ]
+        },
+        {
+          "id": "u57l5s2",
+          "rom": "Az chaharraah bepich chap.",
+          "en": "Turn left at the crossroads.",
+          "fa": "از چهارراه بپیچ چپ."
+        },
+        {
+          "id": "u57l5s3",
+          "rom": "Paarking robaroo-ye edaare-s.",
+          "en": "The car park is opposite the office.",
+          "fa": "پارکینگ روبروی ادارست.",
+          "faAccept": [
+            "پارکینگ روبروی اداره است"
+          ]
+        },
+        {
+          "id": "u57l5s4",
+          "rom": "In kooche bonbast-e.",
+          "en": "This side street is a dead end.",
+          "fa": "این کوچه بن بسته.",
+          "faAccept": [
+            "این کوچه بنبسته",
+            "این کوچه بن بست است"
+          ]
+        }
+      ],
+      "contrasts": [
+        {
+          "prompt": "Say \"this side street is a dead end\".",
+          "right": "In kooche bonbast-e",
+          "wrong": "In kooche baaz-e",
+          "why": "Bonbast is dead end. Baaz is open."
+        }
+      ]
+    }
+  ],
+  "dialogues": [
+    {
+      "id": "rp-post-office",
+      "title": "Sending a parcel",
+      "scene": "You send a gift to a cousin in another city.",
+      "level": "u57l1",
+      "nodes": [
+        {
+          "id": "start",
+          "t": "narr",
+          "text": "You hand a parcel across the counter.",
+          "next": "h1"
+        },
+        {
+          "id": "h1",
+          "t": "host",
+          "rom": "Girande kiye? Kod-e posti daarin?",
+          "en": "Who is the recipient? Do you have the postcode?",
+          "fa": "گیرنده کیه؟ کد پستی دارین؟",
+          "next": "c1"
+        },
+        {
+          "id": "c1",
+          "t": "choose",
+          "prompt": "Say the recipient is your cousin.",
+          "options": [
+            {
+              "rom": "Girande pesar-khaale-am-e.",
+              "grade": "best",
+              "say": "Right. The recipient is my cousin."
+            },
+            {
+              "rom": "Ferestande pesar-khaale-am-e.",
+              "grade": "bad",
+              "say": "Ferestande is the sender, which is you."
+            },
+            {
+              "rom": "Girande kojaast?",
+              "grade": "bad",
+              "say": "That asks where the recipient is."
+            }
+          ],
+          "next": "h2"
+        },
+        {
+          "id": "h2",
+          "t": "host",
+          "rom": "Tambr laazem-e. Chand vaght tool mikeshe, nemidoonam.",
+          "en": "It needs a stamp. I don't know how long it will take.",
+          "fa": "تمبر لازمه. چند وقت طول میکشه، نمیدونم.",
+          "next": "t1"
+        },
+        {
+          "id": "t1",
+          "t": "type",
+          "prompt": "Ask the price.",
+          "target": "Chande?",
+          "accept": [
+            "Chand mishe?",
+            "Hazine-ash chande?"
+          ],
+          "en": "How much is it?",
+          "fa": "چنده؟",
+          "faAccept": [
+            "چند میشه؟"
+          ],
+          "next": "end"
+        },
+        {
+          "id": "end",
+          "t": "end",
+          "text": "The clerk stamps the parcel and it is on its way."
+        }
+      ]
+    },
+    {
+      "id": "rp-plumber",
+      "title": "A leaking pipe",
+      "scene": "A tradesman arrives to fix a leak.",
+      "level": "u57l2",
+      "nodes": [
+        {
+          "id": "start",
+          "t": "narr",
+          "text": "The plumber stands at the door.",
+          "next": "h1"
+        },
+        {
+          "id": "h1",
+          "t": "host",
+          "rom": "Salaam. Moshkel chiye?",
+          "en": "Hello. What is the problem?",
+          "fa": "سلام. مشکل چیه؟",
+          "next": "c1"
+        },
+        {
+          "id": "c1",
+          "t": "choose",
+          "prompt": "Tell him the pipe is leaking.",
+          "options": [
+            {
+              "rom": "Ostaa, lule nashti daare.",
+              "grade": "best",
+              "say": "Right."
+            },
+            {
+              "rom": "Ostaa, fiyuz pariid.",
+              "grade": "bad",
+              "say": "That says the fuse blew, for the electrician."
+            },
+            {
+              "rom": "Ostaa, lule nist.",
+              "grade": "bad",
+              "say": "That says there is no pipe."
+            }
+          ],
+          "next": "h2"
+        },
+        {
+          "id": "h2",
+          "t": "host",
+          "rom": "Yek saat tool mikeshe.",
+          "en": "It will take an hour.",
+          "fa": "یک ساعت طول میکشه.",
+          "next": "t1"
+        },
+        {
+          "id": "t1",
+          "t": "type",
+          "prompt": "Say that's fine.",
+          "target": "Eshkaal nadaare.",
+          "accept": [
+            "Mashkel nadaare",
+            "Moshkel nadaare"
+          ],
+          "en": "No problem.",
+          "fa": "اشکال نداره.",
+          "faAccept": [
+            "اشکال ندارد"
+          ],
+          "next": "end"
+        },
+        {
+          "id": "end",
+          "t": "end",
+          "text": "The pipe is fixed and the floor stays dry."
+        }
+      ]
+    }
+  ]
+}
