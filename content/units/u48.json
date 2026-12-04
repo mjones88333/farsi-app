@@ -1,0 +1,236 @@
+{
+  "id": "u48",
+  "title": "Jobs and the workplace",
+  "blurb": "Finding a job, the office, pay and contracts, working hours, and the talk of reports, customers and deadlines.",
+  "review": true,
+  "grammar": [
+    {
+      "id": "g-job-interview",
+      "title": "At a job interview",
+      "body": "An interview is a *mosaahebe*. You bring your *rezume* and answer questions about your *tajrobe* (experience) and *maharat* (skills).\n\nUseful lines: *Man tajrobe daaram* (I have experience). *Be in kaar alaaghe daaram* (I'm interested in this work). *Mishe hoghooq-o bepoorsam?* (May I ask about pay?).\n\nBe polite and use *shomaa*. Don't ask about pay first."
+    },
+    {
+      "id": "g-work-talk",
+      "title": "Work talk",
+      "body": "Report progress in the past: *Gozaaresh-o ersaal kardam* (I sent the report). Promise in the present: *Fardaa tamoom mikonam* (I'll finish it tomorrow). Name a deadline: *Mohlat-e proje jome-s.*\n\nA *moshtari* is a customer. *Forush* is sales, *sood* is profit, *zarar* is loss. A *hadaf* is a goal."
+    }
+  ],
+  "items": {
+    "estekhdaam": { "rom": "estekhdaam", "en": "hiring, recruitment", "fa": "استخدام" },
+    "rezume": { "rom": "rezume", "en": "CV, résumé", "fa": "رزومه" },
+    "mosaahebe": { "rom": "mosaahebe", "en": "interview", "fa": "مصاحبه" },
+    "aagahi": { "rom": "aagahi", "en": "advertisement", "fa": "آگهی" },
+    "maharat": { "rom": "maharat", "en": "skill", "fa": "مهارت" },
+    "tavaanaayi": { "rom": "tavaanaayi", "en": "ability", "fa": "توانایی" },
+    "kaarjoo": { "rom": "kaarjoo", "en": "job seeker", "fa": "کارجو" },
+
+    "modir": { "rom": "modir", "en": "manager", "fa": "مدیر" },
+    "karkonaan": { "rom": "karkonaan", "en": "staff", "fa": "کارکنان" },
+    "bakhsh": { "rom": "bakhsh", "en": "department, section", "fa": "بخش" },
+    "daftar": { "rom": "daftar", "en": "office, notebook", "fa": "دفتر" },
+    "kaamputer": { "rom": "kaamputer", "en": "computer", "fa": "کامپیوتر" },
+    "chaapgar": { "rom": "chaapgar", "en": "printer", "fa": "چاپگر" },
+    "imeyl": { "rom": "imeyl", "en": "email", "fa": "ایمیل" },
+
+    "gharardaad": { "rom": "gharardaad", "en": "contract", "fa": "قرارداد" },
+    "paadaash": { "rom": "paadaash", "en": "bonus, reward", "fa": "پاداش" },
+    "mazaayaa": { "rom": "mazaayaa", "en": "benefits", "fa": "مزایا" },
+    "maaliyaat": { "rom": "maaliyaat", "en": "tax", "fa": "مالیات" },
+    "esteefaa": { "rom": "esteefaa", "en": "resignation", "fa": "استعفا" },
+    "bazneshastegi": { "rom": "bazneshastegi", "en": "retirement", "fa": "بازنشستگی" },
+    "bikaari": { "rom": "bikaari", "en": "unemployment", "fa": "بیکاری" },
+
+    "saat-e-kaar": { "rom": "saat-e kaar", "en": "working hours", "fa": "ساعت کار" },
+    "ezaafekaari": { "rom": "ezaafekaari", "en": "overtime", "fa": "اضافه کاری", "faAccept": ["اضافه‌کاری", "اضافهکاری"] },
+    "shift": { "rom": "shift", "en": "shift", "fa": "شیفت" },
+    "ghayebat": { "rom": "ghayebat", "en": "absence", "fa": "غیبت" },
+    "hozoor": { "rom": "hozoor", "en": "presence, attendance", "fa": "حضور" },
+    "rooz-e-kaari": { "rom": "rooz-e kaari", "en": "working day", "fa": "روز کاری" },
+    "taghvim": { "rom": "taghvim", "en": "calendar", "fa": "تقویم" },
+
+    "gozaaresh": { "rom": "gozaaresh", "en": "report", "fa": "گزارش" },
+    "moshtari": { "rom": "moshtari", "en": "customer", "fa": "مشتری" },
+    "forush": { "rom": "forush", "en": "sale, sales", "fa": "فروش" },
+    "sood": { "rom": "sood", "en": "profit", "fa": "سود" },
+    "zarar": { "rom": "zarar", "en": "loss, harm", "fa": "ضرر" },
+    "hadaf": { "rom": "hadaf", "en": "goal, aim", "fa": "هدف" },
+    "mohlat": { "rom": "mohlat", "en": "deadline, grace period", "fa": "مهلت" }
+  },
+
+  "lessons": [
+    {
+      "id": "u48l1",
+      "title": "Finding a job",
+      "intro": "Adverts, CVs, interviews and skills.",
+      "teach": ["estekhdaam", "rezume", "mosaahebe", "aagahi", "maharat", "tavaanaayi", "kaarjoo"],
+      "sentences": [
+        { "id": "u48l1s1", "rom": "Estekhdaam daarim.", "en": "We are hiring.", "fa": "استخدام داریم." },
+        { "id": "u48l1s2", "rom": "Rezume-ye man-o ersaal kardam.", "en": "I sent my CV.", "fa": "رزومه ی منو ارسال کردم.", "faAccept": ["رزومه‌ی منو ارسال کردم", "رزومه من را ارسال کردم"] },
+        { "id": "u48l1s3", "rom": "Mosaahebe fardaa-s.", "en": "The interview is tomorrow.", "fa": "مصاحبه فرداست.", "faAccept": ["مصاحبه فردا است"] },
+        { "id": "u48l1s4", "rom": "Aagahi-ye kaar didam.", "en": "I saw a job advert.", "fa": "آگهی کار دیدم.", "faAccept": ["آگهی‌ی کار دیدم"] },
+        { "id": "u48l1s5", "rom": "Maharat daaram.", "en": "I have skills.", "fa": "مهارت دارم." },
+        { "id": "u48l1s6", "rom": "Tavaanaayi-ye khoobi daare.", "en": "He has good ability. / She has good ability.", "fa": "توانایی خوبی داره.", "faAccept": ["توانایی خوبی دارد"] },
+        { "id": "u48l1s7", "rom": "Kaarjoo hastam.", "en": "I'm a job seeker.", "fa": "کارجو هستم." }
+      ],
+      "contrasts": [{ "prompt": "Say \"the interview is tomorrow\".", "right": "Mosaahebe fardaa-s", "wrong": "Mosaahebe dirooz-e", "why": "Fardaa is tomorrow. Dirooz is yesterday." }]
+    },
+    {
+      "id": "u48l2",
+      "title": "Around the office",
+      "intro": "People and things at work.",
+      "teach": ["modir", "karkonaan", "bakhsh", "daftar", "kaamputer", "chaapgar", "imeyl"],
+      "sentences": [
+        { "id": "u48l2s1", "rom": "Modir mashghul-e.", "en": "The manager is busy.", "fa": "مدیر مشغوله.", "faAccept": ["مدیر مشغول است"] },
+        { "id": "u48l2s2", "rom": "Karkonaan khaste-an.", "en": "The staff are tired.", "fa": "کارکنان خستن.", "faAccept": ["کارکنان خسته هستند"] },
+        { "id": "u48l2s3", "rom": "Bakhsh-e forush kojaast?", "en": "Where is the sales department?", "fa": "بخش فروش کجاست؟" },
+        { "id": "u48l2s4", "rom": "Daftar-e man baalaa-st.", "en": "My office is upstairs.", "fa": "دفتر من بالاست.", "faAccept": ["دفتر من بالا است"] },
+        { "id": "u48l2s5", "rom": "Kaamputer kaar nemikone.", "en": "The computer doesn't work.", "fa": "کامپیوتر کار نمیکنه.", "faAccept": ["کامپیوتر کار نمی‌کند"] },
+        { "id": "u48l2s6", "rom": "Chaapgar kharaab-e.", "en": "The printer is broken.", "fa": "چاپگر خرابه.", "faAccept": ["چاپگر خراب است"] },
+        { "id": "u48l2s7", "rom": "Imeyl mizanam.", "en": "I'll send an email.", "fa": "ایمیل میزنم.", "faAccept": ["ایمیل می‌زنم"] }
+      ],
+      "contrasts": [{ "prompt": "Say \"I'll send an email\".", "right": "Imeyl mizanam", "wrong": "Imeyl mikhoram", "why": "You strike an email: mizanam. Mikhoram is I eat." }]
+    },
+    {
+      "id": "u48l3",
+      "title": "Pay and contracts",
+      "intro": "Contract, bonus, benefits, tax, resigning and retiring.",
+      "teach": ["gharardaad", "paadaash", "mazaayaa", "maaliyaat", "esteefaa", "bazneshastegi", "bikaari"],
+      "sentences": [
+        { "id": "u48l3s1", "rom": "Gharardaad-o emzaa kardam.", "en": "I signed the contract.", "fa": "قرارداد رو امضا کردم.", "faAccept": ["قرارداد را امضا کردم"] },
+        { "id": "u48l3s2", "rom": "Paadaash gereftam.", "en": "I got a bonus.", "fa": "پاداش گرفتم." },
+        { "id": "u48l3s3", "rom": "Mazaayaa chi daare?", "en": "What benefits does it have?", "fa": "مزایا چی داره؟", "faAccept": ["مزایا چه دارد؟"] },
+        { "id": "u48l3s4", "rom": "Maaliyaat ziyaad-e.", "en": "The tax is high.", "fa": "مالیات زیاده.", "faAccept": ["مالیات زیاد است"] },
+        { "id": "u48l3s5", "rom": "Esteefaa dadam.", "en": "I resigned.", "fa": "استعفا دادم." },
+        { "id": "u48l3s6", "rom": "Bazneshastegi nazdik-e.", "en": "Retirement is close.", "fa": "بازنشستگی نزدیکه.", "faAccept": ["بازنشستگی نزدیک است"] },
+        { "id": "u48l3s7", "rom": "Bikaari ziyaad-e.", "en": "Unemployment is high.", "fa": "بیکاری زیاده.", "faAccept": ["بیکاری زیاد است"] }
+      ],
+      "contrasts": [{ "prompt": "Say \"I resigned\".", "right": "Esteefaa dadam", "wrong": "Esteefaa midam", "why": "Dadam is I gave, past. Midam is I give." }]
+    },
+    {
+      "id": "u48l4",
+      "title": "Working time",
+      "intro": "Hours, overtime, shifts, absence and the calendar.",
+      "teach": ["saat-e-kaar", "ezaafekaari", "shift", "ghayebat", "hozoor", "rooz-e-kaari", "taghvim"],
+      "sentences": [
+        { "id": "u48l4s1", "rom": "Saat-e kaar chande?", "en": "What are the working hours?", "fa": "ساعت کار چنده؟", "faAccept": ["ساعت کار چند است؟"] },
+        { "id": "u48l4s2", "rom": "Ezaafekaari daaram.", "en": "I have overtime.", "fa": "اضافه کاری دارم.", "faAccept": ["اضافه‌کاری دارم"] },
+        { "id": "u48l4s3", "rom": "Shift-e shab daaram.", "en": "I have a night shift.", "fa": "شیفت شب دارم." },
+        { "id": "u48l4s4", "rom": "Ghayebat nadaasht.", "en": "He was never absent. / She was never absent.", "fa": "غیبت نداشت." },
+        { "id": "u48l4s5", "rom": "Hozoor daaram.", "en": "I'm present.", "fa": "حضور دارم." },
+        { "id": "u48l4s6", "rom": "Emrooz rooz-e kaari-e.", "en": "Today is a working day.", "fa": "امروز روز کاریه.", "faAccept": ["امروز روز کاری است"] },
+        { "id": "u48l4s7", "rom": "Taghvim kojaast?", "en": "Where is the calendar?", "fa": "تقویم کجاست؟" }
+      ],
+      "contrasts": [{ "prompt": "Say \"I have a night shift\".", "right": "Shift-e shab daaram", "wrong": "Shift-e shab hastam", "why": "You have a shift: daaram. Hastam is I am." }]
+    },
+    {
+      "id": "u48l5",
+      "title": "Reports, customers, deadlines",
+      "intro": "The words of a working conversation.",
+      "teach": ["gozaaresh", "moshtari", "forush", "sood", "zarar", "hadaf", "mohlat"],
+      "sentences": [
+        { "id": "u48l5s1", "rom": "Gozaaresh-o ersaal kardam.", "en": "I sent the report.", "fa": "گزارش رو ارسال کردم.", "faAccept": ["گزارش را ارسال کردم"] },
+        { "id": "u48l5s2", "rom": "Moshtari miyaad.", "en": "The customer is coming.", "fa": "مشتری میاد.", "faAccept": ["مشتری می‌آید"] },
+        { "id": "u48l5s3", "rom": "Forush khoob-e.", "en": "Sales are good.", "fa": "فروش خوبه.", "faAccept": ["فروش خوب است"] },
+        { "id": "u48l5s4", "rom": "Sood ziyaad-e.", "en": "The profit is high.", "fa": "سود زیاده.", "faAccept": ["سود زیاد است"] },
+        { "id": "u48l5s5", "rom": "Zarar kardim.", "en": "We made a loss.", "fa": "ضرر کردیم." },
+        { "id": "u48l5s6", "rom": "Hadaf-e maa chiye?", "en": "What is our goal?", "fa": "هدف ما چیه؟", "faAccept": ["هدف ما چیست؟"] },
+        { "id": "u48l5s7", "rom": "Mohlat jome-s.", "en": "The deadline is Friday.", "fa": "مهلت جمعه‌ست.", "faAccept": ["مهلت جمعه است"] }
+      ],
+      "contrasts": [{ "prompt": "Say \"we made a loss\".", "right": "Zarar kardim", "wrong": "Sood kardim", "why": "Zarar is loss. Sood is profit." }]
+    }
+  ],
+
+  "dialogues": [
+    {
+      "id": "rp-interview",
+      "title": "A job interview",
+      "scene": "You're being interviewed for a position.",
+      "level": "u48l3",
+      "nodes": [
+        { "id": "start", "t": "narr", "text": "You sit down for a job interview. The manager has your CV in front of her.", "next": "h1" },
+        { "id": "h1", "t": "host", "rom": "Salaam. Befarmaayin. Tajrobe daarin?", "en": "Hello. Please sit. Do you have experience?", "fa": "سلام. بفرمایین. تجربه دارین؟", "next": "c1" },
+        {
+          "id": "c1",
+          "t": "choose",
+          "prompt": "Say yes, five years.",
+          "options": [
+            { "rom": "Baleh, panj saal tajrobe daaram.", "grade": "best", "say": "Right." },
+            { "rom": "Baleh, panj saal tajrobe daarin.", "grade": "bad", "say": "Daarin is you. About yourself: daaram." },
+            { "rom": "Baleh, panj saal hastam.", "grade": "bad", "say": "That says I am five years old." }
+          ],
+          "next": "h2"
+        },
+        { "id": "h2", "t": "host", "rom": "Maharat-e shomaa chiye?", "en": "What are your skills?", "fa": "مهارت شما چیه؟", "next": "t1" },
+        {
+          "id": "t1",
+          "t": "type",
+          "prompt": "Say you work well with a computer.",
+          "target": "Baa kaamputer khoob kaar mikonam.",
+          "accept": ["Kaamputer khoob balad-am", "Baa kaamputer kaar mikonam"],
+          "en": "I work well with a computer.",
+          "fa": "با کامپیوتر خوب کار میکنم.",
+          "faAccept": ["با کامپیوتر کار میکنم", "با کامپیوتر خوب کار می‌کنم"],
+          "next": "h3"
+        },
+        { "id": "h3", "t": "host", "rom": "Aali. Hadaf-e shomaa chiye?", "en": "Excellent. What is your goal?", "fa": "عالی. هدف شما چیه؟", "next": "c2" },
+        {
+          "id": "c2",
+          "t": "choose",
+          "prompt": "Say you want to learn and grow.",
+          "options": [
+            { "rom": "Mikhaam yaad begiram va pishraft konam.", "grade": "best", "say": "Right. I want to learn and progress." },
+            { "rom": "Mikhaam bekhaabam.", "grade": "bad", "say": "That says I want to sleep." },
+            { "rom": "Nemidoonam.", "grade": "bad", "say": "Never an answer for an interview." }
+          ],
+          "next": "end"
+        },
+        { "id": "end", "t": "end", "text": "Experience, skills, goals. A decent interview in a second language." }
+      ]
+    },
+    {
+      "id": "rp-ask-for-leave",
+      "title": "Asking for time off",
+      "scene": "You ask your manager for a week's leave.",
+      "level": "u48l4",
+      "nodes": [
+        { "id": "start", "t": "narr", "text": "You knock on your manager's door and ask for a moment.", "next": "c1" },
+        {
+          "id": "c1",
+          "t": "choose",
+          "prompt": "Ask politely if you may come in.",
+          "options": [
+            { "rom": "Bebakhshin, momken-e biyaam?", "grade": "best", "say": "Right." },
+            { "rom": "Bebakhsh, momken-e biyaam?", "grade": "bad", "say": "Bebakhsh is informal with a manager." },
+            { "rom": "Bebakhshin, momken-e miyaam?", "grade": "bad", "say": "After momken-e use be-: biyaam." }
+          ],
+          "next": "h1"
+        },
+        { "id": "h1", "t": "host", "rom": "Baleh, befarmaayin. Chi shode?", "en": "Yes, come in. What's the matter?", "fa": "بله، بفرمایین. چی شده؟", "next": "t1" },
+        {
+          "id": "t1",
+          "t": "type",
+          "prompt": "Say you'd like a week's leave.",
+          "target": "Yek hafte moraakhasi mikhaam.",
+          "accept": ["Mikhaam yek hafte moraakhasi begiram", "Ye hafte moraakhasi mikhaam"],
+          "en": "I'd like a week's leave.",
+          "fa": "یک هفته مرخصی میخوام.",
+          "faAccept": ["یه هفته مرخصی میخوام", "یک هفته مرخصی می‌خوام"],
+          "next": "h2"
+        },
+        { "id": "h2", "t": "host", "rom": "Chera? Hadaf-e shomaa chiye?", "en": "Why? What is it for?", "fa": "چرا؟ هدف شما چیه؟", "next": "c2" },
+        {
+          "id": "c2",
+          "t": "choose",
+          "prompt": "Say you're going to visit family.",
+          "options": [
+            { "rom": "Baraaye didan-e famil miram.", "grade": "best", "say": "Right. To see relatives." },
+            { "rom": "Baraaye didan-e famil umadam.", "grade": "bad", "say": "Umadam is I came, past. You're going." },
+            { "rom": "Baraaye khaab miram.", "grade": "bad", "say": "That says I'm going for sleep." }
+          ],
+          "next": "end"
+        },
+        { "id": "end", "t": "end", "text": "A polite request with a reason. Managers like that." }
+      ]
+    }
+  ]
+}

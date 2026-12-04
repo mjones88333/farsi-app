@@ -1,0 +1,225 @@
+{
+  "id": "u49",
+  "title": "Banks, bills and complaints",
+  "blurb": "The bank, household bills, big purchases, going online, and how to complain politely when something is wrong.",
+  "review": true,
+  "grammar": [
+    {
+      "id": "g-polite-complaint",
+      "title": "Complaining without a fight",
+      "body": "Start with an apology, name the problem, then ask for a solution. *Bebakhshin, ye moshkel daaram.* (Sorry, I have a problem.) *In kharaab-e.* (This is broken.) *Mishe avaz konin?* (Could you change it?)\n\nStay polite. The word *shekaayat* (complaint) sounds formal, so say *moshkel* first.\n\nThe seller may answer with *ozr mikhaam* (I apologise) and offer to *jobraan konam* (make up for it)."
+    },
+    {
+      "id": "g-online-words",
+      "title": "Online words",
+      "body": "Most tech words are borrowed: *sait*, *aplikeyshen*, *daanlod*. A *ramz* is a password. *Sabt-e naam* is signing up. *Pishtibaani* is support.\n\nTo say a thing needs updating: *Be-rooz-resaani daare.* (It has an update.)"
+    }
+  ],
+  "items": {
+    "shobe": { "rom": "shobe", "en": "branch (of a bank)", "fa": "شعبه" },
+    "mojoodi": { "rom": "mojoodi", "en": "balance, stock", "fa": "موجودی" },
+    "vaam": { "rom": "vaam", "en": "loan", "fa": "وام" },
+    "ghest": { "rom": "ghest", "en": "instalment", "fa": "قسط" },
+    "sepordeh": { "rom": "sepordeh", "en": "deposit", "fa": "سپرده" },
+    "kaartkhaan": { "rom": "kaartkhaan", "en": "card reader", "fa": "کارتخوان" },
+    "bardaasht": { "rom": "bardaasht", "en": "withdrawal", "fa": "برداشت" },
+
+    "ghabz": { "rom": "ghabz", "en": "bill, receipt", "fa": "قبض" },
+    "bargh": { "rom": "bargh", "en": "electricity", "fa": "برق" },
+    "kontor": { "rom": "kontor", "en": "meter", "fa": "کنتور" },
+    "vasl": { "rom": "vasl", "en": "connection, reconnection", "fa": "وصل" },
+    "masraf": { "rom": "masraf", "en": "consumption", "fa": "مصرف" },
+    "tarefe": { "rom": "tarefe", "en": "tariff", "fa": "تعرفه" },
+    "saaleyaane": { "rom": "saaleyaane", "en": "yearly", "fa": "سالیانه" },
+
+    "kharid": { "rom": "kharid", "en": "purchase", "fa": "خرید" },
+    "garaanti": { "rom": "garaanti", "en": "warranty", "fa": "گارانتی" },
+    "markaz-e-kharid": { "rom": "markaz-e kharid", "en": "shopping centre", "fa": "مرکز خرید" },
+    "ghesti": { "rom": "ghesti", "en": "by instalments", "fa": "قسطی" },
+    "naghdi": { "rom": "naghdi", "en": "in cash", "fa": "نقدی" },
+    "faaktor": { "rom": "faaktor", "en": "invoice", "fa": "فاکتور" },
+    "tahvil": { "rom": "tahvil", "en": "delivery, handover", "fa": "تحویل" },
+
+    "sait": { "rom": "sait", "en": "website", "fa": "سایت" },
+    "aplikeyshen": { "rom": "aplikeyshen", "en": "app", "fa": "اپلیکیشن" },
+    "ramz": { "rom": "ramz", "en": "password, code", "fa": "رمز" },
+    "sabt-e-naam": { "rom": "sabt-e naam", "en": "signing up, registration", "fa": "ثبت نام", "faAccept": ["ثبت‌نام", "ثبتنام"] },
+    "daanlod": { "rom": "daanlod", "en": "download", "fa": "دانلود" },
+    "be-rooz-resaani": { "rom": "be-rooz-resaani", "en": "an update", "fa": "به روز رسانی", "faAccept": ["بهروزرسانی", "به‌روزرسانی"] },
+    "pishtibaani": { "rom": "pishtibaani", "en": "support (customer service)", "fa": "پشتیبانی" },
+
+    "shekaayat": { "rom": "shekaayat", "en": "complaint", "fa": "شکایت" },
+    "masale": { "rom": "masale", "en": "matter, issue", "fa": "مساله", "faAccept": ["مسئله"] },
+    "kharaab": { "rom": "kharaab", "en": "broken, spoiled", "fa": "خراب" },
+    "shekaste": { "rom": "shekaste", "en": "broken (in pieces)", "fa": "شکسته" },
+    "naghs": { "rom": "naghs", "en": "a defect", "fa": "نقص" },
+    "ozrkhaahi": { "rom": "ozrkhaahi", "en": "apology", "fa": "عذرخواهی" },
+    "jobraan": { "rom": "jobraan", "en": "making up for it, compensation", "fa": "جبران" }
+  },
+
+  "lessons": [
+    {
+      "id": "u49l1",
+      "title": "At the bank",
+      "intro": "Branch, balance, loans, instalments, deposits and withdrawals.",
+      "teach": ["shobe", "mojoodi", "vaam", "ghest", "sepordeh", "kaartkhaan", "bardaasht"],
+      "sentences": [
+        { "id": "u49l1s1", "rom": "Shobe kojaast?", "en": "Where is the branch?", "fa": "شعبه کجاست؟" },
+        { "id": "u49l1s2", "rom": "Mojoodi kam-e.", "en": "The balance is low.", "fa": "موجودی کمه.", "faAccept": ["موجودی کم است"] },
+        { "id": "u49l1s3", "rom": "Vaam mikhaam.", "en": "I'd like a loan.", "fa": "وام میخوام.", "faAccept": ["وام می‌خوام"] },
+        { "id": "u49l1s4", "rom": "Ghest chande?", "en": "How much is the instalment?", "fa": "قسط چنده؟", "faAccept": ["قسط چند است؟"] },
+        { "id": "u49l1s5", "rom": "Sepordeh daaram.", "en": "I have a deposit.", "fa": "سپرده دارم." },
+        { "id": "u49l1s6", "rom": "Kaartkhaan kaar nemikone.", "en": "The card reader isn't working.", "fa": "کارتخوان کار نمیکنه.", "faAccept": ["کارتخوان کار نمی‌کند"] },
+        { "id": "u49l1s7", "rom": "Bardaasht mikonam.", "en": "I'm withdrawing.", "fa": "برداشت میکنم.", "faAccept": ["برداشت می‌کنم"] }
+      ],
+      "contrasts": [{ "prompt": "Say \"I'd like a loan\".", "right": "Vaam mikhaam", "wrong": "Vaam mikhoram", "why": "Mikhaam is I want. Mikhoram is I eat." }]
+    },
+    {
+      "id": "u49l2",
+      "title": "Household bills",
+      "intro": "Electricity, meters, consumption, tariffs.",
+      "teach": ["ghabz", "bargh", "kontor", "vasl", "masraf", "tarefe", "saaleyaane"],
+      "sentences": [
+        { "id": "u49l2s1", "rom": "Ghabz umad.", "en": "The bill came.", "fa": "قبض اومد.", "faAccept": ["قبض آمد"] },
+        { "id": "u49l2s2", "rom": "Bargh ghat shod.", "en": "The power went off.", "fa": "برق قطع شد." },
+        { "id": "u49l2s3", "rom": "Kontor kojaast?", "en": "Where is the meter?", "fa": "کنتور کجاست؟" },
+        { "id": "u49l2s4", "rom": "Vasl shod.", "en": "It's reconnected.", "fa": "وصل شد." },
+        { "id": "u49l2s5", "rom": "Masraf ziyaad-e.", "en": "Consumption is high.", "fa": "مصرف زیاده.", "faAccept": ["مصرف زیاد است"] },
+        { "id": "u49l2s6", "rom": "Tarefe gerun-e.", "en": "The tariff is expensive.", "fa": "تعرفه گرونه.", "faAccept": ["تعرفه گران است"] },
+        { "id": "u49l2s7", "rom": "Saaleyaane-s.", "en": "It's yearly.", "fa": "سالیانه‌ست.", "faAccept": ["سالیانه است"] }
+      ],
+      "contrasts": [{ "prompt": "Say \"the power went off\".", "right": "Bargh ghat shod", "wrong": "Bargh roshan shod", "why": "Ghat shod is cut off. Roshan shod is it came on." }]
+    },
+    {
+      "id": "u49l3",
+      "title": "Big purchases",
+      "intro": "Warranties, instalments, cash and invoices.",
+      "teach": ["kharid", "garaanti", "markaz-e-kharid", "ghesti", "naghdi", "faaktor", "tahvil"],
+      "sentences": [
+        { "id": "u49l3s1", "rom": "Kharid kardam.", "en": "I bought it.", "fa": "خرید کردم." },
+        { "id": "u49l3s2", "rom": "Garaanti daare?", "en": "Does it have a warranty?", "fa": "گارانتی داره؟", "faAccept": ["گارانتی دارد؟"] },
+        { "id": "u49l3s3", "rom": "Markaz-e kharid nazdik-e.", "en": "The shopping centre is close.", "fa": "مرکز خرید نزدیکه.", "faAccept": ["مرکز خرید نزدیک است"] },
+        { "id": "u49l3s4", "rom": "Ghesti mikharam.", "en": "I'm buying it on instalments.", "fa": "قسطی میخرم.", "faAccept": ["قسطی می‌خرم"] },
+        { "id": "u49l3s5", "rom": "Naghdi mipardaazam.", "en": "I'll pay in cash.", "fa": "نقدی میپردازم.", "faAccept": ["نقدی می‌پردازم"] },
+        { "id": "u49l3s6", "rom": "Faaktor lotfan.", "en": "The invoice, please.", "fa": "فاکتور لطفا." },
+        { "id": "u49l3s7", "rom": "Tahvil fardaa-s.", "en": "Delivery is tomorrow.", "fa": "تحویل فرداست.", "faAccept": ["تحویل فردا است"] }
+      ],
+      "contrasts": [{ "prompt": "Say \"I'm paying in cash\".", "right": "Naghdi mipardaazam", "wrong": "Ghesti mipardaazam", "why": "Naghdi is cash. Ghesti is instalments." }]
+    },
+    {
+      "id": "u49l4",
+      "title": "Online",
+      "intro": "Websites, apps, passwords and support.",
+      "teach": ["sait", "aplikeyshen", "ramz", "sabt-e-naam", "daanlod", "be-rooz-resaani", "pishtibaani"],
+      "sentences": [
+        { "id": "u49l4s1", "rom": "Sait baaz nemishe.", "en": "The website won't open.", "fa": "سایت باز نمیشه.", "faAccept": ["سایت باز نمی‌شه"] },
+        { "id": "u49l4s2", "rom": "Aplikeyshen daanlod kardam.", "en": "I downloaded the app.", "fa": "اپلیکیشن دانلود کردم." },
+        { "id": "u49l4s3", "rom": "Ramz-am yaadam raft.", "en": "I forgot my password.", "fa": "رمزم یادم رفت." },
+        { "id": "u49l4s4", "rom": "Sabt-e naam kardam.", "en": "I signed up.", "fa": "ثبت نام کردم.", "faAccept": ["ثبت‌نام کردم"] },
+        { "id": "u49l4s5", "rom": "Be-rooz-resaani daare.", "en": "It has an update.", "fa": "به روز رسانی داره.", "faAccept": ["بهروزرسانی داره"] },
+        { "id": "u49l4s6", "rom": "Pishtibaani zang mizane.", "en": "Support is calling.", "fa": "پشتیبانی زنگ میزنه.", "faAccept": ["پشتیبانی زنگ می‌زند"] },
+        { "id": "u49l4s7", "rom": "Eenternet nist.", "en": "There's no internet.", "fa": "اینترنت نیست." }
+      ],
+      "contrasts": [{ "prompt": "Say \"I forgot my password\".", "right": "Ramz-am yaadam raft", "wrong": "Ramz-am yaadam umad", "why": "Yaadam umad is I remembered. Yaadam raft is I forgot." }]
+    },
+    {
+      "id": "u49l5",
+      "title": "Complaints, politely",
+      "intro": "Name the problem, apologise for troubling them, ask for a fix. The other side may offer to make it up to you.",
+      "teach": ["shekaayat", "masale", "kharaab", "shekaste", "naghs", "ozrkhaahi", "jobraan"],
+      "sentences": [
+        { "id": "u49l5s1", "rom": "Shekaayat daaram.", "en": "I have a complaint.", "fa": "شکایت دارم." },
+        { "id": "u49l5s2", "rom": "Masale chiye?", "en": "What's the matter?", "fa": "مساله چیه؟", "faAccept": ["مساله چیست؟"] },
+        { "id": "u49l5s3", "rom": "In kharaab-e.", "en": "This is broken.", "fa": "این خرابه.", "faAccept": ["این خراب است"] },
+        { "id": "u49l5s4", "rom": "Shekaste umad.", "en": "It arrived broken.", "fa": "شکسته اومد.", "faAccept": ["شکسته آمد"] },
+        { "id": "u49l5s5", "rom": "Naghs daare.", "en": "It has a defect.", "fa": "نقص داره.", "faAccept": ["نقص دارد"] },
+        { "id": "u49l5s6", "rom": "Ozrkhaahi mikonam.", "en": "I apologise.", "fa": "عذرخواهی میکنم.", "faAccept": ["عذرخواهی می‌کنم"] },
+        { "id": "u49l5s7", "rom": "Jobraan mikonam.", "en": "I'll make up for it.", "fa": "جبران میکنم.", "faAccept": ["جبران می‌کنم"] }
+      ],
+      "contrasts": [{ "prompt": "Say \"it arrived broken\".", "right": "Shekaste umad", "wrong": "Shekaste miyaad", "why": "Umad is came, past. Miyaad is comes." }]
+    }
+  ],
+
+  "dialogues": [
+    {
+      "id": "rp-return-item",
+      "title": "Returning a faulty item",
+      "scene": "You return something that arrived broken.",
+      "level": "u49l5",
+      "nodes": [
+        { "id": "start", "t": "narr", "text": "You go back to the shop with a box that arrived broken.", "next": "h1" },
+        { "id": "h1", "t": "host", "rom": "Salaam. Befarmaayin. Masale chiye?", "en": "Hello. How can I help? What's the matter?", "fa": "سلام. بفرمایین. مساله چیه؟", "next": "c1" },
+        {
+          "id": "c1",
+          "t": "choose",
+          "prompt": "Say politely that it's broken.",
+          "options": [
+            { "rom": "Bebakhshin, ye moshkel daaram. In shekaste umad.", "grade": "best", "say": "Right. Sorry, I have a problem. It arrived broken." },
+            { "rom": "Shekaayat daaram! Shomaa ghalat kardin!", "grade": "bad", "say": "That blames them straight away. Soften it first." },
+            { "rom": "In khoobe.", "grade": "bad", "say": "That says it's good." }
+          ],
+          "next": "h2"
+        },
+        { "id": "h2", "t": "host", "rom": "Ozr mikhaam. Faaktor daarin?", "en": "I'm sorry. Do you have the invoice?", "fa": "عذر میخوام. فاکتور دارین؟", "next": "t1" },
+        {
+          "id": "t1",
+          "t": "type",
+          "prompt": "Say yes, here it is.",
+          "target": "Baleh, befarmaayin.",
+          "accept": ["Baleh, daaram", "Baleh, ina"],
+          "en": "Yes, here you are.",
+          "fa": "بله، بفرمایین.",
+          "faAccept": ["بله، دارم"],
+          "next": "h3"
+        },
+        { "id": "h3", "t": "host", "rom": "Mishe aavaz konam. Jobraan ham mikonam.", "en": "I can swap it. I'll make up for it too.", "fa": "میشه عوض کنم. جبران هم میکنم.", "next": "c2" },
+        {
+          "id": "c2",
+          "t": "choose",
+          "prompt": "Accept kindly.",
+          "options": [
+            { "rom": "Mersi, kheli lotf daarin.", "grade": "best", "say": "Right." },
+            { "rom": "Nemikhaam.", "grade": "bad", "say": "That says I don't want it." },
+            { "rom": "Eshkaal nadaare.", "grade": "bad", "say": "That answers sorry." }
+          ],
+          "next": "end"
+        },
+        { "id": "end", "t": "end", "text": "A calm complaint gets a better result than an angry one." }
+      ]
+    },
+    {
+      "id": "rp-bank-visit",
+      "title": "Asking at the bank",
+      "scene": "You go to the bank to ask about a loan.",
+      "level": "u49l1",
+      "nodes": [
+        { "id": "start", "t": "narr", "text": "You walk into a bank branch and a clerk looks up.", "next": "h1" },
+        { "id": "h1", "t": "host", "rom": "Salaam. Befarmaayin.", "en": "Hello. Please.", "fa": "سلام. بفرمایین.", "next": "c1" },
+        {
+          "id": "c1",
+          "t": "choose",
+          "prompt": "Say you'd like to ask about a loan.",
+          "options": [
+            { "rom": "Mikhaam dar-baare-ye vaam bepoorsam.", "grade": "best", "say": "Right. I want to ask about a loan." },
+            { "rom": "Mikhaam bepoorsin vaam.", "grade": "bad", "say": "Bepoorsin is you ask. About yourself: bepoorsam." },
+            { "rom": "Vaam mikhoram.", "grade": "bad", "say": "That says I eat a loan." }
+          ],
+          "next": "h2"
+        },
+        { "id": "h2", "t": "host", "rom": "Mojoodi-ye shomaa kaafi-e. Ghest-e maahaane chande?", "en": "Your balance is enough. What monthly instalment?", "fa": "موجودی شما کافیه. قسط ماهانه چنده؟", "next": "t1" },
+        {
+          "id": "t1",
+          "t": "type",
+          "prompt": "Ask how much the instalment would be.",
+          "target": "Ghest chande?",
+          "accept": ["Ghest-e maahaane chande?", "Ghest chand mishe?"],
+          "en": "How much is the instalment?",
+          "fa": "قسط چنده؟",
+          "faAccept": ["قسط چند میشه؟", "قسط چند است؟"],
+          "next": "end"
+        },
+        { "id": "end", "t": "end", "text": "You asked a bank a question and understood the answer. Good enough." }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,237 @@
+{
+  "id": "u50",
+  "title": "Meetings and negotiation",
+  "blurb": "Agreeing and disagreeing in a meeting, who does what, figures and trends, schedules, and the polite formal language of business.",
+  "review": true,
+  "grammar": [
+    {
+      "id": "g-meeting-language",
+      "title": "Agreeing and objecting in a meeting",
+      "body": "To agree: *Movaafegham* (I agree), *Dorost-e* (that's right). To object politely: *Bebakhshin, vali mokhaalefam* (sorry, but I disagree), *Shaayad behtar baashe...* (it might be better to...).\n\nAfter agreeing, say who does what: *Man gozaaresh-o mifrestam* (I'll send the report), *Shomaa tamdid mikonin* (you extend it).\n\nNumbers and trends: *Afzaayesh* is up, *kaahesh* is down, *darsad* is per cent."
+    },
+    {
+      "id": "g-formal-business",
+      "title": "Formal openings and closings",
+      "body": "A formal message opens with *Mohtaram* (respected) and the name: *Aaghaa-ye mohtaram.* It closes with *Baa ehteraam* (with respect) or *Baa tashakkor* (with thanks).\n\nThe polite way to say something is *arz mikonam* (I submit, I state). *Peyvast* (attached) is how you mention an attachment.\n\nSpoken Farsi at work is lighter. Formal Farsi in writing is a different register, and Units 86–89 return to it."
+    }
+  ],
+  "items": {
+    "mozaakere": { "rom": "mozaakere", "en": "negotiation", "fa": "مذاکره" },
+    "tavaafogh": { "rom": "tavaafogh", "en": "agreement, understanding", "fa": "توافق" },
+    "movaafeghat": { "rom": "movaafeghat", "en": "approval, agreement", "fa": "موافقت" },
+    "mokhaalefat": { "rom": "mokhaalefat", "en": "opposition", "fa": "مخالفت" },
+    "sharaayet": { "rom": "sharaayet", "en": "conditions, terms", "fa": "شرایط" },
+    "tamdid": { "rom": "tamdid", "en": "extension, renewal", "fa": "تمدید" },
+    "emzaa": { "rom": "emzaa", "en": "signature", "fa": "امضا" },
+
+    "rahbar": { "rom": "rahbar", "en": "leader", "fa": "رهبر" },
+    "hamkaari": { "rom": "hamkaari", "en": "cooperation", "fa": "همکاری" },
+    "shariik": { "rom": "shariik", "en": "partner (in business)", "fa": "شریک" },
+    "moshaaver": { "rom": "moshaaver", "en": "advisor", "fa": "مشاور" },
+    "namaayande": { "rom": "namaayande", "en": "representative", "fa": "نماینده" },
+    "ozv": { "rom": "ozv", "en": "member", "fa": "عضو" },
+    "jaaneshin": { "rom": "jaaneshin", "en": "deputy, successor", "fa": "جانشین" },
+
+    "darsad": { "rom": "darsad", "en": "per cent", "fa": "درصد" },
+    "miyaangin": { "rom": "miyaangin", "en": "average", "fa": "میانگین" },
+    "afzaayesh": { "rom": "afzaayesh", "en": "increase", "fa": "افزایش" },
+    "kaahesh": { "rom": "kaahesh", "en": "decrease", "fa": "کاهش" },
+    "nemoodaar": { "rom": "nemoodaar", "en": "chart, graph", "fa": "نمودار" },
+    "aamaar": { "rom": "aamaar", "en": "statistics", "fa": "آمار" },
+    "tafaavot": { "rom": "tafaavot", "en": "difference", "fa": "تفاوت" },
+
+    "sarresid": { "rom": "sarresid", "en": "due date", "fa": "سررسید" },
+    "be-moghe": { "rom": "be moghe", "en": "on time", "fa": "به موقع" },
+    "faasele": { "rom": "faasele", "en": "gap, interval", "fa": "فاصله" },
+    "pishraft": { "rom": "pishraft", "en": "progress", "fa": "پیشرفت" },
+    "marhale": { "rom": "marhale", "en": "stage, phase", "fa": "مرحله" },
+    "kaamel": { "rom": "kaamel", "en": "complete, whole", "fa": "کامل" },
+    "naatamaam": { "rom": "naatamaam", "en": "unfinished", "fa": "ناتمام" },
+
+    "ehteraam": { "rom": "ehteraam", "en": "respect", "fa": "احترام" },
+    "baa-ehteraam": { "rom": "baa ehteraam", "en": "with respect (closing a letter)", "fa": "با احترام" },
+    "mohtaram": { "rom": "mohtaram", "en": "respected, dear (in an opening)", "fa": "محترم" },
+    "peyvast": { "rom": "peyvast", "en": "attached", "fa": "پیوست" },
+    "arz-mikonam": { "rom": "arz mikonam", "en": "I submit, I state (polite)", "fa": "عرض میکنم", "faAccept": ["عرض می‌کنم"], "register": "polite" },
+    "khedmat": { "rom": "khedmat", "en": "service, your presence", "fa": "خدمت" },
+    "baa-tashakkor": { "rom": "baa tashakkor", "en": "with thanks (closing)", "fa": "با تشکر" }
+  },
+
+  "lessons": [
+    {
+      "id": "u50l1",
+      "title": "Negotiating",
+      "intro": "Terms, agreement, objection, extensions and signatures.",
+      "teach": ["mozaakere", "tavaafogh", "movaafeghat", "mokhaalefat", "sharaayet", "tamdid", "emzaa"],
+      "sentences": [
+        { "id": "u50l1s1", "rom": "Mozaakere shoroo shod.", "en": "The negotiation has started.", "fa": "مذاکره شروع شد." },
+        { "id": "u50l1s2", "rom": "Tavaafogh kardim.", "en": "We reached an agreement.", "fa": "توافق کردیم." },
+        { "id": "u50l1s3", "rom": "Movaafeghat daaram.", "en": "I approve.", "fa": "موافقت دارم." },
+        { "id": "u50l1s4", "rom": "Mokhaalefat nemikonam.", "en": "I'm not objecting.", "fa": "مخالفت نمیکنم.", "faAccept": ["مخالفت نمی‌کنم"] },
+        { "id": "u50l1s5", "rom": "Sharaayet khoob-e.", "en": "The terms are good.", "fa": "شرایط خوبه.", "faAccept": ["شرایط خوب است"] },
+        { "id": "u50l1s6", "rom": "Tamdid mikonim.", "en": "We'll extend it.", "fa": "تمدید میکنیم.", "faAccept": ["تمدید می‌کنیم"] },
+        { "id": "u50l1s7", "rom": "Emzaa konin.", "en": "Please sign.", "fa": "امضا کنین.", "faAccept": ["امضا کنید"] }
+      ],
+      "contrasts": [{ "prompt": "Say \"we reached an agreement\".", "right": "Tavaafogh kardim", "wrong": "Tavaafogh kardam", "why": "-im is we. -am is I." }]
+    },
+    {
+      "id": "u50l2",
+      "title": "Who's who in a meeting",
+      "intro": "Leader, partner, advisor, representative, member.",
+      "teach": ["rahbar", "hamkaari", "shariik", "moshaaver", "namaayande", "ozv", "jaaneshin"],
+      "sentences": [
+        { "id": "u50l2s1", "rom": "Rahbar-e tim kie?", "en": "Who is the team leader?", "fa": "رهبر تیم کیه؟", "faAccept": ["رهبر تیم کیست؟"] },
+        { "id": "u50l2s2", "rom": "Hamkaari khoob-e.", "en": "The cooperation is good.", "fa": "همکاری خوبه.", "faAccept": ["همکاری خوب است"] },
+        { "id": "u50l2s3", "rom": "Shariik-e man umad.", "en": "My partner came.", "fa": "شریک من اومد.", "faAccept": ["شریک من آمد"] },
+        { "id": "u50l2s4", "rom": "Moshaaver daarim.", "en": "We have an advisor.", "fa": "مشاور داریم." },
+        { "id": "u50l2s5", "rom": "Namaayande-ye sherkat hastam.", "en": "I'm the company's representative.", "fa": "نماینده ی شرکت هستم.", "faAccept": ["نماینده‌ی شرکت هستم"] },
+        { "id": "u50l2s6", "rom": "Ozv-e jalase hastam.", "en": "I'm a member of the meeting.", "fa": "عضو جلسه هستم." },
+        { "id": "u50l2s7", "rom": "Jaaneshin-e modir kie?", "en": "Who is the manager's deputy?", "fa": "جانشین مدیر کیه؟", "faAccept": ["جانشین مدیر کیست؟"] }
+      ],
+      "contrasts": [{ "prompt": "Say \"I'm a member\".", "right": "Ozv hastam", "wrong": "Ozv daaram", "why": "A role takes hastam, not daaram." }]
+    },
+    {
+      "id": "u50l3",
+      "title": "Figures and trends",
+      "intro": "Percentages, averages, increases and decreases.",
+      "teach": ["darsad", "miyaangin", "afzaayesh", "kaahesh", "nemoodaar", "aamaar", "tafaavot"],
+      "sentences": [
+        { "id": "u50l3s1", "rom": "Bist darsad.", "en": "Twenty per cent.", "fa": "بیست درصد." },
+        { "id": "u50l3s2", "rom": "Miyaangin chande?", "en": "What's the average?", "fa": "میانگین چنده؟", "faAccept": ["میانگین چند است؟"] },
+        { "id": "u50l3s3", "rom": "Afzaayesh daarim.", "en": "We have an increase.", "fa": "افزایش داریم." },
+        { "id": "u50l3s4", "rom": "Kaahesh daarim.", "en": "We have a decrease.", "fa": "کاهش داریم." },
+        { "id": "u50l3s5", "rom": "Nemoodaar kojaast?", "en": "Where is the chart?", "fa": "نمودار کجاست؟" },
+        { "id": "u50l3s6", "rom": "Aamaar khoob-e.", "en": "The statistics are good.", "fa": "آمار خوبه.", "faAccept": ["آمار خوب است"] },
+        { "id": "u50l3s7", "rom": "Tafaavot chande?", "en": "What's the difference?", "fa": "تفاوت چنده؟", "faAccept": ["تفاوت چند است؟"] }
+      ],
+      "contrasts": [{ "prompt": "Say \"an increase\".", "right": "afzaayesh", "wrong": "kaahesh", "why": "Afzaayesh is up. Kaahesh is down." }]
+    },
+    {
+      "id": "u50l4",
+      "title": "Schedules and progress",
+      "intro": "Due dates, being on time, stages, and finished and unfinished work.",
+      "teach": ["sarresid", "be-moghe", "faasele", "pishraft", "marhale", "kaamel", "naatamaam"],
+      "sentences": [
+        { "id": "u50l4s1", "rom": "Sarresid jome-s.", "en": "The due date is Friday.", "fa": "سررسید جمعه‌ست.", "faAccept": ["سررسید جمعه است"] },
+        { "id": "u50l4s2", "rom": "Be moghe miyaam.", "en": "I'll come on time.", "fa": "به موقع میام.", "faAccept": ["به موقع می‌آیم"] },
+        { "id": "u50l4s3", "rom": "Faasele kam-e.", "en": "The gap is small.", "fa": "فاصله کمه.", "faAccept": ["فاصله کم است"] },
+        { "id": "u50l4s4", "rom": "Pishraft khoob-e.", "en": "The progress is good.", "fa": "پیشرفت خوبه.", "faAccept": ["پیشرفت خوب است"] },
+        { "id": "u50l4s5", "rom": "Marhale-ye do shoroo shod.", "en": "Stage two has begun.", "fa": "مرحله ی دو شروع شد.", "faAccept": ["مرحله‌ی دو شروع شد"] },
+        { "id": "u50l4s6", "rom": "Kaamel-e.", "en": "It's complete.", "fa": "کامله.", "faAccept": ["کامل است"] },
+        { "id": "u50l4s7", "rom": "Naatamaam-e.", "en": "It's unfinished.", "fa": "ناتمامه.", "faAccept": ["ناتمام است"] }
+      ],
+      "contrasts": [{ "prompt": "Say \"it's unfinished\".", "right": "Naatamaam-e", "wrong": "Kaamel-e", "why": "Kaamel is complete. Naatamaam is not finished." }]
+    },
+    {
+      "id": "u50l5",
+      "title": "Formal business language",
+      "intro": "The openings, closings and polite verbs of formal messages.",
+      "teach": ["ehteraam", "baa-ehteraam", "mohtaram", "peyvast", "arz-mikonam", "khedmat", "baa-tashakkor"],
+      "sentences": [
+        { "id": "u50l5s1", "rom": "Ehteraam daaram.", "en": "I have respect for you.", "fa": "احترام دارم." },
+        { "id": "u50l5s2", "rom": "Baa ehteraam.", "en": "Yours respectfully.", "fa": "با احترام." },
+        { "id": "u50l5s3", "rom": "Aaghaa-ye mohtaram.", "en": "Dear Sir.", "fa": "آقای محترم." },
+        { "id": "u50l5s4", "rom": "Faaktor peyvast-e.", "en": "The invoice is attached.", "fa": "فاکتور پیوسته.", "faAccept": ["فاکتور پیوست است"] },
+        { "id": "u50l5s5", "rom": "Arz mikonam.", "en": "Let me state it.", "fa": "عرض میکنم.", "faAccept": ["عرض می‌کنم"] },
+        { "id": "u50l5s6", "rom": "Khedmat-e shomaa.", "en": "To you (with respect).", "fa": "خدمت شما." },
+        { "id": "u50l5s7", "rom": "Baa tashakkor.", "en": "With thanks.", "fa": "با تشکر." }
+      ],
+      "contrasts": [{ "prompt": "Close a formal letter.", "right": "Baa ehteraam", "wrong": "Baa shookhi", "why": "Baa ehteraam is respectful. Shookhi is a joke." }]
+    }
+  ],
+
+  "dialogues": [
+    {
+      "id": "rp-meeting-agree",
+      "title": "In a meeting",
+      "scene": "A colleague proposes extending a deadline. You have a view.",
+      "level": "u50l4",
+      "nodes": [
+        { "id": "start", "t": "narr", "text": "In a meeting, a colleague suggests extending a deadline by a week.", "next": "h1" },
+        { "id": "h1", "t": "host", "rom": "Pishnahaad mikonam tamdid konim. Nazar-e shomaa chiye?", "en": "I suggest we extend it. What do you think?", "fa": "پیشنهاد میکنم تمدید کنیم. نظر شما چیه؟", "next": "c1" },
+        {
+          "id": "c1",
+          "t": "choose",
+          "prompt": "Disagree politely.",
+          "options": [
+            { "rom": "Bebakhshin, vali fekr nemikonam laazem baashe.", "grade": "best", "say": "Right. Sorry, but I don't think it's needed." },
+            { "rom": "Mokhaalefam!", "grade": "ok", "say": "Clear, but blunt for a meeting." },
+            { "rom": "Movaafegham!", "grade": "bad", "say": "That says I agree. You wanted to disagree." }
+          ],
+          "next": "h2"
+        },
+        { "id": "h2", "t": "host", "rom": "Chera? Dalil-e shomaa chiye?", "en": "Why? What's your reason?", "fa": "چرا؟ دلیل شما چیه؟", "next": "t1" },
+        {
+          "id": "t1",
+          "t": "type",
+          "prompt": "Say because the progress is good.",
+          "target": "Chon pishraft khoob-e.",
+          "accept": ["Baraaye in ke pishraft khoob-e"],
+          "en": "Because the progress is good.",
+          "fa": "چون پیشرفت خوبه.",
+          "faAccept": ["برای اینکه پیشرفت خوبه", "چون پیشرفت خوب است"],
+          "next": "h3"
+        },
+        { "id": "h3", "t": "host", "rom": "Baashe. Tavaafogh kardim.", "en": "All right. We agree.", "fa": "باشه. توافق کردیم.", "next": "c2" },
+        {
+          "id": "c2",
+          "t": "choose",
+          "prompt": "Close the discussion.",
+          "options": [
+            { "rom": "Mersi. Gozaaresh-o ersaal mikonam.", "grade": "best", "say": "Right. I'll send the report." },
+            { "rom": "Mersi. Gozaaresh-o ersaal kardin.", "grade": "bad", "say": "Kardin is you sent, past. You're promising: mikonam." },
+            { "rom": "Mersi. Khodaahaafez.", "grade": "ok", "say": "Fine, but name your next step." }
+          ],
+          "next": "end"
+        },
+        { "id": "end", "t": "end", "text": "You disagreed, gave a reason and closed with a next step. A clean meeting." }
+      ]
+    },
+    {
+      "id": "rp-formal-email",
+      "title": "A formal message",
+      "scene": "You're helping a relative write a formal email.",
+      "level": "u50l5",
+      "nodes": [
+        { "id": "start", "t": "narr", "text": "A relative asks you how to open and close a formal email in Farsi.", "next": "h1" },
+        { "id": "h1", "t": "host", "rom": "Chetor shoroo konam?", "en": "How should I begin?", "fa": "چطور شروع کنم؟", "next": "c1" },
+        {
+          "id": "c1",
+          "t": "choose",
+          "prompt": "Suggest the opening for a man.",
+          "options": [
+            { "rom": "Aaghaa-ye mohtaram.", "grade": "best", "say": "Right. Dear Sir." },
+            { "rom": "Salaam, daadaash.", "grade": "bad", "say": "That's far too informal for a formal email." },
+            { "rom": "Baa ehteraam.", "grade": "bad", "say": "That's the closing, not the opening." }
+          ],
+          "next": "h2"
+        },
+        { "id": "h2", "t": "host", "rom": "Va baraaye payaan?", "en": "And to finish?", "fa": "و برای پایان؟", "next": "t1" },
+        {
+          "id": "t1",
+          "t": "type",
+          "prompt": "Suggest the closing: with respect.",
+          "target": "Baa ehteraam.",
+          "accept": ["Baa tashakkor", "Baa ehteraam va tashakkor"],
+          "en": "With respect.",
+          "fa": "با احترام.",
+          "faAccept": ["با تشکر"],
+          "next": "h3"
+        },
+        { "id": "h3", "t": "host", "rom": "Faaktor ham peyvast-e. Chetor begam?", "en": "The invoice is attached too. How do I say that?", "fa": "فاکتور هم پیوسته. چطور بگم؟", "next": "c2" },
+        {
+          "id": "c2",
+          "t": "choose",
+          "prompt": "Suggest how to say it's attached.",
+          "options": [
+            { "rom": "Faaktor peyvast-e.", "grade": "best", "say": "Right." },
+            { "rom": "Faaktor kharaab-e.", "grade": "bad", "say": "That says the invoice is broken." },
+            { "rom": "Faaktor mikhoram.", "grade": "bad", "say": "That says I eat the invoice." }
+          ],
+          "next": "end"
+        },
+        { "id": "end", "t": "end", "text": "Opening, closing and the attachment. The three lines of a formal email." }
+      ]
+    }
+  ]
+}
