@@ -1,0 +1,599 @@
+{
+  "id": "u92",
+  "title": "Cause and consequence",
+  "blurb": "Therefore, as a result, in addition: the joining words that turn a list of facts into an argument.",
+  "review": true,
+  "grammar": [
+    {
+      "id": "g-because-so",
+      "title": "Therefore",
+      "body": "In speech *pas* or *vali* does most of the work. In writing use *banaabarin* (therefore), *lezaa* (hence) and *zemnan* (also). They sit at the start: *Banaabarin, nemitoonam biyaam*."
+    },
+    {
+      "id": "g-according",
+      "title": "According to and about",
+      "body": "*Tibgh-e* and *baraasaas-e* mean according to, followed by a noun: *Tibgh-e gharaar* (according to the agreement). *Darbaare-ye* means about: *darbaare-ye in mowzu'*."
+    }
+  ],
+  "items": {
+    "banaabarin": {
+      "rom": "banaabarin",
+      "en": "therefore",
+      "fa": "بنابراین"
+    },
+    "lezaa": {
+      "rom": "lezaa",
+      "en": "hence",
+      "fa": "لذا"
+    },
+    "zemnan": {
+      "rom": "zemnan",
+      "en": "also, by the way",
+      "fa": "ضمنا"
+    },
+    "alaave": {
+      "rom": "alaave",
+      "en": "in addition",
+      "fa": "علاوه"
+    },
+    "baraasaas": {
+      "rom": "baraasaas",
+      "en": "based on",
+      "fa": "براساس"
+    },
+    "tibgh": {
+      "rom": "tibgh",
+      "en": "according to",
+      "fa": "طبق"
+    },
+    "darbaare": {
+      "rom": "darbaare",
+      "en": "about",
+      "fa": "درباره"
+    },
+    "avaaregh": {
+      "rom": "avaaregh",
+      "en": "consequences",
+      "fa": "عواقب"
+    },
+    "aaghebat": {
+      "rom": "aaghebat",
+      "en": "outcome, end",
+      "fa": "عاقبت"
+    },
+    "peyaamad": {
+      "rom": "peyaamad",
+      "en": "consequence",
+      "fa": "پیامد"
+    },
+    "ezteraar": {
+      "rom": "ezteraar",
+      "en": "necessity, emergency",
+      "fa": "اضطرار"
+    },
+    "ezterab": {
+      "rom": "ezterab",
+      "en": "anxiety",
+      "fa": "اضطراب"
+    },
+    "movajjeh": {
+      "rom": "movajjeh",
+      "en": "well-founded, reasoned",
+      "fa": "موجه"
+    },
+    "hamchon": {
+      "rom": "hamchon",
+      "en": "like, as",
+      "fa": "همچون"
+    },
+    "hamchonaan": {
+      "rom": "hamchonaan",
+      "en": "still, as before",
+      "fa": "همچنان"
+    },
+    "kamaakaan": {
+      "rom": "kamaakaan",
+      "en": "as before",
+      "fa": "کماکان"
+    },
+    "hengaam": {
+      "rom": "hengaam",
+      "en": "at the time of",
+      "fa": "هنگام"
+    },
+    "doraan": {
+      "rom": "doraan",
+      "en": "period, era",
+      "fa": "دوران"
+    },
+    "vaghfe": {
+      "rom": "vaghfe",
+      "en": "pause, break",
+      "fa": "وقفه"
+    },
+    "edaame": {
+      "rom": "edaame",
+      "en": "continuation",
+      "fa": "ادامه"
+    },
+    "abadi": {
+      "rom": "abadi",
+      "en": "eternal",
+      "fa": "ابدی"
+    },
+    "jaavedaan": {
+      "rom": "jaavedaan",
+      "en": "forever",
+      "fa": "جاودان"
+    },
+    "zavaal": {
+      "rom": "zavaal",
+      "en": "decline",
+      "fa": "زوال"
+    },
+    "baghaa": {
+      "rom": "baghaa",
+      "en": "survival, permanence",
+      "fa": "بقا"
+    },
+    "faraagir": {
+      "rom": "faraagir",
+      "en": "widespread",
+      "fa": "فراگیر"
+    },
+    "jahaanshomul": {
+      "rom": "jahaanshomul",
+      "en": "universal",
+      "fa": "جهانشمول"
+    },
+    "hamchenin": {
+      "rom": "hamchenin",
+      "en": "also, likewise",
+      "fa": "همچنین"
+    },
+    "chenin": {
+      "rom": "chenin",
+      "en": "such, like this",
+      "fa": "چنین"
+    },
+    "chonaan": {
+      "rom": "chonaan",
+      "en": "so, in such a way",
+      "fa": "چنان"
+    },
+    "mowred": {
+      "rom": "mowred",
+      "en": "case, instance",
+      "fa": "مورد"
+    },
+    "hamaanand": {
+      "rom": "hamaanand",
+      "en": "similar to",
+      "fa": "همانند"
+    },
+    "maanand": {
+      "rom": "maanand",
+      "en": "like",
+      "fa": "مانند"
+    }
+  },
+  "lessons": [
+    {
+      "id": "u92l1",
+      "title": "So and therefore",
+      "intro": "Joining words of reason.",
+      "teach": [
+        "banaabarin",
+        "lezaa",
+        "zemnan",
+        "alaave",
+        "baraasaas",
+        "tibgh",
+        "darbaare"
+      ],
+      "sentences": [
+        {
+          "id": "u92l1s1",
+          "rom": "Banaabarin, nemiyaam.",
+          "en": "Therefore, I am not coming.",
+          "fa": "بنابراین، نمیام."
+        },
+        {
+          "id": "u92l1s2",
+          "rom": "Zemnan, dir shod.",
+          "en": "Also, it got late.",
+          "fa": "ضمنا، دیر شد."
+        },
+        {
+          "id": "u92l1s3",
+          "rom": "Alaave bar in, khaste-am.",
+          "en": "In addition to this, I am tired.",
+          "fa": "علاوه بر این، خسته‌ام."
+        },
+        {
+          "id": "u92l1s4",
+          "rom": "Tibgh-e gharaar.",
+          "en": "According to the arrangement.",
+          "fa": "طبق قرار."
+        },
+        {
+          "id": "u92l1s5",
+          "rom": "Darbaare-ye chi?",
+          "en": "About what?",
+          "fa": "درباره چی؟"
+        }
+      ],
+      "contrasts": [
+        {
+          "prompt": "Say \"therefore, I am not coming\".",
+          "right": "Banaabarin nemiyaam",
+          "wrong": "Banaabarin miyaam",
+          "why": "Miyaam means I am coming."
+        }
+      ]
+    },
+    {
+      "id": "u92l2",
+      "title": "Results",
+      "intro": "Outcome and feeling.",
+      "teach": [
+        "avaaregh",
+        "aaghebat",
+        "peyaamad",
+        "ezteraar",
+        "ezterab",
+        "movajjeh"
+      ],
+      "sentences": [
+        {
+          "id": "u92l2s1",
+          "rom": "Avaaregh-esh chi-e?",
+          "en": "What are the consequences?",
+          "fa": "عواقبش چیه؟"
+        },
+        {
+          "id": "u92l2s2",
+          "rom": "Aaghebat khoob bood.",
+          "en": "The end was good.",
+          "fa": "عاقبت خوب بود."
+        },
+        {
+          "id": "u92l2s3",
+          "rom": "Peyaamad-e kaar chi bood?",
+          "en": "What was the result of the act?",
+          "fa": "پیامد کار چی بود؟"
+        },
+        {
+          "id": "u92l2s4",
+          "rom": "Ezterab daaram.",
+          "en": "I feel anxious.",
+          "fa": "اضطراب دارم."
+        },
+        {
+          "id": "u92l2s5",
+          "rom": "Dalil-e movajjeh-i-e.",
+          "en": "It is a sound reason.",
+          "fa": "دلیل موجهیه."
+        }
+      ],
+      "contrasts": [
+        {
+          "prompt": "Ask \"what are the consequences?\".",
+          "right": "Avaaregh-esh chi-e",
+          "wrong": "Avaaregh-esh koo",
+          "why": "Koo asks where."
+        }
+      ]
+    },
+    {
+      "id": "u92l3",
+      "title": "Going on",
+      "intro": "Time and continuing.",
+      "teach": [
+        "hamchon",
+        "hamchonaan",
+        "kamaakaan",
+        "hengaam",
+        "doraan",
+        "vaghfe",
+        "edaame"
+      ],
+      "sentences": [
+        {
+          "id": "u92l3s1",
+          "rom": "Hamchonaan inja-st.",
+          "en": "He is still here.",
+          "fa": "همچنان اینجاست."
+        },
+        {
+          "id": "u92l3s2",
+          "rom": "Kamaakaan kaar mikone.",
+          "en": "He still works as before.",
+          "fa": "کماکان کار میکنه."
+        },
+        {
+          "id": "u92l3s3",
+          "rom": "Hengaam-e ghazaa.",
+          "en": "At mealtime.",
+          "fa": "هنگام غذا."
+        },
+        {
+          "id": "u92l3s4",
+          "rom": "Doraan-e khoobi bood.",
+          "en": "It was a good era.",
+          "fa": "دوران خوبی بود."
+        },
+        {
+          "id": "u92l3s5",
+          "rom": "Edaame bede.",
+          "en": "Carry on.",
+          "fa": "ادامه بده."
+        }
+      ],
+      "contrasts": [
+        {
+          "prompt": "Say \"carry on\".",
+          "right": "Edaame bede",
+          "wrong": "Edaame nade",
+          "why": "Nade means do not give."
+        }
+      ]
+    },
+    {
+      "id": "u92l4",
+      "title": "Lasting and fading",
+      "intro": "What endures.",
+      "teach": [
+        "abadi",
+        "jaavedaan",
+        "zavaal",
+        "baghaa",
+        "faraagir",
+        "jahaanshomul"
+      ],
+      "sentences": [
+        {
+          "id": "u92l4s1",
+          "rom": "In abadi nist.",
+          "en": "This is not eternal.",
+          "fa": "این ابدی نیست."
+        },
+        {
+          "id": "u92l4s2",
+          "rom": "Jaavedaan baashi.",
+          "en": "May you live forever.",
+          "fa": "جاودان باشی."
+        },
+        {
+          "id": "u92l4s3",
+          "rom": "Zavaal shoroo shod.",
+          "en": "The decline began.",
+          "fa": "زوال شروع شد."
+        },
+        {
+          "id": "u92l4s4",
+          "rom": "Baghaa-ye farhang mohem-e.",
+          "en": "The survival of culture matters.",
+          "fa": "بقای فرهنگ مهمه."
+        },
+        {
+          "id": "u92l4s5",
+          "rom": "In faraagir shode.",
+          "en": "This has spread widely.",
+          "fa": "این فراگیر شده."
+        }
+      ],
+      "contrasts": [
+        {
+          "prompt": "Say \"this is not eternal\".",
+          "right": "In abadi nist",
+          "wrong": "In abadi-e",
+          "why": "Abadi-e means it is eternal."
+        }
+      ]
+    },
+    {
+      "id": "u92l5",
+      "title": "Like and unlike",
+      "intro": "Comparison words.",
+      "teach": [
+        "hamchenin",
+        "chenin",
+        "chonaan",
+        "mowred",
+        "hamaanand",
+        "maanand"
+      ],
+      "sentences": [
+        {
+          "id": "u92l5s1",
+          "rom": "Hamchenin, bebakhshid.",
+          "en": "Also, excuse me.",
+          "fa": "همچنین، ببخشید."
+        },
+        {
+          "id": "u92l5s2",
+          "rom": "Chenin chizi nadidam.",
+          "en": "I have not seen such a thing.",
+          "fa": "چنین چیزی ندیدم."
+        },
+        {
+          "id": "u92l5s3",
+          "rom": "Man maanand-e to ham.",
+          "en": "I am like you.",
+          "fa": "من مانند تو هم."
+        },
+        {
+          "id": "u92l5s4",
+          "rom": "Mowred-e khoobi-e.",
+          "en": "It is a good case.",
+          "fa": "مورد خوبیه."
+        },
+        {
+          "id": "u92l5s5",
+          "rom": "Hamaanand-e un.",
+          "en": "Similar to that.",
+          "fa": "همانند اون."
+        }
+      ],
+      "contrasts": [
+        {
+          "prompt": "Say \"I have not seen such a thing\".",
+          "right": "Chenin chizi nadidam",
+          "wrong": "Chenin chizi didam",
+          "why": "Didam means I saw."
+        }
+      ]
+    }
+  ],
+  "dialogues": [
+    {
+      "id": "rp-cause-late",
+      "title": "Why you are late",
+      "scene": "You arrive late and must give a clear reason.",
+      "level": "u92l1",
+      "nodes": [
+        {
+          "id": "start",
+          "t": "narr",
+          "text": "Everyone is already eating.",
+          "next": "h1"
+        },
+        {
+          "id": "h1",
+          "t": "host",
+          "rom": "Chera dir kardi? Avaaregh-e in chi-e?",
+          "en": "Why are you late? What are the consequences?",
+          "fa": "چرا دیر کردی؟ عواقب این چیه؟",
+          "next": "c1"
+        },
+        {
+          "id": "c1",
+          "t": "choose",
+          "prompt": "Explain.",
+          "options": [
+            {
+              "rom": "Zemnan, traafik bood. Banaabarin dir shod. Bebakhshid.",
+              "grade": "best",
+              "say": "Right. Clear reason, then an apology."
+            },
+            {
+              "rom": "Hamchonaan har rooz dir miyaam.",
+              "grade": "bad",
+              "say": "Proud of lateness, which is rude."
+            },
+            {
+              "rom": "Mohem nist.",
+              "grade": "ok",
+              "say": "Dismissive."
+            }
+          ],
+          "next": "h2"
+        },
+        {
+          "id": "h2",
+          "t": "host",
+          "rom": "Aaghebat khoob bood?",
+          "en": "Did it turn out well?",
+          "fa": "عاقبت خوب بود؟",
+          "next": "t1"
+        },
+        {
+          "id": "t1",
+          "t": "type",
+          "prompt": "Say the end was good.",
+          "target": "Aaghebat khoob bood.",
+          "accept": [
+            "Aaghebat khoob bood, shokr",
+            "Aaghebat khoob"
+          ],
+          "en": "The end was good.",
+          "fa": "عاقبت خوب بود.",
+          "faAccept": [
+            "عاقبت خوب بود"
+          ],
+          "next": "end"
+        },
+        {
+          "id": "end",
+          "t": "end",
+          "text": "She sets a plate for you."
+        }
+      ]
+    },
+    {
+      "id": "rp-cause-plan",
+      "title": "Following the agreement",
+      "scene": "A relative asks if the plan still stands.",
+      "level": "u92l3",
+      "nodes": [
+        {
+          "id": "start",
+          "t": "narr",
+          "text": "He checks his notes.",
+          "next": "h1"
+        },
+        {
+          "id": "h1",
+          "t": "host",
+          "rom": "Tibgh-e gharaar, edaame midim?",
+          "en": "According to the arrangement, do we continue?",
+          "fa": "طبق قرار، ادامه میدیم؟",
+          "next": "c1"
+        },
+        {
+          "id": "c1",
+          "t": "choose",
+          "prompt": "Respond.",
+          "options": [
+            {
+              "rom": "Baleh, edaame. Zemnan, hamchenin mowred-e mohem-i-e.",
+              "grade": "best",
+              "say": "Right. You agree and add a point."
+            },
+            {
+              "rom": "Zavaal-e, harf-e maa ro nemishnavi!",
+              "grade": "bad",
+              "say": "Insulting."
+            },
+            {
+              "rom": "Har chi to bekhaay.",
+              "grade": "ok",
+              "say": "Passive."
+            }
+          ],
+          "next": "h2"
+        },
+        {
+          "id": "h2",
+          "t": "host",
+          "rom": "Alaave bar in, vaghfe-i daarim?",
+          "en": "In addition, do we have a break?",
+          "fa": "علاوه بر این، وقفه‌ای داریم؟",
+          "next": "t1"
+        },
+        {
+          "id": "t1",
+          "t": "type",
+          "prompt": "Say \"carry on\".",
+          "target": "Edaame bede.",
+          "accept": [
+            "Edaame bedim",
+            "Baleh edaame bede"
+          ],
+          "en": "Carry on.",
+          "fa": "ادامه بده.",
+          "faAccept": [
+            "ادامه بده"
+          ],
+          "next": "end"
+        },
+        {
+          "id": "end",
+          "t": "end",
+          "text": "He nods and gets back to the plan."
+        }
+      ]
+    }
+  ]
+}

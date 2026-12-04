@@ -1,0 +1,605 @@
+{
+  "id": "u91",
+  "title": "Possible and impossible",
+  "blurb": "What could happen, what never would, and how to suppose something without promising it.",
+  "review": true,
+  "grammar": [
+    {
+      "id": "g-suppose",
+      "title": "Supposing",
+      "body": "*Farz kon* (suppose) starts a hypothetical: *Farz kon biyaad* (suppose he comes). *Chenaanche* (if, in case) is the written *agar*. *Magar in-ke* (unless) closes an exception."
+    },
+    {
+      "id": "g-never",
+      "title": "Never and always",
+      "body": "*Hargez* (never) takes a positive verb in writing: *Hargez nemidoonam*. *Hamvaare* (always) and *nodratan* (rarely) are the written forms of *hamishe* and *kam*."
+    }
+  ],
+  "items": {
+    "emkaanpazir": {
+      "rom": "emkaanpazir",
+      "en": "possible, feasible",
+      "fa": "امکان‌پذیر"
+    },
+    "shodani": {
+      "rom": "shodani",
+      "en": "doable",
+      "fa": "شدنی"
+    },
+    "nashodani": {
+      "rom": "nashodani",
+      "en": "impossible, not doable",
+      "fa": "نشدنی"
+    },
+    "tasavvorpazir": {
+      "rom": "tasavvorpazir",
+      "en": "imaginable",
+      "fa": "تصورپذیر"
+    },
+    "dastyaabi": {
+      "rom": "dastyaabi",
+      "en": "attainment",
+      "fa": "دست‌یابی"
+    },
+    "tavaan": {
+      "rom": "tavaan",
+      "en": "power, ability",
+      "fa": "توان"
+    },
+    "tabaan": {
+      "rom": "tab'an",
+      "en": "of course, naturally",
+      "fa": "طبعا"
+    },
+    "mohaal": {
+      "rom": "mohaal",
+      "en": "impossible",
+      "fa": "محال"
+    },
+    "gheyrmomken": {
+      "rom": "gheyrmomken",
+      "en": "impossible",
+      "fa": "غیرممکن"
+    },
+    "hargez": {
+      "rom": "hargez",
+      "en": "never",
+      "fa": "هرگز"
+    },
+    "nodratan": {
+      "rom": "nodratan",
+      "en": "rarely",
+      "fa": "ندرتا"
+    },
+    "ahyaanan": {
+      "rom": "ahyaanan",
+      "en": "sometimes, occasionally",
+      "fa": "احیانا"
+    },
+    "hamvaare": {
+      "rom": "hamvaare",
+      "en": "always",
+      "fa": "همواره"
+    },
+    "hargaah": {
+      "rom": "hargaah",
+      "en": "whenever",
+      "fa": "هرگاه"
+    },
+    "farz": {
+      "rom": "farz",
+      "en": "supposition",
+      "fa": "فرض"
+    },
+    "farzan": {
+      "rom": "farzan",
+      "en": "supposedly",
+      "fa": "فرضا"
+    },
+    "chenaanche": {
+      "rom": "chenaanche",
+      "en": "if, in case",
+      "fa": "چنانچه"
+    },
+    "mashruut": {
+      "rom": "mashruut",
+      "en": "conditional",
+      "fa": "مشروط"
+    },
+    "bayesti": {
+      "rom": "bayesti",
+      "en": "ought to",
+      "fa": "بایستی"
+    },
+    "hatta": {
+      "rom": "hatta",
+      "en": "even",
+      "fa": "حتی"
+    },
+    "magar": {
+      "rom": "magar",
+      "en": "unless, except",
+      "fa": "مگر"
+    },
+    "mokhaatere": {
+      "rom": "mokhaatere",
+      "en": "risk",
+      "fa": "مخاطره"
+    },
+    "khatarnaak": {
+      "rom": "khatarnaak",
+      "en": "dangerous",
+      "fa": "خطرناک"
+    },
+    "ehtiyaati": {
+      "rom": "ehtiyaati",
+      "en": "cautious",
+      "fa": "احتیاطی"
+    },
+    "sarsakht": {
+      "rom": "sarsakht",
+      "en": "stubborn",
+      "fa": "سرسخت"
+    },
+    "bimaak": {
+      "rom": "bimaak",
+      "en": "fearless",
+      "fa": "بی‌باک"
+    },
+    "ghodratmand": {
+      "rom": "ghodratmand",
+      "en": "powerful",
+      "fa": "قدرتمند"
+    },
+    "taghriban": {
+      "rom": "taghriban",
+      "en": "approximately",
+      "fa": "تقریبا"
+    },
+    "kaamelan": {
+      "rom": "kaamelan",
+      "en": "completely",
+      "fa": "کاملا"
+    },
+    "makhsusan": {
+      "rom": "makhsusan",
+      "en": "especially",
+      "fa": "مخصوصا"
+    },
+    "daghigh": {
+      "rom": "daghigh",
+      "en": "precise",
+      "fa": "دقیق"
+    },
+    "deghat": {
+      "rom": "deghat",
+      "en": "care, precision",
+      "fa": "دقت"
+    },
+    "nesfe": {
+      "rom": "nesfe",
+      "en": "half-done, half",
+      "fa": "نصفه"
+    }
+  },
+  "lessons": [
+    {
+      "id": "u91l1",
+      "title": "What is possible",
+      "intro": "Feasible and doable.",
+      "teach": [
+        "emkaanpazir",
+        "shodani",
+        "nashodani",
+        "tasavvorpazir",
+        "dastyaabi",
+        "tavaan",
+        "tabaan"
+      ],
+      "sentences": [
+        {
+          "id": "u91l1s1",
+          "rom": "In emkaanpazir-e.",
+          "en": "This is feasible.",
+          "fa": "این امکان‌پذیره."
+        },
+        {
+          "id": "u91l1s2",
+          "rom": "Shodani-e.",
+          "en": "It can be done.",
+          "fa": "شدنیه."
+        },
+        {
+          "id": "u91l1s3",
+          "rom": "In nashodani-e.",
+          "en": "This cannot be done.",
+          "fa": "این نشدنیه."
+        },
+        {
+          "id": "u91l1s4",
+          "rom": "Tavaan-e in kaar ro daaram.",
+          "en": "I have the power for this.",
+          "fa": "توان این کار رو دارم."
+        },
+        {
+          "id": "u91l1s5",
+          "rom": "Tab'an miyaam.",
+          "en": "Of course I will come.",
+          "fa": "طبعا میام."
+        }
+      ],
+      "contrasts": [
+        {
+          "prompt": "Say \"it can be done\".",
+          "right": "Shodani-e",
+          "wrong": "Nashodani-e",
+          "why": "Nashodani means not doable."
+        }
+      ]
+    },
+    {
+      "id": "u91l2",
+      "title": "Never and always",
+      "intro": "How often and how rare.",
+      "teach": [
+        "mohaal",
+        "gheyrmomken",
+        "hargez",
+        "nodratan",
+        "ahyaanan",
+        "hamvaare",
+        "hargaah"
+      ],
+      "sentences": [
+        {
+          "id": "u91l2s1",
+          "rom": "In mohaal-e.",
+          "en": "This is impossible.",
+          "fa": "این محاله."
+        },
+        {
+          "id": "u91l2s2",
+          "rom": "Hargez nemiram.",
+          "en": "I will never go.",
+          "fa": "هرگز نمیرم."
+        },
+        {
+          "id": "u91l2s3",
+          "rom": "Nodratan miyaad.",
+          "en": "He rarely comes.",
+          "fa": "ندرتا میاد."
+        },
+        {
+          "id": "u91l2s4",
+          "rom": "Hamvaare kaar mikone.",
+          "en": "He always works.",
+          "fa": "همواره کار میکنه."
+        },
+        {
+          "id": "u91l2s5",
+          "rom": "Hargaah biyaay, khosh-aamadi.",
+          "en": "Whenever you come, welcome.",
+          "fa": "هرگاه بیای، خوش اومدی."
+        }
+      ],
+      "contrasts": [
+        {
+          "prompt": "Say \"I will never go\".",
+          "right": "Hargez nemiram",
+          "wrong": "Hamvaare miram",
+          "why": "Hamvaare means always."
+        }
+      ]
+    },
+    {
+      "id": "u91l3",
+      "title": "Supposing",
+      "intro": "If, unless and suppose.",
+      "teach": [
+        "farz",
+        "farzan",
+        "chenaanche",
+        "mashruut",
+        "bayesti",
+        "hatta",
+        "magar"
+      ],
+      "sentences": [
+        {
+          "id": "u91l3s1",
+          "rom": "Farz kon biyaad.",
+          "en": "Suppose he comes.",
+          "fa": "فرض کن بیاد."
+        },
+        {
+          "id": "u91l3s2",
+          "rom": "Chenaanche biyaad, khosh-aamad.",
+          "en": "If he comes, welcome.",
+          "fa": "چنانچه بیاد، خوش اومد."
+        },
+        {
+          "id": "u91l3s3",
+          "rom": "Mashruut ghabul kard.",
+          "en": "He accepted conditionally.",
+          "fa": "مشروط قبول کرد."
+        },
+        {
+          "id": "u91l3s4",
+          "rom": "Hatta man ham miram.",
+          "en": "Even I will go.",
+          "fa": "حتی من هم میرم."
+        },
+        {
+          "id": "u91l3s5",
+          "rom": "Magar in-ke biyaad.",
+          "en": "Unless he comes.",
+          "fa": "مگر اینکه بیاد."
+        }
+      ],
+      "contrasts": [
+        {
+          "prompt": "Say \"suppose he comes\".",
+          "right": "Farz kon biyaad",
+          "wrong": "Farz nakon biyaad",
+          "why": "Nakon means do not."
+        }
+      ]
+    },
+    {
+      "id": "u91l4",
+      "title": "Risk and courage",
+      "intro": "Danger and daring.",
+      "teach": [
+        "mokhaatere",
+        "khatarnaak",
+        "ehtiyaati",
+        "sarsakht",
+        "bimaak",
+        "ghodratmand"
+      ],
+      "sentences": [
+        {
+          "id": "u91l4s1",
+          "rom": "In khatarnaak-e.",
+          "en": "This is dangerous.",
+          "fa": "این خطرناکه."
+        },
+        {
+          "id": "u91l4s2",
+          "rom": "Mokhaatere daare.",
+          "en": "It has a risk.",
+          "fa": "مخاطره داره."
+        },
+        {
+          "id": "u91l4s3",
+          "rom": "Ehtiyaati baash.",
+          "en": "Be careful.",
+          "fa": "احتیاطی باش."
+        },
+        {
+          "id": "u91l4s4",
+          "rom": "Un sarsakht-e.",
+          "en": "He is stubborn.",
+          "fa": "اون سرسخته."
+        },
+        {
+          "id": "u91l4s5",
+          "rom": "Bimaak hast.",
+          "en": "He is fearless.",
+          "fa": "بی‌باک هست."
+        }
+      ],
+      "contrasts": [
+        {
+          "prompt": "Say \"it is dangerous\".",
+          "right": "In khatarnaak-e",
+          "wrong": "In bi-khatar-e",
+          "why": "Bi-khatar means safe."
+        }
+      ]
+    },
+    {
+      "id": "u91l5",
+      "title": "How much",
+      "intro": "Degrees and precision.",
+      "teach": [
+        "taghriban",
+        "kaamelan",
+        "makhsusan",
+        "daghigh",
+        "deghat",
+        "nesfe"
+      ],
+      "sentences": [
+        {
+          "id": "u91l5s1",
+          "rom": "Taghriban sa'at-e do-ast.",
+          "en": "It is about two o'clock.",
+          "fa": "تقریبا ساعت دوئه."
+        },
+        {
+          "id": "u91l5s2",
+          "rom": "Kaamelan dorost-e.",
+          "en": "It is completely right.",
+          "fa": "کاملا درسته."
+        },
+        {
+          "id": "u91l5s3",
+          "rom": "Makhsusan baraaye shomaa.",
+          "en": "Especially for you.",
+          "fa": "مخصوصا برای شما."
+        },
+        {
+          "id": "u91l5s4",
+          "rom": "Daghigh begoo.",
+          "en": "Say it exactly.",
+          "fa": "دقیق بگو."
+        },
+        {
+          "id": "u91l5s5",
+          "rom": "Deghat kon.",
+          "en": "Be careful.",
+          "fa": "دقت کن."
+        }
+      ],
+      "contrasts": [
+        {
+          "prompt": "Say \"it is completely right\".",
+          "right": "Kaamelan dorost-e",
+          "wrong": "Kaamelan ghalat-e",
+          "why": "Ghalat means wrong."
+        }
+      ]
+    }
+  ],
+  "dialogues": [
+    {
+      "id": "rp-possible-plan",
+      "title": "Is it doable?",
+      "scene": "A cousin wants to organise a surprise trip.",
+      "level": "u91l1",
+      "nodes": [
+        {
+          "id": "start",
+          "t": "narr",
+          "text": "He spreads a map out on the floor.",
+          "next": "h1"
+        },
+        {
+          "id": "h1",
+          "t": "host",
+          "rom": "Shodani-e, na? Emkaanpazir-e?",
+          "en": "Can it be done? Is it feasible?",
+          "fa": "شدنیه، نه؟ امکان‌پذیره؟",
+          "next": "c1"
+        },
+        {
+          "id": "c1",
+          "t": "choose",
+          "prompt": "Weigh in.",
+          "options": [
+            {
+              "rom": "Farz kon hame biyaan. Tab'an shodani-e, vali ehtiyaati baash.",
+              "grade": "best",
+              "say": "Right. Hopeful and careful."
+            },
+            {
+              "rom": "Mohaal-e. Hargez nemishe!",
+              "grade": "bad",
+              "say": "Too harsh, and not helpful."
+            },
+            {
+              "rom": "Nemidoonam.",
+              "grade": "ok",
+              "say": "Honest but flat."
+            }
+          ],
+          "next": "h2"
+        },
+        {
+          "id": "h2",
+          "t": "host",
+          "rom": "Mokhaatere daare?",
+          "en": "Does it have a risk?",
+          "fa": "مخاطره داره؟",
+          "next": "t1"
+        },
+        {
+          "id": "t1",
+          "t": "type",
+          "prompt": "Say it is not dangerous.",
+          "target": "Khatarnaak nist.",
+          "accept": [
+            "In khatarnaak nist",
+            "Na, khatarnaak nist"
+          ],
+          "en": "It is not dangerous.",
+          "fa": "خطرناک نیست.",
+          "faAccept": [
+            "خطرناک نیست"
+          ],
+          "next": "end"
+        },
+        {
+          "id": "end",
+          "t": "end",
+          "text": "He folds the map, happy."
+        }
+      ]
+    },
+    {
+      "id": "rp-possible-never",
+      "title": "Never say never",
+      "scene": "Your father-in-law says something will never happen.",
+      "level": "u91l2",
+      "nodes": [
+        {
+          "id": "start",
+          "t": "narr",
+          "text": "He crosses his arms.",
+          "next": "h1"
+        },
+        {
+          "id": "h1",
+          "t": "host",
+          "rom": "Hargez nemiyaad. Gheyrmomken-e!",
+          "en": "He will never come. It is impossible!",
+          "fa": "هرگز نمیاد. غیرممکنه!",
+          "next": "c1"
+        },
+        {
+          "id": "c1",
+          "t": "choose",
+          "prompt": "Reply gently.",
+          "options": [
+            {
+              "rom": "Shaayad dorost baashe, vali chenaanche biyaad khosh-aamad migim.",
+              "grade": "best",
+              "say": "Right. Gentle, with a door open."
+            },
+            {
+              "rom": "Eshtebaah mikoni, pir-mard!",
+              "grade": "bad",
+              "say": "Very rude to an elder."
+            },
+            {
+              "rom": "Hmm.",
+              "grade": "ok",
+              "say": "Safe but passive."
+            }
+          ],
+          "next": "h2"
+        },
+        {
+          "id": "h2",
+          "t": "host",
+          "rom": "Magar in-ke taghdir bekhaad.",
+          "en": "Unless destiny wants it.",
+          "fa": "مگر اینکه تقدیر بخواد.",
+          "next": "t1"
+        },
+        {
+          "id": "t1",
+          "t": "type",
+          "prompt": "Say \"even I will go\".",
+          "target": "Hatta man ham miram.",
+          "accept": [
+            "Hatta man miram",
+            "Hatta man ham miyaam"
+          ],
+          "en": "Even I will go.",
+          "fa": "حتی من هم میرم.",
+          "faAccept": [
+            "حتی من هم میرم"
+          ],
+          "next": "end"
+        },
+        {
+          "id": "end",
+          "t": "end",
+          "text": "He laughs and relaxes."
+        }
+      ]
+    }
+  ]
+}

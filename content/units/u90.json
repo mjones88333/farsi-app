@@ -1,0 +1,604 @@
+{
+  "id": "u90",
+  "title": "If only",
+  "blurb": "Wishes, regrets and daydreams: how Farsi says what you wish had happened.",
+  "review": true,
+  "grammar": [
+    {
+      "id": "g-wish-kaash",
+      "title": "Wishing with kaash",
+      "body": "*Kaash* (if only) takes the past or the subjunctive: *Kaash umade bood* (if only he had come), *Kaash biyaad* (if only he would come). The sentence is a wish, so the verb stays short."
+    },
+    {
+      "id": "g-wish-agar",
+      "title": "If with agar",
+      "body": "*Agar* (if) plus the past makes a real or unreal condition: *Agar mididamesh, migoftam* (if I had seen him, I would have told). For a wish about the future, *Agar ... baashe* is enough."
+    }
+  ],
+  "items": {
+    "kaash": {
+      "rom": "kaash",
+      "en": "if only",
+      "fa": "کاش"
+    },
+    "aarezumand": {
+      "rom": "aarezumand",
+      "en": "wishful, longing",
+      "fa": "آرزومند"
+    },
+    "omidvaar": {
+      "rom": "omidvaar",
+      "en": "hopeful",
+      "fa": "امیدوار"
+    },
+    "omidvaari": {
+      "rom": "omidvaari",
+      "en": "hope",
+      "fa": "امیدواری"
+    },
+    "hasrat": {
+      "rom": "hasrat",
+      "en": "longing, regret",
+      "fa": "حسرت"
+    },
+    "afsus": {
+      "rom": "afsus",
+      "en": "pity, regret",
+      "fa": "افسوس"
+    },
+    "naomidi": {
+      "rom": "naomidi",
+      "en": "despair",
+      "fa": "ناامیدی"
+    },
+    "royaa": {
+      "rom": "royaa",
+      "en": "dream",
+      "fa": "رویا"
+    },
+    "rooyaayi": {
+      "rom": "rooyaayi",
+      "en": "dreamy, ideal",
+      "fa": "رویایی"
+    },
+    "khayyaal": {
+      "rom": "khayyaal",
+      "en": "imagination",
+      "fa": "خیال"
+    },
+    "ghanimat": {
+      "rom": "ghanimat",
+      "en": "a blessing, windfall",
+      "fa": "غنیمت"
+    },
+    "taghdir": {
+      "rom": "taghdir",
+      "en": "destiny",
+      "fa": "تقدیر"
+    },
+    "eghbaal": {
+      "rom": "eghbaal",
+      "en": "good fortune",
+      "fa": "اقبال"
+    },
+    "khoshshaans": {
+      "rom": "khoshshaans",
+      "en": "lucky",
+      "fa": "خوش‌شانس"
+    },
+    "khataa": {
+      "rom": "khataa",
+      "en": "error",
+      "fa": "خطا"
+    },
+    "sahv": {
+      "rom": "sahv",
+      "en": "slip, oversight",
+      "fa": "سهو"
+    },
+    "amd": {
+      "rom": "amd",
+      "en": "deliberate",
+      "fa": "عمد"
+    },
+    "niyat": {
+      "rom": "niyat",
+      "en": "intention",
+      "fa": "نیت"
+    },
+    "gonaah": {
+      "rom": "gonaah",
+      "en": "sin, fault",
+      "fa": "گناه"
+    },
+    "bigonaah": {
+      "rom": "bigonaah",
+      "en": "innocent",
+      "fa": "بی‌گناه"
+    },
+    "etezaar": {
+      "rom": "e'tezaar",
+      "en": "apology, excuse",
+      "fa": "اعتذار"
+    },
+    "rezaayat": {
+      "rom": "rezaayat",
+      "en": "satisfaction",
+      "fa": "رضایت"
+    },
+    "norazaayati": {
+      "rom": "norazaayati",
+      "en": "dissatisfaction",
+      "fa": "نارضایتی"
+    },
+    "ghadrshenaas": {
+      "rom": "ghadrshenaas",
+      "en": "grateful",
+      "fa": "قدرشناس"
+    },
+    "shokrgozaar": {
+      "rom": "shokrgozaar",
+      "en": "thankful to God",
+      "fa": "شکرگزار"
+    },
+    "kamaal": {
+      "rom": "kamaal",
+      "en": "perfection",
+      "fa": "کمال"
+    },
+    "naaghes": {
+      "rom": "naaghes",
+      "en": "incomplete",
+      "fa": "ناقص"
+    },
+    "ghalabe": {
+      "rom": "ghalabe",
+      "en": "overcoming, victory",
+      "fa": "غلبه"
+    },
+    "baakhtan": {
+      "rom": "baakhtan",
+      "en": "to lose (a game)",
+      "fa": "باختن"
+    },
+    "nakhostin": {
+      "rom": "nakhostin",
+      "en": "first",
+      "fa": "نخستین"
+    },
+    "yekbaar": {
+      "rom": "yekbaar",
+      "en": "once",
+      "fa": "یکبار"
+    },
+    "tasaadofi": {
+      "rom": "tasaadofi",
+      "en": "by chance",
+      "fa": "تصادفی"
+    },
+    "ghaayat": {
+      "rom": "ghaayat",
+      "en": "extreme, utmost",
+      "fa": "غایت"
+    }
+  },
+  "lessons": [
+    {
+      "id": "u90l1",
+      "title": "Wishing",
+      "intro": "Words for hope and longing.",
+      "teach": [
+        "kaash",
+        "aarezumand",
+        "omidvaar",
+        "omidvaari",
+        "hasrat",
+        "afsus",
+        "naomidi"
+      ],
+      "sentences": [
+        {
+          "id": "u90l1s1",
+          "rom": "Kaash umade bood.",
+          "en": "If only he had come.",
+          "fa": "کاش اومده بود."
+        },
+        {
+          "id": "u90l1s2",
+          "rom": "Omidvaaram baahaat baashe.",
+          "en": "I hope he is with you.",
+          "fa": "امیدوارم باهات باشه."
+        },
+        {
+          "id": "u90l1s3",
+          "rom": "Afsus mikhoram.",
+          "en": "I feel regret.",
+          "fa": "افسوس میخورم."
+        },
+        {
+          "id": "u90l1s4",
+          "rom": "Naomidi nashin.",
+          "en": "Do not lose hope.",
+          "fa": "ناامید نشین."
+        },
+        {
+          "id": "u90l1s5",
+          "rom": "Hasrat-e dididan-esh daaram.",
+          "en": "I long to see him.",
+          "fa": "حسرت دیدنش دارم."
+        }
+      ],
+      "contrasts": [
+        {
+          "prompt": "Say \"if only he had come\".",
+          "right": "Kaash umade bood",
+          "wrong": "Kaash nayoomade bood",
+          "why": "Nayoomade means he had not come."
+        }
+      ]
+    },
+    {
+      "id": "u90l2",
+      "title": "Dreams and luck",
+      "intro": "Imagination and fortune.",
+      "teach": [
+        "royaa",
+        "rooyaayi",
+        "khayyaal",
+        "ghanimat",
+        "taghdir",
+        "eghbaal",
+        "khoshshaans"
+      ],
+      "sentences": [
+        {
+          "id": "u90l2s1",
+          "rom": "Royaa-ye ghashangi daashtam.",
+          "en": "I had a lovely dream.",
+          "fa": "رویای قشنگی داشتم."
+        },
+        {
+          "id": "u90l2s2",
+          "rom": "Khayyaal kardam.",
+          "en": "I imagined it.",
+          "fa": "خیال کردم."
+        },
+        {
+          "id": "u90l2s3",
+          "rom": "Ghanimat-e.",
+          "en": "It is a blessing.",
+          "fa": "غنیمته."
+        },
+        {
+          "id": "u90l2s4",
+          "rom": "Khoshshaans-i!",
+          "en": "You are lucky!",
+          "fa": "خوش‌شانسی!"
+        },
+        {
+          "id": "u90l2s5",
+          "rom": "Taghdir in bood.",
+          "en": "That was destiny.",
+          "fa": "تقدیر این بود."
+        }
+      ],
+      "contrasts": [
+        {
+          "prompt": "Say \"you are lucky\".",
+          "right": "Khoshshaans-i",
+          "wrong": "Bad-shaans-i",
+          "why": "Bad-shaans means unlucky."
+        }
+      ]
+    },
+    {
+      "id": "u90l3",
+      "title": "Mistakes and fault",
+      "intro": "Error, intention and apology.",
+      "teach": [
+        "khataa",
+        "sahv",
+        "amd",
+        "niyat",
+        "gonaah",
+        "bigonaah",
+        "etezaar"
+      ],
+      "sentences": [
+        {
+          "id": "u90l3s1",
+          "rom": "Khataa kardam.",
+          "en": "I made an error.",
+          "fa": "خطا کردم."
+        },
+        {
+          "id": "u90l3s2",
+          "rom": "Sahv-i bood.",
+          "en": "It was a slip.",
+          "fa": "سهوی بود."
+        },
+        {
+          "id": "u90l3s3",
+          "rom": "Amd nabood.",
+          "en": "It was not deliberate.",
+          "fa": "عمد نبود."
+        },
+        {
+          "id": "u90l3s4",
+          "rom": "Niyat-e bad nadaasht.",
+          "en": "He meant no harm.",
+          "fa": "نیت بد نداشت."
+        },
+        {
+          "id": "u90l3s5",
+          "rom": "Bigonaah-e.",
+          "en": "He is innocent.",
+          "fa": "بی‌گناهه."
+        }
+      ],
+      "contrasts": [
+        {
+          "prompt": "Say \"it was not deliberate\".",
+          "right": "Amd nabood",
+          "wrong": "Amd bood",
+          "why": "Bood means it was."
+        }
+      ]
+    },
+    {
+      "id": "u90l4",
+      "title": "Satisfied or not",
+      "intro": "How things turn out.",
+      "teach": [
+        "rezaayat",
+        "norazaayati",
+        "ghadrshenaas",
+        "shokrgozaar",
+        "kamaal",
+        "naaghes"
+      ],
+      "sentences": [
+        {
+          "id": "u90l4s1",
+          "rom": "Rezaayat daaram.",
+          "en": "I am satisfied.",
+          "fa": "رضایت دارم."
+        },
+        {
+          "id": "u90l4s2",
+          "rom": "Norazaayati daare.",
+          "en": "He is dissatisfied.",
+          "fa": "نارضایتی داره."
+        },
+        {
+          "id": "u90l4s3",
+          "rom": "Ghadrshenaas-am.",
+          "en": "I am grateful.",
+          "fa": "قدرشناسم."
+        },
+        {
+          "id": "u90l4s4",
+          "rom": "Shokrgozaar-am.",
+          "en": "I am thankful.",
+          "fa": "شکرگزارم."
+        },
+        {
+          "id": "u90l4s5",
+          "rom": "In kaar naaghes-e.",
+          "en": "This work is incomplete.",
+          "fa": "این کار ناقصه."
+        }
+      ],
+      "contrasts": [
+        {
+          "prompt": "Say \"I am satisfied\".",
+          "right": "Rezaayat daaram",
+          "wrong": "Rezaayat nadaaram",
+          "why": "Nadaaram means I do not have."
+        }
+      ]
+    },
+    {
+      "id": "u90l5",
+      "title": "Winning and losing",
+      "intro": "First, once, and by chance.",
+      "teach": [
+        "ghalabe",
+        "baakhtan",
+        "nakhostin",
+        "yekbaar",
+        "tasaadofi",
+        "ghaayat"
+      ],
+      "sentences": [
+        {
+          "id": "u90l5s1",
+          "rom": "Ghalabe kardim.",
+          "en": "We overcame it.",
+          "fa": "غلبه کردیم."
+        },
+        {
+          "id": "u90l5s2",
+          "rom": "Baakhtim.",
+          "en": "We lost.",
+          "fa": "باختیم."
+        },
+        {
+          "id": "u90l5s3",
+          "rom": "Nakhostin baar-e man bood.",
+          "en": "It was my first time.",
+          "fa": "نخستین بار من بود."
+        },
+        {
+          "id": "u90l5s4",
+          "rom": "Yekbaar dididam.",
+          "en": "I saw it once.",
+          "fa": "یکبار دیدم."
+        },
+        {
+          "id": "u90l5s5",
+          "rom": "Tasaadofi bood.",
+          "en": "It was by chance.",
+          "fa": "تصادفی بود."
+        }
+      ],
+      "contrasts": [
+        {
+          "prompt": "Say \"we lost\".",
+          "right": "Baakhtim",
+          "wrong": "Bordim",
+          "why": "Bordim means we won."
+        }
+      ]
+    }
+  ],
+  "dialogues": [
+    {
+      "id": "rp-wish-regret",
+      "title": "Regret and comfort",
+      "scene": "A cousin missed a family visit and feels bad.",
+      "level": "u90l1",
+      "nodes": [
+        {
+          "id": "start",
+          "t": "narr",
+          "text": "He sits quietly after dinner.",
+          "next": "h1"
+        },
+        {
+          "id": "h1",
+          "t": "host",
+          "rom": "Kaash umade budam. Afsus mikhoram.",
+          "en": "If only I had come. I feel regret.",
+          "fa": "کاش اومده بودم. افسوس میخورم.",
+          "next": "c1"
+        },
+        {
+          "id": "c1",
+          "t": "choose",
+          "prompt": "Comfort him.",
+          "options": [
+            {
+              "rom": "Naomidi nashoo. Omidvaaram dafe-ye ba'd biyaad.",
+              "grade": "best",
+              "say": "Right. Kind and hopeful."
+            },
+            {
+              "rom": "Taghdir-e, kaar-e shomaa naaghes bood.",
+              "grade": "bad",
+              "say": "Cold, and it blames him."
+            },
+            {
+              "rom": "Mohem nist.",
+              "grade": "ok",
+              "say": "Too quick to dismiss."
+            }
+          ],
+          "next": "h2"
+        },
+        {
+          "id": "h2",
+          "t": "host",
+          "rom": "Etezaar mikhaam az hame.",
+          "en": "I want to apologise to everyone.",
+          "fa": "اعتذار میخوام از همه.",
+          "next": "t1"
+        },
+        {
+          "id": "t1",
+          "t": "type",
+          "prompt": "Say it was not deliberate.",
+          "target": "Amd nabood.",
+          "accept": [
+            "Amd nabood, khataa bood"
+          ],
+          "en": "It was not deliberate.",
+          "fa": "عمد نبود.",
+          "faAccept": [
+            "عمد نبود"
+          ],
+          "next": "end"
+        },
+        {
+          "id": "end",
+          "t": "end",
+          "text": "He nods and feels lighter."
+        }
+      ]
+    },
+    {
+      "id": "rp-wish-dream",
+      "title": "Telling a dream",
+      "scene": "Your sister-in-law asks about a dream.",
+      "level": "u90l2",
+      "nodes": [
+        {
+          "id": "start",
+          "t": "narr",
+          "text": "She smiles over her tea.",
+          "next": "h1"
+        },
+        {
+          "id": "h1",
+          "t": "host",
+          "rom": "Royaa-ye ghashangi didi?",
+          "en": "Did you have a lovely dream?",
+          "fa": "رویای قشنگی دیدی؟",
+          "next": "c1"
+        },
+        {
+          "id": "c1",
+          "t": "choose",
+          "prompt": "Tell it.",
+          "options": [
+            {
+              "rom": "Baleh, royaa-ye rooyaayi. Khoshshaans budam.",
+              "grade": "best",
+              "say": "Right. Short and warm."
+            },
+            {
+              "rom": "Khayyaal-e baatel bood!",
+              "grade": "bad",
+              "say": "That dismisses it harshly."
+            },
+            {
+              "rom": "Yaadam nist.",
+              "grade": "ok",
+              "say": "Fine but dull."
+            }
+          ],
+          "next": "h2"
+        },
+        {
+          "id": "h2",
+          "t": "host",
+          "rom": "Ghanimat-e! Rezaayat daari?",
+          "en": "A blessing! Are you satisfied?",
+          "fa": "غنیمته! رضایت داری؟",
+          "next": "t1"
+        },
+        {
+          "id": "t1",
+          "t": "type",
+          "prompt": "Say you are thankful.",
+          "target": "Shokrgozaar-am.",
+          "accept": [
+            "Man shokrgozaar-am",
+            "Shokrgozaaram"
+          ],
+          "en": "I am thankful.",
+          "fa": "شکرگزارم.",
+          "faAccept": [
+            "شکرگزارم"
+          ],
+          "next": "end"
+        },
+        {
+          "id": "end",
+          "t": "end",
+          "text": "She tops up your tea."
+        }
+      ]
+    }
+  ]
+}
