@@ -1,0 +1,339 @@
+{
+  "id": "u100",
+  "title": "Checkpoint 7: the final quiz",
+  "blurb": "A thirty-question check on Units 81 to 99, then two long scenes with no hints.",
+  "checkpointUnit": true,
+  "review": true,
+  "grammar": [],
+  "items": {},
+  "lessons": [
+    {
+      "id": "u100check",
+      "title": "Checkpoint 7: the final quiz",
+      "checkpoint": {
+        "covers": [
+          "u81",
+          "u82",
+          "u83",
+          "u84",
+          "u85",
+          "u86",
+          "u87",
+          "u88",
+          "u89",
+          "u90",
+          "u91",
+          "u92",
+          "u93",
+          "u94",
+          "u95",
+          "u96",
+          "u97",
+          "u98",
+          "u99"
+        ],
+        "size": 30,
+        "pass": 0.8
+      },
+      "intro": "Thirty questions from everything in Units 81 to 99. You need 80% to pass. Miss one and it comes back at the end of the check. After it, try the two long scenes below, which give no hints."
+    }
+  ],
+  "dialogues": [
+    {
+      "id": "rp-family-long",
+      "title": "A long evening with the family",
+      "scene": "A whole evening with the family: greetings, a view on modern life, a saying, and a long story. No hints.",
+      "level": "u98l3",
+      "nodes": [
+        {
+          "id": "start",
+          "t": "narr",
+          "text": "You sit with the whole family for a long evening.",
+          "next": "h1"
+        },
+        {
+          "id": "h1",
+          "t": "host",
+          "rom": "Salaam, khosh umadin. Befarmaayin beshinin.",
+          "en": "Hello, welcome. Please sit down.",
+          "fa": "سلام، خوش اومدین. بفرمایین بشینین.",
+          "next": "c1"
+        },
+        {
+          "id": "c1",
+          "t": "choose",
+          "prompt": "Greet the elder properly.",
+          "options": [
+            {
+              "rom": "Salaam, janaab-e Ahmadi. Sharaf-e maa shod.",
+              "grade": "best",
+              "say": "Right. Formal and warm."
+            },
+            {
+              "rom": "Hey, chetori?",
+              "grade": "bad",
+              "say": "Far too casual for an elder."
+            },
+            {
+              "rom": "Salaam.",
+              "grade": "ok",
+              "say": "Polite but short."
+            }
+          ],
+          "next": "h2"
+        },
+        {
+          "id": "h2",
+          "t": "host",
+          "rom": "Didgaah-e shomaa dar baare-ye zendegi-ye modern chi-e?",
+          "en": "What is your view on modern life?",
+          "fa": "دیدگاه شما درباره زندگی مدرن چیه؟",
+          "next": "c2"
+        },
+        {
+          "id": "c2",
+          "t": "choose",
+          "prompt": "Give a soft opinion.",
+          "options": [
+            {
+              "rom": "Be nazar-e man sakht-e, vali tadrijan behtar mishe. Shomaa chi fekr mikonid?",
+              "grade": "best",
+              "say": "Right. A view, then a question back."
+            },
+            {
+              "rom": "Mokhaalefam, shomaa eshtebaah mikonid!",
+              "grade": "bad",
+              "say": "Too blunt for an elder."
+            },
+            {
+              "rom": "Nemidoonam.",
+              "grade": "ok",
+              "say": "Honest but flat."
+            }
+          ],
+          "next": "h3"
+        },
+        {
+          "id": "h3",
+          "t": "host",
+          "rom": "Pishgiri behtar az darmaan-e.",
+          "en": "Prevention is better than cure.",
+          "fa": "پیشگیری بهتر از درمانه.",
+          "next": "t1"
+        },
+        {
+          "id": "t1",
+          "t": "type",
+          "prompt": "Agree with the saying.",
+          "target": "Dorost migin.",
+          "accept": [
+            "Dorost migin, khaale",
+            "Aare dorost migin"
+          ],
+          "en": "You are right.",
+          "fa": "درست میگین.",
+          "faAccept": [
+            "درست میگین"
+          ],
+          "next": "h4"
+        },
+        {
+          "id": "h4",
+          "t": "host",
+          "rom": "Koodaki-ye man dar mashhad bood. Pedarbozorg-am miraft bazaar.",
+          "en": "My childhood was in Mashhad. My grandfather used to go to the bazaar.",
+          "fa": "کودکی من در مشهد بود. پدربزرگم میرفت بازار.",
+          "next": "c3"
+        },
+        {
+          "id": "c3",
+          "t": "choose",
+          "prompt": "Show you are listening.",
+          "options": [
+            {
+              "rom": "Ajib-e! Ba'd chi shod?",
+              "grade": "best",
+              "say": "Right. Short and curious."
+            },
+            {
+              "rom": "Zood tamoom kon, khaste shodam.",
+              "grade": "bad",
+              "say": "Rude to an elder."
+            },
+            {
+              "rom": "Hmm.",
+              "grade": "ok",
+              "say": "Passive."
+            }
+          ],
+          "next": "h5"
+        },
+        {
+          "id": "h5",
+          "t": "host",
+          "rom": "Ba'd, yek rooz, mojezeh shod. Fahmidi?",
+          "en": "Then, one day, a miracle happened. Did you follow?",
+          "fa": "بعد، یک روز، معجزه شد. فهمیدی؟",
+          "next": "t2"
+        },
+        {
+          "id": "t2",
+          "t": "type",
+          "prompt": "Ask for it a little slower.",
+          "target": "Ye kam aahesteh-tar, lotfan.",
+          "accept": [
+            "Ye kam aahesteh-tar lotfan",
+            "Aahesteh-tar begin lotfan"
+          ],
+          "en": "A bit slower, please.",
+          "fa": "یه کم آهسته‌تر، لطفا.",
+          "faAccept": [
+            "یه کم آهسته‌تر لطفا"
+          ],
+          "next": "end"
+        },
+        {
+          "id": "end",
+          "t": "end",
+          "text": "They slow down, and the story goes on late into the night."
+        }
+      ]
+    },
+    {
+      "id": "rp-friend-long",
+      "title": "A friend asks for help and a story",
+      "scene": "A friend weighs a hard choice with you, then asks for a story from your childhood. No hints.",
+      "level": "u99l1",
+      "nodes": [
+        {
+          "id": "start",
+          "t": "narr",
+          "text": "A close friend visits and sits next to you.",
+          "next": "h1"
+        },
+        {
+          "id": "h1",
+          "t": "host",
+          "rom": "Kaash mitoonestam komak konam. Shodani-e?",
+          "en": "If only I could help. Is it doable?",
+          "fa": "کاش میتونستم کمک کنم. شدنیه؟",
+          "next": "c1"
+        },
+        {
+          "id": "c1",
+          "t": "choose",
+          "prompt": "Answer carefully.",
+          "options": [
+            {
+              "rom": "Shodani-e. Farz kon baa ham berim, tadrijan behtar mishe.",
+              "grade": "best",
+              "say": "Right. Hopeful and careful."
+            },
+            {
+              "rom": "Mohaal-e, hargez nemishe!",
+              "grade": "bad",
+              "say": "Too harsh."
+            },
+            {
+              "rom": "Nemidoonam.",
+              "grade": "ok",
+              "say": "Not helpful."
+            }
+          ],
+          "next": "h2"
+        },
+        {
+          "id": "h2",
+          "t": "host",
+          "rom": "Moghayese kon, az yek taraf hazine, az taraf-e digar zamaan.",
+          "en": "Compare: on one hand the cost, on the other the time.",
+          "fa": "مقایسه کن: از یک طرف هزینه، از طرف دیگه زمان.",
+          "next": "c2"
+        },
+        {
+          "id": "c2",
+          "t": "choose",
+          "prompt": "Weigh it.",
+          "options": [
+            {
+              "rom": "Be nazar-e man mazzat-esh bishtar-e.",
+              "grade": "best",
+              "say": "Right. A view, with a reason."
+            },
+            {
+              "rom": "Hame-ash manfi-e!",
+              "grade": "bad",
+              "say": "No weighing, only a verdict."
+            },
+            {
+              "rom": "Mohem nist.",
+              "grade": "ok",
+              "say": "Dismissive."
+            }
+          ],
+          "next": "h3"
+        },
+        {
+          "id": "h3",
+          "t": "host",
+          "rom": "Yek dastaan begoo az koodaki-at.",
+          "en": "Tell a story from your childhood.",
+          "fa": "یک داستان بگو از کودکیت.",
+          "next": "t1"
+        },
+        {
+          "id": "t1",
+          "t": "type",
+          "prompt": "Begin the story.",
+          "target": "Yek rooz, ye maajeraa shod.",
+          "accept": [
+            "Yek rooz ye maajeraa shod",
+            "Yek rooz, maajeraa shod"
+          ],
+          "en": "One day, something happened.",
+          "fa": "یک روز، یه ماجرا شد.",
+          "faAccept": [
+            "یک روز یه ماجرا شد"
+          ],
+          "next": "h4"
+        },
+        {
+          "id": "h4",
+          "t": "host",
+          "rom": "Paayaanbandi-ash chi bood?",
+          "en": "What was the ending?",
+          "fa": "پایان‌بندیش چی بود؟",
+          "next": "c3"
+        },
+        {
+          "id": "c3",
+          "t": "choose",
+          "prompt": "Finish it.",
+          "options": [
+            {
+              "rom": "Dar aakhar, hame khosh-haal shodan.",
+              "grade": "best",
+              "say": "Right. Short and warm."
+            },
+            {
+              "rom": "Tamoom shod, boro!",
+              "grade": "bad",
+              "say": "Rude."
+            },
+            {
+              "rom": "Yaadam nist.",
+              "grade": "ok",
+              "say": "You lost the thread."
+            }
+          ],
+          "next": "end"
+        },
+        {
+          "id": "end",
+          "t": "end",
+          "text": "Your friend laughs and thanks you for the evening."
+        }
+      ]
+    }
+  ]
+}
