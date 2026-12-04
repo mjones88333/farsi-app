@@ -1,0 +1,237 @@
+{
+  "id": "u55",
+  "title": "Devices, apps and the news",
+  "blurb": "Gadgets and chargers, messaging and social media, how to tell someone what to press, what goes wrong, and how the news is reported.",
+  "review": true,
+  "grammar": [
+    {
+      "id": "g-tech-commands",
+      "title": "Telling someone what to press",
+      "body": "Tech instructions use the polite command: *roshan konin* (turn it on), *khaamoosh konin* (turn it off), *baaz konin* (open), *baste konin* (close), *zakhire konin* (save), *ersaal konin* (send).\n\nTo ask for help: *Mishe komak konin?* (Could you help?). *In dokme-ro bezanin* (press this button) uses *bezanin*, the polite command from *mizanam*.\n\nCommon problems: *Hang kard* (it froze), *Ghofl shode* (it's locked), *Ramz-am-o faraamoosh kardam* (I forgot my password)."
+    },
+    {
+      "id": "g-news-words",
+      "title": "How the news is reported",
+      "body": "A *khabarnegaar* is a reporter and a *khabargozaari* is a news agency. A *maghaale* is an article and a *sarkhat* is a headline. *Montasher shod* means it was published.\n\nA story starts *Be gofte-ye...* (according to...) or *Migan ke...* (they say that...). A claim you can't verify is a *shaaye'e* (a rumour, from Unit 35), so note the source before you pass it on."
+    }
+  ],
+  "items": {
+    "tablet": { "rom": "tablet", "en": "tablet", "fa": "تبلت" },
+    "laptop": { "rom": "laptop", "en": "laptop", "fa": "لپ تاپ", "faAccept": ["لپتاپ", "لپ‌تاپ"] },
+    "doorbin": { "rom": "doorbin", "en": "camera", "fa": "دوربین" },
+    "hedfon": { "rom": "hedfon", "en": "headphones", "fa": "هدفون" },
+    "kibord": { "rom": "kibord", "en": "keyboard", "fa": "کیبورد" },
+    "shaarjer": { "rom": "shaarjer", "en": "charger", "fa": "شارژر" },
+    "kaabl": { "rom": "kaabl", "en": "cable", "fa": "کابل" },
+
+    "shabake": { "rom": "shabake", "en": "network", "fa": "شبکه" },
+    "payaamresaan": { "rom": "payaamresaan", "en": "messaging app", "fa": "پیام رسان", "faAccept": ["پیام‌رسان", "پیامرسان"] },
+    "laayk": { "rom": "laayk", "en": "like", "fa": "لایک" },
+    "faalo": { "rom": "faalo", "en": "follow", "fa": "فالو" },
+    "kaanaal": { "rom": "kaanaal", "en": "channel", "fa": "کانال" },
+    "goroh": { "rom": "goroh", "en": "group", "fa": "گروه" },
+    "estiker": { "rom": "estiker", "en": "sticker", "fa": "استیکر" },
+
+    "roshan-konin": { "rom": "roshan konin", "en": "turn on (polite)", "fa": "روشن کنین", "faAccept": ["روشن کنید"], "register": "polite" },
+    "khaamoosh-konin": { "rom": "khaamoosh konin", "en": "turn off (polite)", "fa": "خاموش کنین", "faAccept": ["خاموش کنید"], "register": "polite" },
+    "baaz-konin": { "rom": "baaz konin", "en": "open (polite)", "fa": "باز کنین", "faAccept": ["باز کنید"], "register": "polite" },
+    "baste-konin": { "rom": "baste konin", "en": "close (polite)", "fa": "بسته کنین", "faAccept": ["ببندین", "ببندید"], "register": "polite" },
+    "zakhire-konin": { "rom": "zakhire konin", "en": "save (polite)", "fa": "ذخیره کنین", "faAccept": ["ذخیره کنید"], "register": "polite" },
+    "ersaal-konin": { "rom": "ersaal konin", "en": "send (polite)", "fa": "ارسال کنین", "faAccept": ["ارسال کنید"], "register": "polite" },
+    "jostejoo": { "rom": "jostejoo", "en": "search", "fa": "جستجو", "faAccept": ["جست و جو", "جستوجو"] },
+
+    "ghofl": { "rom": "ghofl", "en": "lock", "fa": "قفل" },
+    "hang": { "rom": "hang", "en": "freeze (computer)", "fa": "هنگ" },
+    "viroos": { "rom": "viroos", "en": "virus", "fa": "ویروس" },
+    "hak": { "rom": "hak", "en": "hacked", "fa": "هک" },
+    "reset": { "rom": "reset", "en": "reset", "fa": "ریست" },
+    "paak-shod": { "rom": "paak shod", "en": "it got erased", "fa": "پاک شد" },
+    "baazyaabi": { "rom": "baazyaabi", "en": "recovery", "fa": "بازیابی" },
+
+    "khabarnegaar": { "rom": "khabarnegaar", "en": "reporter", "fa": "خبرنگار" },
+    "khabargozaari": { "rom": "khabargozaari", "en": "news agency", "fa": "خبرگزاری" },
+    "majalle": { "rom": "majalle", "en": "magazine", "fa": "مجله" },
+    "maghaale": { "rom": "maghaale", "en": "article", "fa": "مقاله" },
+    "radio": { "rom": "radio", "en": "radio", "fa": "رادیو" },
+    "sarkhat": { "rom": "sarkhat", "en": "headline", "fa": "سرخط" },
+    "montasher": { "rom": "montasher", "en": "published", "fa": "منتشر" }
+  },
+
+  "lessons": [
+    {
+      "id": "u55l1",
+      "title": "Gadgets",
+      "intro": "Tablets, laptops, cameras, headphones, keyboards, chargers and cables.",
+      "teach": ["tablet", "laptop", "doorbin", "hedfon", "kibord", "shaarjer", "kaabl"],
+      "sentences": [
+        { "id": "u55l1s1", "rom": "Tablet daaram.", "en": "I have a tablet.", "fa": "تبلت دارم." },
+        { "id": "u55l1s2", "rom": "Laptop-e man kohne-s.", "en": "My laptop is old.", "fa": "لپ تاپ من کهنه‌ست.", "faAccept": ["لپتاپ من کهنه است"] },
+        { "id": "u55l1s3", "rom": "Doorbin ghashang-e.", "en": "The camera is lovely.", "fa": "دوربین قشنگه.", "faAccept": ["دوربین قشنگ است"] },
+        { "id": "u55l1s4", "rom": "Hedfon daarin?", "en": "Do you have headphones?", "fa": "هدفون دارین؟", "faAccept": ["هدفون دارید؟"] },
+        { "id": "u55l1s5", "rom": "Kibord kaar nemikone.", "en": "The keyboard doesn't work.", "fa": "کیبورد کار نمیکنه.", "faAccept": ["کیبورد کار نمی‌کند"] },
+        { "id": "u55l1s6", "rom": "Shaarjer kojaast?", "en": "Where is the charger?", "fa": "شارژر کجاست؟" },
+        { "id": "u55l1s7", "rom": "Kaabl kootaah-e.", "en": "The cable is short.", "fa": "کابل کوتاهه.", "faAccept": ["کابل کوتاه است"] }
+      ],
+      "contrasts": [{ "prompt": "Ask where the charger is.", "right": "Shaarjer kojaast?", "wrong": "Shaarjer chande?", "why": "Kojaast asks where. Chande asks how much." }]
+    },
+    {
+      "id": "u55l2",
+      "title": "Messaging and social media",
+      "intro": "Networks, apps, likes, channels and groups.",
+      "teach": ["shabake", "payaamresaan", "laayk", "faalo", "kaanaal", "goroh", "estiker"],
+      "sentences": [
+        { "id": "u55l2s1", "rom": "Shabake kaar nemikone.", "en": "The network isn't working.", "fa": "شبکه کار نمیکنه.", "faAccept": ["شبکه کار نمی‌کند"] },
+        { "id": "u55l2s2", "rom": "Payaamresaan daanlod kardam.", "en": "I downloaded the messaging app.", "fa": "پیام رسان دانلود کردم.", "faAccept": ["پیام‌رسان دانلود کردم"] },
+        { "id": "u55l2s3", "rom": "Laayk kardam.", "en": "I liked it.", "fa": "لایک کردم." },
+        { "id": "u55l2s4", "rom": "Faalo kardam.", "en": "I followed him. / I followed her.", "fa": "فالو کردم." },
+        { "id": "u55l2s5", "rom": "Kaanaal-e khaanevaade.", "en": "The family channel.", "fa": "کانال خانواده." },
+        { "id": "u55l2s6", "rom": "Goroh por-e.", "en": "The group is full.", "fa": "گروه پره.", "faAccept": ["گروه پر است"] },
+        { "id": "u55l2s7", "rom": "Estiker mifrestam.", "en": "I'll send a sticker.", "fa": "استیکر میفرستم.", "faAccept": ["استیکر می‌فرستم"] }
+      ],
+      "contrasts": [{ "prompt": "Say \"I liked it\".", "right": "Laayk kardam", "wrong": "Laayk mikonam", "why": "Kardam is the past. Mikonam is I do." }]
+    },
+    {
+      "id": "u55l3",
+      "title": "What to press",
+      "intro": "Polite commands for turning things on and off, opening, saving and sending.",
+      "teach": ["roshan-konin", "khaamoosh-konin", "baaz-konin", "baste-konin", "zakhire-konin", "ersaal-konin", "jostejoo"],
+      "sentences": [
+        { "id": "u55l3s1", "rom": "Roshan konin.", "en": "Turn it on.", "fa": "روشن کنین.", "faAccept": ["روشن کنید"] },
+        { "id": "u55l3s2", "rom": "Khaamoosh konin.", "en": "Turn it off.", "fa": "خاموش کنین.", "faAccept": ["خاموش کنید"] },
+        { "id": "u55l3s3", "rom": "Baaz konin.", "en": "Open it.", "fa": "باز کنین.", "faAccept": ["باز کنید"] },
+        { "id": "u55l3s4", "rom": "Baste konin.", "en": "Close it.", "fa": "ببندین.", "faAccept": ["ببندید", "بسته کنین"] },
+        { "id": "u55l3s5", "rom": "Zakhire konin.", "en": "Save it.", "fa": "ذخیره کنین.", "faAccept": ["ذخیره کنید"] },
+        { "id": "u55l3s6", "rom": "Ersaal konin.", "en": "Send it.", "fa": "ارسال کنین.", "faAccept": ["ارسال کنید"] },
+        { "id": "u55l3s7", "rom": "Jostejoo konin.", "en": "Search for it.", "fa": "جستجو کنین.", "faAccept": ["جستجو کنید"] }
+      ],
+      "contrasts": [{ "prompt": "Tell someone to turn it off.", "right": "Khaamoosh konin", "wrong": "Roshan konin", "why": "Roshan is on. Khaamoosh is off." }]
+    },
+    {
+      "id": "u55l4",
+      "title": "When it goes wrong",
+      "intro": "Locks, freezes, viruses, hacking and recovery.",
+      "teach": ["ghofl", "hang", "viroos", "hak", "reset", "paak-shod", "baazyaabi"],
+      "sentences": [
+        { "id": "u55l4s1", "rom": "Gooshi ghofl shode.", "en": "The phone is locked.", "fa": "گوشی قفل شده." },
+        { "id": "u55l4s2", "rom": "Laptop hang kard.", "en": "The laptop froze.", "fa": "لپ تاپ هنگ کرد.", "faAccept": ["لپتاپ هنگ کرد"] },
+        { "id": "u55l4s3", "rom": "Viroos daare.", "en": "It has a virus.", "fa": "ویروس داره.", "faAccept": ["ویروس دارد"] },
+        { "id": "u55l4s4", "rom": "Hesaab-am hak shod.", "en": "My account was hacked.", "fa": "حسابم هک شد." },
+        { "id": "u55l4s5", "rom": "Reset mikonam.", "en": "I'll reset it.", "fa": "ریست میکنم.", "faAccept": ["ریست می‌کنم"] },
+        { "id": "u55l4s6", "rom": "Aks-ham paak shod.", "en": "My photos got erased.", "fa": "عکس هام پاک شد.", "faAccept": ["عکس‌هایم پاک شد"] },
+        { "id": "u55l4s7", "rom": "Baazyaabi mishe?", "en": "Can they be recovered?", "fa": "بازیابی میشه؟", "faAccept": ["بازیابی می‌شه؟"] }
+      ],
+      "contrasts": [{ "prompt": "Say \"the phone is locked\".", "right": "Gooshi ghofl shode", "wrong": "Gooshi ghofl daare", "why": "It has become locked: shode. Daare is it has a lock." }]
+    },
+    {
+      "id": "u55l5",
+      "title": "News and media",
+      "intro": "Reporters, agencies, articles, headlines and radio.",
+      "teach": ["khabarnegaar", "khabargozaari", "majalle", "maghaale", "radio", "sarkhat", "montasher"],
+      "sentences": [
+        { "id": "u55l5s1", "rom": "Khabarnegaar umad.", "en": "The reporter came.", "fa": "خبرنگار اومد.", "faAccept": ["خبرنگار آمد"] },
+        { "id": "u55l5s2", "rom": "Khabargozaari goft.", "en": "The news agency said.", "fa": "خبرگزاری گفت." },
+        { "id": "u55l5s3", "rom": "Majalle mikhoonam.", "en": "I read the magazine.", "fa": "مجله میخونم.", "faAccept": ["مجله می‌خوانم"] },
+        { "id": "u55l5s4", "rom": "Maghaale jaaleb-e.", "en": "The article is interesting.", "fa": "مقاله جالبه.", "faAccept": ["مقاله جالب است"] },
+        { "id": "u55l5s5", "rom": "Radio gooshi midam.", "en": "I listen to the radio.", "fa": "رادیو گوش میدم.", "faAccept": ["رادیو گوش می‌دم"] },
+        { "id": "u55l5s6", "rom": "Sarkhat chiye?", "en": "What's the headline?", "fa": "سرخط چیه؟", "faAccept": ["سرخط چیست؟"] },
+        { "id": "u55l5s7", "rom": "Montasher shod.", "en": "It was published.", "fa": "منتشر شد." }
+      ],
+      "contrasts": [{ "prompt": "Say \"it was published\".", "right": "Montasher shod", "wrong": "Montasher mishe", "why": "Shod is past. Mishe is it will be." }]
+    }
+  ],
+
+  "dialogues": [
+    {
+      "id": "rp-phone-help",
+      "title": "Helping with a phone",
+      "scene": "An older relative can't work her new phone.",
+      "level": "u55l3",
+      "nodes": [
+        { "id": "start", "t": "narr", "text": "Your mother-in-law holds out her new phone. It won't do what she wants.", "next": "h1" },
+        { "id": "h1", "t": "host", "rom": "Gooshi ghofl shode. Mishe komak konin?", "en": "The phone is locked. Could you help?", "fa": "گوشی قفل شده. میشه کمک کنین؟", "next": "c1" },
+        {
+          "id": "c1",
+          "t": "choose",
+          "prompt": "Say yes, you'll take a look.",
+          "options": [
+            { "rom": "Cheshm, mibinam.", "grade": "best", "say": "Right. Of course, I'll look." },
+            { "rom": "Cheshm, mibinin.", "grade": "bad", "say": "Mibinin is you see. About yourself: mibinam." },
+            { "rom": "Nemishe.", "grade": "bad", "say": "That says it's not possible." }
+          ],
+          "next": "h2"
+        },
+        { "id": "h2", "t": "host", "rom": "Ramz-am-o faraamoosh kardam.", "en": "I forgot my password.", "fa": "رمزمو فراموش کردم.", "next": "t1" },
+        {
+          "id": "t1",
+          "t": "type",
+          "prompt": "Say you'll reset it.",
+          "target": "Reset mikonam.",
+          "accept": ["Man reset mikonam", "Reset mikonam, cheshm"],
+          "en": "I'll reset it.",
+          "fa": "ریست میکنم.",
+          "faAccept": ["من ریست میکنم", "ریست می‌کنم"],
+          "next": "h3"
+        },
+        { "id": "h3", "t": "host", "rom": "Aks-ham paak mishe?", "en": "Will my photos be erased?", "fa": "عکس هام پاک میشه؟", "next": "c2" },
+        {
+          "id": "c2",
+          "t": "choose",
+          "prompt": "Reassure her.",
+          "options": [
+            { "rom": "Na, negaraan nabaashin.", "grade": "best", "say": "Right. Don't worry." },
+            { "rom": "Baleh, paak mishe.", "grade": "bad", "say": "That says yes, they'll be erased. Not comforting." },
+            { "rom": "Nemidoonam.", "grade": "ok", "say": "Honest, but not reassuring." }
+          ],
+          "next": "end"
+        },
+        { "id": "end", "t": "end", "text": "You fixed the phone and calmed your mother-in-law. Family tech support, done." }
+      ]
+    },
+    {
+      "id": "rp-read-news",
+      "title": "Reading the news with an uncle",
+      "scene": "An uncle shows you an article on his tablet.",
+      "level": "u55l5",
+      "nodes": [
+        { "id": "start", "t": "narr", "text": "An uncle holds out his tablet. An article is open.", "next": "h1" },
+        { "id": "h1", "t": "host", "rom": "In maghaale-ro bekhoon! Sarkhat-esh jaaleb-e.", "en": "Read this article! The headline is interesting.", "fa": "این مقاله رو بخون! سرخطش جالبه.", "next": "c1" },
+        {
+          "id": "c1",
+          "t": "choose",
+          "prompt": "Ask what the headline says.",
+          "options": [
+            { "rom": "Sarkhat chi mige?", "grade": "best", "say": "Right." },
+            { "rom": "Sarkhat kojaast?", "grade": "bad", "say": "Kojaast asks where." },
+            { "rom": "Sarkhat badam miyaad.", "grade": "bad", "say": "That says I dislike the headline." }
+          ],
+          "next": "h2"
+        },
+        { "id": "h2", "t": "host", "rom": "Khabargozaari goft ke montasher shod.", "en": "The news agency said it was published.", "fa": "خبرگزاری گفت که منتشر شد.", "next": "t1" },
+        {
+          "id": "t1",
+          "t": "type",
+          "prompt": "Ask where you heard it.",
+          "target": "Az kojaa shenidin?",
+          "accept": ["Az kojaa shenidi?", "Chetor shenidin?"],
+          "en": "Where did you hear that?",
+          "fa": "از کجا شنیدین؟",
+          "faAccept": ["از کجا شنیدید؟"],
+          "next": "h3"
+        },
+        { "id": "h3", "t": "host", "rom": "Az radio. Baa khabarnegaar sohbat kardan.", "en": "From the radio. They talked to a reporter.", "fa": "از رادیو. با خبرنگار صحبت کردن.", "next": "c2" },
+        {
+          "id": "c2",
+          "t": "choose",
+          "prompt": "Say you understood.",
+          "options": [
+            { "rom": "Fahmidam, mersi.", "grade": "best", "say": "Right." },
+            { "rom": "Motevajjeh nashodam.", "grade": "bad", "say": "That says you didn't follow." },
+            { "rom": "Yaadam raft.", "grade": "bad", "say": "That says I forgot." }
+          ],
+          "next": "end"
+        },
+        { "id": "end", "t": "end", "text": "You asked what the headline said and where the news came from. A good reader." }
+      ]
+    }
+  ]
+}
