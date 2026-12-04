@@ -1,9 +1,9 @@
 import * as store from './store.js';
 import { evaluate, isCorrect, sameTokens } from './matcher.js';
-import { buildLesson, buildReview, buildCheckpoint, shuffle } from './exercises.js';
+import { buildLesson, buildReview, buildCheckpoint, buildPractice, shuffle } from './exercises.js';
 import { speak, ttsAvailable, ttsDetected, forced, setForced, voiceName, diagnostics } from './tts.js';
 
-const APP_BUILD = '2026-12-03-units-30-40';
+const APP_BUILD = '2026-12-04-practice';
 
 let C; // content
 const $app = document.getElementById('app');
@@ -87,7 +87,9 @@ function homeView() {
       const passed = l.checkpoint ? !!cp?.passed : !!p;
       const sub = l.checkpoint
         ? `Checkpoint: ${l.checkpoint.size} questions, pass at ${Math.round((l.checkpoint.pass || 0.8) * 100)}%` + (cp ? `. ${cp.passed ? 'Passed' : 'Not passed yet'}, best ${Math.round(cp.best * 100)}%` : '')
-        : `${l.teach.length} words` + (p ? `, done ${p.done}x, best ${Math.round(p.best * 100)}%` : '');
+        : l.practice
+          ? 'Practice round, no new words' + (p ? `, done ${p.done}x, best ${Math.round(p.best * 100)}%` : '')
+          : `${l.teach.length} words` + (p ? `, done ${p.done}x, best ${Math.round(p.best * 100)}%` : '');
       sec.append(
         h(
           'button',
@@ -416,7 +418,7 @@ function lessonScreen(lid) {
   const lesson = C.units.flatMap((u) => u.lessons).find((l) => l.id === lid);
   if (!lesson) return go('#/');
   // Listen-and-pick exercises need a voice we can confirm, so they ignore the forced mode.
-  const steps = lesson.checkpoint ? buildCheckpoint(lesson, C) : buildLesson(lesson, C, { tts: ttsDetected() });
+  const steps = lesson.checkpoint ? buildCheckpoint(lesson, C) : lesson.practice ? buildPractice(lesson, C, { tts: ttsDetected() }) : buildLesson(lesson, C, { tts: ttsDetected() });
   runSession({ steps, kind: 'lesson', id: lid, checkpoint: lesson.checkpoint, exit: () => go('#/'), done: () => go('#/') });
 }
 function reviewScreen() {

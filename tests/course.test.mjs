@@ -10,7 +10,7 @@ globalThis.localStorage = { getItem: (k) => store0.get(k) ?? null, setItem: (k, 
 
 const { evaluate, isCorrect } = await import('../app/matcher.js');
 const store = await import('../app/store.js');
-const { buildLesson, buildCheckpoint, tokensOf } = await import('../app/exercises.js');
+const { buildLesson, buildCheckpoint, buildPractice, tokensOf } = await import('../app/exercises.js');
 
 const here = path.dirname(fileURLToPath(import.meta.url));
 const C = JSON.parse(fs.readFileSync(path.join(here, '..', 'app', 'content.json'), 'utf8'));
@@ -21,7 +21,7 @@ const lessons = C.units.flatMap((u) => u.lessons.map((l) => ({ u, l })));
 test('every ordinary lesson builds, many times, with sound exercises', () => {
   for (const { l } of lessons.filter((x) => !x.l.checkpoint)) {
     for (let n = 0; n < 8; n++) {
-      const steps = buildLesson(l, C, { tts: n % 2 === 0 });
+      const steps = l.practice ? buildPractice(l, C, { tts: n % 2 === 0 }) : buildLesson(l, C, { tts: n % 2 === 0 });
       assert.ok(steps.length > 5, l.id);
       for (const s of steps) {
         const where = `${l.id}/${s.kind}`;

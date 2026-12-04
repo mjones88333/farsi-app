@@ -327,6 +327,13 @@ if (fs.existsSync(grammarDir)) {
   }
 }
 
+// ---- practice lessons ---------------------------------------------------------
+// Every ordinary unit gets an automatic last lesson that remixes its own words and sentences.
+for (const u of units) {
+  if (u.checkpointUnit) continue;
+  u.lessons.push({ id: u.id + 'p', title: 'Practice: ' + u.title, practice: { unit: u.id }, teach: [], intro: 'No new words. A mixed round of everything in this unit: words, sentences, typing and the pairs you tend to mix up.' });
+}
+
 // ---- write ------------------------------------------------------------------
 const content = {
   built: new Date().toISOString(),

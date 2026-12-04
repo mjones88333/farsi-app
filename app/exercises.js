@@ -124,3 +124,27 @@ export function buildReview(C, { tts, limit = 10 }) {
   }
   return steps;
 }
+
+/**
+ * Practice: an automatic extra lesson at the end of each unit. It reuses the unit's own words
+ * and sentences in new combinations, so nothing new has to be authored or reviewed.
+ */
+export function buildPractice(lesson, C, { tts }) {
+  const unit = C.units.find((u) => u.id === lesson.practice.unit);
+  const lessons = unit.lessons.filter((l) => !l.checkpoint && !l.practice);
+  const items = [...new Set(lessons.flatMap((l) => l.teach || []))].map((id) => C.items[id]).filter(Boolean);
+  const sentences = lessons.flatMap((l) => l.sentences || []);
+  const contrasts = lessons.flatMap((l) => l.contrasts || []);
+  const typeable = items.filter((i) => !i.recognition && i.rom.length > 3);
+  const steps = [{ kind: 'note', title: lesson.title, body: lesson.intro }];
+  for (const [i, it] of pick(items, 8).entries()) steps.push(mcStep(it, i % 2 ? 'en2rom' : 'rom2en', items));
+  if (tts) for (const it of pick(items.filter((i) => i.fa), 2)) steps.push(mcStep(it, 'listen', items));
+  for (let k = 0; k < 2; k++) steps.push({ kind: 'match', itemIds: pick(items, 5).map((i) => i.id) });
+  for (const it of pick(typeable, 4)) steps.push(typeItem(it));
+  const productive = sentences.filter((s) => !s.recognition);
+  for (const s of pick(productive, 4)) steps.push(tilesStep(s, sentences));
+  for (const s of pick(sentences, 2)) steps.push(sentMcStep(s, sentences));
+  if (productive.length) steps.push(typeSentence(pick(productive, 1)[0]));
+  for (const c of pick(contrasts, 3)) steps.push(contrastStep(c));
+  return steps;
+}
