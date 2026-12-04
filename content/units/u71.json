@@ -1,0 +1,700 @@
+{
+  "id": "u71",
+  "title": "School life",
+  "blurb": "Schools and supplies, homework and results, subjects, university degrees, and how schooling was and is.",
+  "review": true,
+  "grammar": [
+    {
+      "id": "g-school-grade",
+      "title": "Asking about school and grades",
+      "body": "Ask a child *Kelaas-e chandom-i?* (What grade are you in?). The answer: *Kelaas-e sevvom-am* (I am in third grade). For results: *Nomre-at chand shod?* (What was your grade?).\n\nIranian marks run to twenty: *bist* is perfect, *dah* is a bare pass."
+    },
+    {
+      "id": "g-school-study",
+      "title": "Studying and learning verbs",
+      "body": "Use *dars khoondan* (to study), *emtehaan dadan* (to take an exam), *yaad gereftan* (to learn). *Emtehaan daaram* means I have an exam. *Ghabool shodam* means I passed."
+    }
+  ],
+  "items": {
+    "dabestaan": {
+      "rom": "dabestaan",
+      "en": "primary school",
+      "fa": "دبستان"
+    },
+    "dabirestaan": {
+      "rom": "dabirestaan",
+      "en": "high school",
+      "fa": "دبیرستان"
+    },
+    "medaad": {
+      "rom": "medaad",
+      "en": "pencil",
+      "fa": "مداد"
+    },
+    "khodkaar": {
+      "rom": "khodkaar",
+      "en": "pen",
+      "fa": "خودکار"
+    },
+    "kife": {
+      "rom": "kife",
+      "en": "school bag",
+      "fa": "کیف"
+    },
+    "takhte": {
+      "rom": "takhte",
+      "en": "blackboard",
+      "fa": "تخته"
+    },
+    "tafrih": {
+      "rom": "tafrih",
+      "en": "break, recreation",
+      "fa": "تفریح"
+    },
+    "nomre": {
+      "rom": "nomre",
+      "en": "grade, mark",
+      "fa": "نمره"
+    },
+    "karnaame": {
+      "rom": "karnaame",
+      "en": "report card",
+      "fa": "کارنامه"
+    },
+    "mashgh": {
+      "rom": "mashgh",
+      "en": "homework",
+      "fa": "مشق"
+    },
+    "yaaddaasht": {
+      "rom": "yaaddaasht",
+      "en": "note",
+      "fa": "یادداشت"
+    },
+    "konkoor": {
+      "rom": "konkoor",
+      "en": "national university entrance exam",
+      "fa": "کنکور"
+    },
+    "tadris": {
+      "rom": "tadris",
+      "en": "teaching",
+      "fa": "تدریس"
+    },
+    "enzebaat": {
+      "rom": "enzebaat",
+      "en": "discipline",
+      "fa": "انضباط"
+    },
+    "mohaasebe": {
+      "rom": "mohaasebe",
+      "en": "calculation",
+      "fa": "محاسبه"
+    },
+    "zistshenaasi": {
+      "rom": "zistshenaasi",
+      "en": "biology",
+      "fa": "زیست‌شناسی"
+    },
+    "joghraafi": {
+      "rom": "joghraafi",
+      "en": "geography",
+      "fa": "جغرافی"
+    },
+    "engelisi": {
+      "rom": "engelisi",
+      "en": "English",
+      "fa": "انگلیسی"
+    },
+    "tahghigh": {
+      "rom": "tahghigh",
+      "en": "research",
+      "fa": "تحقیق"
+    },
+    "amoozesh": {
+      "rom": "amoozesh",
+      "en": "education, teaching",
+      "fa": "آموزش"
+    },
+    "parvaresh": {
+      "rom": "parvaresh",
+      "en": "upbringing",
+      "fa": "پرورش"
+    },
+    "daneshkade": {
+      "rom": "daneshkade",
+      "en": "faculty, college",
+      "fa": "دانشکده"
+    },
+    "foghlisaans": {
+      "rom": "foghlisaans",
+      "en": "master's degree",
+      "fa": "فوق‌لیسانس"
+    },
+    "doktora": {
+      "rom": "doktora",
+      "en": "doctorate",
+      "fa": "دکترا"
+    },
+    "paayaannaame": {
+      "rom": "paayaannaame",
+      "en": "thesis",
+      "fa": "پایان‌نامه"
+    },
+    "bourse": {
+      "rom": "bourse",
+      "en": "scholarship",
+      "fa": "بورس"
+    },
+    "tarbiat": {
+      "rom": "tarbiat",
+      "en": "training, upbringing",
+      "fa": "تربیت"
+    },
+    "maktab": {
+      "rom": "maktab",
+      "en": "old religious school",
+      "fa": "مکتب"
+    },
+    "kelaasbandi": {
+      "rom": "kelaasbandi",
+      "en": "class grouping",
+      "fa": "کلاس‌بندی"
+    },
+    "tanbih": {
+      "rom": "tanbih",
+      "en": "punishment",
+      "fa": "تنبیه"
+    }
+  },
+  "lessons": [
+    {
+      "id": "u71l1",
+      "title": "School and supplies",
+      "intro": "What a child carries to school and what happens there.",
+      "teach": [
+        "dabestaan",
+        "dabirestaan",
+        "medaad",
+        "khodkaar",
+        "kife",
+        "takhte",
+        "tafrih"
+      ],
+      "sentences": [
+        {
+          "id": "u71l1s1",
+          "rom": "Pesar-am dabestaan miyaad.",
+          "en": "My son goes to primary school.",
+          "fa": "پسرم دبستان میاد."
+        },
+        {
+          "id": "u71l1s2",
+          "rom": "Medaad va khodkaar daaram.",
+          "en": "I have a pencil and a pen.",
+          "fa": "مداد و خودکار دارم."
+        },
+        {
+          "id": "u71l1s3",
+          "rom": "Kife-ye madrese sangin-e.",
+          "en": "The school bag is heavy.",
+          "fa": "کیف مدرسه سنگینه."
+        },
+        {
+          "id": "u71l1s4",
+          "rom": "Dar tafrih baazi mikonan.",
+          "en": "At break they play.",
+          "fa": "در تفریح بازی میکنن."
+        }
+      ],
+      "contrasts": [
+        {
+          "prompt": "Say \"I have a pen\".",
+          "right": "Khodkaar daaram",
+          "wrong": "Khodkaar daare",
+          "why": "Daare is he or she has. Use daaram for I."
+        }
+      ]
+    },
+    {
+      "id": "u71l2",
+      "title": "Grades and homework",
+      "intro": "Marks, report cards and the big national exam.",
+      "teach": [
+        "nomre",
+        "karnaame",
+        "mashgh",
+        "yaaddaasht",
+        "konkoor",
+        "tadris",
+        "enzebaat"
+      ],
+      "sentences": [
+        {
+          "id": "u71l2s1",
+          "rom": "Nomre-at chand shod?",
+          "en": "What was your grade?",
+          "fa": "نمره‌ات چند شد؟"
+        },
+        {
+          "id": "u71l2s2",
+          "rom": "Karnaame-am khoob bood.",
+          "en": "My report card was good.",
+          "fa": "کارنامه‌ام خوب بود."
+        },
+        {
+          "id": "u71l2s3",
+          "rom": "Mashgh daaram.",
+          "en": "I have homework.",
+          "fa": "مشق دارم."
+        },
+        {
+          "id": "u71l2s4",
+          "rom": "Konkoor kheyli sakht-e.",
+          "en": "The entrance exam is very hard.",
+          "fa": "کنکور خیلی سخته."
+        }
+      ],
+      "contrasts": [
+        {
+          "prompt": "Say \"I have homework\".",
+          "right": "Mashgh daaram",
+          "wrong": "Mashgh nadaaram",
+          "why": "Nadaaram means I do not have any."
+        }
+      ]
+    },
+    {
+      "id": "u71l3",
+      "title": "School subjects",
+      "intro": "What you study and how you learn it.",
+      "teach": [
+        "mohaasebe",
+        "zistshenaasi",
+        "joghraafi",
+        "engelisi",
+        "tahghigh",
+        "amoozesh",
+        "parvaresh"
+      ],
+      "sentences": [
+        {
+          "id": "u71l3s1",
+          "rom": "Engelisi doost daaram.",
+          "en": "I like English.",
+          "fa": "انگلیسی دوست دارم."
+        },
+        {
+          "id": "u71l3s2",
+          "rom": "Zistshenaasi sakht-e.",
+          "en": "Biology is hard.",
+          "fa": "زیست‌شناسی سخته."
+        },
+        {
+          "id": "u71l3s3",
+          "rom": "Joghraafi khoob-e.",
+          "en": "Geography is good.",
+          "fa": "جغرافی خوبه."
+        },
+        {
+          "id": "u71l3s4",
+          "rom": "Amoozesh mohem-e.",
+          "en": "Education is important.",
+          "fa": "آموزش مهمه."
+        }
+      ],
+      "contrasts": [
+        {
+          "prompt": "Say \"I like English\".",
+          "right": "Engelisi doost daaram",
+          "wrong": "Engelisi doost nadaaram",
+          "why": "Nadaaram means I do not like it."
+        }
+      ]
+    },
+    {
+      "id": "u71l4",
+      "title": "University",
+      "intro": "Degrees, theses and scholarships.",
+      "teach": [
+        "daneshkade",
+        "foghlisaans",
+        "doktora",
+        "paayaannaame",
+        "bourse",
+        "tarbiat"
+      ],
+      "sentences": [
+        {
+          "id": "u71l4s1",
+          "rom": "Dar daneshkade-ye pezeshki dars mikhoonam.",
+          "en": "I study at the medical faculty.",
+          "fa": "در دانشکده پزشکی درس میخونم."
+        },
+        {
+          "id": "u71l4s2",
+          "rom": "Foghlisaans daaram.",
+          "en": "I have a master's degree.",
+          "fa": "فوق‌لیسانس دارم."
+        },
+        {
+          "id": "u71l4s3",
+          "rom": "Paayaannaame-am tamoom shod.",
+          "en": "My thesis is finished.",
+          "fa": "پایان‌نامه‌ام تموم شد."
+        },
+        {
+          "id": "u71l4s4",
+          "rom": "Emrooz daaneshgaah ta'til-e.",
+          "en": "The university is closed today.",
+          "fa": "امروز دانشگاه تعطیله."
+        }
+      ],
+      "contrasts": [
+        {
+          "prompt": "Say \"my thesis is finished\".",
+          "right": "Paayaannaame-am tamoom shod",
+          "wrong": "Paayaannaame-am shoroo shod",
+          "why": "Shoroo shod means it started."
+        }
+      ]
+    },
+    {
+      "id": "u71l5",
+      "title": "School in the old days",
+      "intro": "What grandparents remember about school.",
+      "teach": [
+        "maktab",
+        "kelaasbandi",
+        "tanbih"
+      ],
+      "sentences": [
+        {
+          "id": "u71l5s1",
+          "rom": "Pedar-bozorgam maktab miraft.",
+          "en": "My grandfather went to a maktab.",
+          "fa": "پدربزرگم مکتب میرفت."
+        },
+        {
+          "id": "u71l5s2",
+          "rom": "Tanbih dar madrese mamnoo' shode.",
+          "en": "Punishment in school has been banned.",
+          "fa": "تنبیه در مدرسه ممنوع شده."
+        },
+        {
+          "id": "u71l5s3",
+          "rom": "Kelaasbandi tavasot-e modir anjaam mishe.",
+          "en": "Class grouping is done by the principal.",
+          "fa": "کلاس‌بندی توسط مدیر انجام میشه."
+        }
+      ],
+      "contrasts": [
+        {
+          "prompt": "Say \"my grandfather went to a maktab\".",
+          "right": "Pedar-bozorgam maktab miraft",
+          "wrong": "Pedar-bozorgam maktab miyaad",
+          "why": "Miraft is the past, he used to go. Miyaad would mean he comes."
+        }
+      ]
+    }
+  ],
+  "dialogues": [
+    {
+      "id": "rp-school-day",
+      "title": "After school",
+      "scene": "Your nephew comes home from school.",
+      "level": "u71l1",
+      "nodes": [
+        {
+          "id": "start",
+          "t": "narr",
+          "text": "Your nephew drops his bag and sits next to you.",
+          "next": "h1"
+        },
+        {
+          "id": "h1",
+          "t": "host",
+          "rom": "Emrooz dar tafrih baazi kardam. Kheyli khoosh gozasht.",
+          "en": "Today at break I played. It was great fun.",
+          "fa": "امروز در تفریح بازی کردم. خیلی خوش گذشت.",
+          "next": "c1"
+        },
+        {
+          "id": "c1",
+          "t": "choose",
+          "prompt": "Reply to him.",
+          "options": [
+            {
+              "rom": "Aafarin! Mashgh daari?",
+              "grade": "best",
+              "say": "Right. Good! Do you have homework?"
+            },
+            {
+              "rom": "Mashgh nadaari!",
+              "grade": "bad",
+              "say": "That tells him he has no homework when you do not know."
+            },
+            {
+              "rom": "Aare.",
+              "grade": "ok",
+              "say": "Fine but flat for a child."
+            }
+          ],
+          "next": "h2"
+        },
+        {
+          "id": "h2",
+          "t": "host",
+          "rom": "Aare, yek kam mashgh daaram.",
+          "en": "Yes, I have a little homework.",
+          "fa": "آره، یه کم مشق دارم.",
+          "next": "t1"
+        },
+        {
+          "id": "t1",
+          "t": "type",
+          "prompt": "Offer to help.",
+          "target": "Komak mikonam.",
+          "accept": [
+            "Komak mikonam",
+            "Man komak mikonam"
+          ],
+          "en": "I will help.",
+          "fa": "کمک میکنم.",
+          "faAccept": [
+            "کمک می‌کنم"
+          ],
+          "next": "end"
+        },
+        {
+          "id": "end",
+          "t": "end",
+          "text": "He opens his notebook happily."
+        }
+      ]
+    },
+    {
+      "id": "rp-report-card",
+      "title": "The report card",
+      "scene": "A niece shows you her marks.",
+      "level": "u71l2",
+      "nodes": [
+        {
+          "id": "start",
+          "t": "narr",
+          "text": "Your niece runs in waving a piece of paper.",
+          "next": "h1"
+        },
+        {
+          "id": "h1",
+          "t": "host",
+          "rom": "Karnaame-am umad! Nomre-am bist shod!",
+          "en": "My report card came! I got twenty!",
+          "fa": "کارنامه‌ام اومد! نمره‌ام بیست شد!",
+          "next": "c1"
+        },
+        {
+          "id": "c1",
+          "t": "choose",
+          "prompt": "Respond.",
+          "options": [
+            {
+              "rom": "Aafarin! Kheyli khoob-e!",
+              "grade": "best",
+              "say": "Right. Bravo, very good."
+            },
+            {
+              "rom": "Mashgh nadaari?",
+              "grade": "ok",
+              "say": "Not the moment, she is celebrating."
+            },
+            {
+              "rom": "Nomre-ye bad-e!",
+              "grade": "bad",
+              "say": "That says the grade is bad, which is wrong and mean."
+            }
+          ],
+          "next": "h2"
+        },
+        {
+          "id": "h2",
+          "t": "host",
+          "rom": "Konkoor ham mikhaam bedam.",
+          "en": "I also want to take the entrance exam.",
+          "fa": "کنکور هم میخوام بدم.",
+          "next": "t1"
+        },
+        {
+          "id": "t1",
+          "t": "type",
+          "prompt": "Wish her luck.",
+          "target": "Movafagh baashi.",
+          "accept": [
+            "Movafagh baashi",
+            "Movafagh baashi"
+          ],
+          "en": "Good luck.",
+          "fa": "موفق باشی.",
+          "faAccept": [
+            "موفق باشی"
+          ],
+          "next": "end"
+        },
+        {
+          "id": "end",
+          "t": "end",
+          "text": "She hugs you and runs off."
+        }
+      ]
+    },
+    {
+      "id": "rp-uni-chat",
+      "title": "University talk",
+      "scene": "A cousin talks about her degree.",
+      "level": "u71l4",
+      "nodes": [
+        {
+          "id": "start",
+          "t": "narr",
+          "text": "A cousin visits with a stack of papers.",
+          "next": "h1"
+        },
+        {
+          "id": "h1",
+          "t": "host",
+          "rom": "Paayaannaame-am tamoom shod. Foghlisaans daaram.",
+          "en": "My thesis is finished. I have a master's.",
+          "fa": "پایان‌نامه‌ام تموم شد. فوق‌لیسانس دارم.",
+          "next": "c1"
+        },
+        {
+          "id": "c1",
+          "t": "choose",
+          "prompt": "Congratulate her.",
+          "options": [
+            {
+              "rom": "Mobaarak baashe! Kheyli khoshhaalam.",
+              "grade": "best",
+              "say": "Right. Congratulations, I am very happy for you."
+            },
+            {
+              "rom": "Emrooz ta'til-e.",
+              "grade": "bad",
+              "say": "That says today is a holiday, which is not a response."
+            },
+            {
+              "rom": "Mersi.",
+              "grade": "ok",
+              "say": "Polite but she is the one with news."
+            }
+          ],
+          "next": "h2"
+        },
+        {
+          "id": "h2",
+          "t": "host",
+          "rom": "Bourse gerefte-am. Mikhaam doktora bekhoonam.",
+          "en": "I got a scholarship. I want to study for a doctorate.",
+          "fa": "بورس گرفته‌ام. میخوام دکترا بخونم.",
+          "next": "t1"
+        },
+        {
+          "id": "t1",
+          "t": "type",
+          "prompt": "Say you are proud of her.",
+          "target": "Be to eftekhaar mikonam.",
+          "accept": [
+            "Be to eftekhaar mikonam",
+            "Eftekhaar mikonam"
+          ],
+          "en": "I am proud of you.",
+          "fa": "به تو افتخار میکنم.",
+          "faAccept": [
+            "به تو افتخار می‌کنم"
+          ],
+          "next": "end"
+        },
+        {
+          "id": "end",
+          "t": "end",
+          "text": "She smiles and starts telling you the plan."
+        }
+      ]
+    },
+    {
+      "id": "rp-old-school",
+      "title": "How school used to be",
+      "scene": "Your grandfather remembers his school.",
+      "level": "u71l5",
+      "nodes": [
+        {
+          "id": "start",
+          "t": "narr",
+          "text": "Your wife's grandfather leans back in his chair.",
+          "next": "h1"
+        },
+        {
+          "id": "h1",
+          "t": "host",
+          "rom": "Man maktab miraftam. Tanbih kheyli bood.",
+          "en": "I went to a maktab. There was a lot of punishment.",
+          "fa": "من مکتب میرفتم. تنبیه خیلی بود.",
+          "next": "c1"
+        },
+        {
+          "id": "c1",
+          "t": "choose",
+          "prompt": "React.",
+          "options": [
+            {
+              "rom": "Waaay! Emrooz tanbih mamnoo' shode.",
+              "grade": "best",
+              "say": "Right. Wow! Today punishment is banned."
+            },
+            {
+              "rom": "Maktab kojaa bood?",
+              "grade": "ok",
+              "say": "A fair question but ask about the experience."
+            },
+            {
+              "rom": "Kheyli khoob bood!",
+              "grade": "bad",
+              "say": "That says it was very good, which sounds like praising the punishment."
+            }
+          ],
+          "next": "h2"
+        },
+        {
+          "id": "h2",
+          "t": "host",
+          "rom": "Halaa madrese-haa khoob shodan.",
+          "en": "Now schools have become good.",
+          "fa": "حالا مدرسه‌ها خوب شدن.",
+          "next": "t1"
+        },
+        {
+          "id": "t1",
+          "t": "type",
+          "prompt": "Agree.",
+          "target": "Aare, doroste.",
+          "accept": [
+            "Aare doroste",
+            "Aare, dorost-e",
+            "Doroste"
+          ],
+          "en": "Yes, that is right.",
+          "fa": "آره، درسته.",
+          "faAccept": [
+            "آره درسته"
+          ],
+          "next": "end"
+        },
+        {
+          "id": "end",
+          "t": "end",
+          "text": "He pats your shoulder."
+        }
+      ]
+    }
+  ]
+}
