@@ -1,0 +1,248 @@
+{
+  "id": "u45",
+  "title": "Travel: airport and hotel",
+  "blurb": "Flights and delays, checking in to a hotel, sightseeing, routes and distances, and what to say when something goes wrong.",
+  "review": true,
+  "grammar": [
+    {
+      "id": "g-travel-logistics",
+      "title": "Booking and checking in",
+      "body": "At a hotel, say *Rezerv daaram* (I have a booking) and how many nights: *Se shab.* A *tak-nafare* room is for one person and a *do-nafare* for two. Ask *Sobhaane daare?* (does it include breakfast?).\n\nAt the airport the board shows *parvaaz* (flights). *Takhir* is a delay and *laghv* is cancelled. Say *Parvaaz-e man takhir daare* (my flight is delayed).\n\nA one-way ticket is *yektarafe* and a return is *dotarafe*."
+    },
+    {
+      "id": "g-travel-trouble",
+      "title": "When something goes wrong",
+      "body": "*Gom shodam* (I'm lost) you know. For things: *Chamedoon-am gom shode* (my suitcase is lost). *Gomshode* is lost, as in lost luggage.\n\nFor trouble, *Komak konin!* (help) and *Polis kojaast?* For an accident, *tasaadof*. *Khatar* is danger. *Bime* is insurance. In an emergency a phone number is shorter than a sentence, so keep local emergency numbers saved before you travel."
+    }
+  ],
+  "items": {
+    "parvaaz": { "rom": "parvaaz", "en": "flight", "fa": "پرواز" },
+    "forood": { "rom": "forood", "en": "landing", "fa": "فرود" },
+    "gomrok": { "rom": "gomrok", "en": "customs", "fa": "گمرک" },
+    "saaloon": { "rom": "saaloon", "en": "hall, lounge", "fa": "سالن" },
+    "takhir": { "rom": "takhir", "en": "delay", "fa": "تاخیر" },
+    "laghv": { "rom": "laghv", "en": "cancelled", "fa": "لغو" },
+    "geyt": { "rom": "geyt", "en": "gate", "fa": "گیت" },
+
+    "reseption": { "rom": "reseption", "en": "reception", "fa": "ریسپشن" },
+    "tak-nafare": { "rom": "tak-nafare", "en": "single (room)", "fa": "تک نفره", "faAccept": ["تک‌نفره", "تکنفره"] },
+    "do-nafare": { "rom": "do-nafare", "en": "double (room)", "fa": "دو نفره", "faAccept": ["دو‌نفره", "دونفره"] },
+    "mehmaansaraa": { "rom": "mehmaansaraa", "en": "guesthouse", "fa": "مهمانسرا", "faAccept": ["مهمان سرا"] },
+    "vorood": { "rom": "vorood", "en": "entry, check-in", "fa": "ورود" },
+    "khorooj": { "rom": "khorooj", "en": "exit, check-out", "fa": "خروج" },
+    "asansor": { "rom": "asansor", "en": "lift", "fa": "آسانسور" },
+
+    "tarikhi": { "rom": "tarikhi", "en": "historic", "fa": "تاریخی" },
+    "baastaani": { "rom": "baastaani", "en": "ancient", "fa": "باستانی" },
+    "ghale": { "rom": "ghale", "en": "fortress, castle", "fa": "قلعه" },
+    "kaakh": { "rom": "kaakh", "en": "palace", "fa": "کاخ" },
+    "pol": { "rom": "pol", "en": "bridge", "fa": "پل" },
+    "meydaan": { "rom": "meydaan", "en": "square", "fa": "میدان" },
+    "jaazebe": { "rom": "jaazebe", "en": "attraction, charm", "fa": "جاذبه" },
+
+    "yektarafe": { "rom": "yektarafe", "en": "one-way", "fa": "یک طرفه", "faAccept": ["یکطرفه", "یک‌طرفه"] },
+    "dotarafe": { "rom": "dotarafe", "en": "return (two-way)", "fa": "دو طرفه", "faAccept": ["دوطرفه", "دو‌طرفه"] },
+    "harekat": { "rom": "harekat", "en": "departure, movement", "fa": "حرکت" },
+    "tavaaghof": { "rom": "tavaaghof", "en": "stop, stay", "fa": "توقف" },
+    "masir": { "rom": "masir", "en": "route", "fa": "مسیر" },
+    "mosaafat": { "rom": "mosaafat", "en": "distance", "fa": "مسافت" },
+    "kilometr": { "rom": "kilometr", "en": "kilometre", "fa": "کیلومتر" },
+
+    "gomshode": { "rom": "gomshode", "en": "lost (an object)", "fa": "گم شده", "faAccept": ["گم‌شده", "گمشده"] },
+    "dozd": { "rom": "dozd", "en": "thief", "fa": "دزد" },
+    "polis": { "rom": "polis", "en": "police", "fa": "پلیس" },
+    "tasaadof": { "rom": "tasaadof", "en": "accident, crash", "fa": "تصادف" },
+    "khatar": { "rom": "khatar", "en": "danger", "fa": "خطر" },
+    "bime": { "rom": "bime", "en": "insurance", "fa": "بیمه" },
+    "ezterari": { "rom": "ezterari", "en": "emergency (adj.)", "fa": "اضطراری" }
+  },
+
+  "lessons": [
+    {
+      "id": "u45l1",
+      "title": "At the airport",
+      "intro": "Flights, customs, delays and gates.",
+      "teach": ["parvaaz", "forood", "gomrok", "saaloon", "takhir", "laghv", "geyt"],
+      "sentences": [
+        { "id": "u45l1s1", "rom": "Parvaaz saat chand-e?", "en": "What time is the flight?", "fa": "پرواز ساعت چنده؟", "faAccept": ["پرواز ساعت چند است؟"] },
+        { "id": "u45l1s2", "rom": "Forood saat haft-e.", "en": "Landing is at seven.", "fa": "فرود ساعت هفته.", "faAccept": ["فرود ساعت هفت است"] },
+        { "id": "u45l1s3", "rom": "Gomrok kojaast?", "en": "Where is customs?", "fa": "گمرک کجاست؟" },
+        { "id": "u45l1s4", "rom": "Saaloon por-e.", "en": "The hall is full.", "fa": "سالن پره.", "faAccept": ["سالن پر است"] },
+        { "id": "u45l1s5", "rom": "Parvaaz takhir daare.", "en": "The flight is delayed.", "fa": "پرواز تاخیر داره.", "faAccept": ["پرواز تاخیر دارد"] },
+        { "id": "u45l1s6", "rom": "Parvaaz laghv shod.", "en": "The flight was cancelled.", "fa": "پرواز لغو شد." },
+        { "id": "u45l1s7", "rom": "Geyt kojaast?", "en": "Where is the gate?", "fa": "گیت کجاست؟" }
+      ],
+      "contrasts": [{ "prompt": "Say \"the flight is delayed\".", "right": "Parvaaz takhir daare", "wrong": "Parvaaz laghv shod", "why": "Laghv shod is cancelled. Takhir is a delay." }]
+    },
+    {
+      "id": "u45l2",
+      "title": "Checking in to a hotel",
+      "intro": "Reception, room types, check-in and check-out.",
+      "teach": ["reseption", "tak-nafare", "do-nafare", "mehmaansaraa", "vorood", "khorooj", "asansor"],
+      "sentences": [
+        { "id": "u45l2s1", "rom": "Reseption kojaast?", "en": "Where is reception?", "fa": "ریسپشن کجاست؟" },
+        { "id": "u45l2s2", "rom": "Otaagh-e tak-nafare mikhaam.", "en": "I'd like a single room.", "fa": "اتاق تک نفره میخوام.", "faAccept": ["اتاق تک‌نفره می‌خوام"] },
+        { "id": "u45l2s3", "rom": "Otaagh-e do-nafare daarin?", "en": "Do you have a double room?", "fa": "اتاق دو نفره دارین؟", "faAccept": ["اتاق دو‌نفره دارید؟"] },
+        { "id": "u45l2s4", "rom": "Mehmaansaraa nazdik-e.", "en": "The guesthouse is close.", "fa": "مهمانسرا نزدیکه.", "faAccept": ["مهمان سرا نزدیک است"] },
+        { "id": "u45l2s5", "rom": "Vorood saat chand-e?", "en": "What time is check-in?", "fa": "ورود ساعت چنده؟", "faAccept": ["ورود ساعت چند است؟"] },
+        { "id": "u45l2s6", "rom": "Khorooj saat davaazdah-e.", "en": "Check-out is at twelve.", "fa": "خروج ساعت دوازده‌ست.", "faAccept": ["خروج ساعت دوازده است"] },
+        { "id": "u45l2s7", "rom": "Asansor kaar nemikone.", "en": "The lift isn't working.", "fa": "آسانسور کار نمیکنه.", "faAccept": ["آسانسور کار نمی‌کند"] }
+      ],
+      "contrasts": [{ "prompt": "Ask for a room for one.", "right": "tak-nafare", "wrong": "do-nafare", "why": "Tak is single. Do is two." }]
+    },
+    {
+      "id": "u45l3",
+      "title": "Sightseeing",
+      "intro": "Historic sites, forts and palaces, and how to say a place is worth seeing.",
+      "teach": ["tarikhi", "baastaani", "ghale", "kaakh", "pol", "meydaan", "jaazebe"],
+      "sentences": [
+        { "id": "u45l3s1", "rom": "Shahr-e tarikhi-e.", "en": "It's a historic city.", "fa": "شهر تاریخیه.", "faAccept": ["شهر تاریخی است"] },
+        { "id": "u45l3s2", "rom": "Baastaani-e.", "en": "It's ancient.", "fa": "باستانیه.", "faAccept": ["باستانی است"] },
+        { "id": "u45l3s3", "rom": "Ghale bozorg-e.", "en": "The fortress is big.", "fa": "قلعه بزرگه.", "faAccept": ["قلعه بزرگ است"] },
+        { "id": "u45l3s4", "rom": "Kaakh ghashang-e.", "en": "The palace is lovely.", "fa": "کاخ قشنگه.", "faAccept": ["کاخ قشنگ است"] },
+        { "id": "u45l3s5", "rom": "Pol door-e.", "en": "The bridge is far.", "fa": "پل دوره.", "faAccept": ["پل دور است"] },
+        { "id": "u45l3s6", "rom": "Meydaan por-e.", "en": "The square is crowded.", "fa": "میدان پره.", "faAccept": ["میدان پر است"] },
+        { "id": "u45l3s7", "rom": "Jaazebe daare.", "en": "It's attractive.", "fa": "جاذبه داره.", "faAccept": ["جاذبه دارد"] }
+      ],
+      "contrasts": [{ "prompt": "Say \"the palace is lovely\".", "right": "Kaakh ghashang-e", "wrong": "Kaakh kasif-e", "why": "Ghashang is lovely. Kasif is dirty." }]
+    },
+    {
+      "id": "u45l4",
+      "title": "Tickets, routes, distance",
+      "intro": "One-way or return, departure times, stops and kilometres.",
+      "teach": ["yektarafe", "dotarafe", "harekat", "tavaaghof", "masir", "mosaafat", "kilometr"],
+      "sentences": [
+        { "id": "u45l4s1", "rom": "Bilit-e yektarafe mikhaam.", "en": "I'd like a one-way ticket.", "fa": "بلیط یک طرفه میخوام.", "faAccept": ["بلیط یکطرفه می‌خوام"] },
+        { "id": "u45l4s2", "rom": "Bilit-e dotarafe mikhaam.", "en": "I'd like a return ticket.", "fa": "بلیط دو طرفه میخوام.", "faAccept": ["بلیط دوطرفه می‌خوام"] },
+        { "id": "u45l4s3", "rom": "Harekat saat chand-e?", "en": "What time is departure?", "fa": "حرکت ساعت چنده؟", "faAccept": ["حرکت ساعت چند است؟"] },
+        { "id": "u45l4s4", "rom": "Tavaaghof daarim?", "en": "Do we have a stop?", "fa": "توقف داریم؟" },
+        { "id": "u45l4s5", "rom": "Masir door-e.", "en": "The route is long.", "fa": "مسیر دوره.", "faAccept": ["مسیر دور است"] },
+        { "id": "u45l4s6", "rom": "Mosaafat chand-e?", "en": "How far is it?", "fa": "مسافت چنده؟", "faAccept": ["مسافت چند است؟"] },
+        { "id": "u45l4s7", "rom": "Si kilometr.", "en": "Thirty kilometres.", "fa": "سی کیلومتر." }
+      ],
+      "contrasts": [{ "prompt": "Ask for a return ticket.", "right": "dotarafe", "wrong": "yektarafe", "why": "Yektarafe is one-way. Dotarafe is return." }]
+    },
+    {
+      "id": "u45l5",
+      "title": "When something goes wrong",
+      "intro": "Lost things, thieves, police, accidents.",
+      "teach": ["gomshode", "dozd", "polis", "tasaadof", "khatar", "bime", "ezterari"],
+      "sentences": [
+        { "id": "u45l5s1", "rom": "Chamedoon-am gomshode.", "en": "My suitcase is lost.", "fa": "چمدونم گم شده.", "faAccept": ["چمدانم گم شده"] },
+        { "id": "u45l5s2", "rom": "Dozd umad!", "en": "A thief came!", "fa": "دزد اومد!", "faAccept": ["دزد آمد!"] },
+        { "id": "u45l5s3", "rom": "Polis kojaast?", "en": "Where are the police?", "fa": "پلیس کجاست؟" },
+        { "id": "u45l5s4", "rom": "Tasaadof shod.", "en": "There was an accident.", "fa": "تصادف شد." },
+        { "id": "u45l5s5", "rom": "Khatar daare.", "en": "It's dangerous.", "fa": "خطر داره.", "faAccept": ["خطر دارد"] },
+        { "id": "u45l5s6", "rom": "Bime daaram.", "en": "I have insurance.", "fa": "بیمه دارم." },
+        { "id": "u45l5s7", "rom": "Ezterari-e.", "en": "It's an emergency.", "fa": "اضطراریه.", "faAccept": ["اضطراری است"] }
+      ],
+      "contrasts": [{ "prompt": "Say \"my suitcase is lost\".", "right": "Chamedoon-am gomshode", "wrong": "Chamedoon-am gom hastam", "why": "The suitcase is lost: gomshode. Hastam would mean I am." }]
+    }
+  ],
+
+  "dialogues": [
+    {
+      "id": "rp-hotel-checkin",
+      "title": "Checking in",
+      "scene": "You arrive at a hotel with a booking.",
+      "level": "u45l2",
+      "nodes": [
+        { "id": "start", "t": "narr", "text": "You arrive at a hotel after a long journey. The receptionist looks up.", "next": "h1" },
+        { "id": "h1", "t": "host", "rom": "Salaam. Befarmaayin.", "en": "Hello. How can I help?", "fa": "سلام. بفرمایین.", "next": "c1" },
+        {
+          "id": "c1",
+          "t": "choose",
+          "prompt": "Say you have a reservation.",
+          "options": [
+            { "rom": "Salaam. Rezerv daaram.", "grade": "best", "say": "Right." },
+            { "rom": "Salaam. Rezerv hastam.", "grade": "bad", "say": "Hastam is I am. You have a booking: daaram." },
+            { "rom": "Salaam. Rezerv daarin?", "grade": "bad", "say": "Daarin is you. About yourself: daaram." }
+          ],
+          "next": "h2"
+        },
+        { "id": "h2", "t": "host", "rom": "Chand shab?", "en": "How many nights?", "fa": "چند شب؟", "next": "t1" },
+        {
+          "id": "t1",
+          "t": "type",
+          "prompt": "Say three nights.",
+          "target": "Se shab.",
+          "accept": ["Se shab, lotfan", "Man se shab daaram"],
+          "en": "Three nights.",
+          "fa": "سه شب.",
+          "faAccept": ["سه شب، لطفا"],
+          "next": "h3"
+        },
+        { "id": "h3", "t": "host", "rom": "Otaagh-e tak-nafare yaa do-nafare?", "en": "A single or a double?", "fa": "اتاق تک نفره یا دو نفره؟", "next": "c2" },
+        {
+          "id": "c2",
+          "t": "choose",
+          "prompt": "Say a double, for two people.",
+          "options": [
+            { "rom": "Do-nafare, lotfan.", "grade": "best", "say": "Right." },
+            { "rom": "Tak-nafare, lotfan.", "grade": "bad", "say": "Tak is single. You need a double." },
+            { "rom": "Do-nafare, befarmaayin.", "grade": "bad", "say": "Befarmaayin is the receptionist's word." }
+          ],
+          "next": "h4"
+        },
+        { "id": "h4", "t": "host", "rom": "Khorooj saat davaazdah-e. Sobhaane ham daare.", "en": "Check-out is at twelve. Breakfast is included.", "fa": "خروج ساعت دوازده‌ست. صبحانه هم داره.", "next": "t2" },
+        {
+          "id": "t2",
+          "t": "type",
+          "prompt": "Ask where the lift is.",
+          "target": "Asansor kojaast?",
+          "accept": ["Bebakhshin, asansor kojaast?"],
+          "en": "Where is the lift?",
+          "fa": "آسانسور کجاست؟",
+          "faAccept": ["ببخشین، آسانسور کجاست؟"],
+          "next": "end"
+        },
+        { "id": "end", "t": "end", "text": "Booking, nights, room type and the lift. You're checked in." }
+      ]
+    },
+    {
+      "id": "rp-flight-delay",
+      "title": "A delayed flight",
+      "scene": "At the airport your flight is delayed.",
+      "level": "u45l1",
+      "nodes": [
+        { "id": "start", "t": "narr", "text": "At the airport, the board shows your flight delayed.", "next": "c1" },
+        {
+          "id": "c1",
+          "t": "choose",
+          "prompt": "Ask the staff about the flight.",
+          "options": [
+            { "rom": "Bebakhshin, parvaaz takhir daare?", "grade": "best", "say": "Right." },
+            { "rom": "Bebakhsh, parvaaz takhir daare?", "grade": "bad", "say": "Bebakhsh is informal with staff." },
+            { "rom": "Parvaaz laghv shod!", "grade": "bad", "say": "That says it was cancelled. You asked about a delay." }
+          ],
+          "next": "h1"
+        },
+        { "id": "h1", "t": "host", "rom": "Baleh, do saat takhir daare.", "en": "Yes, a two-hour delay.", "fa": "بله، دو ساعت تاخیر داره.", "next": "t1" },
+        {
+          "id": "t1",
+          "t": "type",
+          "prompt": "Ask what time the flight leaves now.",
+          "target": "Parvaaz saat chand-e?",
+          "accept": ["Alaan parvaaz saat chand-e?"],
+          "en": "What time is the flight?",
+          "fa": "پرواز ساعت چنده؟",
+          "faAccept": ["الان پرواز ساعت چنده؟"],
+          "next": "h2"
+        },
+        { "id": "h2", "t": "host", "rom": "Saat hasht. Geyt-e se.", "en": "Eight o'clock. Gate three.", "fa": "ساعت هشت. گیت سه.", "next": "c2" },
+        {
+          "id": "c2",
+          "t": "choose",
+          "prompt": "Thank them.",
+          "options": [
+            { "rom": "Mersi, kheli lotf daarin.", "grade": "best", "say": "Right." },
+            { "rom": "Ghaabel nadaare.", "grade": "bad", "say": "That answers thanks." },
+            { "rom": "Eshkaal nadaare.", "grade": "bad", "say": "That answers sorry." }
+          ],
+          "next": "end"
+        },
+        { "id": "end", "t": "end", "text": "A delay, a new time, a gate. Waiting is easier when you know." }
+      ]
+    }
+  ]
+}

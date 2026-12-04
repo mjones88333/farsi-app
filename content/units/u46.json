@@ -1,0 +1,225 @@
+{
+  "id": "u46",
+  "title": "Travel: places and goodbyes",
+  "blurb": "Cities and landscapes, what to wear, getting between cities, and the wishes you give and receive when someone sets off.",
+  "review": true,
+  "grammar": [
+    {
+      "id": "g-travel-wishes",
+      "title": "Wishes for a journey",
+      "body": "When someone leaves on a trip, the family says: *Safar bekheyr* (a good journey), *Salaamat bargardin* (come back safe), *Havaasetoon baashe* (take care), *Yaadetoon nare* (don't forget us).\n\nThe traveller answers *Be omid-e didaar* (hoping to see you again) and *Delam baraatoon tang mishe* (I'll miss you).\n\nA quiet *Khodaa negahdaar* is also common at the door."
+    },
+    {
+      "id": "g-clothes-note",
+      "title": "What to wear when visiting",
+      "body": "In Iran, public dress follows a code. Women wear a *roosari* (headscarf) and a *mantoo* (a loose long coat or tunic) outside and in many homes when guests are present. Men wear long trousers (*shalvaar*) and a shirt (*pirahan*) in the same settings, and rarely shorts.\n\nAt a family's home the rules relax inside, but follow what the family does and ask if unsure. A simple *Bayad roosari saram konam?* (should I wear a scarf?) is a polite question for a woman guest."
+    }
+  ],
+  "items": {
+    "kermaan": { "rom": "Kermaan", "en": "Kerman", "fa": "کرمان" },
+    "yazd": { "rom": "Yazd", "en": "Yazd", "fa": "یزد" },
+    "rasht": { "rom": "Rasht", "en": "Rasht", "fa": "رشت" },
+    "ghom": { "rom": "Ghom", "en": "Qom", "fa": "قم" },
+    "karaj": { "rom": "Karaj", "en": "Karaj", "fa": "کرج" },
+    "hamedaan": { "rom": "Hamedaan", "en": "Hamedan", "fa": "همدان" },
+    "ahvaaz": { "rom": "Ahvaaz", "en": "Ahvaz", "fa": "اهواز" },
+
+    "biyaabaan": { "rom": "biyaabaan", "en": "desert", "fa": "بیابان" },
+    "kavir": { "rom": "kavir", "en": "salt desert", "fa": "کویر" },
+    "jazire": { "rom": "jazire", "en": "island", "fa": "جزیره" },
+    "saahel": { "rom": "saahel", "en": "coast, shore", "fa": "ساحل" },
+    "ghole": { "rom": "ghole", "en": "peak, summit", "fa": "قله" },
+    "rood": { "rom": "rood", "en": "river", "fa": "رود" },
+    "daryaache": { "rom": "daryaache", "en": "lake", "fa": "دریاچه" },
+
+    "roosari": { "rom": "roosari", "en": "headscarf", "fa": "روسری" },
+    "mantoo": { "rom": "mantoo", "en": "long tunic or coat (women)", "fa": "مانتو" },
+    "pirahan": { "rom": "pirahan", "en": "shirt", "fa": "پیراهن" },
+    "shalvaar": { "rom": "shalvaar", "en": "trousers", "fa": "شلوار" },
+    "kot": { "rom": "kot", "en": "jacket", "fa": "کت" },
+    "paalto": { "rom": "paalto", "en": "overcoat", "fa": "پالتو" },
+    "jooraab": { "rom": "jooraab", "en": "socks", "fa": "جوراب" },
+
+    "beyne-shahri": { "rom": "beyne-shahri", "en": "between cities, intercity", "fa": "بین شهری", "faAccept": ["بینشهری", "بین‌شهری"] },
+    "sakoo": { "rom": "sakoo", "en": "platform", "fa": "سکو" },
+    "kupe": { "rom": "kupe", "en": "train compartment", "fa": "کوپه" },
+    "ranandegi": { "rom": "ranandegi", "en": "driving", "fa": "رانندگی" },
+    "jaade": { "rom": "jaade", "en": "road", "fa": "جاده" },
+    "bozorgraah": { "rom": "bozorgraah", "en": "motorway", "fa": "بزرگراه" },
+    "bandar": { "rom": "bandar", "en": "port", "fa": "بندر" },
+
+    "safar-bekheyr": { "rom": "safar bekheyr", "en": "bon voyage", "fa": "سفر بخیر" },
+    "salaamat-bargardin": { "rom": "salaamat bargardin", "en": "come back safe", "fa": "سلامت برگردین", "faAccept": ["سلامت برگردید"], "register": "polite" },
+    "be-omid-e-didaar": { "rom": "be omid-e didaar", "en": "hoping to see you again", "fa": "به امید دیدار" },
+    "yaadetoon-nare": { "rom": "yaadetoon nare", "en": "don't forget us", "fa": "یادتون نره", "faAccept": ["یادتان نرود"], "register": "polite" },
+    "havaasetoon-baashe": { "rom": "havaasetoon baashe", "en": "take care (be mindful)", "fa": "حواستون باشه", "faAccept": ["حواستان باشد"], "register": "polite" },
+    "delam-tang-mishe": { "rom": "delam baraatoon tang mishe", "en": "I'll miss you", "fa": "دلم براتون تنگ میشه", "faAccept": ["دلم برایتان تنگ می‌شود", "دلم براتون تنگ می‌شه"] },
+    "sar-be-salaamat": { "rom": "sar be salaamat", "en": "safe and sound", "fa": "سر به سلامت" }
+  },
+
+  "lessons": [
+    {
+      "id": "u46l1",
+      "title": "Seven cities",
+      "intro": "Cities families come from or visit.",
+      "teach": ["kermaan", "yazd", "rasht", "ghom", "karaj", "hamedaan", "ahvaaz"],
+      "sentences": [
+        { "id": "u46l1s1", "rom": "Kermaan door-e.", "en": "Kerman is far.", "fa": "کرمان دوره.", "faAccept": ["کرمان دور است"] },
+        { "id": "u46l1s2", "rom": "Yazd ghadimi-e.", "en": "Yazd is old.", "fa": "یزد قدیمیه.", "faAccept": ["یزد قدیمی است"] },
+        { "id": "u46l1s3", "rom": "Rasht baaraan miyaad.", "en": "It rains in Rasht.", "fa": "رشت بارون میاد.", "faAccept": ["رشت باران می‌آید"] },
+        { "id": "u46l1s4", "rom": "Ghom nazdik-e Tehraan-e.", "en": "Qom is near Tehran.", "fa": "قم نزدیک تهرانه.", "faAccept": ["قم نزدیک تهران است"] },
+        { "id": "u46l1s5", "rom": "Karaj shahr-e bozorg-e.", "en": "Karaj is a big city.", "fa": "کرج شهر بزرگه.", "faAccept": ["کرج شهر بزرگ است"] },
+        { "id": "u46l1s6", "rom": "Hamedaan sard-e.", "en": "Hamedan is cold.", "fa": "همدان سرده.", "faAccept": ["همدان سرد است"] },
+        { "id": "u46l1s7", "rom": "Ahvaaz garm-e.", "en": "Ahvaz is hot.", "fa": "اهواز گرمه.", "faAccept": ["اهواز گرم است"] }
+      ],
+      "contrasts": [{ "prompt": "Say \"Hamedan is cold\".", "right": "Hamedaan sard-e", "wrong": "Hamedaan garm-e", "why": "Sard is cold. Garm is hot." }]
+    },
+    {
+      "id": "u46l2",
+      "title": "Landscapes",
+      "intro": "Desert, coast, mountain, river and lake.",
+      "teach": ["biyaabaan", "kavir", "jazire", "saahel", "ghole", "rood", "daryaache"],
+      "sentences": [
+        { "id": "u46l2s1", "rom": "Biyaabaan khaali-e.", "en": "The desert is empty.", "fa": "بیابان خالیه.", "faAccept": ["بیابان خالی است"] },
+        { "id": "u46l2s2", "rom": "Kavir bozorg-e.", "en": "The salt desert is huge.", "fa": "کویر بزرگه.", "faAccept": ["کویر بزرگ است"] },
+        { "id": "u46l2s3", "rom": "Jazire ghashang-e.", "en": "The island is lovely.", "fa": "جزیره قشنگه.", "faAccept": ["جزیره قشنگ است"] },
+        { "id": "u46l2s4", "rom": "Saahel nazdik-e.", "en": "The coast is close.", "fa": "ساحل نزدیکه.", "faAccept": ["ساحل نزدیک است"] },
+        { "id": "u46l2s5", "rom": "Ghole boland-e.", "en": "The peak is high.", "fa": "قله بلنده.", "faAccept": ["قله بلند است"] },
+        { "id": "u46l2s6", "rom": "Rood sard-e.", "en": "The river is cold.", "fa": "رود سرده.", "faAccept": ["رود سرد است"] },
+        { "id": "u46l2s7", "rom": "Daryaache por-e.", "en": "The lake is full.", "fa": "دریاچه پره.", "faAccept": ["دریاچه پر است"] }
+      ],
+      "contrasts": [{ "prompt": "Say \"the peak is high\".", "right": "Ghole boland-e", "wrong": "Ghole kuchik-e", "why": "Boland is high. Kuchik is small." }]
+    },
+    {
+      "id": "u46l3",
+      "title": "Clothes",
+      "intro": "Everyday clothes, and what's expected when visiting.",
+      "teach": ["roosari", "mantoo", "pirahan", "shalvaar", "kot", "paalto", "jooraab"],
+      "sentences": [
+        { "id": "u46l3s1", "rom": "Roosari daaram.", "en": "I have a headscarf.", "fa": "روسری دارم." },
+        { "id": "u46l3s2", "rom": "Mantoo-ye shomaa ghashang-e.", "en": "Your coat is lovely.", "fa": "مانتوی شما قشنگه.", "faAccept": ["مانتوی شما قشنگ است"] },
+        { "id": "u46l3s3", "rom": "Pirahan mipoosham.", "en": "I'm putting on a shirt.", "fa": "پیراهن میپوشم.", "faAccept": ["پیراهن می‌پوشم"] },
+        { "id": "u46l3s4", "rom": "Shalvaar kojaast?", "en": "Where are the trousers?", "fa": "شلوار کجاست؟" },
+        { "id": "u46l3s5", "rom": "Kot gerun-e.", "en": "The jacket is expensive.", "fa": "کت گرونه.", "faAccept": ["کت گران است"] },
+        { "id": "u46l3s6", "rom": "Paalto garm-e.", "en": "The coat is warm.", "fa": "پالتو گرمه.", "faAccept": ["پالتو گرم است"] },
+        { "id": "u46l3s7", "rom": "Jooraab nadaaram.", "en": "I don't have socks.", "fa": "جوراب ندارم." }
+      ],
+      "contrasts": [{ "prompt": "Say \"I'm putting on a shirt\".", "right": "Pirahan mipoosham", "wrong": "Pirahan mikhoram", "why": "Mipoosham is I wear. Mikhoram is I eat." }]
+    },
+    {
+      "id": "u46l4",
+      "title": "Between cities",
+      "intro": "Trains, buses, roads and ports.",
+      "teach": ["beyne-shahri", "sakoo", "kupe", "ranandegi", "jaade", "bozorgraah", "bandar"],
+      "sentences": [
+        { "id": "u46l4s1", "rom": "Otobus-e beyne-shahri kojaast?", "en": "Where is the intercity bus?", "fa": "اتوبوس بین شهری کجاست؟", "faAccept": ["اتوبوس بین‌شهری کجاست؟"] },
+        { "id": "u46l4s2", "rom": "Sakoo-ye do.", "en": "Platform two.", "fa": "سکوی دو." },
+        { "id": "u46l4s3", "rom": "Kupe por-e.", "en": "The compartment is full.", "fa": "کوپه پره.", "faAccept": ["کوپه پر است"] },
+        { "id": "u46l4s4", "rom": "Ranandegi sakht-e.", "en": "The driving is hard.", "fa": "رانندگی سخته.", "faAccept": ["رانندگی سخت است"] },
+        { "id": "u46l4s5", "rom": "Jaade baste-s.", "en": "The road is closed.", "fa": "جاده بسته‌ست.", "faAccept": ["جاده بسته است"] },
+        { "id": "u46l4s6", "rom": "Bozorgraah khaali-e.", "en": "The motorway is empty.", "fa": "بزرگراه خالیه.", "faAccept": ["بزرگراه خالی است"] },
+        { "id": "u46l4s7", "rom": "Bandar door-e.", "en": "The port is far.", "fa": "بندر دوره.", "faAccept": ["بندر دور است"] }
+      ],
+      "contrasts": [{ "prompt": "Say \"the road is closed\".", "right": "Jaade baste-s", "wrong": "Jaade baaz-e", "why": "Baste is closed. Baaz is open." }]
+    },
+    {
+      "id": "u46l5",
+      "title": "Wishes for a journey",
+      "intro": "What a family says as you set off, and what you say back.",
+      "teach": ["safar-bekheyr", "salaamat-bargardin", "be-omid-e-didaar", "yaadetoon-nare", "havaasetoon-baashe", "delam-tang-mishe", "sar-be-salaamat"],
+      "sentences": [
+        { "id": "u46l5s1", "rom": "Safar bekheyr!", "en": "Have a good journey!", "fa": "سفر بخیر!" },
+        { "id": "u46l5s2", "rom": "Salaamat bargardin.", "en": "Come back safe.", "fa": "سلامت برگردین.", "faAccept": ["سلامت برگردید"] },
+        { "id": "u46l5s3", "rom": "Be omid-e didaar.", "en": "Hoping to see you again.", "fa": "به امید دیدار." },
+        { "id": "u46l5s4", "rom": "Yaadetoon nare.", "en": "Don't forget us.", "fa": "یادتون نره.", "faAccept": ["یادتان نرود"] },
+        { "id": "u46l5s5", "rom": "Havaasetoon baashe.", "en": "Take care.", "fa": "حواستون باشه.", "faAccept": ["حواستان باشد"] },
+        { "id": "u46l5s6", "rom": "Delam baraatoon tang mishe.", "en": "I'll miss you.", "fa": "دلم براتون تنگ میشه.", "faAccept": ["دلم برایتان تنگ می‌شود"] },
+        { "id": "u46l5s7", "rom": "Sar be salaamat.", "en": "Safe and sound.", "fa": "سر به سلامت." }
+      ],
+      "contrasts": [{ "prompt": "Wish someone a good journey.", "right": "Safar bekheyr", "wrong": "Shab bekheyr", "why": "Safar is journey. Shab is night." }]
+    }
+  ],
+
+  "dialogues": [
+    {
+      "id": "rp-seeing-off",
+      "title": "Setting off",
+      "scene": "The family sees you off at the door.",
+      "level": "u46l5",
+      "nodes": [
+        { "id": "start", "t": "narr", "text": "Your bags are in the car. The family has come to the door to see you off.", "next": "h1" },
+        { "id": "h1", "t": "host", "rom": "Safar bekheyr! Salaamat bargardin.", "en": "Have a good journey! Come back safe.", "fa": "سفر بخیر! سلامت برگردین.", "next": "c1" },
+        {
+          "id": "c1",
+          "t": "choose",
+          "prompt": "Answer warmly.",
+          "options": [
+            { "rom": "Mersi. Delam baraatoon tang mishe.", "grade": "best", "say": "Right. I'll miss you." },
+            { "rom": "Mersi. Shab bekheyr.", "grade": "bad", "say": "Shab bekheyr is good night." },
+            { "rom": "Mersi. Delam baraam tang mishe.", "grade": "bad", "say": "That says I'll miss me. Use baraatoon." }
+          ],
+          "next": "h2"
+        },
+        { "id": "h2", "t": "host", "rom": "Havaasetoon baashe. Yaadetoon nare.", "en": "Take care. Don't forget us.", "fa": "حواستون باشه. یادتون نره.", "next": "t1" },
+        {
+          "id": "t1",
+          "t": "type",
+          "prompt": "Say you won't forget, and you hope to see them soon.",
+          "target": "Yaadam nemire. Be omid-e didaar.",
+          "accept": ["Yaadam nemiad", "Faraamoosh nemikonam. Be omid-e didaar"],
+          "en": "I won't forget. Hoping to see you again.",
+          "fa": "یادم نمیره. به امید دیدار.",
+          "faAccept": ["فراموش نمیکنم. به امید دیدار", "یادم نمی‌ره. به امید دیدار"],
+          "next": "end"
+        },
+        { "id": "end", "t": "end", "text": "You said goodbye the way it is meant to be said." }
+      ]
+    },
+    {
+      "id": "rp-intercity",
+      "title": "Getting a ticket out of town",
+      "scene": "You buy a ticket at the bus terminal.",
+      "level": "u46l4",
+      "nodes": [
+        { "id": "start", "t": "narr", "text": "At the terminal, you step up to the ticket window.", "next": "h1" },
+        { "id": "h1", "t": "host", "rom": "Salaam. Befarmaayin.", "en": "Hello. Yes?", "fa": "سلام. بفرمایین.", "next": "c1" },
+        {
+          "id": "c1",
+          "t": "choose",
+          "prompt": "Ask for a return ticket to Yazd.",
+          "options": [
+            { "rom": "Bilit-e dotarafe baraaye Yazd, lotfan.", "grade": "best", "say": "Right." },
+            { "rom": "Bilit-e yektarafe baraaye Yazd, lotfan.", "grade": "bad", "say": "Yektarafe is one-way." },
+            { "rom": "Bilit-e dotarafe, befarmaayin.", "grade": "bad", "say": "Befarmaayin is the seller's word." }
+          ],
+          "next": "h2"
+        },
+        { "id": "h2", "t": "host", "rom": "Harekat saat haft. Sakoo-ye do.", "en": "Departure at seven. Platform two.", "fa": "حرکت ساعت هفت. سکوی دو.", "next": "t1" },
+        {
+          "id": "t1",
+          "t": "type",
+          "prompt": "Ask how far it is to Yazd.",
+          "target": "Mosaafat-e Yazd chand kilometr-e?",
+          "accept": ["Yazd chand kilometr-e?", "Mosaafat chand-e?"],
+          "en": "How many kilometres is it to Yazd?",
+          "fa": "مسافت یزد چند کیلومتره؟",
+          "faAccept": ["یزد چند کیلومتره؟", "مسافت چنده؟"],
+          "next": "h3"
+        },
+        { "id": "h3", "t": "host", "rom": "Sisad kilometr.", "en": "Three hundred kilometres.", "fa": "سیصد کیلومتر.", "next": "c2" },
+        {
+          "id": "c2",
+          "t": "choose",
+          "prompt": "Thank him.",
+          "options": [
+            { "rom": "Mersi, kheli lotf daarin.", "grade": "best", "say": "Right." },
+            { "rom": "Eshkaal nadaare.", "grade": "bad", "say": "That answers sorry." },
+            { "rom": "Safar bekheyr.", "grade": "bad", "say": "He's the one staying behind; you're the traveller." }
+          ],
+          "next": "end"
+        },
+        { "id": "end", "t": "end", "text": "Ticket, platform and distance. You're on your way." }
+      ]
+    }
+  ]
+}
