@@ -1,0 +1,237 @@
+{
+  "id": "u54",
+  "title": "The neighbourhood and its services",
+  "blurb": "The post office, official offices and papers, local shops and opening hours, a garden, and the manners of living near other people.",
+  "review": true,
+  "grammar": [
+    {
+      "id": "g-official-papers",
+      "title": "Official papers",
+      "body": "In Iran your identity papers are the *shenaasnaame* (a booklet) and the *kart-e melli* (national card). A foreigner uses a *gozarnaame* (passport). A *madrak* is any document.\n\nAt an office, start with *Salaam, mishe komak konin?* and name the document: *Madrak daaram.* The clerk will say *Befarmaayin, benshinin* and tell you the *nobat* (turn).\n\nOffices open in the morning and often close in the early afternoon. Ask *Saat-e baaz chande?*"
+    },
+    {
+      "id": "g-neighbour-manners",
+      "title": "Manners between neighbours",
+      "body": "Greet neighbours every time you meet. Ask after the family. Offer *Ye chaayi?* at the door.\n\nIf noise bothers you, start kindly: *Bebakhshin, mozaahem misham. Sar-o-sedaa kheli ziyaad-e.* Never start with *shekaayat*.\n\n*Aadaab* is manners and *raftaar* is behaviour. *Mehrabaani* is kindness, the quality neighbours most admire."
+    }
+  ],
+  "items": {
+    "post": { "rom": "post", "en": "post, mail", "fa": "پست" },
+    "naame": { "rom": "naame", "en": "letter", "fa": "نامه" },
+    "sandooghe-post": { "rom": "sandooghe-post", "en": "postbox", "fa": "صندوق پست", "faAccept": ["صندوق‌پست"] },
+    "tambr": { "rom": "tambr", "en": "stamp", "fa": "تمبر" },
+    "gerande": { "rom": "gerande", "en": "recipient", "fa": "گیرنده" },
+    "ferestande": { "rom": "ferestande", "en": "sender", "fa": "فرستنده" },
+    "peyk": { "rom": "peyk", "en": "courier, messenger", "fa": "پیک" },
+
+    "shahrdaari": { "rom": "shahrdaari", "en": "municipality", "fa": "شهرداری" },
+    "kalaantari": { "rom": "kalaantari", "en": "police station", "fa": "کلانتری" },
+    "sabt-e-ahvaal": { "rom": "sabt-e ahvaal", "en": "civil registry", "fa": "ثبت احوال" },
+    "madrak": { "rom": "madrak", "en": "document, qualification", "fa": "مدرک" },
+    "shenaasnaame": { "rom": "shenaasnaame", "en": "identity booklet", "fa": "شناسنامه" },
+    "kart-e-melli": { "rom": "kart-e melli", "en": "national ID card", "fa": "کارت ملی" },
+    "gozarnaame": { "rom": "gozarnaame", "en": "passport (formal)", "fa": "گذرنامه" },
+
+    "pasaazh": { "rom": "pasaazh", "en": "shopping arcade", "fa": "پاساژ" },
+    "bonbast": { "rom": "bonbast", "en": "dead end", "fa": "بن بست", "faAccept": ["بن‌بست", "بنبست"] },
+    "dokkaan": { "rom": "dokkaan", "en": "small shop", "fa": "دکان" },
+    "kasabe": { "rom": "kasabe", "en": "shopkeepers (collectively)", "fa": "کسبه" },
+    "shabaane": { "rom": "shabaane", "en": "all-night", "fa": "شبانه" },
+    "saat-e-baaz": { "rom": "saat-e baaz", "en": "opening hours", "fa": "ساعت باز" },
+    "saat-e-baste": { "rom": "saat-e baste", "en": "closing time", "fa": "ساعت بسته" },
+
+    "baaghche": { "rom": "baaghche", "en": "small garden", "fa": "باغچه" },
+    "derakht": { "rom": "derakht", "en": "tree", "fa": "درخت" },
+    "barg": { "rom": "barg", "en": "leaf", "fa": "برگ" },
+    "chaman": { "rom": "chaman", "en": "lawn", "fa": "چمن" },
+    "goldaan": { "rom": "goldaan", "en": "vase, flowerpot", "fa": "گلدان" },
+    "aabyaari": { "rom": "aabyaari", "en": "watering", "fa": "آبیاری" },
+    "kood": { "rom": "kood", "en": "fertiliser", "fa": "کود" },
+
+    "mohit": { "rom": "mohit", "en": "surroundings, environment", "fa": "محیط" },
+    "aaloodegi": { "rom": "aaloodegi", "en": "pollution", "fa": "آلودگی" },
+    "ghaanoon": { "rom": "ghaanoon", "en": "law", "fa": "قانون" },
+    "mamoor": { "rom": "mamoor", "en": "officer, official", "fa": "مامور" },
+    "aadaab": { "rom": "aadaab", "en": "manners, etiquette", "fa": "آداب" },
+    "raftaar": { "rom": "raftaar", "en": "behaviour", "fa": "رفتار" },
+    "mehrabaani": { "rom": "mehrabaani", "en": "kindness", "fa": "مهربانی" }
+  },
+
+  "lessons": [
+    {
+      "id": "u54l1",
+      "title": "At the post office",
+      "intro": "Letters, stamps, senders and couriers.",
+      "teach": ["post", "naame", "sandooghe-post", "tambr", "gerande", "ferestande", "peyk"],
+      "sentences": [
+        { "id": "u54l1s1", "rom": "Post kojaast?", "en": "Where is the post office?", "fa": "پست کجاست؟" },
+        { "id": "u54l1s2", "rom": "Naame daaram.", "en": "I have a letter.", "fa": "نامه دارم." },
+        { "id": "u54l1s3", "rom": "Sandooghe-post por-e.", "en": "The postbox is full.", "fa": "صندوق پست پره.", "faAccept": ["صندوق پست پر است"] },
+        { "id": "u54l1s4", "rom": "Tambr mikhaam.", "en": "I'd like a stamp.", "fa": "تمبر میخوام.", "faAccept": ["تمبر می‌خوام"] },
+        { "id": "u54l1s5", "rom": "Gerande kie?", "en": "Who is the recipient?", "fa": "گیرنده کیه؟", "faAccept": ["گیرنده کیست؟"] },
+        { "id": "u54l1s6", "rom": "Ferestande man hastam.", "en": "I am the sender.", "fa": "فرستنده من هستم." },
+        { "id": "u54l1s7", "rom": "Peyk umad.", "en": "The courier came.", "fa": "پیک اومد.", "faAccept": ["پیک آمد"] }
+      ],
+      "contrasts": [{ "prompt": "Say \"I am the sender\".", "right": "Ferestande man hastam", "wrong": "Gerande man hastam", "why": "Ferestande sends. Gerande receives." }]
+    },
+    {
+      "id": "u54l2",
+      "title": "Official offices and papers",
+      "intro": "Municipality, police station, registry and the documents you carry.",
+      "teach": ["shahrdaari", "kalaantari", "sabt-e-ahvaal", "madrak", "shenaasnaame", "kart-e-melli", "gozarnaame"],
+      "sentences": [
+        { "id": "u54l2s1", "rom": "Shahrdaari kojaast?", "en": "Where is the municipality?", "fa": "شهرداری کجاست؟" },
+        { "id": "u54l2s2", "rom": "Kalaantari door-e.", "en": "The police station is far.", "fa": "کلانتری دوره.", "faAccept": ["کلانتری دور است"] },
+        { "id": "u54l2s3", "rom": "Sabt-e ahvaal baste-s.", "en": "The registry is closed.", "fa": "ثبت احوال بسته‌ست.", "faAccept": ["ثبت احوال بسته است"] },
+        { "id": "u54l2s4", "rom": "Madrak daarin?", "en": "Do you have the document?", "fa": "مدرک دارین؟", "faAccept": ["مدرک دارید؟"] },
+        { "id": "u54l2s5", "rom": "Shenaasnaame-ye man gom shode.", "en": "My ID booklet is lost.", "fa": "شناسنامه ی من گم شده.", "faAccept": ["شناسنامه‌ی من گم شده"] },
+        { "id": "u54l2s6", "rom": "Kart-e melli daaram.", "en": "I have a national card.", "fa": "کارت ملی دارم." },
+        { "id": "u54l2s7", "rom": "Gozarnaame-ye man ineja-st.", "en": "My passport is here.", "fa": "گذرنامه ی من اینجاست.", "faAccept": ["گذرنامه‌ی من اینجا است"] }
+      ],
+      "contrasts": [{ "prompt": "Say \"the registry is closed\".", "right": "Sabt-e ahvaal baste-s", "wrong": "Sabt-e ahvaal baaz-e", "why": "Baste is closed. Baaz is open." }]
+    },
+    {
+      "id": "u54l3",
+      "title": "Shops and hours",
+      "intro": "Arcades, dead ends, small shops, all-night hours.",
+      "teach": ["pasaazh", "bonbast", "dokkaan", "kasabe", "shabaane", "saat-e-baaz", "saat-e-baste"],
+      "sentences": [
+        { "id": "u54l3s1", "rom": "Pasaazh nazdik-e.", "en": "The arcade is close.", "fa": "پاساژ نزدیکه.", "faAccept": ["پاساژ نزدیک است"] },
+        { "id": "u54l3s2", "rom": "Kooche bonbast-e.", "en": "The alley is a dead end.", "fa": "کوچه بن بسته.", "faAccept": ["کوچه بن‌بست است"] },
+        { "id": "u54l3s3", "rom": "Dokkaan baaz-e.", "en": "The shop is open.", "fa": "دکان بازه.", "faAccept": ["دکان باز است"] },
+        { "id": "u54l3s4", "rom": "Kasabe mehrabun-an.", "en": "The shopkeepers are kind.", "fa": "کسبه مهربونن.", "faAccept": ["کسبه مهربان هستند"] },
+        { "id": "u54l3s5", "rom": "Daaroo-khaane-ye shabaane kojaast?", "en": "Where is the all-night pharmacy?", "fa": "داروخونه ی شبانه کجاست؟", "faAccept": ["داروخانه‌ی شبانه کجاست؟"] },
+        { "id": "u54l3s6", "rom": "Saat-e baaz chande?", "en": "What are the opening hours?", "fa": "ساعت باز چنده؟", "faAccept": ["ساعت باز چند است؟"] },
+        { "id": "u54l3s7", "rom": "Saat-e baste haft-e.", "en": "Closing time is seven.", "fa": "ساعت بسته هفته.", "faAccept": ["ساعت بسته هفت است"] }
+      ],
+      "contrasts": [{ "prompt": "Ask the opening hours.", "right": "Saat-e baaz chande?", "wrong": "Saat-e baste chande?", "why": "Baaz is open. Baste is closed." }]
+    },
+    {
+      "id": "u54l4",
+      "title": "A garden",
+      "intro": "Trees, leaves, lawn, flowerpots, watering.",
+      "teach": ["baaghche", "derakht", "barg", "chaman", "goldaan", "aabyaari", "kood"],
+      "sentences": [
+        { "id": "u54l4s1", "rom": "Baaghche-ye man kuchik-e.", "en": "My garden is small.", "fa": "باغچه ی من کوچیکه.", "faAccept": ["باغچه‌ی من کوچک است"] },
+        { "id": "u54l4s2", "rom": "Derakht boland-e.", "en": "The tree is tall.", "fa": "درخت بلنده.", "faAccept": ["درخت بلند است"] },
+        { "id": "u54l4s3", "rom": "Barg-haa sabz-an.", "en": "The leaves are green.", "fa": "برگ ها سبزن.", "faAccept": ["برگ‌ها سبزند"] },
+        { "id": "u54l4s4", "rom": "Chaman tamiz-e.", "en": "The lawn is neat.", "fa": "چمن تمیزه.", "faAccept": ["چمن تمیز است"] },
+        { "id": "u54l4s5", "rom": "Goldaan kojaast?", "en": "Where is the flowerpot?", "fa": "گلدان کجاست؟" },
+        { "id": "u54l4s6", "rom": "Aabyaari mikonam.", "en": "I'm watering.", "fa": "آبیاری میکنم.", "faAccept": ["آبیاری می‌کنم"] },
+        { "id": "u54l4s7", "rom": "Kood mikhaam.", "en": "I need fertiliser.", "fa": "کود میخوام.", "faAccept": ["کود می‌خوام"] }
+      ],
+      "contrasts": [{ "prompt": "Say \"I'm watering\".", "right": "Aabyaari mikonam", "wrong": "Aabyaari mikhoram", "why": "You do the watering: mikonam." }]
+    },
+    {
+      "id": "u54l5",
+      "title": "Manners and the environment",
+      "intro": "Pollution, law, officers, etiquette and kindness.",
+      "teach": ["mohit", "aaloodegi", "ghaanoon", "mamoor", "aadaab", "raftaar", "mehrabaani"],
+      "sentences": [
+        { "id": "u54l5s1", "rom": "Mohit tamiz-e.", "en": "The surroundings are clean.", "fa": "محیط تمیزه.", "faAccept": ["محیط تمیز است"] },
+        { "id": "u54l5s2", "rom": "Aaloodegi ziyaad-e.", "en": "The pollution is high.", "fa": "آلودگی زیاده.", "faAccept": ["آلودگی زیاد است"] },
+        { "id": "u54l5s3", "rom": "Ghaanoon ghaanoon-e.", "en": "The law is the law.", "fa": "قانون قانونه.", "faAccept": ["قانون قانون است"] },
+        { "id": "u54l5s4", "rom": "Mamoor umad.", "en": "The officer came.", "fa": "مامور اومد.", "faAccept": ["مامور آمد"] },
+        { "id": "u54l5s5", "rom": "Aadaab daaran.", "en": "They have manners.", "fa": "آداب دارن.", "faAccept": ["آداب دارند"] },
+        { "id": "u54l5s6", "rom": "Raftaar-e khoobi daare.", "en": "He behaves well. / She behaves well.", "fa": "رفتار خوبی داره.", "faAccept": ["رفتار خوبی دارد"] },
+        { "id": "u54l5s7", "rom": "Mehrabaani-ye shomaa kheli ziyaad-e.", "en": "Your kindness is great.", "fa": "مهربانی شما خیلی زیاده.", "faAccept": ["مهربانی شما خیلی زیاد است"] }
+      ],
+      "contrasts": [{ "prompt": "Say \"the pollution is high\".", "right": "Aaloodegi ziyaad-e", "wrong": "Aaloodegi kam-e", "why": "Ziyaad is a lot. Kam is little." }]
+    }
+  ],
+
+  "dialogues": [
+    {
+      "id": "rp-post-parcel",
+      "title": "Sending a parcel",
+      "scene": "At the post office you send a parcel.",
+      "level": "u54l1",
+      "nodes": [
+        { "id": "start", "t": "narr", "text": "At the post office, you place a parcel on the counter.", "next": "h1" },
+        { "id": "h1", "t": "host", "rom": "Salaam. Befarmaayin. Baraaye kojaast?", "en": "Hello. Please. Where is it for?", "fa": "سلام. بفرمایین. برای کجاست؟", "next": "c1" },
+        {
+          "id": "c1",
+          "t": "choose",
+          "prompt": "Say it's for Mashhad.",
+          "options": [
+            { "rom": "Baraaye Mashhad, lotfan.", "grade": "best", "say": "Right." },
+            { "rom": "Baraaye Mashhad, befarmaayin.", "grade": "bad", "say": "Befarmaayin is the clerk's word." },
+            { "rom": "Az Mashhad, lotfan.", "grade": "bad", "say": "Az is from. You're sending it to Mashhad." }
+          ],
+          "next": "h2"
+        },
+        { "id": "h2", "t": "host", "rom": "Gerande kie? Adres daarin?", "en": "Who is the recipient? Do you have the address?", "fa": "گیرنده کیه؟ آدرس دارین؟", "next": "t1" },
+        {
+          "id": "t1",
+          "t": "type",
+          "prompt": "Say yes, the recipient is your mother-in-law.",
+          "target": "Baleh, gerande maadar-zan-e man-e.",
+          "accept": ["Gerande maadar-zanam-e", "Baleh, adres daaram, gerande maadar-zan-e man"],
+          "en": "Yes, the recipient is my mother-in-law.",
+          "fa": "بله، گیرنده مادرزن منه.",
+          "faAccept": ["گیرنده مادرزنمه", "بله، گیرنده مادرزن من است"],
+          "next": "h3"
+        },
+        { "id": "h3", "t": "host", "rom": "Baashe. Sandooghe-post yaa peyk?", "en": "All right. By post or by courier?", "fa": "باشه. صندوق پست یا پیک؟", "next": "c2" },
+        {
+          "id": "c2",
+          "t": "choose",
+          "prompt": "Say courier, it's faster.",
+          "options": [
+            { "rom": "Peyk, lotfan. Sari-tar-e.", "grade": "best", "say": "Right." },
+            { "rom": "Peyk, lotfan. Aahesteh-tar-e.", "grade": "bad", "say": "Aahesteh is slow. You said it's faster." },
+            { "rom": "Peyk, lotfan. Gerun-e.", "grade": "ok", "say": "Possibly true, but it's not your reason." }
+          ],
+          "next": "end"
+        },
+        { "id": "end", "t": "end", "text": "A parcel to the family, sent by courier." }
+      ]
+    },
+    {
+      "id": "rp-noisy-neighbour",
+      "title": "A noisy neighbour",
+      "scene": "The neighbour upstairs is playing loud music.",
+      "level": "u54l5",
+      "nodes": [
+        { "id": "start", "t": "narr", "text": "It's late. Music is thumping through the ceiling. You knock on the neighbour's door.", "next": "h1" },
+        { "id": "h1", "t": "host", "rom": "Salaam! Befarmaayin!", "en": "Hello! Please!", "fa": "سلام! بفرمایین!", "next": "c1" },
+        {
+          "id": "c1",
+          "t": "choose",
+          "prompt": "Start gently.",
+          "options": [
+            { "rom": "Salaam. Bebakhshin, mozaahem misham.", "grade": "best", "say": "Right. Sorry to disturb you." },
+            { "rom": "Shekaayat daaram!", "grade": "bad", "say": "That opens with a complaint. Start with an apology." },
+            { "rom": "Sar-o-sedaa-ro ghat konin!", "grade": "bad", "say": "That's an order. Too blunt." }
+          ],
+          "next": "h2"
+        },
+        { "id": "h2", "t": "host", "rom": "Chi shode? Moshkel daarin?", "en": "What's happened? Is there a problem?", "fa": "چی شده؟ مشکل دارین؟", "next": "t1" },
+        {
+          "id": "t1",
+          "t": "type",
+          "prompt": "Say the noise is a lot, and the child is asleep.",
+          "target": "Sar-o-sedaa ziyaad-e. Kodak khaabide-s.",
+          "accept": ["Sar-o-sedaa kheli ziyaad-e, kodak khaabide-s"],
+          "en": "There's a lot of noise. The child is asleep.",
+          "fa": "سر و صدا زیاده. کودک خوابیده‌ست.",
+          "faAccept": ["سروصدا زیاده، کودک خوابیده است"],
+          "next": "h3"
+        },
+        { "id": "h3", "t": "host", "rom": "Aah, bebakhshin! Aarum-tar mikonam.", "en": "Oh, sorry! I'll turn it down.", "fa": "آه، ببخشین! آروم تر میکنم.", "next": "c2" },
+        {
+          "id": "c2",
+          "t": "choose",
+          "prompt": "Thank him.",
+          "options": [
+            { "rom": "Mersi, kheli lotf daarin.", "grade": "best", "say": "Right." },
+            { "rom": "Ghaabel nadaare.", "grade": "bad", "say": "That answers thanks." },
+            { "rom": "Eshkaal nadaare.", "grade": "ok", "say": "That answers sorry, which he gave." }
+          ],
+          "next": "end"
+        },
+        { "id": "end", "t": "end", "text": "You complained without a quarrel. The street stays friendly." }
+      ]
+    }
+  ]
+}

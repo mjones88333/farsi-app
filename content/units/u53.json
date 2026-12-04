@@ -1,0 +1,236 @@
+{
+  "id": "u53",
+  "title": "Homes and renting",
+  "blurb": "Flats and houses, rooms and furniture, repairs, and life with neighbours in a building.",
+  "review": true,
+  "grammar": [
+    {
+      "id": "g-renting",
+      "title": "Renting a place",
+      "body": "A flat is an *aapaartemaan*. The owner is the *maalek* and the tenant is the *mostajer*. *Ejaare* is rent.\n\nTo ask about a flat: *Aapaartemaan-e shomaa chand otaaghe-s?* (How many rooms is your flat?), *Tabagheye chand-e?* (Which floor is it?), *Ejaare-ash chande?* (How much is the rent?).\n\nIn Iran rent often comes with a big deposit (*rahn*), so ask about both."
+    },
+    {
+      "id": "g-repairs",
+      "title": "Reporting a repair",
+      "body": "Name the thing and what it does: *Looleh nashti daare* (the pipe leaks), *Cheraagh kaar nemikone* (the light doesn't work). Ask for help with *Mishe bebinin?* (could you take a look?).\n\nA *barghkaar* is an electrician and a *looleh-keshi* is plumbing. A painter is a *naghaash*.\n\nTo the landlord: *Bebakhshin, ye moshkel daaram.* Start with the apology, as always."
+    }
+  ],
+  "items": {
+    "aapaartemaan": { "rom": "aapaartemaan", "en": "flat, apartment", "fa": "آپارتمان" },
+    "vilaa": { "rom": "vilaa", "en": "villa, a house with a garden", "fa": "ویلا" },
+    "tabaghe": { "rom": "tabaghe", "en": "floor, storey", "fa": "طبقه" },
+    "saakhtemaan": { "rom": "saakhtemaan", "en": "building", "fa": "ساختمان" },
+    "vaahed": { "rom": "vaahed", "en": "unit (a flat in a block)", "fa": "واحد" },
+    "maalek": { "rom": "maalek", "en": "owner, landlord", "fa": "مالک" },
+    "mostajer": { "rom": "mostajer", "en": "tenant", "fa": "مستاجر" },
+
+    "anbaari": { "rom": "anbaari", "en": "storeroom", "fa": "انباری" },
+    "ayvaan": { "rom": "ayvaan", "en": "veranda", "fa": "ایوان" },
+    "taras": { "rom": "taras", "en": "terrace", "fa": "تراس" },
+    "baam": { "rom": "baam", "en": "roof", "fa": "بام" },
+    "zirzamin": { "rom": "zirzamin", "en": "basement", "fa": "زیرزمین" },
+    "raahroo": { "rom": "raahroo", "en": "corridor", "fa": "راهرو" },
+    "ghafase": { "rom": "ghafase", "en": "shelf", "fa": "قفسه" },
+
+    "takht": { "rom": "takht", "en": "bed", "fa": "تخت" },
+    "komod": { "rom": "komod", "en": "chest of drawers", "fa": "کمد" },
+    "ghaaleeche": { "rom": "ghaaleeche", "en": "small rug", "fa": "قالیچه" },
+    "pardeh": { "rom": "pardeh", "en": "curtain", "fa": "پرده" },
+    "laamp": { "rom": "laamp", "en": "light bulb, lamp", "fa": "لامپ" },
+    "baalesh": { "rom": "baalesh", "en": "pillow", "fa": "بالش" },
+    "pato": { "rom": "pato", "en": "blanket", "fa": "پتو" },
+
+    "loolekeshi": { "rom": "loolekeshi", "en": "plumbing", "fa": "لوله کشی", "faAccept": ["لوله‌کشی", "لولهکشی"] },
+    "barghkaar": { "rom": "barghkaar", "en": "electrician", "fa": "برقکار", "faAccept": ["برق کار"] },
+    "naghaash": { "rom": "naghaash", "en": "painter (of walls)", "fa": "نقاش" },
+    "nashti": { "rom": "nashti", "en": "a leak", "fa": "نشتی" },
+    "rang": { "rom": "rang", "en": "paint, colour", "fa": "رنگ" },
+    "chasb": { "rom": "chasb", "en": "glue", "fa": "چسب" },
+    "pichgooshti": { "rom": "pichgooshti", "en": "screwdriver", "fa": "پیچ گوشتی", "faAccept": ["پیچ‌گوشتی", "پیچگوشتی"] },
+
+    "mojtama": { "rom": "mojtama", "en": "complex, estate", "fa": "مجتمع" },
+    "sar-o-sedaa": { "rom": "sar-o-sedaa", "en": "noise", "fa": "سر و صدا", "faAccept": ["سروصدا"] },
+    "zobaale": { "rom": "zobaale", "en": "rubbish", "fa": "زباله" },
+    "dar-e-vorudi": { "rom": "dar-e vorudi", "en": "entrance door", "fa": "در ورودی" },
+    "zang-e-dar": { "rom": "zang-e dar", "en": "doorbell", "fa": "زنگ در" },
+    "hamsaayegi": { "rom": "hamsaayegi", "en": "being neighbours, neighbourliness", "fa": "همسایگی" },
+    "bavaab": { "rom": "bavaab", "en": "building caretaker", "fa": "بواب" }
+  },
+
+  "lessons": [
+    {
+      "id": "u53l1",
+      "title": "Flats and who owns them",
+      "intro": "Types of home, floors, and the roles of owner and tenant.",
+      "teach": ["aapaartemaan", "vilaa", "tabaghe", "saakhtemaan", "vaahed", "maalek", "mostajer"],
+      "sentences": [
+        { "id": "u53l1s1", "rom": "Aapaartemaan nazdik-e.", "en": "The flat is close.", "fa": "آپارتمان نزدیکه.", "faAccept": ["آپارتمان نزدیک است"] },
+        { "id": "u53l1s2", "rom": "Vilaa baagh daare.", "en": "The villa has a garden.", "fa": "ویلا باغ داره.", "faAccept": ["ویلا باغ دارد"] },
+        { "id": "u53l1s3", "rom": "Tabaghe-ye chand-e?", "en": "Which floor is it?", "fa": "طبقه ی چنده؟", "faAccept": ["طبقه‌ی چنده؟"] },
+        { "id": "u53l1s4", "rom": "Saakhtemaan jadid-e.", "en": "The building is new.", "fa": "ساختمان جدیده.", "faAccept": ["ساختمان جدید است"] },
+        { "id": "u53l1s5", "rom": "Vaahed-e man baalaa-st.", "en": "My flat is upstairs.", "fa": "واحد من بالاست.", "faAccept": ["واحد من بالا است"] },
+        { "id": "u53l1s6", "rom": "Maalek kojaast?", "en": "Where is the landlord?", "fa": "مالک کجاست؟" },
+        { "id": "u53l1s7", "rom": "Man mostajer hastam.", "en": "I'm the tenant.", "fa": "من مستاجر هستم.", "faAccept": ["من مستاجرم"] }
+      ],
+      "contrasts": [{ "prompt": "Say \"I'm the tenant\".", "right": "Man mostajer hastam", "wrong": "Man mostajer daaram", "why": "A role takes hastam." }]
+    },
+    {
+      "id": "u53l2",
+      "title": "Parts of the home",
+      "intro": "Storeroom, veranda, terrace, roof, basement, corridor and shelves.",
+      "teach": ["anbaari", "ayvaan", "taras", "baam", "zirzamin", "raahroo", "ghafase"],
+      "sentences": [
+        { "id": "u53l2s1", "rom": "Anbaari por-e.", "en": "The storeroom is full.", "fa": "انباری پره.", "faAccept": ["انباری پر است"] },
+        { "id": "u53l2s2", "rom": "Ayvaan ghashang-e.", "en": "The veranda is lovely.", "fa": "ایوان قشنگه.", "faAccept": ["ایوان قشنگ است"] },
+        { "id": "u53l2s3", "rom": "Taras vasi-e.", "en": "The terrace is spacious.", "fa": "تراس وسیعه.", "faAccept": ["تراس وسیع است"] },
+        { "id": "u53l2s4", "rom": "Baam-e khoone.", "en": "The roof of the house.", "fa": "بام خونه.", "faAccept": ["بام خانه"] },
+        { "id": "u53l2s5", "rom": "Zirzamin sard-e.", "en": "The basement is cold.", "fa": "زیرزمین سرده.", "faAccept": ["زیرزمین سرد است"] },
+        { "id": "u53l2s6", "rom": "Raahroo tarik-e.", "en": "The corridor is dark.", "fa": "راهرو تاریکه.", "faAccept": ["راهرو تاریک است"] },
+        { "id": "u53l2s7", "rom": "Ghafase khaali-e.", "en": "The shelf is empty.", "fa": "قفسه خالیه.", "faAccept": ["قفسه خالی است"] }
+      ],
+      "contrasts": [{ "prompt": "Say \"the basement is cold\".", "right": "Zirzamin sard-e", "wrong": "Zirzamin garm-e", "why": "Sard is cold. Garm is hot." }]
+    },
+    {
+      "id": "u53l3",
+      "title": "Furniture and bedding",
+      "intro": "Bed, drawers, rug, curtains, bulb, pillow and blanket.",
+      "teach": ["takht", "komod", "ghaaleeche", "pardeh", "laamp", "baalesh", "pato"],
+      "sentences": [
+        { "id": "u53l3s1", "rom": "Takht raahat-e.", "en": "The bed is comfortable.", "fa": "تخت راحته.", "faAccept": ["تخت راحت است"] },
+        { "id": "u53l3s2", "rom": "Komod por-e.", "en": "The drawers are full.", "fa": "کمد پره.", "faAccept": ["کمد پر است"] },
+        { "id": "u53l3s3", "rom": "Ghaaleeche ghashang-e.", "en": "The rug is lovely.", "fa": "قالیچه قشنگه.", "faAccept": ["قالیچه قشنگ است"] },
+        { "id": "u53l3s4", "rom": "Pardeh-ro bebandin.", "en": "Please close the curtains.", "fa": "پرده رو ببندین.", "faAccept": ["پرده را ببندید"] },
+        { "id": "u53l3s5", "rom": "Laamp sookhte.", "en": "The bulb has burnt out.", "fa": "لامپ سوخته.", "faAccept": ["لامپ سوخته است"] },
+        { "id": "u53l3s6", "rom": "Baalesh daarin?", "en": "Do you have a pillow?", "fa": "بالش دارین؟", "faAccept": ["بالش دارید؟"] },
+        { "id": "u53l3s7", "rom": "Pato mikhaam.", "en": "I'd like a blanket.", "fa": "پتو میخوام.", "faAccept": ["پتو می‌خوام"] }
+      ],
+      "contrasts": [{ "prompt": "Say \"the bulb has burnt out\".", "right": "Laamp sookhte", "wrong": "Laamp roshan-e", "why": "Sookhte is burnt. Roshan is on." }]
+    },
+    {
+      "id": "u53l4",
+      "title": "Repairs",
+      "intro": "Plumbing, electrics, painting, leaks, paint, glue and a screwdriver.",
+      "teach": ["loolekeshi", "barghkaar", "naghaash", "nashti", "rang", "chasb", "pichgooshti"],
+      "sentences": [
+        { "id": "u53l4s1", "rom": "Loolekeshi daaram.", "en": "I have a plumbing job.", "fa": "لوله کشی دارم.", "faAccept": ["لوله‌کشی دارم"] },
+        { "id": "u53l4s2", "rom": "Barghkaar umad.", "en": "The electrician came.", "fa": "برقکار اومد.", "faAccept": ["برق کار آمد"] },
+        { "id": "u53l4s3", "rom": "Naghaash divaar-o rang mikone.", "en": "The painter is painting the wall.", "fa": "نقاش دیوارو رنگ میکنه.", "faAccept": ["نقاش دیوار را رنگ می‌کند"] },
+        { "id": "u53l4s4", "rom": "Nashti daare.", "en": "It's leaking.", "fa": "نشتی داره.", "faAccept": ["نشتی دارد"] },
+        { "id": "u53l4s5", "rom": "Rang-e sefid mikhaam.", "en": "I'd like white paint.", "fa": "رنگ سفید میخوام.", "faAccept": ["رنگ سفید می‌خوام"] },
+        { "id": "u53l4s6", "rom": "Chasb kojaast?", "en": "Where is the glue?", "fa": "چسب کجاست؟" },
+        { "id": "u53l4s7", "rom": "Pichgooshti baraam biyaarin.", "en": "Bring me the screwdriver.", "fa": "پیچ گوشتی برام بیارین.", "faAccept": ["پیچ‌گوشتی برایم بیاورید"] }
+      ],
+      "contrasts": [{ "prompt": "Say \"it's leaking\".", "right": "Nashti daare", "wrong": "Nashti nadaare", "why": "Nadaare says it has no leak." }]
+    },
+    {
+      "id": "u53l5",
+      "title": "Neighbours and the building",
+      "intro": "Noise, rubbish, doorbells and the caretaker.",
+      "teach": ["mojtama", "sar-o-sedaa", "zobaale", "dar-e-vorudi", "zang-e-dar", "hamsaayegi", "bavaab"],
+      "sentences": [
+        { "id": "u53l5s1", "rom": "Mojtama bozorg-e.", "en": "The complex is big.", "fa": "مجتمع بزرگه.", "faAccept": ["مجتمع بزرگ است"] },
+        { "id": "u53l5s2", "rom": "Sar-o-sedaa ziyaad-e.", "en": "There's a lot of noise.", "fa": "سر و صدا زیاده.", "faAccept": ["سروصدا زیاد است"] },
+        { "id": "u53l5s3", "rom": "Zobaale kojaast?", "en": "Where is the rubbish?", "fa": "زباله کجاست؟" },
+        { "id": "u53l5s4", "rom": "Dar-e vorudi baaz-e.", "en": "The entrance door is open.", "fa": "در ورودی بازه.", "faAccept": ["در ورودی باز است"] },
+        { "id": "u53l5s5", "rom": "Zang-e dar mizane.", "en": "The doorbell is ringing.", "fa": "زنگ در میزنه.", "faAccept": ["زنگ در می‌زند"] },
+        { "id": "u53l5s6", "rom": "Hamsaayegi ghashang-e.", "en": "Being neighbours is lovely.", "fa": "همسایگی قشنگه.", "faAccept": ["همسایگی قشنگ است"] },
+        { "id": "u53l5s7", "rom": "Bavaab umad.", "en": "The caretaker came.", "fa": "بواب اومد.", "faAccept": ["بواب آمد"] }
+      ],
+      "contrasts": [{ "prompt": "Say \"the doorbell is ringing\".", "right": "Zang-e dar mizane", "wrong": "Zang-e dar miyaad", "why": "A bell strikes: mizane. It doesn't come." }]
+    }
+  ],
+
+  "dialogues": [
+    {
+      "id": "rp-view-flat",
+      "title": "Viewing a flat",
+      "scene": "You look at a flat to rent.",
+      "level": "u53l3",
+      "nodes": [
+        { "id": "start", "t": "narr", "text": "The landlord shows you around a flat on the third floor.", "next": "h1" },
+        { "id": "h1", "t": "host", "rom": "Befarmaayin. In aapaartemaan-e maa-st. Tabaghe-ye se.", "en": "Please. This is our flat. Third floor.", "fa": "بفرمایین. این آپارتمان ماست. طبقه ی سه.", "next": "c1" },
+        {
+          "id": "c1",
+          "t": "choose",
+          "prompt": "Compliment it and ask the rent.",
+          "options": [
+            { "rom": "Kheli ghashang-e. Ejaare-ash chande?", "grade": "best", "say": "Right." },
+            { "rom": "Kheli ghashang-e. Ejaare kojaast?", "grade": "bad", "say": "Kojaast is where. For how much, chand-e." },
+            { "rom": "Zesht-e. Ejaare chande?", "grade": "bad", "say": "Calling it ugly is not how you start." }
+          ],
+          "next": "h2"
+        },
+        { "id": "h2", "t": "host", "rom": "Ejaare-ash do meelyoon-e.", "en": "The rent is two million.", "fa": "اجاره اش دو میلیونه.", "next": "t1" },
+        {
+          "id": "t1",
+          "t": "type",
+          "prompt": "Ask if the deposit is high.",
+          "target": "Rahn-esh ziyaad-e?",
+          "accept": ["Rahn ziyaad-e?", "Rahn chande?"],
+          "en": "Is the deposit high?",
+          "fa": "رهنش زیاده؟",
+          "faAccept": ["رهن زیاده؟", "رهن چنده؟"],
+          "next": "h3"
+        },
+        { "id": "h3", "t": "host", "rom": "Na, kam-e. Anbaari ham daare.", "en": "No, it's low. It has a storeroom too.", "fa": "نه، کمه. انباری هم داره.", "next": "c2" },
+        {
+          "id": "c2",
+          "t": "choose",
+          "prompt": "Say you'll think about it.",
+          "options": [
+            { "rom": "Mersi. Fekr mikonam.", "grade": "best", "say": "Right. Thank you. I'll think about it." },
+            { "rom": "Mersi. Fekr mikonin.", "grade": "bad", "say": "Mikonin is you think. About yourself: mikonam." },
+            { "rom": "Mersi. Khodaahaafez.", "grade": "ok", "say": "Polite, but give an answer." }
+          ],
+          "next": "end"
+        },
+        { "id": "end", "t": "end", "text": "You viewed a flat, asked the rent and the deposit and left it open." }
+      ]
+    },
+    {
+      "id": "rp-leak",
+      "title": "A leak",
+      "scene": "A pipe is leaking and you call the caretaker.",
+      "level": "u53l4",
+      "nodes": [
+        { "id": "start", "t": "narr", "text": "Water is dripping under the sink. You find the building caretaker.", "next": "c1" },
+        {
+          "id": "c1",
+          "t": "choose",
+          "prompt": "Say politely there's a leak.",
+          "options": [
+            { "rom": "Bebakhshin, nashti daare.", "grade": "best", "say": "Right." },
+            { "rom": "Bebakhshin, nashti nadaare.", "grade": "bad", "say": "That says there's no leak." },
+            { "rom": "Nashti kardin!", "grade": "bad", "say": "That says you leaked. Blaming him." }
+          ],
+          "next": "h1"
+        },
+        { "id": "h1", "t": "host", "rom": "Kojaa? Zirzamin?", "en": "Where? In the basement?", "fa": "کجا؟ زیرزمین؟", "next": "t1" },
+        {
+          "id": "t1",
+          "t": "type",
+          "prompt": "Say no, in the kitchen.",
+          "target": "Na, tu ashpaz-khaane.",
+          "accept": ["Na, ashpaz-khaane", "Na, tu ashpaz-khaane-s"],
+          "en": "No, in the kitchen.",
+          "fa": "نه، تو آشپزخونه.",
+          "faAccept": ["نه، آشپزخانه", "نه، تو آشپزخانه"],
+          "next": "h2"
+        },
+        { "id": "h2", "t": "host", "rom": "Loolekeshi mifrestam. Ye saat sabr konin.", "en": "I'll send a plumber. Wait an hour.", "fa": "لوله کشی میفرستم. یه ساعت صبر کنین.", "next": "c2" },
+        {
+          "id": "c2",
+          "t": "choose",
+          "prompt": "Thank him.",
+          "options": [
+            { "rom": "Kheli mamnoon. Zahmat dadam.", "grade": "best", "say": "Right. Thank you. Sorry for the trouble." },
+            { "rom": "Ghaabel nadaare.", "grade": "bad", "say": "That answers thanks." },
+            { "rom": "Eshkaal nadaare.", "grade": "bad", "say": "That answers sorry." }
+          ],
+          "next": "end"
+        },
+        { "id": "end", "t": "end", "text": "Problem reported, plumber on the way, trouble apologised for." }
+      ]
+    }
+  ]
+}
