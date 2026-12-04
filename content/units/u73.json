@@ -1,0 +1,724 @@
+{
+  "id": "u73",
+  "title": "Friends and falling out",
+  "blurb": "Friendship and trust, quarrels and making up, feelings, character, and giving advice.",
+  "review": true,
+  "grammar": [
+    {
+      "id": "g-friend-apology",
+      "title": "Apologizing and making up",
+      "body": "Say *Bebakhshid* for a small slip and *Ozr mikhaam* (I ask pardon) for something serious. To forgive: *Ghaabel nadaare* (it is nothing) or *Bakhshidam* (I forgive).\n\nTo make up: *Aashti konim?* (shall we make up?)."
+    },
+    {
+      "id": "g-friend-advice",
+      "title": "Giving advice politely",
+      "body": "Soften advice with *be nazaram* (in my opinion) or *fekr mikonam* (I think): *Be nazaram bayad baa-ash sohbat koni* (I think you should talk to him). Skip the order *Bayad...* unless you are close.\n\nAsk for advice with *Chikaar konam?* (what should I do?)."
+    }
+  ],
+  "items": {
+    "dostii": {
+      "rom": "dostii",
+      "en": "friendship",
+      "fa": "دوستی"
+    },
+    "rafaaghat": {
+      "rom": "rafaaghat",
+      "en": "companionship, loyalty",
+      "fa": "رفاقت"
+    },
+    "ashnaayi": {
+      "rom": "ashnaayi",
+      "en": "acquaintance",
+      "fa": "آشنایی"
+    },
+    "etemaad": {
+      "rom": "etemaad",
+      "en": "trust",
+      "fa": "اعتماد"
+    },
+    "vafaadaari": {
+      "rom": "vafaadaari",
+      "en": "faithfulness",
+      "fa": "وفاداری"
+    },
+    "fedaakaari": {
+      "rom": "fedaakaari",
+      "en": "self-sacrifice",
+      "fa": "فداکاری"
+    },
+    "tanhaayi": {
+      "rom": "tanhaayi",
+      "en": "loneliness",
+      "fa": "تنهایی"
+    },
+    "ghahr": {
+      "rom": "ghahr",
+      "en": "being cross, not speaking",
+      "fa": "قهر"
+    },
+    "aashti": {
+      "rom": "aashti",
+      "en": "making up",
+      "fa": "آشتی"
+    },
+    "ozr": {
+      "rom": "ozr",
+      "en": "excuse, apology",
+      "fa": "عذر"
+    },
+    "delkhoor": {
+      "rom": "delkhoor",
+      "en": "hurt, upset",
+      "fa": "دلخور"
+    },
+    "gele": {
+      "rom": "gele",
+      "en": "complaint",
+      "fa": "گله"
+    },
+    "doroogh": {
+      "rom": "doroogh",
+      "en": "lie",
+      "fa": "دروغ"
+    },
+    "dorooghgoo": {
+      "rom": "dorooghgoo",
+      "en": "liar",
+      "fa": "دروغگو"
+    },
+    "delgiri": {
+      "rom": "delgiri",
+      "en": "sulkiness, sadness",
+      "fa": "دلگیری"
+    },
+    "delshoore": {
+      "rom": "delshoore",
+      "en": "anxiety",
+      "fa": "دلشوره"
+    },
+    "negaraani": {
+      "rom": "negaraani",
+      "en": "worry",
+      "fa": "نگرانی"
+    },
+    "hasaadat": {
+      "rom": "hasaadat",
+      "en": "jealousy",
+      "fa": "حسادت"
+    },
+    "gheyrat": {
+      "rom": "gheyrat",
+      "en": "protective pride",
+      "fa": "غیرت"
+    },
+    "hesaas": {
+      "rom": "hesaas",
+      "en": "sensitive",
+      "fa": "حساس"
+    },
+    "khoshbakht": {
+      "rom": "khoshbakht",
+      "en": "fortunate, happy",
+      "fa": "خوشبخت"
+    },
+    "tahammol": {
+      "rom": "tahammol",
+      "en": "tolerance",
+      "fa": "تحمل"
+    },
+    "sabour": {
+      "rom": "sabour",
+      "en": "patient",
+      "fa": "صبور"
+    },
+    "khodkhaah": {
+      "rom": "khodkhaah",
+      "en": "selfish",
+      "fa": "خودخواه"
+    },
+    "ghorur": {
+      "rom": "ghorur",
+      "en": "pride",
+      "fa": "غرور"
+    },
+    "shakhsiyat": {
+      "rom": "shakhsiyat",
+      "en": "personality",
+      "fa": "شخصیت"
+    },
+    "akhlaagh": {
+      "rom": "akhlaagh",
+      "en": "morals, manners",
+      "fa": "اخلاق"
+    },
+    "raahnamaayi": {
+      "rom": "raahnamaayi",
+      "en": "guidance, advice",
+      "fa": "راهنمایی"
+    },
+    "tafaahom": {
+      "rom": "tafaahom",
+      "en": "mutual understanding",
+      "fa": "تفاهم"
+    },
+    "daghdaghe": {
+      "rom": "daghdaghe",
+      "en": "concern, preoccupation",
+      "fa": "دغدغه"
+    },
+    "delsoozi": {
+      "rom": "delsoozi",
+      "en": "compassion",
+      "fa": "دلسوزی"
+    },
+    "ghol": {
+      "rom": "ghol",
+      "en": "promise",
+      "fa": "قول"
+    },
+    "ehtiyaat": {
+      "rom": "ehtiyaat",
+      "en": "caution",
+      "fa": "احتیاط"
+    }
+  },
+  "lessons": [
+    {
+      "id": "u73l1",
+      "title": "Friendship and trust",
+      "intro": "What a good friend gives and what you expect.",
+      "teach": [
+        "dostii",
+        "rafaaghat",
+        "ashnaayi",
+        "etemaad",
+        "vafaadaari",
+        "fedaakaari",
+        "tanhaayi"
+      ],
+      "sentences": [
+        {
+          "id": "u73l1s1",
+          "rom": "Dostii-e maa yek saal-e.",
+          "en": "Our friendship is one year old.",
+          "fa": "دوستی ما یه ساله."
+        },
+        {
+          "id": "u73l1s2",
+          "rom": "Be to etemaad daaram.",
+          "en": "I trust you.",
+          "fa": "به تو اعتماد دارم."
+        },
+        {
+          "id": "u73l1s3",
+          "rom": "Vafaadaari kheyli mohem-e.",
+          "en": "Faithfulness is very important.",
+          "fa": "وفاداری خیلی مهمه."
+        },
+        {
+          "id": "u73l1s4",
+          "rom": "Tanhaayi sakht-e.",
+          "en": "Loneliness is hard.",
+          "fa": "تنهایی سخته."
+        }
+      ],
+      "contrasts": [
+        {
+          "prompt": "Say \"I trust you\".",
+          "right": "Be to etemaad daaram",
+          "wrong": "Be to etemaad nadaaram",
+          "why": "Nadaaram means I do not trust you."
+        }
+      ]
+    },
+    {
+      "id": "u73l2",
+      "title": "Quarrels and making up",
+      "intro": "Being cross, apologizing and making peace.",
+      "teach": [
+        "ghahr",
+        "aashti",
+        "ozr",
+        "delkhoor",
+        "gele",
+        "doroogh",
+        "dorooghgoo"
+      ],
+      "sentences": [
+        {
+          "id": "u73l2s1",
+          "rom": "Baa-ash ghahr hastam.",
+          "en": "I am not speaking to him.",
+          "fa": "باهاش قهر هستم."
+        },
+        {
+          "id": "u73l2s2",
+          "rom": "Ozr mikhaam, eshtebaah kardam.",
+          "en": "I apologize, I made a mistake.",
+          "fa": "عذر میخوام، اشتباه کردم."
+        },
+        {
+          "id": "u73l2s3",
+          "rom": "Aashti konim?",
+          "en": "Shall we make up?",
+          "fa": "آشتی کنیم؟"
+        },
+        {
+          "id": "u73l2s4",
+          "rom": "Doroogh nagoo.",
+          "en": "Do not lie.",
+          "fa": "دروغ نگو."
+        }
+      ],
+      "contrasts": [
+        {
+          "prompt": "Say \"do not lie\".",
+          "right": "Doroogh nagoo",
+          "wrong": "Doroogh begoo",
+          "why": "Begoo tells him to lie. Nagoo is do not say."
+        }
+      ]
+    },
+    {
+      "id": "u73l3",
+      "title": "Feelings",
+      "intro": "Worry, jealousy and happiness.",
+      "teach": [
+        "delgiri",
+        "delshoore",
+        "negaraani",
+        "hasaadat",
+        "gheyrat",
+        "hesaas",
+        "khoshbakht"
+      ],
+      "sentences": [
+        {
+          "id": "u73l3s1",
+          "rom": "Delshoore daaram.",
+          "en": "I am anxious.",
+          "fa": "دلشوره دارم."
+        },
+        {
+          "id": "u73l3s2",
+          "rom": "Negaraan-e to hastam.",
+          "en": "I am worried about you.",
+          "fa": "نگران تو هستم."
+        },
+        {
+          "id": "u73l3s3",
+          "rom": "In pesar kheyli hesaas-e.",
+          "en": "This boy is very sensitive.",
+          "fa": "این پسر خیلی حساسه."
+        },
+        {
+          "id": "u73l3s4",
+          "rom": "Khoshbakht-am.",
+          "en": "I am happy.",
+          "fa": "خوشبختم."
+        }
+      ],
+      "contrasts": [
+        {
+          "prompt": "Say \"I am anxious\".",
+          "right": "Delshoore daaram",
+          "wrong": "Delshoore nadaaram",
+          "why": "Nadaaram means I am not."
+        }
+      ]
+    },
+    {
+      "id": "u73l4",
+      "title": "Character",
+      "intro": "Patience, pride and manners.",
+      "teach": [
+        "tahammol",
+        "sabour",
+        "khodkhaah",
+        "ghorur",
+        "shakhsiyat",
+        "akhlaagh"
+      ],
+      "sentences": [
+        {
+          "id": "u73l4s1",
+          "rom": "Ou kheyli sabour-e.",
+          "en": "He is very patient.",
+          "fa": "او خیلی صبوره."
+        },
+        {
+          "id": "u73l4s2",
+          "rom": "Khodkhaah nabaash.",
+          "en": "Do not be selfish.",
+          "fa": "خودخواه نباش."
+        },
+        {
+          "id": "u73l4s3",
+          "rom": "Akhlaagh-esh khoob-e.",
+          "en": "His manners are good.",
+          "fa": "اخلاقش خوبه."
+        },
+        {
+          "id": "u73l4s4",
+          "rom": "Shakhsiyat-e ghavi daare.",
+          "en": "He has a strong personality.",
+          "fa": "شخصیت قوی داره."
+        }
+      ],
+      "contrasts": [
+        {
+          "prompt": "Say \"he is very patient\".",
+          "right": "Kheyli sabour-e",
+          "wrong": "Kheyli khodkhaah-e",
+          "why": "Khodkhaah means selfish."
+        }
+      ]
+    },
+    {
+      "id": "u73l5",
+      "title": "Giving advice",
+      "intro": "Promises, caution and listening.",
+      "teach": [
+        "raahnamaayi",
+        "tafaahom",
+        "daghdaghe",
+        "delsoozi",
+        "ghol",
+        "ehtiyaat"
+      ],
+      "sentences": [
+        {
+          "id": "u73l5s1",
+          "rom": "Yek raahnamaayi laazem daaram.",
+          "en": "I need some advice.",
+          "fa": "یه راهنمایی لازم دارم."
+        },
+        {
+          "id": "u73l5s2",
+          "rom": "Ghol midam.",
+          "en": "I promise.",
+          "fa": "قول میدم."
+        },
+        {
+          "id": "u73l5s3",
+          "rom": "Ehtiyaat kon.",
+          "en": "Be careful.",
+          "fa": "احتیاط کن."
+        },
+        {
+          "id": "u73l5s4",
+          "rom": "Tafaahom kheyli mohem-e.",
+          "en": "Understanding each other is very important.",
+          "fa": "تفاهم خیلی مهمه."
+        }
+      ],
+      "contrasts": [
+        {
+          "prompt": "Say \"I promise\".",
+          "right": "Ghol midam",
+          "wrong": "Ghol migiram",
+          "why": "Ghol midam is I give a promise. Migiram is I take one."
+        }
+      ]
+    }
+  ],
+  "dialogues": [
+    {
+      "id": "rp-friend-upset",
+      "title": "A friend is upset",
+      "scene": "A friend is cross with you.",
+      "level": "u73l2",
+      "nodes": [
+        {
+          "id": "start",
+          "t": "narr",
+          "text": "A friend does not look at you when you come in.",
+          "next": "h1"
+        },
+        {
+          "id": "h1",
+          "t": "host",
+          "rom": "Baa to ghahr hastam. Delkhoor shodam.",
+          "en": "I am not speaking to you. I am hurt.",
+          "fa": "با تو قهر هستم. دلخور شدم.",
+          "next": "c1"
+        },
+        {
+          "id": "c1",
+          "t": "choose",
+          "prompt": "Respond.",
+          "options": [
+            {
+              "rom": "Ozr mikhaam. Aashti konim?",
+              "grade": "best",
+              "say": "Right. I apologize. Shall we make up?"
+            },
+            {
+              "rom": "Doroogh migi!",
+              "grade": "bad",
+              "say": "That says you lie, which makes it worse."
+            },
+            {
+              "rom": "Nemidoonam.",
+              "grade": "ok",
+              "say": "Honest but cold."
+            }
+          ],
+          "next": "h2"
+        },
+        {
+          "id": "h2",
+          "t": "host",
+          "rom": "Dobaare nakon, ghol bede.",
+          "en": "Do not do it again, promise.",
+          "fa": "دوباره نکن، قول بده.",
+          "next": "t1"
+        },
+        {
+          "id": "t1",
+          "t": "type",
+          "prompt": "Promise.",
+          "target": "Ghol midam.",
+          "accept": [
+            "Ghol midam",
+            "Ghol midam, dobaare nemikonam"
+          ],
+          "en": "I promise.",
+          "fa": "قول میدم.",
+          "faAccept": [
+            "قول می‌دم"
+          ],
+          "next": "end"
+        },
+        {
+          "id": "end",
+          "t": "end",
+          "text": "She smiles and hugs you."
+        }
+      ]
+    },
+    {
+      "id": "rp-aunt-advice",
+      "title": "Asking for advice",
+      "scene": "You ask an aunt for advice about a friend.",
+      "level": "u73l5",
+      "nodes": [
+        {
+          "id": "start",
+          "t": "narr",
+          "text": "You sit with your aunt in the kitchen.",
+          "next": "h1"
+        },
+        {
+          "id": "h1",
+          "t": "host",
+          "rom": "Chi shode? Daghdaghe daari?",
+          "en": "What happened? Do you have a worry?",
+          "fa": "چی شده؟ دغدغه داری؟",
+          "next": "c1"
+        },
+        {
+          "id": "c1",
+          "t": "choose",
+          "prompt": "Ask for advice.",
+          "options": [
+            {
+              "rom": "Yek raahnamaayi laazem daaram.",
+              "grade": "best",
+              "say": "Right. I need some advice."
+            },
+            {
+              "rom": "Hichi nashode.",
+              "grade": "bad",
+              "say": "That says nothing happened, which dismisses her."
+            },
+            {
+              "rom": "Nemidoonam.",
+              "grade": "ok",
+              "say": "Honest but say you want advice."
+            }
+          ],
+          "next": "h2"
+        },
+        {
+          "id": "h2",
+          "t": "host",
+          "rom": "Be nazaram baa-ash sohbat kon.",
+          "en": "I think you should talk to him.",
+          "fa": "به نظرم باهاش صحبت کن.",
+          "next": "t1"
+        },
+        {
+          "id": "t1",
+          "t": "type",
+          "prompt": "Say thank you, you are kind.",
+          "target": "Mersi, kheyli mehrabun-i.",
+          "accept": [
+            "Mersi kheyli mehrabun-i",
+            "Mersi kheyli mehrabun i",
+            "Mersi"
+          ],
+          "en": "Thank you, you are very kind.",
+          "fa": "مرسی، خیلی مهربونی.",
+          "faAccept": [
+            "مرسی خیلی مهربونی"
+          ],
+          "next": "end"
+        },
+        {
+          "id": "end",
+          "t": "end",
+          "text": "She pours you more tea."
+        }
+      ]
+    },
+    {
+      "id": "rp-worried-friend",
+      "title": "A worried friend",
+      "scene": "A friend tells you she is anxious.",
+      "level": "u73l3",
+      "nodes": [
+        {
+          "id": "start",
+          "t": "narr",
+          "text": "A friend calls late at night.",
+          "next": "h1"
+        },
+        {
+          "id": "h1",
+          "t": "host",
+          "rom": "Delshoore daaram. Nemidoonam chikaar konam.",
+          "en": "I am anxious. I do not know what to do.",
+          "fa": "دلشوره دارم. نمیدونم چیکار کنم.",
+          "next": "c1"
+        },
+        {
+          "id": "c1",
+          "t": "choose",
+          "prompt": "Respond kindly.",
+          "options": [
+            {
+              "rom": "Negaraan nabaash, man hastam.",
+              "grade": "best",
+              "say": "Right. Do not worry, I am here."
+            },
+            {
+              "rom": "Hamash doroogh-e.",
+              "grade": "bad",
+              "say": "That says it is all lies, which dismisses her."
+            },
+            {
+              "rom": "Khodkhaah nabaash!",
+              "grade": "bad",
+              "say": "That calls her selfish for being anxious."
+            }
+          ],
+          "next": "h2"
+        },
+        {
+          "id": "h2",
+          "t": "host",
+          "rom": "Mersi, to kheyli mehrabun-i.",
+          "en": "Thanks, you are very kind.",
+          "fa": "مرسی، تو خیلی مهربونی.",
+          "next": "t1"
+        },
+        {
+          "id": "t1",
+          "t": "type",
+          "prompt": "Say it is nothing.",
+          "target": "Ghaabel nadaare.",
+          "accept": [
+            "Ghaabel nadaare",
+            "Ghaabel-e nadaare"
+          ],
+          "en": "It is nothing.",
+          "fa": "قابل نداره.",
+          "faAccept": [
+            "قابل ندارد"
+          ],
+          "next": "end"
+        },
+        {
+          "id": "end",
+          "t": "end",
+          "text": "She breathes out and thanks you again."
+        }
+      ]
+    },
+    {
+      "id": "rp-trust-talk",
+      "title": "A talk about trust",
+      "scene": "A cousin tells you about a friend.",
+      "level": "u73l1",
+      "nodes": [
+        {
+          "id": "start",
+          "t": "narr",
+          "text": "A cousin talks about his best friend.",
+          "next": "h1"
+        },
+        {
+          "id": "h1",
+          "t": "host",
+          "rom": "Dostii-e maa ba'd az dah saal hanuz hast.",
+          "en": "Our friendship still exists after ten years.",
+          "fa": "دوستی ما بعد از ده سال هنوز هست.",
+          "next": "c1"
+        },
+        {
+          "id": "c1",
+          "t": "choose",
+          "prompt": "React.",
+          "options": [
+            {
+              "rom": "Aafarin! Vafaadaari kheyli mohem-e.",
+              "grade": "best",
+              "say": "Right. Bravo! Faithfulness is very important."
+            },
+            {
+              "rom": "Tanhaayi sakht-e.",
+              "grade": "ok",
+              "say": "True but off topic."
+            },
+            {
+              "rom": "Doroogh migi.",
+              "grade": "bad",
+              "say": "That says you do not believe him."
+            }
+          ],
+          "next": "h2"
+        },
+        {
+          "id": "h2",
+          "t": "host",
+          "rom": "Be hamdigar etemaad daarim.",
+          "en": "We trust each other.",
+          "fa": "به همدیگه اعتماد داریم.",
+          "next": "t1"
+        },
+        {
+          "id": "t1",
+          "t": "type",
+          "prompt": "Say that is the most important thing.",
+          "target": "In mohem-tarin chiz-e.",
+          "accept": [
+            "In mohem-tarin chiz-e",
+            "In mohemtarin chize"
+          ],
+          "en": "That is the most important thing.",
+          "fa": "این مهم‌ترین چیزه.",
+          "faAccept": [
+            "این مهم ترین چیز است"
+          ],
+          "next": "end"
+        },
+        {
+          "id": "end",
+          "t": "end",
+          "text": "He nods and agrees."
+        }
+      ]
+    }
+  ]
+}
