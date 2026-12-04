@@ -1,0 +1,206 @@
+{
+  "id": "u79",
+  "title": "Linking a story together",
+  "blurb": "Suddenly, in the end, however, because, and the words that let you tell what happened and why.",
+  "review": true,
+  "grammar": [
+    {
+      "id": "g-story-link",
+      "title": "Linking words for a story",
+      "body": "Use *aval* (first), *bad* (then), *baad-az-un* (after that), *dar aakhar* (finally). For a surprise: *Naagahaan* (suddenly). For contrast: *vali* (but) in speech, *harchand* (although) in writing.\n\nFor reasons: *chon* or *zira* (because). In speech *chon* is usual."
+    },
+    {
+      "id": "g-story-seems",
+      "title": "It seems that: *gooyaa*, *zaaheran*",
+      "body": "*Zaaheran* (apparently) and *gooyaa* (it seems) soften a claim: *Zaaheran doost-esh dasht* (apparently he liked her). For spoken Farsi, use *Be nazar-e miyaad* (it seems) instead."
+    }
+  ],
+  "items": {
+    "naagahaan": { "rom": "naagahaan", "en": "suddenly", "fa": "ناگهان" },
+    "nahaayat": { "rom": "nahaayat", "en": "limit, end", "fa": "نهایت" },
+    "dar-aakhar": { "rom": "dar-aakhar", "en": "finally, in the end", "fa": "در آخر" },
+    "samt": { "rom": "samt", "en": "direction, side", "fa": "سمت" },
+    "gooyaa": { "rom": "gooyaa", "en": "as if, it seems", "fa": "گویا" },
+    "zaaheran": { "rom": "zaaheran", "en": "apparently", "fa": "ظاهرا" },
+    "haghighatan": { "rom": "haghighatan", "en": "truly, really", "fa": "حقیقتا" },
+
+    "haalike": { "rom": "haalike", "en": "whereas, while", "fa": "حالی‌که" },
+    "baavojood": { "rom": "baavojood", "en": "despite", "fa": "باوجود" },
+    "harchand": { "rom": "harchand", "en": "although", "fa": "هرچند" },
+    "barkhalaaf": { "rom": "barkhalaaf", "en": "contrary to", "fa": "برخلاف" },
+    "baraks": { "rom": "baraks", "en": "opposite, the reverse", "fa": "برعکس" },
+    "zira": { "rom": "zira", "en": "because (formal)", "fa": "زیرا" },
+    "bejaaye": { "rom": "bejaaye", "en": "instead of", "fa": "بجای" },
+
+    "maajeraa": { "rom": "maajeraa", "en": "event, adventure, affair", "fa": "ماجرا" },
+    "sargozasht": { "rom": "sargozasht", "en": "life story", "fa": "سرگذشت" },
+    "soraagh": { "rom": "soraagh", "en": "search for, trail", "fa": "سراغ" },
+    "royaad": { "rom": "royaad", "en": "event", "fa": "رویداد" },
+    "barkhord": { "rom": "barkhord", "en": "encounter, treatment", "fa": "برخورد" },
+    "ghaziye": { "rom": "ghaziye", "en": "matter, issue", "fa": "قضیه" },
+    "saabeghe": { "rom": "saabeghe", "en": "background, history", "fa": "سابقه" },
+
+    "sabab": { "rom": "sabab", "en": "cause", "fa": "سبب" },
+    "ellat": { "rom": "ellat", "en": "reason", "fa": "علت" },
+    "zamine": { "rom": "zamine", "en": "background, field", "fa": "زمینه" },
+    "joziyaat": { "rom": "joziyaat", "en": "details", "fa": "جزئیات" },
+    "tafsil": { "rom": "tafsil", "en": "elaboration", "fa": "تفصیل" },
+    "tartib": { "rom": "tartib", "en": "order, sequence", "fa": "ترتیب" },
+
+    "tahavvol": { "rom": "tahavvol", "en": "transformation", "fa": "تحول" },
+    "eslaah": { "rom": "eslaah", "en": "correction, reform", "fa": "اصلاح" },
+    "gozar": { "rom": "gozar", "en": "passing, transition", "fa": "گذر" },
+    "dar-vaaghe": { "rom": "dar-vaaghe", "en": "in fact", "fa": "در واقع" },
+    "tabiatan": { "rom": "tabiatan", "en": "naturally", "fa": "طبیعتا" }
+  },
+  "lessons": [
+    {
+      "id": "u79l1",
+      "title": "Suddenly and apparently",
+      "intro": "Words that move a story along.",
+      "teach": ["naagahaan", "nahaayat", "dar-aakhar", "samt", "gooyaa", "zaaheran", "haghighatan"],
+      "sentences": [
+        { "id": "u79l1s1", "rom": "Naagahaan baaraan umad.", "en": "Suddenly it rained.", "fa": "ناگهان بارون اومد." },
+        { "id": "u79l1s2", "rom": "Dar aakhar peydaash kardam.", "en": "In the end I found it.", "fa": "در آخر پیداش کردم." },
+        { "id": "u79l1s3", "rom": "Be samt-e khoone raftam.", "en": "I went toward the house.", "fa": "به سمت خونه رفتم." },
+        { "id": "u79l1s4", "rom": "Zaaheran khaab bood.", "en": "Apparently he was asleep.", "fa": "ظاهرا خواب بود." }
+      ],
+      "contrasts": [
+        { "prompt": "Say \"suddenly it rained\".", "right": "Naagahaan baaraan umad", "wrong": "Aahesteh baaraan umad", "why": "Aahesteh means slowly, so the surprise is lost." }
+      ]
+    },
+    {
+      "id": "u79l2",
+      "title": "However and instead",
+      "intro": "Words of contrast.",
+      "teach": ["haalike", "baavojood", "harchand", "barkhalaaf", "baraks", "zira", "bejaaye"],
+      "sentences": [
+        { "id": "u79l2s1", "rom": "Baavojood-e baaraan raftam.", "en": "Despite the rain I went.", "fa": "باوجود بارون رفتم." },
+        { "id": "u79l2s2", "rom": "Harchand khaste bood, kaar kard.", "en": "Although he was tired, he worked.", "fa": "هرچند خسته بود، کار کرد." },
+        { "id": "u79l2s3", "rom": "Baraks, kheyli khoob bood.", "en": "On the contrary, it was very good.", "fa": "برعکس، خیلی خوب بود." },
+        { "id": "u79l2s4", "rom": "Bejaaye chaay, ghahve khordam.", "en": "Instead of tea, I had coffee.", "fa": "بجای چای، قهوه خوردم." }
+      ],
+      "contrasts": [
+        { "prompt": "Say \"instead of tea\".", "right": "Bejaaye chaay", "wrong": "Baraaye chaay", "why": "Baraaye means for." }
+      ]
+    },
+    {
+      "id": "u79l3",
+      "title": "Events",
+      "intro": "What happened and the story behind it.",
+      "teach": ["maajeraa", "sargozasht", "soraagh", "royaad", "barkhord", "ghaziye", "saabeghe"],
+      "sentences": [
+        { "id": "u79l3s1", "rom": "Maajeraa chi bood?", "en": "What was the story?", "fa": "ماجرا چی بود؟" },
+        { "id": "u79l3s2", "rom": "Sargozasht-e khoondaan ghashang-e.", "en": "The family's story is lovely.", "fa": "سرگذشت خانواده قشنگه." },
+        { "id": "u79l3s3", "rom": "Ghaziye chi-e?", "en": "What is the issue?", "fa": "قضیه چیه؟" },
+        { "id": "u79l3s4", "rom": "Saabeghe-ye khoobi daare.", "en": "He has a good record.", "fa": "سابقه خوبی داره." }
+      ],
+      "contrasts": [
+        { "prompt": "Ask \"What is the issue?\"", "right": "Ghaziye chi-e", "wrong": "Ghaziye koo", "why": "Koo asks where it is." }
+      ]
+    },
+    {
+      "id": "u79l4",
+      "title": "Reasons and order",
+      "intro": "Why it happened and in what order.",
+      "teach": ["sabab", "ellat", "zamine", "joziyaat", "tafsil", "tartib"],
+      "sentences": [
+        { "id": "u79l4s1", "rom": "Ellat-esh chi bood?", "en": "What was the reason?", "fa": "علتش چی بود؟" },
+        { "id": "u79l4s2", "rom": "Joziyaat ro begoo.", "en": "Tell me the details.", "fa": "جزئیات رو بگو." },
+        { "id": "u79l4s3", "rom": "Be tartib begoo.", "en": "Say it in order.", "fa": "به ترتیب بگو." },
+        { "id": "u79l4s4", "rom": "Sabab-e in kaar chi bood?", "en": "What caused this?", "fa": "سبب این کار چی بود؟" }
+      ],
+      "contrasts": [
+        { "prompt": "Say \"say it in order\".", "right": "Be tartib begoo", "wrong": "Be tartib nagoo", "why": "Nagoo means do not say." }
+      ]
+    },
+    {
+      "id": "u79l5",
+      "title": "Change and fact",
+      "intro": "Words for how things turn out.",
+      "teach": ["tahavvol", "eslaah", "gozar", "dar-vaaghe", "tabiatan"],
+      "sentences": [
+        { "id": "u79l5s1", "rom": "Dar vaaghe, haghighat-e.", "en": "In fact, it is true.", "fa": "در واقع، حقیقته." },
+        { "id": "u79l5s2", "rom": "Tabiatan, khoshhaal shod.", "en": "Naturally, he was happy.", "fa": "طبیعتا، خوشحال شد." },
+        { "id": "u79l5s3", "rom": "Eslaah kard.", "en": "He corrected it.", "fa": "اصلاح کرد." }
+      ],
+      "contrasts": [
+        { "prompt": "Say \"in fact, it is true\".", "right": "Dar vaaghe haghighat-e", "wrong": "Dar vaaghe doroogh-e", "why": "Doroogh means a lie." }
+      ]
+    }
+  ],
+  "dialogues": [
+    {
+      "id": "rp-story-tell",
+      "title": "Telling what happened",
+      "scene": "A cousin asks what happened to you.",
+      "level": "u79l1",
+      "nodes": [
+        { "id": "start", "t": "narr", "text": "You arrive home soaked from the rain.", "next": "h1" },
+        { "id": "h1", "t": "host", "rom": "Chi shod? Maajeraa chi bood?", "en": "What happened? What was the story?", "fa": "چی شد؟ ماجرا چی بود؟", "next": "c1" },
+        { "id": "c1", "t": "choose", "prompt": "Tell it in order.", "options": [
+          { "rom": "Naagahaan baaraan umad. Dar aakhar umadam khoone.", "grade": "best", "say": "Right. Suddenly it rained. In the end I came home." },
+          { "rom": "Doroogh migam.", "grade": "bad", "say": "That says you are telling a lie." },
+          { "rom": "Nemidoonam.", "grade": "ok", "say": "Honest but unhelpful." }
+        ], "next": "h2" },
+        { "id": "h2", "t": "host", "rom": "Taxi nadashti?", "en": "Did you not have a taxi?", "fa": "تاکسی نداشتی؟", "next": "t1" },
+        { "id": "t1", "t": "type", "prompt": "Say there was none.", "target": "Na, nabood.", "accept": ["Na nabood", "Na, taxi nabood"], "en": "No, there was none.", "fa": "نه، نبود.", "faAccept": ["نه نبود"], "next": "end" },
+        { "id": "end", "t": "end", "text": "She hands you a towel." }
+      ]
+    },
+    {
+      "id": "rp-reason-why",
+      "title": "Explaining why",
+      "scene": "An aunt asks why you were late.",
+      "level": "u79l4",
+      "nodes": [
+        { "id": "start", "t": "narr", "text": "You walk in an hour late.", "next": "h1" },
+        { "id": "h1", "t": "host", "rom": "Chera dir kardi? Ellat-esh chi bood?", "en": "Why were you late? What was the reason?", "fa": "چرا دیر کردی؟ علتش چی بود؟", "next": "c1" },
+        { "id": "c1", "t": "choose", "prompt": "Explain.", "options": [
+          { "rom": "Bebakhshid. Traafik bood, joziyaat ro ba'dan migam.", "grade": "best", "say": "Right. Sorry. There was traffic, I will give the details later." },
+          { "rom": "Sabab-e nadaare.", "grade": "bad", "say": "That says there is no cause, which sounds cheeky." },
+          { "rom": "Nemidoonam.", "grade": "ok", "say": "Honest but weak." }
+        ], "next": "h2" },
+        { "id": "h2", "t": "host", "rom": "Baashe, vali dafe-ye baad zang bezan.", "en": "Fine, but next time call.", "fa": "باشه، ولی دفعه بعد زنگ بزن.", "next": "t1" },
+        { "id": "t1", "t": "type", "prompt": "Promise to call.", "target": "Ghol midam.", "accept": ["Ghol midam", "Ghol midam, zang mizanam"], "en": "I promise.", "fa": "قول میدم.", "faAccept": ["قول می‌دم"], "next": "end" },
+        { "id": "end", "t": "end", "text": "She nods and serves tea." }
+      ]
+    },
+    {
+      "id": "rp-contrast-chat",
+      "title": "Despite the rain",
+      "scene": "A brother-in-law asks if you went out.",
+      "level": "u79l2",
+      "nodes": [
+        { "id": "start", "t": "narr", "text": "It is raining hard.", "next": "h1" },
+        { "id": "h1", "t": "host", "rom": "Baavojood-e baaraan raftin?", "en": "You went despite the rain?", "fa": "باوجود بارون رفتین؟", "next": "c1" },
+        { "id": "c1", "t": "choose", "prompt": "Answer.", "options": [
+          { "rom": "Aare, vali khoob bood.", "grade": "best", "say": "Right. Yes, but it was good." },
+          { "rom": "Nemikhaam raftan.", "grade": "bad", "say": "That says I do not want to go, which is not an answer." },
+          { "rom": "Baraks, kheyli bad bood.", "grade": "ok", "say": "Fine as an opinion but it does not answer him." }
+        ], "next": "h2" },
+        { "id": "h2", "t": "host", "rom": "Bejaaye taxi, piyaade raftin?", "en": "On foot instead of a taxi?", "fa": "بجای تاکسی، پیاده رفتین؟", "next": "t1" },
+        { "id": "t1", "t": "type", "prompt": "Say yes, on foot.", "target": "Aare, piyaade.", "accept": ["Aare piyaade", "Aare, piyaade raftam"], "en": "Yes, on foot.", "fa": "آره، پیاده.", "faAccept": ["آره پیاده"], "next": "end" },
+        { "id": "end", "t": "end", "text": "He laughs and says you are mad." }
+      ]
+    },
+    {
+      "id": "rp-in-fact-chat",
+      "title": "In fact",
+      "scene": "A friend corrects a misunderstanding.",
+      "level": "u79l5",
+      "nodes": [
+        { "id": "start", "t": "narr", "text": "A friend says something that surprises you.", "next": "h1" },
+        { "id": "h1", "t": "host", "rom": "Dar vaaghe, haghighat daare.", "en": "In fact, it is true.", "fa": "در واقع، حقیقت داره.", "next": "c1" },
+        { "id": "c1", "t": "choose", "prompt": "React.", "options": [
+          { "rom": "Jaddi? Tabiatan khoshhaal shodi.", "grade": "best", "say": "Right. Really? Naturally you were happy." },
+          { "rom": "Doroogh migi!", "grade": "bad", "say": "That says he lies, which is rude." },
+          { "rom": "Aare.", "grade": "ok", "say": "Fine but flat." }
+        ], "next": "h2" },
+        { "id": "h2", "t": "host", "rom": "Aare, kheyli.", "en": "Yes, very.", "fa": "آره، خیلی.", "next": "t1" },
+        { "id": "t1", "t": "type", "prompt": "Say you are happy for him.", "target": "Khoshhaalam baraat.", "accept": ["Khoshhaalam baraat", "Baraat khoshhaalam"], "en": "I am happy for you.", "fa": "خوشحالم برات.", "faAccept": ["خوشحالم برات"], "next": "end" },
+        { "id": "end", "t": "end", "text": "He hugs you." }
+      ]
+    }
+  ]
+}
