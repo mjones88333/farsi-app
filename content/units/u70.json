@@ -1,0 +1,207 @@
+{
+  "id": "u70",
+  "title": "Nature and landscapes",
+  "blurb": "Plains and valleys, plants and trees, flowers, hiking and camping, and the weather you meet outdoors.",
+  "review": true,
+  "grammar": [
+    {
+      "id": "g-nature-view",
+      "title": "Describing a view",
+      "body": "Say what you see with *mibinam* or just point: *Bebin, chi ghashang-e!* (Look, how beautiful!). Add a place with *dar*: *Dar daaman-e kooh* (at the foot of the mountain).\n\nFor 'there is' use *hast* or *daare*: *Inja chashme hast* (there is a spring here), *Aabshaar daare* (it has a waterfall)."
+    },
+    {
+      "id": "g-nature-weather",
+      "title": "Weather verbs",
+      "body": "Weather uses *mi-* verbs: *baaraan miyaad* (it rains), *barf miyaad* (it snows), *raad-o-bargh mizane* (there is thunder and lightning). Ask *Hava chetore?* (How is the weather?)."
+    }
+  ],
+  "items": {
+    "dasht": { "rom": "dasht", "en": "plain", "fa": "دشت" },
+    "darre": { "rom": "darre", "en": "valley", "fa": "دره" },
+    "daaman": { "rom": "daaman", "en": "foot of a mountain, hem", "fa": "دامنه" },
+    "sahraa": { "rom": "sahraa", "en": "desert, open plain", "fa": "صحرا" },
+    "chashme": { "rom": "chashme", "en": "spring (water)", "fa": "چشمه" },
+    "aabshaar": { "rom": "aabshaar", "en": "waterfall", "fa": "آبشار" },
+    "ghaar": { "rom": "ghaar", "en": "cave", "fa": "غار" },
+
+    "alaf": { "rom": "alaf", "en": "grass, weed", "fa": "علف" },
+    "bute": { "rom": "bute", "en": "bush", "fa": "بوته" },
+    "shaakhe": { "rom": "shaakhe", "en": "branch", "fa": "شاخه" },
+    "rishe": { "rom": "rishe", "en": "root", "fa": "ریشه" },
+    "tanesh": { "rom": "tanesh", "en": "trunk", "fa": "تنه" },
+    "chenaar": { "rom": "chenaar", "en": "plane tree", "fa": "چنار" },
+    "balut": { "rom": "balut", "en": "oak", "fa": "بلوط" },
+
+    "laale": { "rom": "laale", "en": "tulip", "fa": "لاله" },
+    "yaas": { "rom": "yaas", "en": "jasmine", "fa": "یاس" },
+    "nargess": { "rom": "nargess", "en": "narcissus", "fa": "نرگس" },
+    "kaaj": { "rom": "kaaj", "en": "pine", "fa": "کاج" },
+    "gerdoo": { "rom": "gerdoo", "en": "walnut", "fa": "گردو" },
+    "khaak": { "rom": "khaak", "en": "soil, earth", "fa": "خاک" },
+    "sang": { "rom": "sang", "en": "stone, rock", "fa": "سنگ" },
+
+    "koohnavardi": { "rom": "koohnavardi", "en": "mountain climbing", "fa": "کوهنوردی" },
+    "tabiatgardi": { "rom": "tabiatgardi", "en": "nature walk", "fa": "طبیعت‌گردی" },
+    "chaador": { "rom": "chaador", "en": "tent", "fa": "چادر" },
+    "atash": { "rom": "atash", "en": "fire", "fa": "آتش" },
+    "ordoo": { "rom": "ordoo", "en": "camp", "fa": "اردو" },
+
+    "aab-o-hava": { "rom": "aab-o-hava", "en": "climate", "fa": "آب‌وهوا" },
+    "zemestoon": { "rom": "zemestoon", "en": "winter", "fa": "زمستان" },
+    "tagarg": { "rom": "tagarg", "en": "hail", "fa": "تگرگ" },
+    "raad-o-bargh": { "rom": "raad-o-bargh", "en": "thunder and lightning", "fa": "رعد و برق" },
+    "rangin-kamaan": { "rom": "rangin-kamaan", "en": "rainbow", "fa": "رنگین‌کمان" },
+    "khorshid": { "rom": "khorshid", "en": "sun", "fa": "خورشید" }
+  },
+  "lessons": [
+    {
+      "id": "u70l1",
+      "title": "Land and water",
+      "intro": "Plains, valleys, springs and waterfalls.",
+      "teach": ["dasht", "darre", "daaman", "sahraa", "chashme", "aabshaar", "ghaar"],
+      "sentences": [
+        { "id": "u70l1s1", "rom": "Dar daaman-e kooh yek chashme hast.", "en": "At the foot of the mountain there is a spring.", "fa": "در دامنه کوه یه چشمه هست." },
+        { "id": "u70l1s2", "rom": "In darre kheyli sabz-e.", "en": "This valley is very green.", "fa": "این دره خیلی سبزه." },
+        { "id": "u70l1s3", "rom": "Aabshaar kheyli boland-e.", "en": "The waterfall is very tall.", "fa": "آبشار خیلی بلنده." },
+        { "id": "u70l1s4", "rom": "Dar ghaar sard-e.", "en": "It is cold in the cave.", "fa": "در غار سرده." }
+      ],
+      "contrasts": [
+        { "prompt": "Say \"the valley is green\".", "right": "Darre sabz-e", "wrong": "Darre sorkh-e", "why": "Sorkh means red." }
+      ]
+    },
+    {
+      "id": "u70l2",
+      "title": "Plants and trees",
+      "intro": "Grass, branches, roots and the trees of Iran.",
+      "teach": ["alaf", "bute", "shaakhe", "rishe", "tanesh", "chenaar", "balut"],
+      "sentences": [
+        { "id": "u70l2s1", "rom": "Alaf-haa sabz shodan.", "en": "The grass has turned green.", "fa": "علف‌ها سبز شدن." },
+        { "id": "u70l2s2", "rom": "Chenaar derakht-e bozorgi-e.", "en": "The plane tree is a big tree.", "fa": "چنار درخت بزرگیه." },
+        { "id": "u70l2s3", "rom": "Rishe-ye in balut kheyli ghadimi-e.", "en": "The root of this oak is very old.", "fa": "ریشه این بلوط خیلی قدیمیه." },
+        { "id": "u70l2s4", "rom": "Shaakhe-haa shekaste-and.", "en": "The branches are broken.", "fa": "شاخه‌ها شکسته‌اند." }
+      ],
+      "contrasts": [
+        { "prompt": "Say \"the branches are broken\".", "right": "Shaakhe-haa shekaste-and", "wrong": "Shaakhe-haa khoshgel-and", "why": "Khoshgel means handsome or pretty." }
+      ]
+    },
+    {
+      "id": "u70l3",
+      "title": "Flowers, trees and earth",
+      "intro": "Tulips, jasmine, pines and walnuts, soil and stones.",
+      "teach": ["laale", "yaas", "nargess", "kaaj", "gerdoo", "khaak", "sang"],
+      "sentences": [
+        { "id": "u70l3s1", "rom": "Laale-haa bahaar miyaan.", "en": "Tulips come in spring.", "fa": "لاله‌ها بهار میان." },
+        { "id": "u70l3s2", "rom": "Booye yaas kheyli khoob-e.", "en": "The smell of jasmine is lovely.", "fa": "بوی یاس خیلی خوبه." },
+        { "id": "u70l3s3", "rom": "Derakht-e gerdoo daarim.", "en": "We have a walnut tree.", "fa": "درخت گردو داریم." },
+        { "id": "u70l3s4", "rom": "Khaak-e baaghche khoob-e.", "en": "The garden soil is good.", "fa": "خاک باغچه خوبه." }
+      ],
+      "contrasts": [
+        { "prompt": "Say \"we have a walnut tree\".", "right": "Derakht-e gerdoo daarim", "wrong": "Derakht-e gerdoo nadaarim", "why": "Nadaarim means we do not have one." }
+      ]
+    },
+    {
+      "id": "u70l4",
+      "title": "Hiking and camping",
+      "intro": "Out on the mountain: tents, fires and walks.",
+      "teach": ["koohnavardi", "tabiatgardi", "chaador", "atash", "ordoo"],
+      "sentences": [
+        { "id": "u70l4s1", "rom": "Jom'e koohnavardi miram.", "en": "On Friday I go mountain climbing.", "fa": "جمعه کوهنوردی میرم." },
+        { "id": "u70l4s2", "rom": "Chaador zadim.", "en": "We put up the tent.", "fa": "چادر زدیم." },
+        { "id": "u70l4s3", "rom": "Atash roshan kardan.", "en": "They lit a fire.", "fa": "آتش روشن کردن." },
+        { "id": "u70l4s4", "rom": "Tabiatgardi kheyli khoob-e.", "en": "Nature walks are very good.", "fa": "طبیعت‌گردی خیلی خوبه." }
+      ],
+      "contrasts": [
+        { "prompt": "Say \"we put up the tent\".", "right": "Chaador zadim", "wrong": "Chaador khordim", "why": "Khordim means we ate. Putting up a tent takes zadan." }
+      ]
+    },
+    {
+      "id": "u70l5",
+      "title": "Weather outdoors",
+      "intro": "Climate, seasons and storms.",
+      "teach": ["aab-o-hava", "zemestoon", "tagarg", "raad-o-bargh", "rangin-kamaan", "khorshid"],
+      "sentences": [
+        { "id": "u70l5s1", "rom": "Aab-o-hava-ye Iraan motenavve'-e.", "en": "Iran's climate is varied.", "fa": "آب و هوای ایران متنوعه." },
+        { "id": "u70l5s2", "rom": "Raad-o-bargh mizane.", "en": "There is thunder and lightning.", "fa": "رعد و برق میزنه." },
+        { "id": "u70l5s3", "rom": "Tagarg umad.", "en": "Hail came.", "fa": "تگرگ اومد." },
+        { "id": "u70l5s4", "rom": "Rangin-kamaan did-i?", "en": "Did you see the rainbow?", "fa": "رنگین‌کمان دیدی؟" }
+      ],
+      "contrasts": [
+        { "prompt": "Say \"I saw the rainbow\".", "right": "Rangin-kamaan didam", "wrong": "Rangin-kamaan khordam", "why": "Khordam means I ate it." }
+      ]
+    }
+  ],
+  "dialogues": [
+    {
+      "id": "rp-mountain-hike",
+      "title": "A mountain hike",
+      "scene": "A cousin leads you up to a waterfall.",
+      "level": "u70l1",
+      "nodes": [
+        { "id": "start", "t": "narr", "text": "You climb a path through a green valley.", "next": "h1" },
+        { "id": "h1", "t": "host", "rom": "Bebin! Aabshaar inja-st. Kheyli ghashang-e, na?", "en": "Look! The waterfall is here. Very beautiful, right?", "fa": "ببین! آبشار اینجاست. خیلی قشنگه، نه؟", "next": "c1" },
+        { "id": "c1", "t": "choose", "prompt": "React to the view.", "options": [
+          { "rom": "Aare, kheyli ghashang-e!", "grade": "best", "say": "Right. Yes, very beautiful." },
+          { "rom": "Dar ghaar sard-e.", "grade": "ok", "say": "True of caves but it is not a reply." },
+          { "rom": "Aabshaar nemikhaam.", "grade": "bad", "say": "That says I do not want a waterfall." }
+        ], "next": "h2" },
+        { "id": "h2", "t": "host", "rom": "Un chashme ham abe khoobi daare.", "en": "That spring has good water too.", "fa": "اون چشمه هم آب خوبی داره.", "next": "t1" },
+        { "id": "t1", "t": "type", "prompt": "Say you will drink some.", "target": "Mikhoram.", "accept": ["Mikhoram", "Aab mikhoram", "Man mikhoram"], "en": "I will drink.", "fa": "میخورم.", "faAccept": ["می‌خورم"], "next": "end" },
+        { "id": "end", "t": "end", "text": "You both kneel by the spring." }
+      ]
+    },
+    {
+      "id": "rp-camping-night",
+      "title": "Camping",
+      "scene": "A friend asks you to help set up camp.",
+      "level": "u70l4",
+      "nodes": [
+        { "id": "start", "t": "narr", "text": "It is almost dark on the mountain.", "next": "h1" },
+        { "id": "h1", "t": "host", "rom": "Chaador zadim. Atash roshan kon!", "en": "We put up the tent. Light a fire!", "fa": "چادر زدیم. آتش روشن کن!", "next": "c1" },
+        { "id": "c1", "t": "choose", "prompt": "Respond.", "options": [
+          { "rom": "Baashe, hatman.", "grade": "best", "say": "Right. Okay, of course." },
+          { "rom": "Atash nemikhaam.", "grade": "bad", "say": "That says you do not want a fire." },
+          { "rom": "Kojaa-st?", "grade": "ok", "say": "A fair question but it does not agree to help." }
+        ], "next": "h2" },
+        { "id": "h2", "t": "host", "rom": "Hava sard mishe. Chaador bayad garm baashe.", "en": "It is getting cold. The tent must be warm.", "fa": "هوا سرد میشه. چادر باید گرم باشه.", "next": "t1" },
+        { "id": "t1", "t": "type", "prompt": "Say the tent is fine.", "target": "Chaador khoob-e.", "accept": ["Chaador khoob-e", "Chaador khoobe"], "en": "The tent is good.", "fa": "چادر خوبه.", "faAccept": ["چادر خوب است"], "next": "end" },
+        { "id": "end", "t": "end", "text": "He nods and hands you wood." }
+      ]
+    },
+    {
+      "id": "rp-garden-plants",
+      "title": "In the garden",
+      "scene": "Your wife's grandmother shows her garden.",
+      "level": "u70l3",
+      "nodes": [
+        { "id": "start", "t": "narr", "text": "Your wife's grandmother walks you down the garden path.", "next": "h1" },
+        { "id": "h1", "t": "host", "rom": "Laale-haa va yaas daaram. Derakht-e gerdoo ham daaram.", "en": "I have tulips and jasmine. I have a walnut tree too.", "fa": "لاله‌ها و یاس دارم. درخت گردو هم دارم.", "next": "c1" },
+        { "id": "c1", "t": "choose", "prompt": "Compliment the garden.", "options": [
+          { "rom": "Kheyli ghashang-e! Booye yaas kheyli khoob-e.", "grade": "best", "say": "Right. Very beautiful, the jasmine smells lovely." },
+          { "rom": "Khaak-e baaghche khoob nist.", "grade": "bad", "say": "That says the soil is bad, which is rude here." },
+          { "rom": "Mersi.", "grade": "ok", "say": "Polite but you can say more." }
+        ], "next": "h2" },
+        { "id": "h2", "t": "host", "rom": "Gol doost daari?", "en": "Do you like flowers?", "fa": "گل دوست داری؟", "next": "t1" },
+        { "id": "t1", "t": "type", "prompt": "Say you like tulips.", "target": "Laale ro doost daaram.", "accept": ["Laale ro doost daaram", "Laale doost daaram"], "en": "I like tulips.", "fa": "لاله رو دوست دارم.", "faAccept": ["لاله را دوست دارم"], "next": "end" },
+        { "id": "end", "t": "end", "text": "She cuts you a few stems." }
+      ]
+    },
+    {
+      "id": "rp-storm-chat",
+      "title": "A sudden storm",
+      "scene": "A storm hits as you walk back.",
+      "level": "u70l5",
+      "nodes": [
+        { "id": "start", "t": "narr", "text": "The sky turns grey.", "next": "h1" },
+        { "id": "h1", "t": "host", "rom": "Raad-o-bargh mizane! Hava kheyli bad-e.", "en": "There is thunder and lightning! The weather is very bad.", "fa": "رعد و برق میزنه! هوا خیلی بده.", "next": "c1" },
+        { "id": "c1", "t": "choose", "prompt": "Respond.", "options": [
+          { "rom": "Bayad bargardim.", "grade": "best", "say": "Right. We should go back." },
+          { "rom": "Khorshid umad!", "grade": "bad", "say": "That says the sun has come out, which is wrong." },
+          { "rom": "Aare.", "grade": "ok", "say": "Fine but you must decide something." }
+        ], "next": "h2" },
+        { "id": "h2", "t": "host", "rom": "Tagarg ham miyaad!", "en": "Hail is coming too!", "fa": "تگرگ هم میاد!", "next": "t1" },
+        { "id": "t1", "t": "type", "prompt": "Say let us go quickly.", "target": "Zood berim.", "accept": ["Zood berim", "Zood berim"], "en": "Let us go quickly.", "fa": "زود بریم.", "faAccept": ["زود برویم"], "next": "end" },
+        { "id": "end", "t": "end", "text": "You both run for the car." }
+      ]
+    }
+  ]
+}

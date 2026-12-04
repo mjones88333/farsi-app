@@ -19,5 +19,5 @@
     "wrongBranchPerDialogue": { "min": 1 }
   },
 
-  "allowVariants": [["maa", "maah"], ["baar", "bar"], ["shaam", "sham"], ["bad", "ba'd", "baad"], ["haal", "hal"], ["bazi", "baazi"], ["jam", "jaam"], ["sepas", "sepaas"], ["kam", "kham"], ["gaaz", "gaz"], ["bastani", "baastaani"], ["gom", "ghom"], ["aavaaz", "aavaz"], ["khahesh", "kaahesh"], ["adab", "aadaab"], ["bargh", "barg"], ["pak", "paak"], ["tarik", "taarikh"], ["kar", "khar"], ["kaar", "khar"]]
+  "allowVariants": [["maa", "maah"], ["baar", "bar"], ["shaam", "sham"], ["bad", "ba'd", "baad"], ["haal", "hal"], ["bazi", "baazi"], ["jam", "jaam"], ["sepas", "sepaas"], ["kam", "kham"], ["gaaz", "gaz"], ["bastani", "baastaani"], ["gom", "ghom"], ["aavaaz", "aavaz"], ["khahesh", "kaahesh"], ["adab", "aadaab"], ["bargh", "barg"], ["pak", "paak"], ["tarik", "taarikh"], ["daare", "darre"], ["kaakh", "khaak"], ["daasht", "dasht"], ["kar", "khar"], ["kaar", "khar"]]
 }
