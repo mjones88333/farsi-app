@@ -1,0 +1,593 @@
+{
+  "id": "u83",
+  "title": "Weighing it up",
+  "blurb": "Pros and cons, what matters most, and how to choose between two good options.",
+  "review": true,
+  "grammar": [
+    {
+      "id": "g-weigh-compare",
+      "title": "Comparing two things",
+      "body": "Add *-tar* for more: *khoob-tar* (better), *mohem-tar* (more important). Then *az* for than: *In az un khoob-tar-e* (this is better than that). *Bishtar* means mostly, *kamtar* means less."
+    },
+    {
+      "id": "g-weigh-both",
+      "title": "On one hand, on the other",
+      "body": "*Az yek taraf* (on one hand) and *az tarafe digar* (on the other hand) set up two sides. Finish with *Be nazar-e man...* to give your pick."
+    }
+  ],
+  "items": {
+    "mosbat": {
+      "rom": "mosbat",
+      "en": "positive",
+      "fa": "مثبت"
+    },
+    "manfi": {
+      "rom": "manfi",
+      "en": "negative",
+      "fa": "منفی"
+    },
+    "mazzat": {
+      "rom": "mazzat",
+      "en": "advantage",
+      "fa": "مزیت"
+    },
+    "moghayese": {
+      "rom": "moghayese",
+      "en": "comparison",
+      "fa": "مقایسه"
+    },
+    "jenbe": {
+      "rom": "jenbe",
+      "en": "aspect",
+      "fa": "جنبه"
+    },
+    "zaaviye": {
+      "rom": "zaaviye",
+      "en": "angle",
+      "fa": "زاویه"
+    },
+    "jahat": {
+      "rom": "jahat",
+      "en": "direction, reason",
+      "fa": "جهت"
+    },
+    "olaviyat": {
+      "rom": "olaviyat",
+      "en": "priority",
+      "fa": "اولویت"
+    },
+    "ahamiyat": {
+      "rom": "ahamiyat",
+      "en": "importance",
+      "fa": "اهمیت"
+    },
+    "meyaar": {
+      "rom": "meyaar",
+      "en": "criterion",
+      "fa": "معیار"
+    },
+    "mizaan": {
+      "rom": "mizaan",
+      "en": "amount, level",
+      "fa": "میزان"
+    },
+    "sanjesh": {
+      "rom": "sanjesh",
+      "en": "measuring, weighing",
+      "fa": "سنجش"
+    },
+    "ostovaar": {
+      "rom": "ostovaar",
+      "en": "solid, firm",
+      "fa": "استوار"
+    },
+    "faaede": {
+      "rom": "faaede",
+      "en": "benefit",
+      "fa": "فایده"
+    },
+    "hazine": {
+      "rom": "hazine",
+      "en": "cost",
+      "fa": "هزینه"
+    },
+    "bartari": {
+      "rom": "bartari",
+      "en": "superiority",
+      "fa": "برتری"
+    },
+    "maayeb": {
+      "rom": "ma'aayeb",
+      "en": "drawbacks",
+      "fa": "معایب"
+    },
+    "zaruri": {
+      "rom": "zaruri",
+      "en": "necessary",
+      "fa": "ضروری"
+    },
+    "hadaksar": {
+      "rom": "hadaksar",
+      "en": "maximum",
+      "fa": "حداکثر"
+    },
+    "movaghat": {
+      "rom": "movaghat",
+      "en": "temporary",
+      "fa": "موقت"
+    },
+    "daaemi": {
+      "rom": "daa'emi",
+      "en": "permanent",
+      "fa": "دائمی"
+    },
+    "tadrijan": {
+      "rom": "tadrijan",
+      "en": "gradually",
+      "fa": "تدریجا"
+    },
+    "tazaad": {
+      "rom": "tazaad",
+      "en": "conflict, contradiction",
+      "fa": "تضاد"
+    },
+    "tarkib": {
+      "rom": "tarkib",
+      "en": "combination",
+      "fa": "ترکیب"
+    },
+    "taslim": {
+      "rom": "taslim",
+      "en": "surrender",
+      "fa": "تسلیم"
+    },
+    "zaaher": {
+      "rom": "zaaher",
+      "en": "outside, appearance",
+      "fa": "ظاهر"
+    },
+    "baaten": {
+      "rom": "baaten",
+      "en": "inside, hidden side",
+      "fa": "باطن"
+    },
+    "onsor": {
+      "rom": "onsor",
+      "en": "element",
+      "fa": "عنصر"
+    },
+    "avaamel": {
+      "rom": "avaamel",
+      "en": "factors",
+      "fa": "عوامل"
+    },
+    "taamol": {
+      "rom": "ta'amol",
+      "en": "interaction",
+      "fa": "تعامل"
+    },
+    "nazm": {
+      "rom": "nazm",
+      "en": "order, discipline",
+      "fa": "نظم"
+    }
+  },
+  "lessons": [
+    {
+      "id": "u83l1",
+      "title": "Two sides",
+      "intro": "Seeing both sides of a choice.",
+      "teach": [
+        "mosbat",
+        "manfi",
+        "mazzat",
+        "moghayese",
+        "jenbe",
+        "zaaviye",
+        "jahat"
+      ],
+      "sentences": [
+        {
+          "id": "u83l1s1",
+          "rom": "Jenbe-ye mosbat-esh chi-e?",
+          "en": "What is the positive side?",
+          "fa": "جنبه مثبتش چیه؟"
+        },
+        {
+          "id": "u83l1s2",
+          "rom": "In ye mazzat-e.",
+          "en": "This is an advantage.",
+          "fa": "این یه مزیته."
+        },
+        {
+          "id": "u83l1s3",
+          "rom": "Moghayese kon.",
+          "en": "Compare them.",
+          "fa": "مقایسه کن."
+        },
+        {
+          "id": "u83l1s4",
+          "rom": "Az in zaaviye nemigam.",
+          "en": "I do not say it from this angle.",
+          "fa": "از این زاویه نمیگم."
+        },
+        {
+          "id": "u83l1s5",
+          "rom": "Be in jahat ghabul kardam.",
+          "en": "For this reason I accepted.",
+          "fa": "به این جهت قبول کردم."
+        }
+      ],
+      "contrasts": [
+        {
+          "prompt": "Say \"this is an advantage\".",
+          "right": "In ye mazzat-e",
+          "wrong": "In ye manfi-e",
+          "why": "Manfi means negative."
+        }
+      ]
+    },
+    {
+      "id": "u83l2",
+      "title": "What matters most",
+      "intro": "Priorities and measures.",
+      "teach": [
+        "olaviyat",
+        "ahamiyat",
+        "meyaar",
+        "mizaan",
+        "sanjesh",
+        "ostovaar"
+      ],
+      "sentences": [
+        {
+          "id": "u83l2s1",
+          "rom": "Olaviyat-e man khoonevaade-ast.",
+          "en": "My priority is family.",
+          "fa": "اولویت من خانواده‌ست."
+        },
+        {
+          "id": "u83l2s2",
+          "rom": "In ahamiyat daare.",
+          "en": "This is important.",
+          "fa": "این اهمیت داره."
+        },
+        {
+          "id": "u83l2s3",
+          "rom": "Meyaar-et chi-e?",
+          "en": "What is your criterion?",
+          "fa": "معیارت چیه؟"
+        },
+        {
+          "id": "u83l2s4",
+          "rom": "Mizaan-e hazine chand-e?",
+          "en": "How much is the cost?",
+          "fa": "میزان هزینه چنده؟"
+        },
+        {
+          "id": "u83l2s5",
+          "rom": "Paaye-ash ostovaar-e.",
+          "en": "Its base is solid.",
+          "fa": "پایه‌اش استواره."
+        }
+      ],
+      "contrasts": [
+        {
+          "prompt": "Ask \"what is your criterion?\".",
+          "right": "Meyaar-et chi-e",
+          "wrong": "Meyaar-et koo",
+          "why": "Koo asks where it is."
+        }
+      ]
+    },
+    {
+      "id": "u83l3",
+      "title": "Costs and benefits",
+      "intro": "What you gain and give up.",
+      "teach": [
+        "faaede",
+        "hazine",
+        "bartari",
+        "maayeb",
+        "zaruri",
+        "hadaksar"
+      ],
+      "sentences": [
+        {
+          "id": "u83l3s1",
+          "rom": "Faaede-ash chi-e?",
+          "en": "What is the benefit?",
+          "fa": "فایده‌ش چیه؟"
+        },
+        {
+          "id": "u83l3s2",
+          "rom": "Hazine-ash baalaast.",
+          "en": "Its cost is high.",
+          "fa": "هزینه‌ش بالاست."
+        },
+        {
+          "id": "u83l3s3",
+          "rom": "Bartari-ash ro nemibini?",
+          "en": "Do you not see its edge?",
+          "fa": "برتریش رو نمیبینی؟"
+        },
+        {
+          "id": "u83l3s4",
+          "rom": "Ma'aayeb-ash kam-e.",
+          "en": "Its drawbacks are few.",
+          "fa": "معایبش کمه."
+        },
+        {
+          "id": "u83l3s5",
+          "rom": "Hadaksar dah hezaar.",
+          "en": "At most ten thousand.",
+          "fa": "حداکثر ده هزار."
+        }
+      ],
+      "contrasts": [
+        {
+          "prompt": "Ask \"what is the benefit?\".",
+          "right": "Faaede-ash chi-e",
+          "wrong": "Faaede-ash koo",
+          "why": "Koo asks where it is."
+        }
+      ]
+    },
+    {
+      "id": "u83l4",
+      "title": "Short term, long term",
+      "intro": "Time and change.",
+      "teach": [
+        "movaghat",
+        "daaemi",
+        "tadrijan",
+        "tazaad",
+        "tarkib",
+        "taslim"
+      ],
+      "sentences": [
+        {
+          "id": "u83l4s1",
+          "rom": "In movaghat-e.",
+          "en": "This is temporary.",
+          "fa": "این موقته."
+        },
+        {
+          "id": "u83l4s2",
+          "rom": "Daa'emi nist.",
+          "en": "It is not permanent.",
+          "fa": "دائمی نیست."
+        },
+        {
+          "id": "u83l4s3",
+          "rom": "Tadrijan behtar mishe.",
+          "en": "It will gradually get better.",
+          "fa": "تدریجا بهتر میشه."
+        },
+        {
+          "id": "u83l4s4",
+          "rom": "Tazaad daare.",
+          "en": "It is a conflict.",
+          "fa": "تضاد داره."
+        },
+        {
+          "id": "u83l4s5",
+          "rom": "Taslim nashodam.",
+          "en": "I did not give in.",
+          "fa": "تسلیم نشدم."
+        }
+      ],
+      "contrasts": [
+        {
+          "prompt": "Say \"this is temporary\".",
+          "right": "In movaghat-e",
+          "wrong": "In daa'emi-e",
+          "why": "Daa'emi means permanent."
+        }
+      ]
+    },
+    {
+      "id": "u83l5",
+      "title": "Beneath the surface",
+      "intro": "What is outside and what is hidden.",
+      "teach": [
+        "zaaher",
+        "baaten",
+        "onsor",
+        "avaamel",
+        "taamol",
+        "nazm"
+      ],
+      "sentences": [
+        {
+          "id": "u83l5s1",
+          "rom": "Zaaher-esh khoob-e.",
+          "en": "It looks good.",
+          "fa": "ظاهرش خوبه."
+        },
+        {
+          "id": "u83l5s2",
+          "rom": "Baaten-esh chi-e?",
+          "en": "What is beneath it?",
+          "fa": "باطنش چیه؟"
+        },
+        {
+          "id": "u83l5s3",
+          "rom": "Avaamel-e mohem-i hast.",
+          "en": "There are important factors.",
+          "fa": "عوامل مهمی هست."
+        },
+        {
+          "id": "u83l5s4",
+          "rom": "Nazm khoob-e.",
+          "en": "Order is good.",
+          "fa": "نظم خوبه."
+        },
+        {
+          "id": "u83l5s5",
+          "rom": "Taamol-e khoobi daaran.",
+          "en": "They interact well.",
+          "fa": "تعامل خوبی دارن."
+        }
+      ],
+      "contrasts": [
+        {
+          "prompt": "Say \"it looks good\".",
+          "right": "Zaaher-esh khoob-e",
+          "wrong": "Baaten-esh khoob-e",
+          "why": "Baaten means what is inside."
+        }
+      ]
+    }
+  ],
+  "dialogues": [
+    {
+      "id": "rp-weigh-house",
+      "title": "Choosing between two flats",
+      "scene": "Your sister-in-law asks which flat to rent.",
+      "level": "u83l3",
+      "nodes": [
+        {
+          "id": "start",
+          "t": "narr",
+          "text": "She shows you two listings.",
+          "next": "h1"
+        },
+        {
+          "id": "h1",
+          "t": "host",
+          "rom": "Kodoom behtar-e? Moghayese kon.",
+          "en": "Which is better? Compare.",
+          "fa": "کدوم بهتره؟ مقایسه کن.",
+          "next": "c1"
+        },
+        {
+          "id": "c1",
+          "t": "choose",
+          "prompt": "Weigh them up.",
+          "options": [
+            {
+              "rom": "Az yek taraf hazine-ash kam-e, az taraf-e digar door-e. Be nazar-e man avval behtar-e.",
+              "grade": "best",
+              "say": "Right. Two sides, then a pick."
+            },
+            {
+              "rom": "Mosbat? Manfi? Hame-ash manfi!",
+              "grade": "bad",
+              "say": "Too blunt, with no weighing."
+            },
+            {
+              "rom": "Nemidoonam, ghazaavat nemikonam.",
+              "grade": "ok",
+              "say": "Safe, but she asked for your view."
+            }
+          ],
+          "next": "h2"
+        },
+        {
+          "id": "h2",
+          "t": "host",
+          "rom": "Olaviyat-e shomaa chi-e?",
+          "en": "What is your priority?",
+          "fa": "اولویت شما چیه؟",
+          "next": "t1"
+        },
+        {
+          "id": "t1",
+          "t": "type",
+          "prompt": "Say family is your priority.",
+          "target": "Olaviyat-e man khoonevaade-ast.",
+          "accept": [
+            "Olaviyat khoonevaade-ast",
+            "Olaviyat-e man khoonevaade-e"
+          ],
+          "en": "My priority is family.",
+          "fa": "اولویت من خانواده‌ست.",
+          "faAccept": [
+            "اولویت من خانواده‌ست"
+          ],
+          "next": "end"
+        },
+        {
+          "id": "end",
+          "t": "end",
+          "text": "She marks the closer flat."
+        }
+      ]
+    },
+    {
+      "id": "rp-weigh-trip",
+      "title": "Short or long trip",
+      "scene": "A cousin asks whether a move is a good idea.",
+      "level": "u83l4",
+      "nodes": [
+        {
+          "id": "start",
+          "t": "narr",
+          "text": "He wants your honest view.",
+          "next": "h1"
+        },
+        {
+          "id": "h1",
+          "t": "host",
+          "rom": "In taghyir movaghat-e yaa daa'emi?",
+          "en": "Is this change temporary or permanent?",
+          "fa": "این تغییر موقته یا دائمی؟",
+          "next": "c1"
+        },
+        {
+          "id": "c1",
+          "t": "choose",
+          "prompt": "Answer carefully.",
+          "options": [
+            {
+              "rom": "Be nazaram movaghat-e. Tadrijan behtar mishe.",
+              "grade": "best",
+              "say": "Right. Calm and hopeful."
+            },
+            {
+              "rom": "Daa'emi-e, taslim sho!",
+              "grade": "bad",
+              "say": "Telling him to give up is not helpful."
+            },
+            {
+              "rom": "Ghat'an dorost nemidoonam.",
+              "grade": "ok",
+              "say": "Fine, but vague."
+            }
+          ],
+          "next": "h2"
+        },
+        {
+          "id": "h2",
+          "t": "host",
+          "rom": "Faaede-ash chi-e?",
+          "en": "What is the benefit?",
+          "fa": "فایده‌ش چیه؟",
+          "next": "t1"
+        },
+        {
+          "id": "t1",
+          "t": "type",
+          "prompt": "Say its drawbacks are few.",
+          "target": "Ma'aayeb-ash kam-e.",
+          "accept": [
+            "Maayeb-ash kam-e",
+            "Ma'aayebash kam-e"
+          ],
+          "en": "Its drawbacks are few.",
+          "fa": "معایبش کمه.",
+          "faAccept": [
+            "معایبش کمه"
+          ],
+          "next": "end"
+        },
+        {
+          "id": "end",
+          "t": "end",
+          "text": "He decides to think about it."
+        }
+      ]
+    }
+  ]
+}

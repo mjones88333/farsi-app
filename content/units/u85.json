@@ -1,0 +1,593 @@
+{
+  "id": "u85",
+  "title": "News and media",
+  "blurb": "Read, question and talk about the news, and tell a report from a rumour.",
+  "review": true,
+  "grammar": [
+    {
+      "id": "g-media-passive",
+      "title": "Reports: it was announced",
+      "body": "Reports often use *shod* (became) with a noun: *eelaam shod* (it was announced), *montasher shod* (it was published). Say *Gofte shod* (it was said) to report without naming a person."
+    },
+    {
+      "id": "g-media-source",
+      "title": "Asking for the source",
+      "body": "*Manbaa-ash kojaast?* (where is the source?) and *Kee gofte?* (who said it?) are fair questions. *Shaayad dorost baashe* (it may be right) keeps you honest."
+    }
+  ],
+  "items": {
+    "rasaane": {
+      "rom": "rasaane",
+      "en": "media",
+      "fa": "رسانه"
+    },
+    "ettelaa": {
+      "rom": "ettelaa'",
+      "en": "information",
+      "fa": "اطلاع"
+    },
+    "enteshaar": {
+      "rom": "enteshaar",
+      "en": "publication",
+      "fa": "انتشار"
+    },
+    "mokhaatab": {
+      "rom": "mokhaatab",
+      "en": "audience, listener",
+      "fa": "مخاطب"
+    },
+    "gooyande": {
+      "rom": "gooyande",
+      "en": "presenter, speaker",
+      "fa": "گوینده"
+    },
+    "sarmaghale": {
+      "rom": "sarmaghale",
+      "en": "editorial",
+      "fa": "سرمقاله"
+    },
+    "onvaan": {
+      "rom": "onvaan",
+      "en": "title, headline",
+      "fa": "عنوان"
+    },
+    "takzib": {
+      "rom": "takzib",
+      "en": "denial",
+      "fa": "تکذیب"
+    },
+    "tahrif": {
+      "rom": "tahrif",
+      "en": "distortion",
+      "fa": "تحریف"
+    },
+    "tabliqaat": {
+      "rom": "tabliqaat",
+      "en": "advertising",
+      "fa": "تبلیغات"
+    },
+    "tahlilgar": {
+      "rom": "tahlilgar",
+      "en": "analyst",
+      "fa": "تحلیلگر"
+    },
+    "kaarshenaas": {
+      "rom": "kaarshenaas",
+      "en": "expert",
+      "fa": "کارشناس"
+    },
+    "shenaakht": {
+      "rom": "shenaakht",
+      "en": "knowledge, recognition",
+      "fa": "شناخت"
+    },
+    "matn": {
+      "rom": "matn",
+      "en": "text",
+      "fa": "متن"
+    },
+    "ebaarat": {
+      "rom": "ebaarat",
+      "en": "phrase",
+      "fa": "عبارت"
+    },
+    "ekhtesaar": {
+      "rom": "ekhtesaar",
+      "en": "abbreviation, brevity",
+      "fa": "اختصار"
+    },
+    "jozve": {
+      "rom": "jozve",
+      "en": "handout",
+      "fa": "جزوه"
+    },
+    "vizhe": {
+      "rom": "vizhe",
+      "en": "special",
+      "fa": "ویژه"
+    },
+    "ekhtesaasi": {
+      "rom": "ekhtesaasi",
+      "en": "exclusive, private",
+      "fa": "اختصاصی"
+    },
+    "emkaan": {
+      "rom": "emkaan",
+      "en": "possibility",
+      "fa": "امکان"
+    },
+    "ghaabeliyat": {
+      "rom": "ghaabeliyat",
+      "en": "capability",
+      "fa": "قابلیت"
+    },
+    "ghaalab": {
+      "rom": "ghaalab",
+      "en": "format, mould",
+      "fa": "قالب"
+    },
+    "filter": {
+      "rom": "filter",
+      "en": "filter",
+      "fa": "فیلتر"
+    },
+    "ertebaataat": {
+      "rom": "ertebaataat",
+      "en": "communications",
+      "fa": "ارتباطات"
+    },
+    "ettelaaresaani": {
+      "rom": "ettelaaresaani",
+      "en": "informing",
+      "fa": "اطلاع‌رسانی"
+    },
+    "eelaam": {
+      "rom": "eelaam",
+      "en": "announcement",
+      "fa": "اعلام"
+    },
+    "eelaan": {
+      "rom": "eelaan",
+      "en": "notice, advert",
+      "fa": "اعلان"
+    },
+    "ezhaar": {
+      "rom": "ezhaar",
+      "en": "statement",
+      "fa": "اظهار"
+    },
+    "mostanad": {
+      "rom": "mostanad",
+      "en": "documentary",
+      "fa": "مستند"
+    },
+    "vaagheiyat": {
+      "rom": "vaaghe'iyat",
+      "en": "reality",
+      "fa": "واقعیت"
+    },
+    "daastaani": {
+      "rom": "daastaani",
+      "en": "fictional, story-like",
+      "fa": "داستانی"
+    }
+  },
+  "lessons": [
+    {
+      "id": "u85l1",
+      "title": "The media",
+      "intro": "Who tells the news.",
+      "teach": [
+        "rasaane",
+        "ettelaa",
+        "enteshaar",
+        "mokhaatab",
+        "gooyande",
+        "sarmaghale",
+        "onvaan"
+      ],
+      "sentences": [
+        {
+          "id": "u85l1s1",
+          "rom": "Rasaane-ye khoobi-e.",
+          "en": "It is a good outlet.",
+          "fa": "رسانه خوبیه."
+        },
+        {
+          "id": "u85l1s2",
+          "rom": "Ettelaa' daari?",
+          "en": "Do you have information?",
+          "fa": "اطلاع داری؟"
+        },
+        {
+          "id": "u85l1s3",
+          "rom": "Gooyande khoob bood.",
+          "en": "The presenter was good.",
+          "fa": "گوینده خوب بود."
+        },
+        {
+          "id": "u85l1s4",
+          "rom": "Onvaan-e khabar chi bood?",
+          "en": "What was the headline?",
+          "fa": "عنوان خبر چی بود؟"
+        },
+        {
+          "id": "u85l1s5",
+          "rom": "Mokhaatab-ash ziyaad-an.",
+          "en": "Its audience is large.",
+          "fa": "مخاطبش زیادن."
+        }
+      ],
+      "contrasts": [
+        {
+          "prompt": "Ask \"what was the headline?\".",
+          "right": "Onvaan-e khabar chi bood",
+          "wrong": "Onvaan-e khabar koo bood",
+          "why": "Koo asks where."
+        }
+      ]
+    },
+    {
+      "id": "u85l2",
+      "title": "True or false",
+      "intro": "Judging what you hear.",
+      "teach": [
+        "takzib",
+        "tahrif",
+        "tabliqaat",
+        "tahlilgar",
+        "kaarshenaas",
+        "shenaakht"
+      ],
+      "sentences": [
+        {
+          "id": "u85l2s1",
+          "rom": "Takzib shod.",
+          "en": "It was denied.",
+          "fa": "تکذیب شد."
+        },
+        {
+          "id": "u85l2s2",
+          "rom": "In tahrif-e.",
+          "en": "This is a distortion.",
+          "fa": "این تحریفه."
+        },
+        {
+          "id": "u85l2s3",
+          "rom": "Tabliqaat-e dorooghi-e.",
+          "en": "It is a false advert.",
+          "fa": "تبلیغات دروغیه."
+        },
+        {
+          "id": "u85l2s4",
+          "rom": "Kaarshenaas gofte.",
+          "en": "An expert said it.",
+          "fa": "کارشناس گفته."
+        },
+        {
+          "id": "u85l2s5",
+          "rom": "Tahlilgar-e khoobi-e.",
+          "en": "He is a good analyst.",
+          "fa": "تحلیلگر خوبیه."
+        }
+      ],
+      "contrasts": [
+        {
+          "prompt": "Say \"it was denied\".",
+          "right": "Takzib shod",
+          "wrong": "Takzib nashod",
+          "why": "Nashod means it did not."
+        }
+      ]
+    },
+    {
+      "id": "u85l3",
+      "title": "Text and form",
+      "intro": "Words about what is written.",
+      "teach": [
+        "matn",
+        "ebaarat",
+        "ekhtesaar",
+        "jozve",
+        "vizhe",
+        "ekhtesaasi"
+      ],
+      "sentences": [
+        {
+          "id": "u85l3s1",
+          "rom": "Matn-e khoobi-e.",
+          "en": "It is a good text.",
+          "fa": "متن خوبیه."
+        },
+        {
+          "id": "u85l3s2",
+          "rom": "In ebaarat chi-e?",
+          "en": "What is this phrase?",
+          "fa": "این عبارت چیه؟"
+        },
+        {
+          "id": "u85l3s3",
+          "rom": "Ekhtesaar begoo.",
+          "en": "Say it briefly.",
+          "fa": "اختصار بگو."
+        },
+        {
+          "id": "u85l3s4",
+          "rom": "Jozve daari?",
+          "en": "Do you have the handout?",
+          "fa": "جزوه داری؟"
+        },
+        {
+          "id": "u85l3s5",
+          "rom": "Gozaaresh-e vizhe-ye maa.",
+          "en": "Our special report.",
+          "fa": "گزارش ویژه ما."
+        }
+      ],
+      "contrasts": [
+        {
+          "prompt": "Ask \"what is this phrase?\".",
+          "right": "In ebaarat chi-e",
+          "wrong": "In ebaarat koo",
+          "why": "Koo asks where it is."
+        }
+      ]
+    },
+    {
+      "id": "u85l4",
+      "title": "Channels and tools",
+      "intro": "How the news travels.",
+      "teach": [
+        "emkaan",
+        "ghaabeliyat",
+        "ghaalab",
+        "filter",
+        "ertebaataat",
+        "ettelaaresaani"
+      ],
+      "sentences": [
+        {
+          "id": "u85l4s1",
+          "rom": "Emkaan daare?",
+          "en": "Is it possible?",
+          "fa": "امکان داره؟"
+        },
+        {
+          "id": "u85l4s2",
+          "rom": "Ghaabeliyat-e khoobi daare.",
+          "en": "It has good features.",
+          "fa": "قابلیت خوبی داره."
+        },
+        {
+          "id": "u85l4s3",
+          "rom": "In filter shode.",
+          "en": "This is filtered.",
+          "fa": "این فیلتر شده."
+        },
+        {
+          "id": "u85l4s4",
+          "rom": "Ertebaataat khoob-e.",
+          "en": "Communications are good.",
+          "fa": "ارتباطات خوبه."
+        },
+        {
+          "id": "u85l4s5",
+          "rom": "Ettelaaresaani-e dorost mohem-e.",
+          "en": "Accurate informing matters.",
+          "fa": "اطلاع‌رسانی درست مهمه."
+        }
+      ],
+      "contrasts": [
+        {
+          "prompt": "Ask \"is it possible?\".",
+          "right": "Emkaan daare",
+          "wrong": "Emkaan nadaare",
+          "why": "Nadaare means it does not."
+        }
+      ]
+    },
+    {
+      "id": "u85l5",
+      "title": "Reports and stories",
+      "intro": "Announcements, notices and what is real.",
+      "teach": [
+        "eelaam",
+        "eelaan",
+        "ezhaar",
+        "mostanad",
+        "vaagheiyat",
+        "daastaani"
+      ],
+      "sentences": [
+        {
+          "id": "u85l5s1",
+          "rom": "Eelaam shod.",
+          "en": "It was announced.",
+          "fa": "اعلام شد."
+        },
+        {
+          "id": "u85l5s2",
+          "rom": "Eelaan-e jadid hast.",
+          "en": "There is a new notice.",
+          "fa": "اعلان جدید هست."
+        },
+        {
+          "id": "u85l5s3",
+          "rom": "Ezhaar-e nazar kard.",
+          "en": "He gave his statement.",
+          "fa": "اظهار نظر کرد."
+        },
+        {
+          "id": "u85l5s4",
+          "rom": "Mostanad dideh?",
+          "en": "Have you seen the documentary?",
+          "fa": "مستند دیدی؟"
+        },
+        {
+          "id": "u85l5s5",
+          "rom": "In vaaghe'iyat-e.",
+          "en": "This is reality.",
+          "fa": "این واقعیته."
+        }
+      ],
+      "contrasts": [
+        {
+          "prompt": "Say \"it was announced\".",
+          "right": "Eelaam shod",
+          "wrong": "Eelaam nashod",
+          "why": "Nashod means it did not."
+        }
+      ]
+    }
+  ],
+  "dialogues": [
+    {
+      "id": "rp-media-news",
+      "title": "Is that story true?",
+      "scene": "A relative repeats a story he saw online.",
+      "level": "u85l2",
+      "nodes": [
+        {
+          "id": "start",
+          "t": "narr",
+          "text": "He shows you a post on his phone.",
+          "next": "h1"
+        },
+        {
+          "id": "h1",
+          "t": "host",
+          "rom": "Didi? Khabar-e daagh-e!",
+          "en": "Did you see? Hot news!",
+          "fa": "دیدی؟ خبر داغه!",
+          "next": "c1"
+        },
+        {
+          "id": "c1",
+          "t": "choose",
+          "prompt": "Check the source politely.",
+          "options": [
+            {
+              "rom": "Manbaa-ash kojaast? Shaayad dorost baashe, vali bayad bebinam.",
+              "grade": "best",
+              "say": "Right. Curious, not accusing."
+            },
+            {
+              "rom": "Dorooghe, tahrif-e!",
+              "grade": "bad",
+              "say": "Too sure, and it insults him."
+            },
+            {
+              "rom": "Hmm.",
+              "grade": "ok",
+              "say": "Fine, but no answer."
+            }
+          ],
+          "next": "h2"
+        },
+        {
+          "id": "h2",
+          "t": "host",
+          "rom": "Takzib nashode.",
+          "en": "It has not been denied.",
+          "fa": "تکذیب نشده.",
+          "next": "t1"
+        },
+        {
+          "id": "t1",
+          "t": "type",
+          "prompt": "Say you want to see the source.",
+          "target": "Manbaa-ash kojaast?",
+          "accept": [
+            "Manbaa kojaast",
+            "Manbaa-ash ro bebinam"
+          ],
+          "en": "Where is the source?",
+          "fa": "منبعش کجاست؟",
+          "faAccept": [
+            "منبعش کجاست"
+          ],
+          "next": "end"
+        },
+        {
+          "id": "end",
+          "t": "end",
+          "text": "He laughs and puts the phone away."
+        }
+      ]
+    },
+    {
+      "id": "rp-media-doc",
+      "title": "A documentary night",
+      "scene": "The family picks something to watch.",
+      "level": "u85l5",
+      "nodes": [
+        {
+          "id": "start",
+          "t": "narr",
+          "text": "Everyone is choosing a programme.",
+          "next": "h1"
+        },
+        {
+          "id": "h1",
+          "t": "host",
+          "rom": "Mostanad bebinim yaa film?",
+          "en": "Documentary or film?",
+          "fa": "مستند ببینیم یا فیلم؟",
+          "next": "c1"
+        },
+        {
+          "id": "c1",
+          "t": "choose",
+          "prompt": "Make a suggestion.",
+          "options": [
+            {
+              "rom": "Mostanad khoob-e. Vaaghe'iyat ro neshoon mide.",
+              "grade": "best",
+              "say": "Right. A reason, and polite."
+            },
+            {
+              "rom": "Hich-kodoom, tabliqaat-e!",
+              "grade": "bad",
+              "say": "Rude about their choice."
+            },
+            {
+              "rom": "Har chi shomaa bekhaahid.",
+              "grade": "ok",
+              "say": "Polite but passive."
+            }
+          ],
+          "next": "h2"
+        },
+        {
+          "id": "h2",
+          "t": "host",
+          "rom": "Ketaab-e daastaani ham daarim.",
+          "en": "We also have a story book.",
+          "fa": "کتاب داستانی هم داریم.",
+          "next": "t1"
+        },
+        {
+          "id": "t1",
+          "t": "type",
+          "prompt": "Say it was announced.",
+          "target": "Eelaam shod.",
+          "accept": [
+            "Eelaam shod ke",
+            "Eelaam shod, baleh"
+          ],
+          "en": "It was announced.",
+          "fa": "اعلام شد.",
+          "faAccept": [
+            "اعلام شد"
+          ],
+          "next": "end"
+        },
+        {
+          "id": "end",
+          "t": "end",
+          "text": "You settle on the documentary."
+        }
+      ]
+    }
+  ]
+}

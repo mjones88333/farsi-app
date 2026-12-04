@@ -1,0 +1,599 @@
+{
+  "id": "u84",
+  "title": "Society and change",
+  "blurb": "Talk about how a community, an economy and a way of life change, without taking sides.",
+  "review": true,
+  "grammar": [
+    {
+      "id": "g-society-adj",
+      "title": "Adjectives from nouns",
+      "body": "Add *-i* to a noun to make an adjective: *farhang* (culture) becomes *farhangi* (cultural), *melat* (nation) becomes *melli* (national). So *mahalli* is local and *omumi* is public."
+    },
+    {
+      "id": "g-society-tone",
+      "title": "Staying neutral",
+      "body": "On big topics, ask rather than state: *Shomaa chi fekr mikonid?* (what do you think?). *Be nazar-e man* (in my view) keeps it a view, not a ruling."
+    }
+  ],
+  "items": {
+    "ejtemaai": {
+      "rom": "ejtemaa'i",
+      "en": "social",
+      "fa": "اجتماعی"
+    },
+    "farhangi": {
+      "rom": "farhangi",
+      "en": "cultural",
+      "fa": "فرهنگی"
+    },
+    "melli": {
+      "rom": "melli",
+      "en": "national",
+      "fa": "ملی"
+    },
+    "mahalli": {
+      "rom": "mahalli",
+      "en": "local",
+      "fa": "محلی"
+    },
+    "beynolmelali": {
+      "rom": "beynolmelali",
+      "en": "international",
+      "fa": "بین‌المللی"
+    },
+    "omumi": {
+      "rom": "omumi",
+      "en": "public",
+      "fa": "عمومی"
+    },
+    "afkaar": {
+      "rom": "afkaar",
+      "en": "opinions, thoughts",
+      "fa": "افکار"
+    },
+    "sonnati": {
+      "rom": "sonnati",
+      "en": "traditional",
+      "fa": "سنتی"
+    },
+    "modern": {
+      "rom": "modern",
+      "en": "modern",
+      "fa": "مدرن"
+    },
+    "javaanaan": {
+      "rom": "javaanaan",
+      "en": "young people",
+      "fa": "جوانان"
+    },
+    "javaan": {
+      "rom": "javaan",
+      "en": "young",
+      "fa": "جوان"
+    },
+    "paayedaar": {
+      "rom": "paayedaar",
+      "en": "lasting, sustainable",
+      "fa": "پایدار"
+    },
+    "hamzisti": {
+      "rom": "hamzisti",
+      "en": "coexistence",
+      "fa": "همزیستی"
+    },
+    "ghedmat": {
+      "rom": "ghedmat",
+      "en": "age, long standing",
+      "fa": "قدمت"
+    },
+    "adaalat": {
+      "rom": "adaalat",
+      "en": "justice",
+      "fa": "عدالت"
+    },
+    "barabari": {
+      "rom": "barabari",
+      "en": "equality",
+      "fa": "برابری"
+    },
+    "feghr": {
+      "rom": "feghr",
+      "en": "poverty",
+      "fa": "فقر"
+    },
+    "chaalesh": {
+      "rom": "chaalesh",
+      "en": "challenge",
+      "fa": "چالش"
+    },
+    "dakhaalat": {
+      "rom": "dakhaalat",
+      "en": "interference",
+      "fa": "دخالت"
+    },
+    "rekaabat": {
+      "rom": "rekaabat",
+      "en": "competition",
+      "fa": "رقابت"
+    },
+    "maskan": {
+      "rom": "maskan",
+      "en": "housing",
+      "fa": "مسکن"
+    },
+    "ashteghaal": {
+      "rom": "ashteghaal",
+      "en": "employment",
+      "fa": "اشتغال"
+    },
+    "daramad": {
+      "rom": "daramad",
+      "en": "income",
+      "fa": "درآمد"
+    },
+    "yaaraane": {
+      "rom": "yaaraane",
+      "en": "subsidy",
+      "fa": "یارانه"
+    },
+    "sanaat": {
+      "rom": "sanaat",
+      "en": "industry",
+      "fa": "صنعت"
+    },
+    "tejaarat": {
+      "rom": "tejaarat",
+      "en": "trade",
+      "fa": "تجارت"
+    },
+    "manaabe": {
+      "rom": "manaabe'",
+      "en": "resources",
+      "fa": "منابع"
+    },
+    "enerji": {
+      "rom": "enerji",
+      "en": "energy",
+      "fa": "انرژی"
+    },
+    "aalude": {
+      "rom": "aalude",
+      "en": "polluted",
+      "fa": "آلوده"
+    },
+    "mohitzist": {
+      "rom": "mohitzist",
+      "en": "environment",
+      "fa": "محیط‌زیست"
+    },
+    "bahre": {
+      "rom": "bahre",
+      "en": "profit, benefit",
+      "fa": "بهره"
+    },
+    "toseee": {
+      "rom": "tosee'e",
+      "en": "development",
+      "fa": "توسعه"
+    }
+  },
+  "lessons": [
+    {
+      "id": "u84l1",
+      "title": "Community",
+      "intro": "Social and cultural words.",
+      "teach": [
+        "ejtemaai",
+        "farhangi",
+        "melli",
+        "mahalli",
+        "beynolmelali",
+        "omumi",
+        "afkaar"
+      ],
+      "sentences": [
+        {
+          "id": "u84l1s1",
+          "rom": "In ye masale-ye ejtemaa'i-e.",
+          "en": "This is a social matter.",
+          "fa": "این یه مسئله اجتماعیه."
+        },
+        {
+          "id": "u84l1s2",
+          "rom": "Farhang-e maa farhangi-e.",
+          "en": "Our culture is cultural.",
+          "fa": "فرهنگ ما فرهنگیه."
+        },
+        {
+          "id": "u84l1s3",
+          "rom": "Un ye sherkat-e beynolmelali-e.",
+          "en": "It is an international company.",
+          "fa": "اون یه شرکت بین‌المللیه."
+        },
+        {
+          "id": "u84l1s4",
+          "rom": "Bazaar-e mahalli khoob-e.",
+          "en": "The local market is good.",
+          "fa": "بازار محلی خوبه."
+        },
+        {
+          "id": "u84l1s5",
+          "rom": "Afkaar-e omumi mohem-e.",
+          "en": "Public opinion matters.",
+          "fa": "افکار عمومی مهمه."
+        }
+      ],
+      "contrasts": [
+        {
+          "prompt": "Say \"the local market\".",
+          "right": "Bazaar-e mahalli",
+          "wrong": "Bazaar-e melli",
+          "why": "Melli means national."
+        }
+      ]
+    },
+    {
+      "id": "u84l2",
+      "title": "Old and new",
+      "intro": "Tradition and modern life.",
+      "teach": [
+        "sonnati",
+        "modern",
+        "javaanaan",
+        "javaan",
+        "paayedaar",
+        "hamzisti",
+        "ghedmat"
+      ],
+      "sentences": [
+        {
+          "id": "u84l2s1",
+          "rom": "In ghazaa sonnati-e.",
+          "en": "This dish is traditional.",
+          "fa": "این غذا سنتیه."
+        },
+        {
+          "id": "u84l2s2",
+          "rom": "Zendegi-ye modern sakht-e.",
+          "en": "Modern life is hard.",
+          "fa": "زندگی مدرن سخته."
+        },
+        {
+          "id": "u84l2s3",
+          "rom": "Javaanaan khaste hastan.",
+          "en": "Young people are tired.",
+          "fa": "جوانان خسته هستن."
+        },
+        {
+          "id": "u84l2s4",
+          "rom": "Hamzisti khoob-e.",
+          "en": "Coexistence is good.",
+          "fa": "همزیستی خوبه."
+        },
+        {
+          "id": "u84l2s5",
+          "rom": "Ghedmat-e in shahr kheyli ziyaad-e.",
+          "en": "This city is very old.",
+          "fa": "قدمت این شهر خیلی زیاده."
+        }
+      ],
+      "contrasts": [
+        {
+          "prompt": "Say \"this dish is traditional\".",
+          "right": "In ghazaa sonnati-e",
+          "wrong": "In ghazaa modern-e",
+          "why": "Modern means modern."
+        }
+      ]
+    },
+    {
+      "id": "u84l3",
+      "title": "Fairness in society",
+      "intro": "Justice, equality and problems.",
+      "teach": [
+        "adaalat",
+        "barabari",
+        "feghr",
+        "chaalesh",
+        "dakhaalat",
+        "rekaabat"
+      ],
+      "sentences": [
+        {
+          "id": "u84l3s1",
+          "rom": "Adaalat mohem-e.",
+          "en": "Justice matters.",
+          "fa": "عدالت مهمه."
+        },
+        {
+          "id": "u84l3s2",
+          "rom": "Barabari khoob-e.",
+          "en": "Equality is good.",
+          "fa": "برابری خوبه."
+        },
+        {
+          "id": "u84l3s3",
+          "rom": "Feghr yek chaalesh-e.",
+          "en": "Poverty is a challenge.",
+          "fa": "فقر یک چالشه."
+        },
+        {
+          "id": "u84l3s4",
+          "rom": "Dakhaalat nakon.",
+          "en": "Do not interfere.",
+          "fa": "دخالت نکن."
+        },
+        {
+          "id": "u84l3s5",
+          "rom": "Rekaabat sakht-e.",
+          "en": "Competition is tough.",
+          "fa": "رقابت سخته."
+        }
+      ],
+      "contrasts": [
+        {
+          "prompt": "Say \"justice matters\".",
+          "right": "Adaalat mohem-e",
+          "wrong": "Adaalat nist",
+          "why": "Nist means it is not."
+        }
+      ]
+    },
+    {
+      "id": "u84l4",
+      "title": "Work and money",
+      "intro": "The economy at home.",
+      "teach": [
+        "maskan",
+        "ashteghaal",
+        "daramad",
+        "yaaraane",
+        "sanaat",
+        "tejaarat"
+      ],
+      "sentences": [
+        {
+          "id": "u84l4s1",
+          "rom": "Maskan gerun-e.",
+          "en": "Housing is expensive.",
+          "fa": "مسکن گرونه."
+        },
+        {
+          "id": "u84l4s2",
+          "rom": "Ashteghaal kam-e.",
+          "en": "Employment is low.",
+          "fa": "اشتغال کمه."
+        },
+        {
+          "id": "u84l4s3",
+          "rom": "Daramad-esh khoob-e.",
+          "en": "His income is good.",
+          "fa": "درآمدش خوبه."
+        },
+        {
+          "id": "u84l4s4",
+          "rom": "Sanaat-e mohem-i-e.",
+          "en": "It is an important industry.",
+          "fa": "صنعت مهمیه."
+        },
+        {
+          "id": "u84l4s5",
+          "rom": "Tejaarat daare.",
+          "en": "He works in trade.",
+          "fa": "تجارت داره."
+        }
+      ],
+      "contrasts": [
+        {
+          "prompt": "Say \"housing is expensive\".",
+          "right": "Maskan gerun-e",
+          "wrong": "Maskan arzoon-e",
+          "why": "Arzoon means cheap."
+        }
+      ]
+    },
+    {
+      "id": "u84l5",
+      "title": "Resources and the environment",
+      "intro": "Energy and nature.",
+      "teach": [
+        "manaabe",
+        "enerji",
+        "aalude",
+        "mohitzist",
+        "bahre",
+        "toseee"
+      ],
+      "sentences": [
+        {
+          "id": "u84l5s1",
+          "rom": "Manaabe' kam-e.",
+          "en": "Resources are few.",
+          "fa": "منابع کمه."
+        },
+        {
+          "id": "u84l5s2",
+          "rom": "Enerji gerun-e.",
+          "en": "Energy is dear.",
+          "fa": "انرژی گرونه."
+        },
+        {
+          "id": "u84l5s3",
+          "rom": "Hava aalude-ast.",
+          "en": "The air is polluted.",
+          "fa": "هوا آلوده‌ست."
+        },
+        {
+          "id": "u84l5s4",
+          "rom": "Mohitzist ro hefz kon.",
+          "en": "Protect the environment.",
+          "fa": "محیط‌زیست رو حفظ کن."
+        },
+        {
+          "id": "u84l5s5",
+          "rom": "Tosee'e mohem-e.",
+          "en": "Development matters.",
+          "fa": "توسعه مهمه."
+        }
+      ],
+      "contrasts": [
+        {
+          "prompt": "Say \"the air is polluted\".",
+          "right": "Hava aalude-ast",
+          "wrong": "Hava paak-e",
+          "why": "Paak means clean."
+        }
+      ]
+    }
+  ],
+  "dialogues": [
+    {
+      "id": "rp-society-city",
+      "title": "How the city has changed",
+      "scene": "Your father-in-law talks about the old days.",
+      "level": "u84l2",
+      "nodes": [
+        {
+          "id": "start",
+          "t": "narr",
+          "text": "He remembers the city when it was smaller.",
+          "next": "h1"
+        },
+        {
+          "id": "h1",
+          "t": "host",
+          "rom": "Shahr kheyli taghyir karde, na?",
+          "en": "The city has changed a lot, no?",
+          "fa": "شهر خیلی تغییر کرده، نه؟",
+          "next": "c1"
+        },
+        {
+          "id": "c1",
+          "t": "choose",
+          "prompt": "Respond neutrally.",
+          "options": [
+            {
+              "rom": "Baleh, kheyli chiz behtar shode, kheyli chiz na. Shomaa chi fekr mikonid?",
+              "grade": "best",
+              "say": "Right. Balanced, then a question."
+            },
+            {
+              "rom": "Hame-ash kharaab shode!",
+              "grade": "bad",
+              "say": "Too sweeping, and it shuts the talk down."
+            },
+            {
+              "rom": "Nemidoonam.",
+              "grade": "ok",
+              "say": "Honest but flat."
+            }
+          ],
+          "next": "h2"
+        },
+        {
+          "id": "h2",
+          "t": "host",
+          "rom": "Adaalat dar shahr kam shode.",
+          "en": "Fairness has dropped in the city.",
+          "fa": "عدالت در شهر کم شده.",
+          "next": "t1"
+        },
+        {
+          "id": "t1",
+          "t": "type",
+          "prompt": "Say justice matters.",
+          "target": "Adaalat mohem-e.",
+          "accept": [
+            "Adaalat kheyli mohem-e",
+            "Adaalat mohem ast"
+          ],
+          "en": "Justice matters.",
+          "fa": "عدالت مهمه.",
+          "faAccept": [
+            "عدالت مهمه"
+          ],
+          "next": "end"
+        },
+        {
+          "id": "end",
+          "t": "end",
+          "text": "He nods and passes you the fruit."
+        }
+      ]
+    },
+    {
+      "id": "rp-society-work",
+      "title": "Housing and work",
+      "scene": "A cousin tells you work and housing are hard.",
+      "level": "u84l4",
+      "nodes": [
+        {
+          "id": "start",
+          "t": "narr",
+          "text": "He sighs at the table.",
+          "next": "h1"
+        },
+        {
+          "id": "h1",
+          "t": "host",
+          "rom": "Maskan gerun-e va ashteghaal kam-e.",
+          "en": "Housing is dear and work is scarce.",
+          "fa": "مسکن گرونه و اشتغال کمه.",
+          "next": "c1"
+        },
+        {
+          "id": "c1",
+          "t": "choose",
+          "prompt": "Show sympathy.",
+          "options": [
+            {
+              "rom": "Mifahmam. Chaalesh-e sakhti-e.",
+              "grade": "best",
+              "say": "Right. You show you understand."
+            },
+            {
+              "rom": "Rekaabat hast, taghsir-e tost.",
+              "grade": "bad",
+              "say": "That blames him."
+            },
+            {
+              "rom": "Man faghat mehmoonam.",
+              "grade": "ok",
+              "say": "True, but cold."
+            }
+          ],
+          "next": "h2"
+        },
+        {
+          "id": "h2",
+          "t": "host",
+          "rom": "Yaaraane kaafi nist.",
+          "en": "The subsidy is not enough.",
+          "fa": "یارانه کافی نیست.",
+          "next": "t1"
+        },
+        {
+          "id": "t1",
+          "t": "type",
+          "prompt": "Say poverty is a challenge.",
+          "target": "Feghr yek chaalesh-e.",
+          "accept": [
+            "Feghr chaalesh-e",
+            "Feghr yek chaalesh ast"
+          ],
+          "en": "Poverty is a challenge.",
+          "fa": "فقر یک چالشه.",
+          "faAccept": [
+            "فقر یک چالشه"
+          ],
+          "next": "end"
+        },
+        {
+          "id": "end",
+          "t": "end",
+          "text": "He thanks you for listening."
+        }
+      ]
+    }
+  ]
+}
