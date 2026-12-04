@@ -1,0 +1,184 @@
+{
+  "id": "u66",
+  "title": "Poetry and literature",
+  "blurb": "Poetic forms, the great poets, prose and storytelling, love and longing in verse, and the images poets return to.",
+  "review": true,
+  "grammar": [
+    {
+      "id": "g-poetry-quote",
+      "title": "Quoting a line of verse",
+      "body": "Iranians drop lines of poetry into ordinary talk. Introduce one with *Hafez mige...* (Hafez says...) or *Saadi goofte...* (Saadi said...). Then say the line, or say *yaadam nemiyaad* (I can't remember it) and ask someone else.\n\nWhen someone recites, answer *Aafarin* (bravo) or *Ghashang bood* (that was beautiful)."
+    },
+    {
+      "id": "g-compare-poetic",
+      "title": "Comparing with *mesl-e*",
+      "body": "Poets compare with *mesl-e*: *mesl-e gol* (like a flower), *mesl-e bolbol* (like a nightingale). In speech it is just like: *Mesl-e baaba-sh* (like his father)."
+    }
+  ],
+  "items": {
+    "ghazal": { "rom": "ghazal", "en": "ghazal (lyric poem)", "fa": "غزل" },
+    "robaaei": { "rom": "robaaei", "en": "quatrain", "fa": "رباعی" },
+    "masnavi": { "rom": "masnavi", "en": "masnavi (long rhyming poem)", "fa": "مثنوی" },
+    "beyt": { "rom": "beyt", "en": "verse, couplet", "fa": "بیت" },
+    "mesraa": { "rom": "mesraa", "en": "half-line of verse", "fa": "مصرع" },
+    "ghaafiye": { "rom": "ghaafiye", "en": "rhyme", "fa": "قافیه" },
+    "divaan": { "rom": "divaan", "en": "collected poems", "fa": "دیوان" },
+
+    "saadi": { "rom": "saadi", "en": "Saadi (poet)", "fa": "سعدی" },
+    "moolavi": { "rom": "moolavi", "en": "Rumi (Molavi)", "fa": "مولوی" },
+    "khayyaam": { "rom": "khayyaam", "en": "Khayyam (poet)", "fa": "خیام" },
+    "nezaami": { "rom": "nezaami", "en": "Nezami (poet)", "fa": "نظامی" },
+    "attaar": { "rom": "attaar", "en": "Attar (poet)", "fa": "عطار" },
+    "shaamloo": { "rom": "shaamloo", "en": "Shamlou (modern poet)", "fa": "شاملو" },
+    "hakim": { "rom": "hakim", "en": "sage, wise man", "fa": "حکیم" },
+
+    "adabiyaat": { "rom": "adabiyaat", "en": "literature", "fa": "ادبیات" },
+    "nasr": { "rom": "nasr", "en": "prose", "fa": "نثر" },
+    "roman": { "rom": "roman", "en": "novel", "fa": "رمان" },
+    "sheerkhaani": { "rom": "sheerkhaani", "en": "poetry reading", "fa": "شعرخوانی" },
+    "naghaal": { "rom": "naghaal", "en": "storyteller", "fa": "نقال" },
+    "mazmoon": { "rom": "mazmoon", "en": "theme, subject matter", "fa": "مضمون" },
+    "nasihat": { "rom": "nasihat", "en": "advice", "fa": "نصیحت" },
+
+    "eshgh": { "rom": "eshgh", "en": "love (passion)", "fa": "عشق" },
+    "mashoogh": { "rom": "ma'shoogh", "en": "beloved", "fa": "معشوق" },
+    "hejraan": { "rom": "hejraan", "en": "separation", "fa": "هجران" },
+    "vesaal": { "rom": "vesaal", "en": "union, meeting", "fa": "وصال" },
+    "saaghi": { "rom": "saaghi", "en": "cupbearer", "fa": "ساقی" },
+    "bolbol": { "rom": "bolbol", "en": "nightingale", "fa": "بلبل" },
+    "parvaane": { "rom": "parvaane", "en": "moth, butterfly", "fa": "پروانه" },
+
+    "sarv": { "rom": "sarv", "en": "cypress", "fa": "سرو" },
+    "sooz": { "rom": "sooz", "en": "burning, ache", "fa": "سوز" },
+    "saaz": { "rom": "saaz", "en": "instrument", "fa": "ساز" },
+    "nei": { "rom": "nei", "en": "reed flute", "fa": "نی" },
+    "hekmat": { "rom": "hekmat", "en": "wisdom", "fa": "حکمت" },
+    "erfaan": { "rom": "erfaan", "en": "mysticism", "fa": "عرفان" },
+    "sufi": { "rom": "soofi", "en": "Sufi", "fa": "صوفی" }
+  },
+  "lessons": [
+    {
+      "id": "u66l1",
+      "title": "Poetic forms",
+      "intro": "Ghazals, quatrains, verses and rhyme.",
+      "teach": ["ghazal", "robaaei", "masnavi", "beyt", "mesraa", "ghaafiye", "divaan"],
+      "sentences": [
+        { "id": "u66l1s1", "rom": "Ghazal mikhoonam.", "en": "I read a ghazal.", "fa": "غزل میخونم.", "faAccept": ["غزل می‌خوانم"] },
+        { "id": "u66l1s2", "rom": "In beyt ghashang-e.", "en": "This verse is beautiful.", "fa": "این بیت قشنگه.", "faAccept": ["این بیت قشنگ است"] },
+        { "id": "u66l1s3", "rom": "Ghaafiye daare.", "en": "It rhymes.", "fa": "قافیه داره.", "faAccept": ["قافیه دارد"] },
+        { "id": "u66l1s4", "rom": "Divaan-e Haafez daaram.", "en": "I have Hafez's collected poems.", "fa": "دیوان حافظ دارم." }
+      ],
+      "contrasts": [{ "prompt": "Say \"it rhymes\".", "right": "Ghaafiye daare", "wrong": "Ghaafiye nadaare", "why": "Nadaare means it has none." }]
+    },
+    {
+      "id": "u66l2",
+      "title": "The great poets",
+      "intro": "Saadi, Rumi, Khayyam, Nezami, Attar and Shamlou.",
+      "teach": ["saadi", "moolavi", "khayyaam", "nezaami", "attaar", "shaamloo", "hakim"],
+      "sentences": [
+        { "id": "u66l2s1", "rom": "Saadi shaaer bood.", "en": "Saadi was a poet.", "fa": "سعدی شاعر بود." },
+        { "id": "u66l2s2", "rom": "Moolavi ghashang mige.", "en": "Rumi speaks beautifully.", "fa": "مولوی قشنگ میگه.", "faAccept": ["مولوی قشنگ می‌گوید"] },
+        { "id": "u66l2s3", "rom": "Khayyaam hakim bood.", "en": "Khayyam was a sage.", "fa": "خیام حکیم بود." },
+        { "id": "u66l2s4", "rom": "Kodoom shaaer-o dooset daari?", "en": "Which poet do you like?", "fa": "کدوم شاعرو دوست داری؟", "faAccept": ["کدام شاعر را دوست داری؟"] }
+      ],
+      "contrasts": [{ "prompt": "Say \"Saadi was a poet\".", "right": "Saadi shaaer bood", "wrong": "Saadi shaaer hast", "why": "Bood is was." }]
+    },
+    {
+      "id": "u66l3",
+      "title": "Literature and storytellers",
+      "intro": "Prose, novels, readings and advice.",
+      "teach": ["adabiyaat", "nasr", "roman", "sheerkhaani", "naghaal", "mazmoon", "nasihat"],
+      "sentences": [
+        { "id": "u66l3s1", "rom": "Adabiyaat mikhoonam.", "en": "I study literature.", "fa": "ادبیات میخونم.", "faAccept": ["ادبیات می‌خوانم"] },
+        { "id": "u66l3s2", "rom": "Roman-e jaaleb-i bood.", "en": "It was an interesting novel.", "fa": "رمان جالبی بود." },
+        { "id": "u66l3s3", "rom": "Naghaal dastaan goft.", "en": "The storyteller told a tale.", "fa": "نقال داستان گفت." },
+        { "id": "u66l3s4", "rom": "Nasihat nemikhaam.", "en": "I don't want advice.", "fa": "نصیحت نمیخوام.", "faAccept": ["نصیحت نمی‌خواهم"] }
+      ],
+      "contrasts": [{ "prompt": "Say \"I don't want advice\".", "right": "Nasihat nemikhaam", "wrong": "Nasihat mikhaam", "why": "Ne- negates the verb." }]
+    },
+    {
+      "id": "u66l4",
+      "title": "Love in verse",
+      "intro": "Passion, separation, union and the nightingale.",
+      "teach": ["eshgh", "mashoogh", "hejraan", "vesaal", "saaghi", "bolbol", "parvaane"],
+      "sentences": [
+        { "id": "u66l4s1", "rom": "Eshgh sakht-e.", "en": "Love is hard.", "fa": "عشق سخته.", "faAccept": ["عشق سخت است"] },
+        { "id": "u66l4s2", "rom": "Bolbol mikhoone.", "en": "The nightingale sings.", "fa": "بلبل میخونه.", "faAccept": ["بلبل می‌خواند"] },
+        { "id": "u66l4s3", "rom": "Hejraan sakht bood.", "en": "The separation was hard.", "fa": "هجران سخت بود." },
+        { "id": "u66l4s4", "rom": "Parvaane be sham' mire.", "en": "The moth goes to the candle.", "fa": "پروانه به شمع میره.", "faAccept": ["پروانه به شمع می‌رود"] }
+      ],
+      "contrasts": [{ "prompt": "Say \"the nightingale sings\".", "right": "Bolbol mikhoone", "wrong": "Bolbol mikhaabe", "why": "Mikhoone is sings or reads. Mikhaabe is sleeps." }]
+    },
+    {
+      "id": "u66l5",
+      "title": "Images and wisdom",
+      "intro": "The cypress, the reed flute, mysticism and wisdom.",
+      "teach": ["sarv", "sooz", "saaz", "nei", "hekmat", "erfaan", "sufi"],
+      "sentences": [
+        { "id": "u66l5s1", "rom": "Nei mizanam.", "en": "I play the reed flute.", "fa": "نی میزنم.", "faAccept": ["نی می‌زنم"] },
+        { "id": "u66l5s2", "rom": "Sarv boland-e.", "en": "The cypress is tall.", "fa": "سرو بلنده.", "faAccept": ["سرو بلند است"] },
+        { "id": "u66l5s3", "rom": "Hekmat mohem-e.", "en": "Wisdom matters.", "fa": "حکمت مهمه.", "faAccept": ["حکمت مهم است"] },
+        { "id": "u66l5s4", "rom": "Soofi sooz daare.", "en": "The Sufi has an inner ache.", "fa": "صوفی سوز داره.", "faAccept": ["صوفی سوز دارد"] }
+      ],
+      "contrasts": [{ "prompt": "Say \"I play the reed flute\".", "right": "Nei mizanam", "wrong": "Nei mikhoonam", "why": "Mizanam is I play. Mikhoonam is I sing or read." }]
+    }
+  ],
+  "dialogues": [
+    {
+      "id": "rp-poetry-evening",
+      "title": "A poetry evening",
+      "scene": "A grandfather recites a line of Hafez and asks if you know one.",
+      "level": "u66l1",
+      "nodes": [
+        { "id": "start", "t": "narr", "text": "After dinner your wife's grandfather reaches for a book of poems.", "next": "h1" },
+        { "id": "h1", "t": "host", "rom": "Divaan-e Haafez daaram. In beyt ghashang-e.", "en": "I have Hafez's poems. This verse is beautiful.", "fa": "دیوان حافظ دارم. این بیت قشنگه.", "next": "c1" },
+        {
+          "id": "c1",
+          "t": "choose",
+          "prompt": "Respond warmly after he recites.",
+          "options": [
+            { "rom": "Aafarin! Kheyli ghashang bood.", "grade": "best", "say": "Right. Bravo, it was beautiful." },
+            { "rom": "Ghaafiye nadaare.", "grade": "bad", "say": "That says it has no rhyme, which would be rude." },
+            { "rom": "Mikhaam bekhaabam.", "grade": "bad", "say": "That says I want to sleep." }
+          ],
+          "next": "h2"
+        },
+        { "id": "h2", "t": "host", "rom": "Shomaa ham shaaer-i doost daarin?", "en": "Do you have a poet you like too?", "fa": "شما هم شاعری دوست دارین؟", "next": "t1" },
+        {
+          "id": "t1",
+          "t": "type",
+          "prompt": "Say you like Saadi.",
+          "target": "Saadi-ro doost daaram.",
+          "accept": ["Saadi doost daaram", "Man Saadi-ro doost daaram"],
+          "en": "I like Saadi.",
+          "fa": "سعدی رو دوست دارم.",
+          "faAccept": ["سعدی را دوست دارم", "سعدی دوست دارم"],
+          "next": "end"
+        },
+        { "id": "end", "t": "end", "text": "He nods and starts a line of Saadi." }
+      ]
+    },
+    {
+      "id": "rp-storyteller",
+      "title": "The storyteller",
+      "scene": "A relative tells an old tale in the traditional way.",
+      "level": "u66l3",
+      "nodes": [
+        { "id": "start", "t": "narr", "text": "A relative leans forward to tell an old tale.", "next": "h1" },
+        { "id": "h1", "t": "host", "rom": "Naghaal dastaan goft. Mazmoon-e eshgh bood.", "en": "The storyteller told a tale. The theme was love.", "fa": "نقال داستان گفت. مضمون عشق بود.", "next": "c1" },
+        {
+          "id": "c1",
+          "t": "choose",
+          "prompt": "Ask for another story.",
+          "options": [
+            { "rom": "Ye dastaan-e dige begin.", "grade": "best", "say": "Right. Tell me another tale." },
+            { "rom": "Nasihat nemikhaam.", "grade": "bad", "say": "That says I don't want advice. Not a request for a story." },
+            { "rom": "Ghaafiye daare?", "grade": "ok", "say": "A fair question about verse, but this was a tale." }
+          ],
+          "next": "end"
+        },
+        { "id": "end", "t": "end", "text": "She smiles and begins another." }
+      ]
+    }
+  ]
+}
