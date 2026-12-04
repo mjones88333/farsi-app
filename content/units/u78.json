@@ -1,0 +1,210 @@
+{
+  "id": "u78",
+  "title": "Jokes and storytelling",
+  "blurb": "Telling a joke, how stories are told, how a story is built, kings and fools in old tales, and the lesson at the end.",
+  "review": true,
+  "grammar": [
+    {
+      "id": "g-joke-open",
+      "title": "Starting a joke or a story",
+      "body": "Open a joke with *Yeki bood, yeki nabood* (once upon a time, literally 'there was one, there was none') for old tales, and *Yeh ruz...* (one day...) for anecdotes. For a joke: *Ye jok daaram* (I have a joke), *Mikhaay beshnavi?* (want to hear?).\n\nFinish with *Hamin* (that's it) or *Aakharesh in-e ke...* (the end is that...)."
+    },
+    {
+      "id": "g-joke-react",
+      "title": "Reacting to a joke",
+      "body": "If it is funny: *Khaylee khande daar bood!* or *Ghahghahe zadam* (I burst out laughing). If it is not: *Nafahmidam* (I didn't get it) or a polite smile. Never say *Maskhare-e* (it's silly) to the teller."
+    }
+  ],
+  "items": {
+    "jok": { "rom": "jok", "en": "joke", "fa": "جوک" },
+    "maskhare": { "rom": "maskhare", "en": "ridiculous, silly", "fa": "مسخره" },
+    "ghahghahe": { "rom": "ghahghahe", "en": "loud laughter", "fa": "قهقهه" },
+    "taghlid": { "rom": "taghlid", "en": "imitation", "fa": "تقلید" },
+    "tanz": { "rom": "tanz", "en": "satire, humor", "fa": "طنز" },
+    "karikatoor": { "rom": "karikatoor", "en": "caricature", "fa": "کاریکاتور" },
+    "komedi": { "rom": "komedi", "en": "comedy", "fa": "کمدی" },
+
+    "naghl": { "rom": "naghl", "en": "telling, narration", "fa": "نقل" },
+    "naghaali": { "rom": "naghaali", "en": "traditional storytelling", "fa": "نقالی" },
+    "ravi": { "rom": "ravi", "en": "narrator", "fa": "راوی" },
+    "goftegoo": { "rom": "goftegoo", "en": "conversation", "fa": "گفتگو" },
+    "raviyat": { "rom": "raviyat", "en": "account, version", "fa": "روایت" },
+    "kenaaye": { "rom": "kenaaye", "en": "hint, innuendo", "fa": "کنایه" },
+    "tashbih": { "rom": "tashbih", "en": "simile", "fa": "تشبیه" },
+
+    "aghaaz": { "rom": "aghaaz", "en": "beginning", "fa": "آغاز" },
+    "payaan": { "rom": "payaan", "en": "end", "fa": "پایان" },
+    "khalnaayak": { "rom": "khalnaayak", "en": "villain", "fa": "خلنایک" },
+    "hekaayat": { "rom": "hekaayat", "en": "tale, anecdote", "fa": "حکایت" },
+    "tamsil": { "rom": "tamsil", "en": "parable", "fa": "تمثیل" },
+    "dastaannevis": { "rom": "dastaannevis", "en": "story writer", "fa": "داستان‌نویس" },
+    "tamaskhor": { "rom": "tamaskhor", "en": "mockery", "fa": "تمسخر" },
+
+    "paadshaah": { "rom": "paadshaah", "en": "king", "fa": "پادشاه" },
+    "darbaar": { "rom": "darbaar", "en": "royal court", "fa": "دربار" },
+    "darvish": { "rom": "darvish", "en": "dervish, wanderer", "fa": "درویش" },
+    "mollaa": { "rom": "mollaa", "en": "mullah, cleric", "fa": "ملا" },
+    "ahmagh": { "rom": "ahmagh", "en": "fool", "fa": "احمق" },
+    "divaane": { "rom": "divaane", "en": "mad, crazy", "fa": "دیوانه" },
+    "zarif": { "rom": "zarif", "en": "witty, delicate", "fa": "ظریف" },
+
+    "pand": { "rom": "pand", "en": "counsel, moral", "fa": "پند" },
+    "andarz": { "rom": "andarz", "en": "advice, maxim", "fa": "اندرز" },
+    "hamaaghat": { "rom": "hamaaghat", "en": "folly", "fa": "حماقت" },
+    "mojaazaat": { "rom": "mojaazaat", "en": "punishment", "fa": "مجازات" },
+    "naamard": { "rom": "naamard", "en": "treacherous, cowardly", "fa": "نامرد" },
+    "gaaf": { "rom": "gaaf", "en": "blunder", "fa": "گاف" },
+    "kolaah": { "rom": "kolaah", "en": "hat", "fa": "کلاه" }
+  },
+  "lessons": [
+    {
+      "id": "u78l1",
+      "title": "Telling a joke",
+      "intro": "What makes people laugh.",
+      "teach": ["jok", "maskhare", "ghahghahe", "taghlid", "tanz", "karikatoor", "komedi"],
+      "sentences": [
+        { "id": "u78l1s1", "rom": "Ye jok daaram.", "en": "I have a joke.", "fa": "یه جوک دارم." },
+        { "id": "u78l1s2", "rom": "Ghahghahe zadam.", "en": "I burst out laughing.", "fa": "قهقهه زدم." },
+        { "id": "u78l1s3", "rom": "Taghlid-e baabaa-m ro mikone.", "en": "He imitates my father.", "fa": "تقلید بابام رو میکنه." },
+        { "id": "u78l1s4", "rom": "In komedi kheyli khandedaar-e.", "en": "This comedy is very funny.", "fa": "این کمدی خیلی خنده‌داره." }
+      ],
+      "contrasts": [
+        { "prompt": "Say \"I burst out laughing\".", "right": "Ghahghahe zadam", "wrong": "Ghahghahe khordam", "why": "Khordam means I ate. Laughs are 'struck': zadan." }
+      ]
+    },
+    {
+      "id": "u78l2",
+      "title": "How stories are told",
+      "intro": "Narrators, conversation and hints.",
+      "teach": ["naghl", "naghaali", "ravi", "goftegoo", "raviyat", "kenaaye", "tashbih"],
+      "sentences": [
+        { "id": "u78l2s1", "rom": "Naghaali dar Iraan ghadimi-e.", "en": "Storytelling is old in Iran.", "fa": "نقالی در ایران قدیمیه." },
+        { "id": "u78l2s2", "rom": "Ravi ghesse ro tarif kard.", "en": "The narrator told the tale.", "fa": "راوی قصه رو تعریف کرد." },
+        { "id": "u78l2s3", "rom": "Raviyat-e to chi-e?", "en": "What is your version?", "fa": "روایت تو چیه؟" },
+        { "id": "u78l2s4", "rom": "Kenaaye zad.", "en": "He hinted at it.", "fa": "کنایه زد." }
+      ],
+      "contrasts": [
+        { "prompt": "Ask \"What is your version?\"", "right": "Raviyat-e to chi-e", "wrong": "Raviyat-e to koo", "why": "Koo asks where; chi-e asks what." }
+      ]
+    },
+    {
+      "id": "u78l3",
+      "title": "The shape of a tale",
+      "intro": "Beginnings, endings and who plays the villain.",
+      "teach": ["aghaaz", "payaan", "khalnaayak", "hekaayat", "tamsil", "dastaannevis", "tamaskhor"],
+      "sentences": [
+        { "id": "u78l3s1", "rom": "Aghaaz-e hekaayat khoob bood.", "en": "The start of the tale was good.", "fa": "آغاز حکایت خوب بود." },
+        { "id": "u78l3s2", "rom": "Payaan-e dastaan ghamgin bood.", "en": "The end of the story was sad.", "fa": "پایان داستان غمگین بود." },
+        { "id": "u78l3s3", "rom": "Khalnaayak ki bood?", "en": "Who was the villain?", "fa": "خلنایک کی بود؟" },
+        { "id": "u78l3s4", "rom": "Dastaannevis-e mashhoor-i-e.", "en": "He is a famous story writer.", "fa": "داستان‌نویس مشهوریه." }
+      ],
+      "contrasts": [
+        { "prompt": "Ask \"Who was the villain?\"", "right": "Khalnaayak ki bood", "wrong": "Khalnaayak koo bood", "why": "Ki asks who. Koo asks where." }
+      ]
+    },
+    {
+      "id": "u78l4",
+      "title": "Kings and fools",
+      "intro": "Characters from the old tales.",
+      "teach": ["paadshaah", "darbaar", "darvish", "mollaa", "ahmagh", "divaane", "zarif"],
+      "sentences": [
+        { "id": "u78l4s1", "rom": "Yeki bood, yeki nabood. Ye paadshaah bood.", "en": "Once upon a time there was a king.", "fa": "یکی بود، یکی نبود. یه پادشاه بود." },
+        { "id": "u78l4s2", "rom": "Mollaa Nasreddin kheyli zarif bood.", "en": "Mullah Nasreddin was very witty.", "fa": "ملا نصرالدین خیلی ظریف بود." },
+        { "id": "u78l4s3", "rom": "Darvish dar darbaar umad.", "en": "The dervish came to the court.", "fa": "درویش در دربار اومد." },
+        { "id": "u78l4s4", "rom": "Ahmagh nabaash.", "en": "Do not be a fool.", "fa": "احمق نباش." }
+      ],
+      "contrasts": [
+        { "prompt": "Say \"do not be a fool\".", "right": "Ahmagh nabaash", "wrong": "Ahmagh baash", "why": "Baash tells him to be one." }
+      ]
+    },
+    {
+      "id": "u78l5",
+      "title": "The moral",
+      "intro": "Advice, folly and what the tale teaches.",
+      "teach": ["pand", "andarz", "hamaaghat", "mojaazaat", "naamard", "gaaf", "kolaah"],
+      "sentences": [
+        { "id": "u78l5s1", "rom": "Pand-e in hekaayat chi-e?", "en": "What is the moral of this tale?", "fa": "پند این حکایت چیه؟" },
+        { "id": "u78l5s2", "rom": "Gaaf zadam.", "en": "I made a blunder.", "fa": "گاف زدم." },
+        { "id": "u78l5s3", "rom": "Kolaah-e man ro bargasht bede.", "en": "Give me my hat back.", "fa": "کلاه من رو برگشت بده." },
+        { "id": "u78l5s4", "rom": "Naamard-i nakon.", "en": "Do not play dirty.", "fa": "نامردی نکن." }
+      ],
+      "contrasts": [
+        { "prompt": "Say \"I made a blunder\".", "right": "Gaaf zadam", "wrong": "Gaaf khordam", "why": "Khordam means I ate. A blunder is 'struck': gaaf zadan." }
+      ]
+    }
+  ],
+  "dialogues": [
+    {
+      "id": "rp-joke-time",
+      "title": "A joke at the table",
+      "scene": "An uncle tells a joke.",
+      "level": "u78l1",
+      "nodes": [
+        { "id": "start", "t": "narr", "text": "Your uncle leans forward with a grin.", "next": "h1" },
+        { "id": "h1", "t": "host", "rom": "Ye jok daaram. Mikhaay beshnavi?", "en": "I have a joke. Want to hear it?", "fa": "یه جوک دارم. میخوای بشنوی؟", "next": "c1" },
+        { "id": "c1", "t": "choose", "prompt": "Reply.", "options": [
+          { "rom": "Aare, begoo!", "grade": "best", "say": "Right. Yes, tell it!" },
+          { "rom": "Maskhare-e.", "grade": "bad", "say": "That calls the joke silly before he tells it." },
+          { "rom": "Nemidoonam.", "grade": "ok", "say": "Vague. Say yes." }
+        ], "next": "h2" },
+        { "id": "h2", "t": "host", "rom": "...Aakharesh, ahmagh gaaf zad! Khandidi?", "en": "...In the end the fool blundered! Did you laugh?", "fa": "...آخرش احمق گاف زد! خندیدی؟", "next": "t1" },
+        { "id": "t1", "t": "type", "prompt": "Say you burst out laughing.", "target": "Ghahghahe zadam!", "accept": ["Ghahghahe zadam", "Kheyli khandidam"], "en": "I burst out laughing!", "fa": "قهقهه زدم!", "faAccept": ["قهقهه زدم"], "next": "end" },
+        { "id": "end", "t": "end", "text": "He slaps the table, delighted." }
+      ]
+    },
+    {
+      "id": "rp-storyteller-night",
+      "title": "A storyteller",
+      "scene": "A narrator tells an old tale at a gathering.",
+      "level": "u78l2",
+      "nodes": [
+        { "id": "start", "t": "narr", "text": "The lights are low. The narrator begins.", "next": "h1" },
+        { "id": "h1", "t": "host", "rom": "Naghaali dar Iraan ghadimi-e. Raviyat-e man in-e.", "en": "Storytelling is old in Iran. My version is this.", "fa": "نقالی در ایران قدیمیه. روایت من اینه.", "next": "c1" },
+        { "id": "c1", "t": "choose", "prompt": "React after the tale.", "options": [
+          { "rom": "Aafarin! Kheyli ghashang bood.", "grade": "best", "say": "Right. Bravo, it was beautiful." },
+          { "rom": "Kenaaye zadi!", "grade": "bad", "say": "That accuses him of a sly hint." },
+          { "rom": "Aare.", "grade": "ok", "say": "Fine but flat." }
+        ], "next": "h2" },
+        { "id": "h2", "t": "host", "rom": "Mersi. Payaan-e dastaan ro doost daari?", "en": "Thank you. Do you like the ending of the story?", "fa": "مرسی. پایان داستان رو دوست داری؟", "next": "t1" },
+        { "id": "t1", "t": "type", "prompt": "Say the ending was sad but good.", "target": "Ghamgin bood, vali khoob bood.", "accept": ["Ghamgin bood vali khoob bood"], "en": "It was sad, but good.", "fa": "غمگین بود، ولی خوب بود.", "faAccept": ["غمگین بود ولی خوب بود"], "next": "end" },
+        { "id": "end", "t": "end", "text": "He bows to you." }
+      ]
+    },
+    {
+      "id": "rp-old-tale",
+      "title": "An old tale",
+      "scene": "Your wife's grandmother starts a story.",
+      "level": "u78l4",
+      "nodes": [
+        { "id": "start", "t": "narr", "text": "Grandmother clears her throat.", "next": "h1" },
+        { "id": "h1", "t": "host", "rom": "Yeki bood, yeki nabood. Ye paadshaah bood va ye darvish.", "en": "Once upon a time there was a king and a dervish.", "fa": "یکی بود، یکی نبود. یه پادشاه بود و یه درویش.", "next": "c1" },
+        { "id": "c1", "t": "choose", "prompt": "Respond.", "options": [
+          { "rom": "Bad chi shod?", "grade": "best", "say": "Right. And then what happened?" },
+          { "rom": "Ahmagh-e!", "grade": "bad", "say": "That calls the king a fool in her story." },
+          { "rom": "Aare.", "grade": "ok", "say": "Fine but ask what happened." }
+        ], "next": "h2" },
+        { "id": "h2", "t": "host", "rom": "Darvish zarif bood, paadshaah ahmagh.", "en": "The dervish was witty, the king foolish.", "fa": "درویش ظریف بود، پادشاه احمق.", "next": "t1" },
+        { "id": "t1", "t": "type", "prompt": "Say it is a lovely story.", "target": "Ghesse-ye ghashangi-e.", "accept": ["Ghesse-ye ghashangi-e", "Ghesse ghashangi-e"], "en": "It is a lovely story.", "fa": "قصه قشنگیه.", "faAccept": ["قصه قشنگی است"], "next": "end" },
+        { "id": "end", "t": "end", "text": "She smiles and goes on." }
+      ]
+    },
+    {
+      "id": "rp-moral-chat",
+      "title": "The moral",
+      "scene": "A father-in-law asks what you learned.",
+      "level": "u78l5",
+      "nodes": [
+        { "id": "start", "t": "narr", "text": "Your father-in-law finishes a tale.", "next": "h1" },
+        { "id": "h1", "t": "host", "rom": "Pand-e in hekaayat chi-e?", "en": "What is the moral of this tale?", "fa": "پند این حکایت چیه؟", "next": "c1" },
+        { "id": "c1", "t": "choose", "prompt": "Answer.", "options": [
+          { "rom": "Hamaaghat nakon, mojaazaat daare.", "grade": "best", "say": "Right. Do not be foolish, there is a price." },
+          { "rom": "Naamard-i khoob-e.", "grade": "bad", "say": "That says treachery is good." },
+          { "rom": "Nemidoonam.", "grade": "ok", "say": "Honest but think about it." }
+        ], "next": "h2" },
+        { "id": "h2", "t": "host", "rom": "Aafarin! Andarz-e khoobi-e.", "en": "Bravo! That is good advice.", "fa": "آفرین! اندرز خوبیه.", "next": "t1" },
+        { "id": "t1", "t": "type", "prompt": "Thank him.", "target": "Mersi, kheyli lotf daari.", "accept": ["Mersi kheyli lotf daari", "Mersi"], "en": "Thank you, you are kind.", "fa": "مرسی، خیلی لطف داری.", "faAccept": ["مرسی"], "next": "end" },
+        { "id": "end", "t": "end", "text": "He nods with a smile." }
+      ]
+    }
+  ]
+}
