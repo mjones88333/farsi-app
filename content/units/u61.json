@@ -1,0 +1,196 @@
+{
+  "id": "u61",
+  "title": "Country, news and the law",
+  "blurb": "The state and the economy, officials and statements, conflict and peace, accidents and disasters, and courts.",
+  "review": true,
+  "grammar": [
+    {
+      "id": "g-news-reported",
+      "title": "Reporting what someone said",
+      "body": "News talk leans on *goft ke* (said that) and *migan ke* (they say that). Keep the verb as the speaker used it: *Goft ke miyaad* (He said he is coming).\n\nWith relatives, stay neutral on politics. *Nemidoonam, khabar-ro shenidam* (I don't know, I only heard the news) is a safe line."
+    },
+    {
+      "id": "g-disaster-check",
+      "title": "Checking someone is safe",
+      "body": "After an accident or quake, the first question is *Hamechi khoobe?* (Is everything okay?) or *Kasi zakhmi shode?* (Is anyone hurt?). The answer *Hamechi khoobe, shokr* (All fine, thank God) ends it."
+    }
+  ],
+  "items": {
+    "dolat": { "rom": "dolat", "en": "government", "fa": "دولت" },
+    "mellat": { "rom": "mellat", "en": "nation, people", "fa": "ملت" },
+    "keshvar": { "rom": "keshvar", "en": "country", "fa": "کشور" },
+    "jaame'e": { "rom": "jaame'e", "en": "society", "fa": "جامعه" },
+    "siyaasat": { "rom": "siyaasat", "en": "politics", "fa": "سیاست" },
+    "siyaasi": { "rom": "siyaasi", "en": "political", "fa": "سیاسی" },
+    "eghtesaad": { "rom": "eghtesaad", "en": "economy", "fa": "اقتصاد" },
+
+    "vazir": { "rom": "vazir", "en": "minister", "fa": "وزیر" },
+    "siyaasatmadaar": { "rom": "siyaasatmadaar", "en": "politician", "fa": "سیاستمدار" },
+    "sokhangoo": { "rom": "sokhangoo", "en": "spokesperson", "fa": "سخنگو" },
+    "bayaaniye": { "rom": "bayaaniye", "en": "statement", "fa": "بیانیه" },
+    "nazarsanji": { "rom": "nazarsanji", "en": "opinion poll", "fa": "نظرسنجی" },
+    "ettelaa'iye": { "rom": "ettelaa'iye", "en": "announcement", "fa": "اطلاعیه" },
+    "eghtesaadi": { "rom": "eghtesaadi", "en": "economic", "fa": "اقتصادی" },
+
+    "jang": { "rom": "jang", "en": "war", "fa": "جنگ" },
+    "solh": { "rom": "solh", "en": "peace", "fa": "صلح" },
+    "hamle": { "rom": "hamle", "en": "attack", "fa": "حمله" },
+    "tahrim": { "rom": "tahrim", "en": "sanctions", "fa": "تحریم" },
+    "bohraan": { "rom": "bohraan", "en": "crisis", "fa": "بحران" },
+    "etesaab": { "rom": "etesaab", "en": "strike (work)", "fa": "اعتصاب" },
+    "tazaahorat": { "rom": "tazaahorat", "en": "demonstration", "fa": "تظاهرات" },
+
+    "hadese": { "rom": "hadese", "en": "incident", "fa": "حادثه" },
+    "zalzale": { "rom": "zalzale", "en": "earthquake", "fa": "زلزله" },
+    "sayl": { "rom": "sayl", "en": "flood", "fa": "سیل" },
+    "amdaad": { "rom": "amdaad", "en": "relief, rescue aid", "fa": "امداد" },
+    "nejaat": { "rom": "nejaat", "en": "rescue", "fa": "نجات" },
+    "khesaarat": { "rom": "khesaarat", "en": "damage", "fa": "خسارت" },
+    "zakhmi": { "rom": "zakhmi", "en": "injured", "fa": "زخمی" },
+
+    "dadgaah": { "rom": "dadgaah", "en": "court", "fa": "دادگاه" },
+    "ghaazi": { "rom": "ghaazi", "en": "judge", "fa": "قاضی" },
+    "vakil": { "rom": "vakil", "en": "lawyer", "fa": "وکیل" },
+    "jorm": { "rom": "jorm", "en": "crime", "fa": "جرم" },
+    "mojrem": { "rom": "mojrem", "en": "criminal", "fa": "مجرم" },
+    "zendaan": { "rom": "zendaan", "en": "prison", "fa": "زندان" },
+    "ghezaavat": { "rom": "ghezaavat", "en": "judging", "fa": "قضاوت" }
+  },
+  "lessons": [
+    {
+      "id": "u61l1",
+      "title": "The country and its economy",
+      "intro": "Government, nation, society and the economy.",
+      "teach": ["dolat", "mellat", "keshvar", "jaame'e", "siyaasat", "siyaasi", "eghtesaad"],
+      "sentences": [
+        { "id": "u61l1s1", "rom": "Dolat goft.", "en": "The government said.", "fa": "دولت گفت." },
+        { "id": "u61l1s2", "rom": "Keshvar-e maa bozorg-e.", "en": "Our country is big.", "fa": "کشور ما بزرگه.", "faAccept": ["کشور ما بزرگ است"] },
+        { "id": "u61l1s3", "rom": "Eghtesaad moshkel daare.", "en": "The economy has problems.", "fa": "اقتصاد مشکل داره.", "faAccept": ["اقتصاد مشکل دارد"] },
+        { "id": "u61l1s4", "rom": "Siyaasat nemikhaam.", "en": "I don't want politics.", "fa": "سیاست نمیخوام.", "faAccept": ["سیاست نمی‌خواهم"] }
+      ],
+      "contrasts": [{ "prompt": "Say \"I don't want politics\".", "right": "Siyaasat nemikhaam", "wrong": "Siyaasat mikhaam", "why": "Ne- makes it negative." }]
+    },
+    {
+      "id": "u61l2",
+      "title": "Officials and statements",
+      "intro": "Ministers, spokespeople, polls and announcements.",
+      "teach": ["vazir", "siyaasatmadaar", "sokhangoo", "bayaaniye", "nazarsanji", "ettelaa'iye", "eghtesaadi"],
+      "sentences": [
+        { "id": "u61l2s1", "rom": "Vazir bayaaniye daad.", "en": "The minister gave a statement.", "fa": "وزیر بیانیه داد." },
+        { "id": "u61l2s2", "rom": "Sokhangoo goft ke miyaad.", "en": "The spokesperson said he is coming.", "fa": "سخنگو گفت که میاد.", "faAccept": ["سخنگو گفت که می آید"] },
+        { "id": "u61l2s3", "rom": "Nazarsanji montasher shod.", "en": "The poll was published.", "fa": "نظرسنجی منتشر شد." },
+        { "id": "u61l2s4", "rom": "Ettelaa'iye umad.", "en": "An announcement came out.", "fa": "اطلاعیه اومد.", "faAccept": ["اطلاعیه آمد"] }
+      ],
+      "contrasts": [{ "prompt": "Say \"the minister gave a statement\".", "right": "Vazir bayaaniye daad", "wrong": "Vazir bayaaniye daare", "why": "Daad is past. Daare is has." }]
+    },
+    {
+      "id": "u61l3",
+      "title": "Conflict and peace",
+      "intro": "War, peace, attacks, sanctions and strikes.",
+      "teach": ["jang", "solh", "hamle", "tahrim", "bohraan", "etesaab", "tazaahorat"],
+      "sentences": [
+        { "id": "u61l3s1", "rom": "Solh mikhaaym.", "en": "We want peace.", "fa": "صلح میخوایم.", "faAccept": ["صلح می‌خواهیم"] },
+        { "id": "u61l3s2", "rom": "Jang tamoom shod.", "en": "The war ended.", "fa": "جنگ تموم شد.", "faAccept": ["جنگ تمام شد"] },
+        { "id": "u61l3s3", "rom": "Bohraan shoroo shod.", "en": "A crisis began.", "fa": "بحران شروع شد." },
+        { "id": "u61l3s4", "rom": "Etesaab daarim.", "en": "There's a strike.", "fa": "اعتصاب داریم." }
+      ],
+      "contrasts": [{ "prompt": "Say \"the war ended\".", "right": "Jang tamoom shod", "wrong": "Jang shoroo shod", "why": "Tamoom is ended. Shoru is began." }]
+    },
+    {
+      "id": "u61l4",
+      "title": "Accidents and disasters",
+      "intro": "Earthquakes, floods, rescue and damage.",
+      "teach": ["hadese", "zalzale", "sayl", "amdaad", "nejaat", "khesaarat", "zakhmi"],
+      "sentences": [
+        { "id": "u61l4s1", "rom": "Zalzale umad.", "en": "An earthquake hit.", "fa": "زلزله اومد.", "faAccept": ["زلزله آمد"] },
+        { "id": "u61l4s2", "rom": "Kasi zakhmi shode?", "en": "Is anyone hurt?", "fa": "کسی زخمی شده؟" },
+        { "id": "u61l4s3", "rom": "Khesaarat zyaad bood.", "en": "The damage was heavy.", "fa": "خسارت زیاد بود." },
+        { "id": "u61l4s4", "rom": "Amdaad resid.", "en": "Relief arrived.", "fa": "امداد رسید." }
+      ],
+      "contrasts": [{ "prompt": "Ask if anyone is hurt.", "right": "Kasi zakhmi shode?", "wrong": "Kasi zakhmi nist?", "why": "Shode asks has become. Nist says is not." }]
+    },
+    {
+      "id": "u61l5",
+      "title": "Courts and law",
+      "intro": "Judges, lawyers, crimes and prison.",
+      "teach": ["dadgaah", "ghaazi", "vakil", "jorm", "mojrem", "zendaan", "ghezaavat"],
+      "sentences": [
+        { "id": "u61l5s1", "rom": "Dadgaah baaz shod.", "en": "The court opened.", "fa": "دادگاه باز شد." },
+        { "id": "u61l5s2", "rom": "Ghaazi hokm daad.", "en": "The judge ruled.", "fa": "قاضی حکم داد." },
+        { "id": "u61l5s3", "rom": "Vakil daaram.", "en": "I have a lawyer.", "fa": "وکیل دارم." },
+        { "id": "u61l5s4", "rom": "Jorm nakardam.", "en": "I didn't commit a crime.", "fa": "جرم نکردم." }
+      ],
+      "contrasts": [{ "prompt": "Say \"I have a lawyer\".", "right": "Vakil daaram", "wrong": "Vakil nadaaram", "why": "Nadaaram means I don't have." }]
+    }
+  ],
+  "dialogues": [
+    {
+      "id": "rp-news-talk",
+      "title": "News at the table",
+      "scene": "An uncle talks about the economy. You stay neutral.",
+      "level": "u61l2",
+      "nodes": [
+        { "id": "start", "t": "narr", "text": "Over tea, your uncle turns on the news.", "next": "h1" },
+        { "id": "h1", "t": "host", "rom": "Sokhangoo bayaaniye daad. Eghtesaad moshkel daare.", "en": "The spokesperson gave a statement. The economy has problems.", "fa": "سخنگو بیانیه داد. اقتصاد مشکل داره.", "next": "c1" },
+        {
+          "id": "c1",
+          "t": "choose",
+          "prompt": "Stay neutral and polite.",
+          "options": [
+            { "rom": "Nemidoonam, faghat khabar-ro shenidam.", "grade": "best", "say": "Right. I don't know, I only heard the news." },
+            { "rom": "Dolat doroogh mige!", "grade": "bad", "say": "That accuses the government of lying, which starts an argument." },
+            { "rom": "Chaay mikhaay?", "grade": "ok", "say": "Changing the subject works, but you asked him a question he hasn't answered." }
+          ],
+          "next": "h2"
+        },
+        { "id": "h2", "t": "host", "rom": "Khob, biya chaay bokhor.", "en": "Well, come and have tea.", "fa": "خب، بیا چای بخور.", "next": "t1" },
+        {
+          "id": "t1",
+          "t": "type",
+          "prompt": "Say you'd love some.",
+          "target": "Baleh, mikhaam.",
+          "accept": ["Baleh, lotfan", "Baleh, mersi"],
+          "en": "Yes, I'd like some.",
+          "fa": "بله، میخوام.",
+          "faAccept": ["بله، می‌خواهم"],
+          "next": "end"
+        },
+        { "id": "end", "t": "end", "text": "The news goes quiet and the tea is poured." }
+      ]
+    },
+    {
+      "id": "rp-after-quake",
+      "title": "Checking on family",
+      "scene": "An earthquake hit a city where an aunt lives. You phone her.",
+      "level": "u61l4",
+      "nodes": [
+        { "id": "start", "t": "narr", "text": "You hear about an earthquake near your aunt's city and call her.", "next": "h1" },
+        { "id": "h1", "t": "host", "rom": "Alo? Zalzale umad, vali khoobim.", "en": "Hello? There was an earthquake, but we're fine.", "fa": "الو؟ زلزله اومد، ولی خوبیم.", "next": "c1" },
+        {
+          "id": "c1",
+          "t": "choose",
+          "prompt": "Ask if anyone is hurt.",
+          "options": [
+            { "rom": "Kasi zakhmi shode?", "grade": "best", "say": "Right." },
+            { "rom": "Zalzale kojaast?", "grade": "bad", "say": "That asks where the earthquake is." },
+            { "rom": "Khesaarat chande?", "grade": "bad", "say": "That asks how much the damage costs, before you've asked about people." }
+          ],
+          "next": "h2"
+        },
+        { "id": "h2", "t": "host", "rom": "Na, hamechi khoobe, shokr.", "en": "No, everything's fine, thank God.", "fa": "نه، همه چی خوبه، شکر.", "next": "t1" },
+        {
+          "id": "t1",
+          "t": "type",
+          "prompt": "Say thank God.",
+          "target": "Shokr.",
+          "accept": ["Khodaa-ro shokr", "Shokr-e khodaa"],
+          "en": "Thank God.",
+          "fa": "شکر.",
+          "faAccept": ["خدارو شکر", "شکر خدا"],
+          "next": "end"
+        },
+        { "id": "end", "t": "end", "text": "You hang up relieved. The family is safe." }
+      ]
+    }
+  ]
+}
