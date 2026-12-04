@@ -1,0 +1,236 @@
+{
+  "id": "u47",
+  "title": "Cars and the road",
+  "blurb": "Parts of a car, fuel and repairs, road rules, giving driving directions, and arranging a ride.",
+  "review": true,
+  "grammar": [
+    {
+      "id": "g-car-trouble",
+      "title": "Describing a fault",
+      "body": "A thing that won't work uses a negative present: *Roshan nemishe* (it won't start), *Dar baaz nemishe* (the door won't open), *Kaar nemikone* (it doesn't work).\n\nSomething that happened uses the past: *Khaamoosh shod* (it stalled), *Panchar shod* (we got a puncture).\n\nAt a garage: *Maashin-am roshan nemishe. Mishe bebinin?* (My car won't start. Could you take a look?)"
+    },
+    {
+      "id": "g-driving-directions",
+      "title": "Giving driving directions",
+      "body": "Use the polite command: *Mostaghim berin* (go straight), *Bepichin chap* (turn left), *Dor bezanin* (make a U-turn). Landmarks help: *baad az chaharraah* (after the crossroads), *avvalin chaharraah* (the first crossroads), *aakhar-e kooche* (at the end of the street), *roo-be-roo-ye pomp-e benzin* (opposite the petrol station)."
+    }
+  ],
+  "items": {
+    "benzin": { "rom": "benzin", "en": "petrol", "fa": "بنزین" },
+    "lastik": { "rom": "lastik", "en": "tyre", "fa": "لاستیک" },
+    "motor": { "rom": "motor", "en": "engine", "fa": "موتور" },
+    "tamir": { "rom": "tamir", "en": "repair", "fa": "تعمیر" },
+    "tamirgaah": { "rom": "tamirgaah", "en": "garage, repair shop", "fa": "تعمیرگاه" },
+    "kamarband": { "rom": "kamarband", "en": "seatbelt", "fa": "کمربند" },
+    "farmoon": { "rom": "farmoon", "en": "steering wheel", "fa": "فرمان", "faAccept": ["فرمون"] },
+
+    "govaahinaame": { "rom": "govaahinaame", "en": "driving licence", "fa": "گواهینامه" },
+    "jarime": { "rom": "jarime", "en": "fine", "fa": "جریمه" },
+    "taraafik": { "rom": "taraafik", "en": "traffic", "fa": "ترافیک" },
+    "chiraagh-e-ghermez": { "rom": "chiraagh-e ghermez", "en": "red light", "fa": "چراغ قرمز" },
+    "sorat": { "rom": "sorat", "en": "speed", "fa": "سرعت" },
+    "paarking": { "rom": "paarking", "en": "parking", "fa": "پارکینگ" },
+    "pelaak": { "rom": "pelaak", "en": "number plate", "fa": "پلاک" },
+
+    "dor-bezanin": { "rom": "dor bezanin", "en": "make a U-turn (polite)", "fa": "دور بزنین", "faAccept": ["دور بزنید"], "register": "polite" },
+    "nazdiktarin": { "rom": "nazdiktarin", "en": "the nearest", "fa": "نزدیکترین", "faAccept": ["نزدیک ترین", "نزدیک‌ترین"] },
+    "baad-az-chaharraah": { "rom": "baad az chaharraah", "en": "after the crossroads", "fa": "بعد از چهارراه", "faAccept": ["بعد از چهار راه"] },
+    "aakhar-e-kooche": { "rom": "aakhar-e kooche", "en": "at the end of the street", "fa": "آخر کوچه" },
+    "avvalin-chaharraah": { "rom": "avvalin chaharraah", "en": "the first crossroads", "fa": "اولین چهارراه", "faAccept": ["اولین چهار راه"] },
+    "roo-be-roo": { "rom": "roo-be-roo", "en": "opposite", "fa": "روبرو", "faAccept": ["رو به رو", "روبه‌رو"] },
+    "kenaar-e-pomp": { "rom": "kenaar-e pomp", "en": "next to the pump", "fa": "کنار پمپ" },
+
+    "por-konin": { "rom": "por konin", "en": "fill it up (polite)", "fa": "پر کنین", "faAccept": ["پر کنید"], "register": "polite" },
+    "panchar": { "rom": "panchar", "en": "puncture", "fa": "پنچر" },
+    "khaamoosh-shod": { "rom": "khaamoosh shod", "en": "it stalled, it switched off", "fa": "خاموش شد" },
+    "roshan-nemishe": { "rom": "roshan nemishe", "en": "it won't start", "fa": "روشن نمیشه", "faAccept": ["روشن نمی‌شه", "روشن نمی‌شود"] },
+    "baad-e-lastik": { "rom": "baad-e lastik", "en": "tyre pressure, air in the tyre", "fa": "باد لاستیک" },
+    "dar-baaz-nemishe": { "rom": "dar baaz nemishe", "en": "the door won't open", "fa": "در باز نمیشه", "faAccept": ["در باز نمی‌شه"] },
+    "kaar-nemikone": { "rom": "kaar nemikone", "en": "it doesn't work", "fa": "کار نمیکنه", "faAccept": ["کار نمی‌کنه", "کار نمی‌کند"] },
+
+    "darkhaast": { "rom": "darkhaast", "en": "request", "fa": "درخواست" },
+    "hamsafar": { "rom": "hamsafar", "en": "fellow traveller", "fa": "همسفر" },
+    "savaar-mikonam": { "rom": "savaar mikonam", "en": "I pick up (a passenger)", "fa": "سوار میکنم", "faAccept": ["سوار می‌کنم"] },
+    "piyaade-mikonam": { "rom": "piyaade mikonam", "en": "I drop off", "fa": "پیاده میکنم", "faAccept": ["پیاده می‌کنم"] },
+    "sabet": { "rom": "sabet", "en": "fixed", "fa": "ثابت" },
+    "mabda": { "rom": "mabda", "en": "starting point", "fa": "مبدا" },
+    "maghsad": { "rom": "maghsad", "en": "destination", "fa": "مقصد" }
+  },
+
+  "lessons": [
+    {
+      "id": "u47l1",
+      "title": "Parts of a car",
+      "intro": "Petrol, tyres, engine, steering wheel, seatbelt and the garage.",
+      "teach": ["benzin", "lastik", "motor", "tamir", "tamirgaah", "kamarband", "farmoon"],
+      "sentences": [
+        { "id": "u47l1s1", "rom": "Benzin tamoom shode.", "en": "The petrol has run out.", "fa": "بنزین تموم شده.", "faAccept": ["بنزین تمام شده"] },
+        { "id": "u47l1s2", "rom": "Lastik kohne-s.", "en": "The tyre is worn.", "fa": "لاستیک کهنه‌ست.", "faAccept": ["لاستیک کهنه است"] },
+        { "id": "u47l1s3", "rom": "Motor roshan-e.", "en": "The engine is running.", "fa": "موتور روشنه.", "faAccept": ["موتور روشن است"] },
+        { "id": "u47l1s4", "rom": "Tamir daare.", "en": "It needs a repair.", "fa": "تعمیر داره.", "faAccept": ["تعمیر دارد"] },
+        { "id": "u47l1s5", "rom": "Tamirgaah kojaast?", "en": "Where is the garage?", "fa": "تعمیرگاه کجاست؟" },
+        { "id": "u47l1s6", "rom": "Kamarband-et-o bebandin.", "en": "Please fasten your seatbelt.", "fa": "کمربندتونو ببندین.", "faAccept": ["کمربندتان را ببندید"] },
+        { "id": "u47l1s7", "rom": "Farmoon sangin-e.", "en": "The steering wheel is heavy.", "fa": "فرمان سنگینه.", "faAccept": ["فرمان سنگین است"] }
+      ],
+      "contrasts": [{ "prompt": "Say \"the petrol has run out\".", "right": "Benzin tamoom shode", "wrong": "Benzin mojood-e", "why": "Mojood is in stock. Tamoom shode is run out." }]
+    },
+    {
+      "id": "u47l2",
+      "title": "Road rules",
+      "intro": "Licence, fines, traffic, red lights, speed, parking and number plates.",
+      "teach": ["govaahinaame", "jarime", "taraafik", "chiraagh-e-ghermez", "sorat", "paarking", "pelaak"],
+      "sentences": [
+        { "id": "u47l2s1", "rom": "Govaahinaame daarin?", "en": "Do you have a licence?", "fa": "گواهینامه دارین؟", "faAccept": ["گواهینامه دارید؟"] },
+        { "id": "u47l2s2", "rom": "Jarime shodam.", "en": "I got fined.", "fa": "جریمه شدم." },
+        { "id": "u47l2s3", "rom": "Taraafik sangin-e.", "en": "The traffic is heavy.", "fa": "ترافیک سنگینه.", "faAccept": ["ترافیک سنگین است"] },
+        { "id": "u47l2s4", "rom": "Chiraagh-e ghermez-e.", "en": "It's a red light.", "fa": "چراغ قرمزه.", "faAccept": ["چراغ قرمز است"] },
+        { "id": "u47l2s5", "rom": "Sorat-e shomaa ziyaad-e.", "en": "Your speed is too high.", "fa": "سرعت شما زیاده.", "faAccept": ["سرعت شما زیاد است"] },
+        { "id": "u47l2s6", "rom": "Paarking por-e.", "en": "The car park is full.", "fa": "پارکینگ پره.", "faAccept": ["پارکینگ پر است"] },
+        { "id": "u47l2s7", "rom": "Pelaak-e maashin chande?", "en": "What's the car's plate number?", "fa": "پلاک ماشین چنده؟", "faAccept": ["پلاک ماشین چند است؟"] }
+      ],
+      "contrasts": [{ "prompt": "Say \"I got fined\".", "right": "Jarime shodam", "wrong": "Jarime hastam", "why": "You became fined: shodam. Hastam would say I am a fine." }]
+    },
+    {
+      "id": "u47l3",
+      "title": "Driving directions",
+      "intro": "Landmarks and instructions for someone behind the wheel.",
+      "teach": ["dor-bezanin", "nazdiktarin", "baad-az-chaharraah", "aakhar-e-kooche", "avvalin-chaharraah", "roo-be-roo", "kenaar-e-pomp"],
+      "sentences": [
+        { "id": "u47l3s1", "rom": "Dor bezanin.", "en": "Make a U-turn.", "fa": "دور بزنین.", "faAccept": ["دور بزنید"] },
+        { "id": "u47l3s2", "rom": "Nazdiktarin pomp-benzin kojaast?", "en": "Where is the nearest petrol station?", "fa": "نزدیکترین پمپ بنزین کجاست؟", "faAccept": ["نزدیک ترین پمپ بنزین کجاست؟"] },
+        { "id": "u47l3s3", "rom": "Baad az chaharraah chap.", "en": "After the crossroads, left.", "fa": "بعد از چهارراه چپ.", "faAccept": ["بعد از چهار راه چپ"] },
+        { "id": "u47l3s4", "rom": "Aakhar-e kooche-s.", "en": "It's at the end of the street.", "fa": "آخر کوچه‌ست.", "faAccept": ["آخر کوچه است"] },
+        { "id": "u47l3s5", "rom": "Avvalin chaharraah raast.", "en": "First crossroads, right.", "fa": "اولین چهارراه راست.", "faAccept": ["اولین چهار راه راست"] },
+        { "id": "u47l3s6", "rom": "Roo-be-roo-ye bank-e.", "en": "It's opposite the bank.", "fa": "روبروی بانکه.", "faAccept": ["روبروی بانک است"] },
+        { "id": "u47l3s7", "rom": "Kenaar-e pomp paarking daare.", "en": "There's parking by the pump.", "fa": "کنار پمپ پارکینگ داره.", "faAccept": ["کنار پمپ پارکینگ دارد"] }
+      ],
+      "contrasts": [{ "prompt": "Say \"the first crossroads\".", "right": "avvalin chaharraah", "wrong": "aakharin chaharraah", "why": "Avvalin is first. Aakharin is last." }]
+    },
+    {
+      "id": "u47l4",
+      "title": "Something's wrong with the car",
+      "intro": "Fill up, puncture, stalled, won't start.",
+      "teach": ["por-konin", "panchar", "khaamoosh-shod", "roshan-nemishe", "baad-e-lastik", "dar-baaz-nemishe", "kaar-nemikone"],
+      "sentences": [
+        { "id": "u47l4s1", "rom": "Por konin, lotfan.", "en": "Fill it up, please.", "fa": "پر کنین، لطفا.", "faAccept": ["پر کنید، لطفا"] },
+        { "id": "u47l4s2", "rom": "Panchar shodim.", "en": "We got a puncture.", "fa": "پنچر شدیم." },
+        { "id": "u47l4s3", "rom": "Maashin khaamoosh shod.", "en": "The car stalled.", "fa": "ماشین خاموش شد." },
+        { "id": "u47l4s4", "rom": "Maashin roshan nemishe.", "en": "The car won't start.", "fa": "ماشین روشن نمیشه.", "faAccept": ["ماشین روشن نمی‌شه"] },
+        { "id": "u47l4s5", "rom": "Baad-e lastik kam-e.", "en": "The tyre pressure is low.", "fa": "باد لاستیک کمه.", "faAccept": ["باد لاستیک کم است"] },
+        { "id": "u47l4s6", "rom": "Dar baaz nemishe.", "en": "The door won't open.", "fa": "در باز نمیشه.", "faAccept": ["در باز نمی‌شه"] },
+        { "id": "u47l4s7", "rom": "Gooshi kaar nemikone.", "en": "The phone doesn't work.", "fa": "گوشی کار نمیکنه.", "faAccept": ["گوشی کار نمی‌کند"] }
+      ],
+      "contrasts": [{ "prompt": "Say \"it won't start\".", "right": "Roshan nemishe", "wrong": "Roshan nist", "why": "Nemishe is it doesn't become. Nist would say it isn't on." }]
+    },
+    {
+      "id": "u47l5",
+      "title": "Arranging a ride",
+      "intro": "Requesting a ride, fixed fares, pickup and drop-off.",
+      "teach": ["darkhaast", "hamsafar", "savaar-mikonam", "piyaade-mikonam", "sabet", "mabda", "maghsad"],
+      "sentences": [
+        { "id": "u47l5s1", "rom": "Darkhaast midam.", "en": "I'm making a request.", "fa": "درخواست میدم.", "faAccept": ["درخواست می‌دم"] },
+        { "id": "u47l5s2", "rom": "Hamsafar daarim.", "en": "We have a fellow traveller.", "fa": "همسفر داریم." },
+        { "id": "u47l5s3", "rom": "Savaar mikonam.", "en": "I'll pick you up.", "fa": "سوار میکنم.", "faAccept": ["سوار می‌کنم"] },
+        { "id": "u47l5s4", "rom": "Piyaade mikonam.", "en": "I'll drop you off.", "fa": "پیاده میکنم.", "faAccept": ["پیاده می‌کنم"] },
+        { "id": "u47l5s5", "rom": "Kerayeh sabet-e.", "en": "The fare is fixed.", "fa": "کرایه ثابته.", "faAccept": ["کرایه ثابت است"] },
+        { "id": "u47l5s6", "rom": "Mabda kojaast?", "en": "Where is the starting point?", "fa": "مبدا کجاست؟" },
+        { "id": "u47l5s7", "rom": "Maghsad-e shomaa kojaast?", "en": "Where is your destination?", "fa": "مقصد شما کجاست؟" }
+      ],
+      "contrasts": [{ "prompt": "Ask for the destination.", "right": "Maghsad-e shomaa kojaast?", "wrong": "Mabda-ye shomaa kojaast?", "why": "Mabda is where you start. Maghsad is where you end." }]
+    }
+  ],
+
+  "dialogues": [
+    {
+      "id": "rp-breakdown",
+      "title": "The car won't start",
+      "scene": "You break down and ask a passer-by for help.",
+      "level": "u47l4",
+      "nodes": [
+        { "id": "start", "t": "narr", "text": "Your car has stopped by the side of a road. A man walks by.", "next": "c1" },
+        {
+          "id": "c1",
+          "t": "choose",
+          "prompt": "Say the car won't start.",
+          "options": [
+            { "rom": "Bebakhshin, maashin roshan nemishe.", "grade": "best", "say": "Right." },
+            { "rom": "Bebakhshin, maashin roshan nist.", "grade": "bad", "say": "Nist says it isn't on. The fault is that it won't start: nemishe." },
+            { "rom": "Bebakhsh, maashin roshan nemishe.", "grade": "bad", "say": "Bebakhsh is informal with a stranger." }
+          ],
+          "next": "h1"
+        },
+        { "id": "h1", "t": "host", "rom": "Benzin daarin?", "en": "Do you have petrol?", "fa": "بنزین دارین؟", "next": "t1" },
+        {
+          "id": "t1",
+          "t": "type",
+          "prompt": "Say yes, the petrol is fine, it stalled.",
+          "target": "Baleh, khaamoosh shod.",
+          "accept": ["Baleh, benzin daaram, khaamoosh shod", "Khaamoosh shod"],
+          "en": "Yes, it stalled.",
+          "fa": "بله، خاموش شد.",
+          "faAccept": ["خاموش شد", "بله، بنزین دارم، خاموش شد"],
+          "next": "h2"
+        },
+        { "id": "h2", "t": "host", "rom": "Tamirgaah nazdik-e. Zang mizanam.", "en": "A garage is close. I'll call.", "fa": "تعمیرگاه نزدیکه. زنگ میزنم.", "next": "c2" },
+        {
+          "id": "c2",
+          "t": "choose",
+          "prompt": "Thank him.",
+          "options": [
+            { "rom": "Kheli mamnoon. Lotf kardin.", "grade": "best", "say": "Right." },
+            { "rom": "Ghaabel nadaare.", "grade": "bad", "say": "That answers thanks." },
+            { "rom": "Eshkaal nadaare.", "grade": "bad", "say": "That answers sorry." }
+          ],
+          "next": "end"
+        },
+        { "id": "end", "t": "end", "text": "A stranger, a phone call, a garage. Breakdowns are easier when you can say what is wrong." }
+      ]
+    },
+    {
+      "id": "rp-give-directions",
+      "title": "Directing a driver",
+      "scene": "You're in the passenger seat telling someone how to get there.",
+      "level": "u47l3",
+      "nodes": [
+        { "id": "start", "t": "narr", "text": "You're in the passenger seat. Your cousin is driving and you know the way.", "next": "h1" },
+        { "id": "h1", "t": "host", "rom": "Kodoom taraf?", "en": "Which way?", "fa": "کدوم طرف؟", "next": "c1" },
+        {
+          "id": "c1",
+          "t": "choose",
+          "prompt": "Say straight on, then left after the crossroads.",
+          "options": [
+            { "rom": "Mostaghim, baad az chaharraah chap.", "grade": "best", "say": "Right." },
+            { "rom": "Mostaghim, ghabl az chaharraah chap.", "grade": "bad", "say": "Ghabl is before. You want after: baad." },
+            { "rom": "Raast, baad az chaharraah chap.", "grade": "bad", "say": "Raast is right. The first move is straight on." }
+          ],
+          "next": "h2"
+        },
+        { "id": "h2", "t": "host", "rom": "Baashe. Baad chi?", "en": "All right. And then?", "fa": "باشه. بعد چی؟", "next": "t1" },
+        {
+          "id": "t1",
+          "t": "type",
+          "prompt": "Say it's at the end of the street, opposite the bank.",
+          "target": "Aakhar-e kooche, roo-be-roo-ye bank.",
+          "accept": ["Aakhar-e kooche-s, roo-be-roo-ye bank-e"],
+          "en": "At the end of the street, opposite the bank.",
+          "fa": "آخر کوچه، روبروی بانک.",
+          "faAccept": ["آخر کوچه‌ست، روبروی بانکه"],
+          "next": "h3"
+        },
+        { "id": "h3", "t": "host", "rom": "Paarking daare?", "en": "Is there parking?", "fa": "پارکینگ داره؟", "next": "c2" },
+        {
+          "id": "c2",
+          "t": "choose",
+          "prompt": "Say yes, next to the pump.",
+          "options": [
+            { "rom": "Baleh, kenaar-e pomp.", "grade": "best", "say": "Right." },
+            { "rom": "Baleh, kenaar-e bank.", "grade": "ok", "say": "Possible, but you said the pump." },
+            { "rom": "Na, paarking nist.", "grade": "bad", "say": "That says there's none." }
+          ],
+          "next": "end"
+        },
+        { "id": "end", "t": "end", "text": "You directed a driver step by step. Well done." }
+      ]
+    }
+  ]
+}
