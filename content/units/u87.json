@@ -1,0 +1,587 @@
+{
+  "id": "u87",
+  "title": "Writing a letter",
+  "blurb": "Formal and friendly letters, how to open and close them, and how to draft and correct.",
+  "review": true,
+  "grammar": [
+    {
+      "id": "g-letter-open",
+      "title": "Opening and closing",
+      "body": "Open a formal letter with *Janaab-e aagha-ye...* or *Dooste gerami*. Close with *Baa ehteraam* (with respect) or *Ba arezooye movafaghiyat* (with wishes for your success). For friends, *Ghorbaanet* is enough."
+    },
+    {
+      "id": "g-letter-passive",
+      "title": "Letter verbs",
+      "body": "Written Farsi likes the passive and the long verb: *Naame-ye shomaa daryaaft shod* (your letter was received). In speech you say *Name-ato gerefam* (I got your letter)."
+    }
+  ],
+  "items": {
+    "moraasele": {
+      "rom": "moraasele",
+      "en": "letter, correspondence",
+      "fa": "مراسله"
+    },
+    "mokaatebe": {
+      "rom": "mokaatebe",
+      "en": "correspondence",
+      "fa": "مکاتبه"
+    },
+    "maktub": {
+      "rom": "maktub",
+      "en": "written",
+      "fa": "مکتوب"
+    },
+    "shafaahi": {
+      "rom": "shafaahi",
+      "en": "spoken, oral",
+      "fa": "شفاهی"
+    },
+    "gheyrerasmi": {
+      "rom": "gheyrerasmi",
+      "en": "informal",
+      "fa": "غیررسمی"
+    },
+    "dostaane": {
+      "rom": "dostaane",
+      "en": "friendly",
+      "fa": "دوستانه"
+    },
+    "mo'adabaane": {
+      "rom": "mo'adabaane",
+      "en": "politely",
+      "fa": "مودبانه"
+    },
+    "ehteraamaat": {
+      "rom": "ehteraamaat",
+      "en": "respects, regards",
+      "fa": "احترامات"
+    },
+    "tahiyyat": {
+      "rom": "tahiyyat",
+      "en": "greetings",
+      "fa": "تحیات"
+    },
+    "arezumandam": {
+      "rom": "arezumandam",
+      "en": "I wish",
+      "fa": "آرزومندم"
+    },
+    "khaatemeh": {
+      "rom": "khaatemeh",
+      "en": "conclusion",
+      "fa": "خاتمه"
+    },
+    "entehaa": {
+      "rom": "entehaa",
+      "en": "end",
+      "fa": "انتها"
+    },
+    "negaaresh": {
+      "rom": "negaaresh",
+      "en": "writing, composition",
+      "fa": "نگارش"
+    },
+    "pishnevis": {
+      "rom": "pishnevis",
+      "en": "draft",
+      "fa": "پیش‌نویس"
+    },
+    "virayesh": {
+      "rom": "viraayesh",
+      "en": "editing",
+      "fa": "ویرایش"
+    },
+    "dastnevis": {
+      "rom": "dastnevis",
+      "en": "handwritten",
+      "fa": "دست‌نویس"
+    },
+    "neveshte": {
+      "rom": "neveshte",
+      "en": "writing, text",
+      "fa": "نوشته"
+    },
+    "tahriri": {
+      "rom": "tahriri",
+      "en": "written, in writing",
+      "fa": "تحریری"
+    },
+    "rooneveshte": {
+      "rom": "rooneveshte",
+      "en": "copy",
+      "fa": "رونوشت"
+    },
+    "pargaraf": {
+      "rom": "pargaraf",
+      "en": "paragraph",
+      "fa": "پاراگراف"
+    },
+    "baand": {
+      "rom": "baand",
+      "en": "section, clause",
+      "fa": "بند"
+    },
+    "noghte": {
+      "rom": "noghte",
+      "en": "full stop, dot",
+      "fa": "نقطه"
+    },
+    "vergul": {
+      "rom": "vergul",
+      "en": "comma",
+      "fa": "ویرگول"
+    },
+    "parantez": {
+      "rom": "parantez",
+      "en": "bracket",
+      "fa": "پرانتز"
+    },
+    "neshaane": {
+      "rom": "neshaane",
+      "en": "sign, mark",
+      "fa": "نشانه"
+    },
+    "raaje": {
+      "rom": "raaje'",
+      "en": "about, regarding",
+      "fa": "راجع"
+    },
+    "esaare": {
+      "rom": "eshaare",
+      "en": "reference, hint",
+      "fa": "اشاره"
+    },
+    "tahiyye": {
+      "rom": "tahiyye",
+      "en": "preparation",
+      "fa": "تهیه"
+    },
+    "tanzim": {
+      "rom": "tanzim",
+      "en": "arranging, composing",
+      "fa": "تنظیم"
+    },
+    "moteshakker": {
+      "rom": "moteshakker",
+      "en": "thankful",
+      "fa": "متشکر"
+    },
+    "nemuneh": {
+      "rom": "nemuneh",
+      "en": "sample",
+      "fa": "نمونه"
+    }
+  },
+  "lessons": [
+    {
+      "id": "u87l1",
+      "title": "Kinds of letters",
+      "intro": "Formal, friendly, spoken and written.",
+      "teach": [
+        "moraasele",
+        "mokaatebe",
+        "maktub",
+        "shafaahi",
+        "gheyrerasmi",
+        "dostaane",
+        "mo'adabaane"
+      ],
+      "sentences": [
+        {
+          "id": "u87l1s1",
+          "rom": "Ye moraasele-ye rasmi minevisam.",
+          "en": "I am writing a formal letter.",
+          "fa": "یه مراسله رسمی مینویسم."
+        },
+        {
+          "id": "u87l1s2",
+          "rom": "Mokaatebe daarim.",
+          "en": "We are in correspondence.",
+          "fa": "مکاتبه داریم."
+        },
+        {
+          "id": "u87l1s3",
+          "rom": "In maktub-e, na shafaahi.",
+          "en": "This is written, not spoken.",
+          "fa": "این مکتوبه، نه شفاهی."
+        },
+        {
+          "id": "u87l1s4",
+          "rom": "Naame-ye dostaane neveshtam.",
+          "en": "I wrote a friendly letter.",
+          "fa": "نامه دوستانه نوشتم."
+        },
+        {
+          "id": "u87l1s5",
+          "rom": "Mo'adabaane begoo.",
+          "en": "Say it politely.",
+          "fa": "مودبانه بگو."
+        }
+      ],
+      "contrasts": [
+        {
+          "prompt": "Say \"say it politely\".",
+          "right": "Mo'adabaane begoo",
+          "wrong": "Mo'adabaane nagoo",
+          "why": "Nagoo means do not say."
+        }
+      ]
+    },
+    {
+      "id": "u87l2",
+      "title": "Openings and closings",
+      "intro": "How a letter begins and ends.",
+      "teach": [
+        "ehteraamaat",
+        "tahiyyat",
+        "arezumandam",
+        "khaatemeh",
+        "entehaa"
+      ],
+      "sentences": [
+        {
+          "id": "u87l2s1",
+          "rom": "Baa ehteraamaat.",
+          "en": "With respect.",
+          "fa": "با احترامات."
+        },
+        {
+          "id": "u87l2s2",
+          "rom": "Tahiyyat-e maa ro bepazirid.",
+          "en": "Please accept our greetings.",
+          "fa": "تحیات ما رو بپذیرید."
+        },
+        {
+          "id": "u87l2s3",
+          "rom": "Arezumandam movafagh baashid.",
+          "en": "I wish you success.",
+          "fa": "آرزومندم موفق باشید."
+        },
+        {
+          "id": "u87l2s4",
+          "rom": "Khaatemeh-ye naame.",
+          "en": "The end of the letter.",
+          "fa": "خاتمه نامه."
+        }
+      ],
+      "contrasts": [
+        {
+          "prompt": "Say \"with respect\".",
+          "right": "Baa ehteraamaat",
+          "wrong": "Bi ehteraamaat",
+          "why": "Bi means without."
+        }
+      ]
+    },
+    {
+      "id": "u87l3",
+      "title": "Drafting",
+      "intro": "From draft to finished text.",
+      "teach": [
+        "negaaresh",
+        "pishnevis",
+        "virayesh",
+        "dastnevis",
+        "neveshte",
+        "tahriri",
+        "rooneveshte"
+      ],
+      "sentences": [
+        {
+          "id": "u87l3s1",
+          "rom": "Negaaresh-e khoobi daare.",
+          "en": "He writes well.",
+          "fa": "نگارش خوبی داره."
+        },
+        {
+          "id": "u87l3s2",
+          "rom": "Pishnevis aamaade-ast.",
+          "en": "The draft is ready.",
+          "fa": "پیش‌نویس آماده‌ست."
+        },
+        {
+          "id": "u87l3s3",
+          "rom": "Viraayesh laazem-e.",
+          "en": "Editing is needed.",
+          "fa": "ویرایش لازمه."
+        },
+        {
+          "id": "u87l3s4",
+          "rom": "In dastnevis-e.",
+          "en": "This is handwritten.",
+          "fa": "این دست‌نویسه."
+        },
+        {
+          "id": "u87l3s5",
+          "rom": "Rooneveshte ro bede.",
+          "en": "Give me the copy.",
+          "fa": "رونوشت رو بده."
+        }
+      ],
+      "contrasts": [
+        {
+          "prompt": "Say \"the draft is ready\".",
+          "right": "Pishnevis aamaade-ast",
+          "wrong": "Pishnevis aamaade nist",
+          "why": "Nist means it is not."
+        }
+      ]
+    },
+    {
+      "id": "u87l4",
+      "title": "Punctuation",
+      "intro": "Marks and divisions on the page.",
+      "teach": [
+        "pargaraf",
+        "baand",
+        "noghte",
+        "vergul",
+        "parantez",
+        "neshaane"
+      ],
+      "sentences": [
+        {
+          "id": "u87l4s1",
+          "rom": "In pargaraf ro bekhoon.",
+          "en": "Read this paragraph.",
+          "fa": "این پاراگراف رو بخون."
+        },
+        {
+          "id": "u87l4s2",
+          "rom": "Baand-e dovvom ro bebin.",
+          "en": "Look at the second clause.",
+          "fa": "بند دوم رو ببین."
+        },
+        {
+          "id": "u87l4s3",
+          "rom": "Noghte bezaar.",
+          "en": "Put a full stop.",
+          "fa": "نقطه بذار."
+        },
+        {
+          "id": "u87l4s4",
+          "rom": "Vergul kojaast?",
+          "en": "Where is the comma?",
+          "fa": "ویرگول کجاست؟"
+        },
+        {
+          "id": "u87l4s5",
+          "rom": "Neshaane dar parantez-e.",
+          "en": "The mark is in the brackets.",
+          "fa": "نشانه در پرانتزه."
+        }
+      ],
+      "contrasts": [
+        {
+          "prompt": "Say \"put a full stop\".",
+          "right": "Noghte bezaar",
+          "wrong": "Noghte nazaar",
+          "why": "Nazaar means do not put."
+        }
+      ]
+    },
+    {
+      "id": "u87l5",
+      "title": "Using sources",
+      "intro": "Referring, preparing, thanking.",
+      "teach": [
+        "raaje",
+        "esaare",
+        "tahiyye",
+        "tanzim",
+        "moteshakker",
+        "nemuneh"
+      ],
+      "sentences": [
+        {
+          "id": "u87l5s1",
+          "rom": "Raaje' be in mowzu' minevisam.",
+          "en": "I am writing regarding this matter.",
+          "fa": "راجع به این موضوع مینویسم."
+        },
+        {
+          "id": "u87l5s2",
+          "rom": "Eshaare kardam.",
+          "en": "I referred to it.",
+          "fa": "اشاره کردم."
+        },
+        {
+          "id": "u87l5s3",
+          "rom": "Tahiyye-ye gozaaresh sakht bood.",
+          "en": "Preparing the report was hard.",
+          "fa": "تهیه گزارش سخت بود."
+        },
+        {
+          "id": "u87l5s4",
+          "rom": "Moteshakker-am.",
+          "en": "I am thankful.",
+          "fa": "متشکرم."
+        },
+        {
+          "id": "u87l5s5",
+          "rom": "Nemuneh daari?",
+          "en": "Do you have a sample?",
+          "fa": "نمونه داری؟"
+        }
+      ],
+      "contrasts": [
+        {
+          "prompt": "Say \"I am thankful\".",
+          "right": "Moteshakker-am",
+          "wrong": "Moteshakker nistam",
+          "why": "Nistam means I am not."
+        }
+      ]
+    }
+  ],
+  "dialogues": [
+    {
+      "id": "rp-letter-formal",
+      "title": "Writing to an office",
+      "scene": "You draft a note to an official about a booking.",
+      "level": "u87l2",
+      "nodes": [
+        {
+          "id": "start",
+          "t": "narr",
+          "text": "A relative helps you draft the letter.",
+          "next": "h1"
+        },
+        {
+          "id": "h1",
+          "t": "host",
+          "rom": "Chetor shoroo konim?",
+          "en": "How do we start?",
+          "fa": "چطور شروع کنیم؟",
+          "next": "c1"
+        },
+        {
+          "id": "c1",
+          "t": "choose",
+          "prompt": "Open the letter.",
+          "options": [
+            {
+              "rom": "Baa ehteraamaat, raaje' be in mowzu' minevisam.",
+              "grade": "best",
+              "say": "Right. Formal and clear."
+            },
+            {
+              "rom": "Salaam, chetori, chi shode?",
+              "grade": "bad",
+              "say": "Far too casual for an office."
+            },
+            {
+              "rom": "Nemidoonam.",
+              "grade": "ok",
+              "say": "Honest, but no help."
+            }
+          ],
+          "next": "h2"
+        },
+        {
+          "id": "h2",
+          "t": "host",
+          "rom": "Khaatemeh chi minevisim?",
+          "en": "What do we write at the end?",
+          "fa": "خاتمه چی مینویسیم؟",
+          "next": "t1"
+        },
+        {
+          "id": "t1",
+          "t": "type",
+          "prompt": "Say \"with respect\".",
+          "target": "Baa ehteraamaat.",
+          "accept": [
+            "Baa ehteraamaat",
+            "Baa ehteraam"
+          ],
+          "en": "With respect.",
+          "fa": "با احترامات.",
+          "faAccept": [
+            "با احترامات"
+          ],
+          "next": "end"
+        },
+        {
+          "id": "end",
+          "t": "end",
+          "text": "You print the draft and sign it."
+        }
+      ]
+    },
+    {
+      "id": "rp-letter-friend",
+      "title": "A friendly letter",
+      "scene": "You write a short letter to a friend.",
+      "level": "u87l1",
+      "nodes": [
+        {
+          "id": "start",
+          "t": "narr",
+          "text": "A cousin watches you write.",
+          "next": "h1"
+        },
+        {
+          "id": "h1",
+          "t": "host",
+          "rom": "Naame-ye dostaane minevisi?",
+          "en": "Are you writing a friendly letter?",
+          "fa": "نامه دوستانه مینویسی؟",
+          "next": "c1"
+        },
+        {
+          "id": "c1",
+          "t": "choose",
+          "prompt": "Explain the tone.",
+          "options": [
+            {
+              "rom": "Baleh, dostaane va mo'adabaane.",
+              "grade": "best",
+              "say": "Right. Warm and polite."
+            },
+            {
+              "rom": "Na, shafaahi.",
+              "grade": "bad",
+              "say": "That is spoken, not written."
+            },
+            {
+              "rom": "Hamintor.",
+              "grade": "ok",
+              "say": "Fine, but vague."
+            }
+          ],
+          "next": "h2"
+        },
+        {
+          "id": "h2",
+          "t": "host",
+          "rom": "Viraayesh ham mikhaay?",
+          "en": "Do you want editing too?",
+          "fa": "ویرایش هم میخوای؟",
+          "next": "t1"
+        },
+        {
+          "id": "t1",
+          "t": "type",
+          "prompt": "Say the draft is ready.",
+          "target": "Pishnevis aamaade-ast.",
+          "accept": [
+            "Pishnevis aamaade-s",
+            "Pishnevis aamaade ast"
+          ],
+          "en": "The draft is ready.",
+          "fa": "پیش‌نویس آماده‌ست.",
+          "faAccept": [
+            "پیش‌نویس آماده‌ست"
+          ],
+          "next": "end"
+        },
+        {
+          "id": "end",
+          "t": "end",
+          "text": "She helps you fix the commas."
+        }
+      ]
+    }
+  ]
+}

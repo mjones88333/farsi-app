@@ -1,0 +1,581 @@
+{
+  "id": "u86",
+  "title": "Formal and respectful speech",
+  "blurb": "Titles, humble phrases and the high register you will hear from elders and in writing.",
+  "review": true,
+  "grammar": [
+    {
+      "id": "g-formal-titles",
+      "title": "Titles",
+      "body": "*Janaab-e* (Mr.) and *Sarkaar-e khaanom* (Mrs.) go before the name, used by a younger person to an older one: *Janaab-e Ahmadi*. For a very respected person, add *bozorgvaar* (honourable)."
+    },
+    {
+      "id": "g-formal-humble",
+      "title": "Humble and honouring phrases",
+      "body": "Speak of yourself small and of the other large: *bandeh* (your humble self) for me, *shomaa* or *janaab-aali* for you. *Ghorbaanet* (may I be sacrificed) and *Ghorbaan-e shomaa* are old warm formulas."
+    }
+  ],
+  "items": {
+    "janaab": {
+      "rom": "janaab",
+      "en": "Mr., sir",
+      "fa": "جناب"
+    },
+    "banoo": {
+      "rom": "banoo",
+      "en": "lady, madam",
+      "fa": "بانو"
+    },
+    "sarkaar": {
+      "rom": "sarkaar",
+      "en": "Mrs., madam",
+      "fa": "سرکار"
+    },
+    "maghaam": {
+      "rom": "maghaam",
+      "en": "rank, position",
+      "fa": "مقام"
+    },
+    "gerami": {
+      "rom": "gerami",
+      "en": "dear, honoured",
+      "fa": "گرامی"
+    },
+    "aziz": {
+      "rom": "aziz",
+      "en": "dear",
+      "fa": "عزیز"
+    },
+    "bozorgvaar": {
+      "rom": "bozorgvaar",
+      "en": "honourable",
+      "fa": "بزرگوار"
+    },
+    "bandeh": {
+      "rom": "bandeh",
+      "en": "your humble self",
+      "fa": "بنده"
+    },
+    "kamtarin": {
+      "rom": "kamtarin",
+      "en": "the least",
+      "fa": "کمترین"
+    },
+    "mokhles": {
+      "rom": "mokhles",
+      "en": "sincerely yours",
+      "fa": "مخلص"
+    },
+    "mazerat": {
+      "rom": "ma'zerat",
+      "en": "apology",
+      "fa": "معذرت"
+    },
+    "enaayat": {
+      "rom": "enaayat",
+      "en": "kindness, favour",
+      "fa": "عنایت"
+    },
+    "marhamat": {
+      "rom": "marhamat",
+      "en": "generosity, kindness",
+      "fa": "مرحمت"
+    },
+    "shaayeste": {
+      "rom": "shaayeste",
+      "en": "worthy, fitting",
+      "fa": "شایسته"
+    },
+    "laayegh": {
+      "rom": "laayegh",
+      "en": "deserving",
+      "fa": "لایق"
+    },
+    "arzeshmand": {
+      "rom": "arzeshmand",
+      "en": "valuable",
+      "fa": "ارزشمند"
+    },
+    "shaan": {
+      "rom": "shaan",
+      "en": "dignity, standing",
+      "fa": "شأن"
+    },
+    "ghadr": {
+      "rom": "ghadr",
+      "en": "value, worth",
+      "fa": "قدر"
+    },
+    "sharaf": {
+      "rom": "sharaf",
+      "en": "honour",
+      "fa": "شرف"
+    },
+    "farmaayesh": {
+      "rom": "farmaayesh",
+      "en": "order, kind words",
+      "fa": "فرمایش"
+    },
+    "taghaazaa": {
+      "rom": "taghaazaa",
+      "en": "request, demand",
+      "fa": "تقاضا"
+    },
+    "fard": {
+      "rom": "fard",
+      "en": "individual",
+      "fa": "فرد"
+    },
+    "shakhs": {
+      "rom": "shakhs",
+      "en": "person",
+      "fa": "شخص"
+    },
+    "saaheb": {
+      "rom": "saaheb",
+      "en": "owner, master",
+      "fa": "صاحب"
+    },
+    "dabirkhaane": {
+      "rom": "dabirkhaane",
+      "en": "secretariat, office",
+      "fa": "دبیرخانه"
+    },
+    "sarboland": {
+      "rom": "sarboland",
+      "en": "proud, head held high",
+      "fa": "سربلند"
+    },
+    "tandorost": {
+      "rom": "tandorost",
+      "en": "healthy",
+      "fa": "تندرست"
+    },
+    "sarafraazi": {
+      "rom": "sarafraazi",
+      "en": "pride, honour",
+      "fa": "سرافرازی"
+    },
+    "ashraf": {
+      "rom": "ashraf",
+      "en": "noble, most honourable",
+      "fa": "اشرف"
+    },
+    "ekhlaas": {
+      "rom": "ekhlaas",
+      "en": "sincerity",
+      "fa": "اخلاص"
+    }
+  },
+  "lessons": [
+    {
+      "id": "u86l1",
+      "title": "Titles",
+      "intro": "How to address someone with respect.",
+      "teach": [
+        "janaab",
+        "banoo",
+        "sarkaar",
+        "maghaam",
+        "gerami",
+        "aziz",
+        "bozorgvaar"
+      ],
+      "sentences": [
+        {
+          "id": "u86l1s1",
+          "rom": "Janaab-e Ahmadi tashrif aavordan.",
+          "en": "Mr. Ahmadi has arrived.",
+          "fa": "جناب احمدی تشریف آوردن."
+        },
+        {
+          "id": "u86l1s2",
+          "rom": "Sarkaar khaanom, khosh-aamadin.",
+          "en": "Madam, welcome.",
+          "fa": "سرکار خانم، خوش اومدین."
+        },
+        {
+          "id": "u86l1s3",
+          "rom": "Dooste gerami.",
+          "en": "Dear friend.",
+          "fa": "دوست گرامی."
+        },
+        {
+          "id": "u86l1s4",
+          "rom": "Maghaam-e shomaa baalaast.",
+          "en": "Your rank is high.",
+          "fa": "مقام شما بالاست."
+        },
+        {
+          "id": "u86l1s5",
+          "rom": "Bozorgvaar-i hastin.",
+          "en": "You are a gracious person.",
+          "fa": "بزرگواری هستین."
+        }
+      ],
+      "contrasts": [
+        {
+          "prompt": "Say \"welcome, madam\".",
+          "right": "Sarkaar khaanom, khosh-aamadin",
+          "wrong": "Sarkaar khaanom, khodaahaafez",
+          "why": "Khodaahaafez means goodbye."
+        }
+      ]
+    },
+    {
+      "id": "u86l2",
+      "title": "Humble phrases",
+      "intro": "Making yourself small.",
+      "teach": [
+        "bandeh",
+        "kamtarin",
+        "mokhles",
+        "mazerat",
+        "enaayat",
+        "marhamat"
+      ],
+      "sentences": [
+        {
+          "id": "u86l2s1",
+          "rom": "Bandeh hozoor daaram.",
+          "en": "I am present (humble).",
+          "fa": "بنده حضور دارم."
+        },
+        {
+          "id": "u86l2s2",
+          "rom": "Kamtarin-e shomaa.",
+          "en": "Your humblest.",
+          "fa": "کمترین شما."
+        },
+        {
+          "id": "u86l2s3",
+          "rom": "Mokhles-e shomaa.",
+          "en": "Yours sincerely.",
+          "fa": "مخلص شما."
+        },
+        {
+          "id": "u86l2s4",
+          "rom": "Ma'zerat mikhaam.",
+          "en": "I beg your pardon.",
+          "fa": "معذرت میخوام."
+        },
+        {
+          "id": "u86l2s5",
+          "rom": "Enaayat kardin.",
+          "en": "You were kind.",
+          "fa": "عنایت کردین."
+        }
+      ],
+      "contrasts": [
+        {
+          "prompt": "Say \"I beg your pardon\".",
+          "right": "Ma'zerat mikhaam",
+          "wrong": "Ma'zerat nemikhaam",
+          "why": "Nemikhaam means I do not want."
+        }
+      ]
+    },
+    {
+      "id": "u86l3",
+      "title": "Worth and honour",
+      "intro": "Deserving, valuable and respected.",
+      "teach": [
+        "shaayeste",
+        "laayegh",
+        "arzeshmand",
+        "shaan",
+        "ghadr",
+        "sharaf"
+      ],
+      "sentences": [
+        {
+          "id": "u86l3s1",
+          "rom": "Shaayeste-ye tahsin-e.",
+          "en": "He deserves praise.",
+          "fa": "شایسته تحسینه."
+        },
+        {
+          "id": "u86l3s2",
+          "rom": "Laayegh-e in hast.",
+          "en": "He deserves this.",
+          "fa": "لایق اینه."
+        },
+        {
+          "id": "u86l3s3",
+          "rom": "Kaar-e arzeshmandi-e.",
+          "en": "It is valuable work.",
+          "fa": "کار ارزشمندیه."
+        },
+        {
+          "id": "u86l3s4",
+          "rom": "Mo'adab baash.",
+          "en": "Be polite.",
+          "fa": "مودب باش."
+        },
+        {
+          "id": "u86l3s5",
+          "rom": "Sharaf-e maa shod.",
+          "en": "It was our honour.",
+          "fa": "شرف ما شد."
+        }
+      ],
+      "contrasts": [
+        {
+          "prompt": "Say \"be polite\".",
+          "right": "Mo'adab baash",
+          "wrong": "Bi-mo'adab baash",
+          "why": "Bi-mo'adab means rude."
+        }
+      ]
+    },
+    {
+      "id": "u86l4",
+      "title": "Formal requests",
+      "intro": "Asking and being asked.",
+      "teach": [
+        "farmaayesh",
+        "taghaazaa",
+        "fard",
+        "shakhs",
+        "saaheb",
+        "dabirkhaane"
+      ],
+      "sentences": [
+        {
+          "id": "u86l4s1",
+          "rom": "Farmaayesh-e shomaa?",
+          "en": "What would you like?",
+          "fa": "فرمایش شما؟"
+        },
+        {
+          "id": "u86l4s2",
+          "rom": "Taghaazaa daaram.",
+          "en": "I have a request.",
+          "fa": "تقاضا دارم."
+        },
+        {
+          "id": "u86l4s3",
+          "rom": "In shakhs ki-e?",
+          "en": "Who is this person?",
+          "fa": "این شخص کیه؟"
+        },
+        {
+          "id": "u86l4s4",
+          "rom": "Saaheb-e khoone ki-e?",
+          "en": "Who is the owner?",
+          "fa": "صاحب خونه کیه؟"
+        },
+        {
+          "id": "u86l4s5",
+          "rom": "Dabirkhaane baaze.",
+          "en": "The office is open.",
+          "fa": "دبیرخانه بازه."
+        }
+      ],
+      "contrasts": [
+        {
+          "prompt": "Say \"what would you like?\".",
+          "right": "Farmaayesh-e shomaa",
+          "wrong": "Farmaayesh-e man",
+          "why": "Man means mine."
+        }
+      ]
+    },
+    {
+      "id": "u86l5",
+      "title": "Good wishes",
+      "intro": "Warm formal blessings.",
+      "teach": [
+        "sarboland",
+        "tandorost",
+        "sarafraazi",
+        "ashraf",
+        "ekhlaas"
+      ],
+      "sentences": [
+        {
+          "id": "u86l5s1",
+          "rom": "Sarboland baashi.",
+          "en": "May you be proud.",
+          "fa": "سربلند باشی."
+        },
+        {
+          "id": "u86l5s2",
+          "rom": "Tandorost baashi.",
+          "en": "May you be healthy.",
+          "fa": "تندرست باشی."
+        },
+        {
+          "id": "u86l5s3",
+          "rom": "Sarafraazi-e maa.",
+          "en": "Our honour.",
+          "fa": "سرافرازی ماست."
+        },
+        {
+          "id": "u86l5s4",
+          "rom": "Ekhlaas daaram.",
+          "en": "I am sincere.",
+          "fa": "اخلاص دارم."
+        }
+      ],
+      "contrasts": [
+        {
+          "prompt": "Say \"may you be healthy\".",
+          "right": "Tandorost baashi",
+          "wrong": "Tandorost nabaashi",
+          "why": "Nabaashi means may you not be."
+        }
+      ]
+    }
+  ],
+  "dialogues": [
+    {
+      "id": "rp-formal-greet",
+      "title": "Greeting a respected guest",
+      "scene": "An elderly uncle of the family arrives and you must greet him formally.",
+      "level": "u86l1",
+      "nodes": [
+        {
+          "id": "start",
+          "t": "narr",
+          "text": "He is the eldest man in the room.",
+          "next": "h1"
+        },
+        {
+          "id": "h1",
+          "t": "host",
+          "rom": "Salaam, javaan. Hale shomaa chetor-e?",
+          "en": "Hello, young man. How are you?",
+          "fa": "سلام، جوان. حال شما چطوره؟",
+          "next": "c1"
+        },
+        {
+          "id": "c1",
+          "t": "choose",
+          "prompt": "Greet formally.",
+          "options": [
+            {
+              "rom": "Salaam, janaab-e Ahmadi. Khosh-aamadin. Bandeh khoobam, shomaa chetorin?",
+              "grade": "best",
+              "say": "Right. A title and a warm return."
+            },
+            {
+              "rom": "Hey, chetori?",
+              "grade": "bad",
+              "say": "Far too casual for an elder."
+            },
+            {
+              "rom": "Salaam.",
+              "grade": "ok",
+              "say": "Polite but short."
+            }
+          ],
+          "next": "h2"
+        },
+        {
+          "id": "h2",
+          "t": "host",
+          "rom": "Ma'zerat mikhaam dir kardam.",
+          "en": "I beg your pardon for being late.",
+          "fa": "معذرت میخوام دیر کردم.",
+          "next": "t1"
+        },
+        {
+          "id": "t1",
+          "t": "type",
+          "prompt": "Say there is no need to apologise.",
+          "target": "Bozorgvaar-i hastin.",
+          "accept": [
+            "Shomaa bozorgvaar hastin",
+            "Bozorgvaari"
+          ],
+          "en": "You are a gracious person.",
+          "fa": "بزرگواری هستین.",
+          "faAccept": [
+            "بزرگواری هستین"
+          ],
+          "next": "end"
+        },
+        {
+          "id": "end",
+          "t": "end",
+          "text": "He smiles and sits near the tea."
+        }
+      ]
+    },
+    {
+      "id": "rp-formal-request",
+      "title": "Making a respectful request",
+      "scene": "You need a favour from the owner of a shop.",
+      "level": "u86l4",
+      "nodes": [
+        {
+          "id": "start",
+          "t": "narr",
+          "text": "The owner is an older man.",
+          "next": "h1"
+        },
+        {
+          "id": "h1",
+          "t": "host",
+          "rom": "Farmaayesh-e shomaa?",
+          "en": "What would you like?",
+          "fa": "فرمایش شما؟",
+          "next": "c1"
+        },
+        {
+          "id": "c1",
+          "t": "choose",
+          "prompt": "Ask respectfully.",
+          "options": [
+            {
+              "rom": "Taghaazaa daaram. Agar enaayat konid, lotfan komak konid.",
+              "grade": "best",
+              "say": "Right. Formal and polite."
+            },
+            {
+              "rom": "Dabirkhaane koo? Mikhaam baaz konam!",
+              "grade": "bad",
+              "say": "That demands rather than asks."
+            },
+            {
+              "rom": "Hich.",
+              "grade": "ok",
+              "say": "You got nowhere."
+            }
+          ],
+          "next": "h2"
+        },
+        {
+          "id": "h2",
+          "t": "host",
+          "rom": "Baasharaf, taghaazaa-ye shomaa ro ghabul daaram.",
+          "en": "With honour, I accept your request.",
+          "fa": "باشرف، تقاضای شما رو قبول دارم.",
+          "next": "t1"
+        },
+        {
+          "id": "t1",
+          "t": "type",
+          "prompt": "Say it is an honour.",
+          "target": "Sharaf-e maa shod.",
+          "accept": [
+            "Sharaf-e maa bood",
+            "Sharaf shod"
+          ],
+          "en": "It was our honour.",
+          "fa": "شرف ما شد.",
+          "faAccept": [
+            "شرف ما شد"
+          ],
+          "next": "end"
+        },
+        {
+          "id": "end",
+          "t": "end",
+          "text": "He helps you and wishes you well."
+        }
+      ]
+    }
+  ]
+}

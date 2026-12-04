@@ -1,0 +1,599 @@
+{
+  "id": "u88",
+  "title": "Forms and offices",
+  "blurb": "What an official form asks for, who works in an office and how rules and agreements are worded.",
+  "review": true,
+  "grammar": [
+    {
+      "id": "g-form-nouns",
+      "title": "Form nouns",
+      "body": "Official Farsi turns verbs into nouns with *-esh* or *-aat*: *tavzih* (explaining) becomes *tavzihaat* (explanations). The plural *-aat* is common for lists: *moshakhasaat* (details), *moghararaat* (regulations)."
+    },
+    {
+      "id": "g-form-must",
+      "title": "Must and optional",
+      "body": "*Elzaami* (compulsory) and *ekhtiyaari* (optional) appear next to form fields. *Bayad* (must) is the spoken version: *Bayad emzaa konid* (you must sign)."
+    }
+  ],
+  "items": {
+    "moavven": {
+      "rom": "moavven",
+      "en": "deputy",
+      "fa": "معاون"
+    },
+    "monshi": {
+      "rom": "monshi",
+      "en": "secretary",
+      "fa": "منشی"
+    },
+    "hesaabdaar": {
+      "rom": "hesaabdaar",
+      "en": "accountant",
+      "fa": "حسابدار"
+    },
+    "maghaamaat": {
+      "rom": "maghaamaat",
+      "en": "authorities",
+      "fa": "مقامات"
+    },
+    "vezaarat": {
+      "rom": "vezaarat",
+      "en": "ministry",
+      "fa": "وزارت"
+    },
+    "eghaamatgaah": {
+      "rom": "eghaamatgaah",
+      "en": "residence",
+      "fa": "اقامتگاه"
+    },
+    "moshakhasaat": {
+      "rom": "moshakhasaat",
+      "en": "details",
+      "fa": "مشخصات"
+    },
+    "neshaani": {
+      "rom": "neshaani",
+      "en": "address",
+      "fa": "نشانی"
+    },
+    "elzaami": {
+      "rom": "elzaami",
+      "en": "compulsory",
+      "fa": "الزامی"
+    },
+    "ekhtiyaari": {
+      "rom": "ekhtiyaari",
+      "en": "optional",
+      "fa": "اختیاری"
+    },
+    "moshakhas": {
+      "rom": "moshakhas",
+      "en": "specific, clear",
+      "fa": "مشخص"
+    },
+    "tavzihaat": {
+      "rom": "tavzihaat",
+      "en": "explanations",
+      "fa": "توضیحات"
+    },
+    "fish": {
+      "rom": "fish",
+      "en": "slip, payslip",
+      "fa": "فیش"
+    },
+    "gavaahi": {
+      "rom": "gavaahi",
+      "en": "certificate",
+      "fa": "گواهی"
+    },
+    "bayegaani": {
+      "rom": "bayegaani",
+      "en": "filing",
+      "fa": "بایگانی"
+    },
+    "mofad": {
+      "rom": "mofad",
+      "en": "terms, provisions",
+      "fa": "مفاد"
+    },
+    "enghezaa": {
+      "rom": "enghezaa",
+      "en": "expiry",
+      "fa": "انقضا"
+    },
+    "modat": {
+      "rom": "modat",
+      "en": "period, duration",
+      "fa": "مدت"
+    },
+    "eblaagh": {
+      "rom": "eblaagh",
+      "en": "notification, serving",
+      "fa": "ابلاغ"
+    },
+    "aeennaame": {
+      "rom": "aeennaame",
+      "en": "regulation, code",
+      "fa": "آیین‌نامه"
+    },
+    "moghararaat": {
+      "rom": "moghararaat",
+      "en": "regulations",
+      "fa": "مقررات"
+    },
+    "bakhshnaame": {
+      "rom": "bakhshnaame",
+      "en": "circular",
+      "fa": "بخشنامه"
+    },
+    "ghaanuni": {
+      "rom": "ghaanuni",
+      "en": "legal",
+      "fa": "قانونی"
+    },
+    "ejraa": {
+      "rom": "ejraa",
+      "en": "execution, enforcement",
+      "fa": "اجرا"
+    },
+    "ejraayi": {
+      "rom": "ejraayi",
+      "en": "executive",
+      "fa": "اجرایی"
+    },
+    "ebtaal": {
+      "rom": "ebtaal",
+      "en": "annulment",
+      "fa": "ابطال"
+    },
+    "zaamen": {
+      "rom": "zaamen",
+      "en": "guarantor",
+      "fa": "ضامن"
+    },
+    "zemaanat": {
+      "rom": "zemaanat",
+      "en": "guarantee, bail",
+      "fa": "ضمانت"
+    },
+    "pishpardaakht": {
+      "rom": "pishpardaakht",
+      "en": "advance payment",
+      "fa": "پیش‌پرداخت"
+    },
+    "moajjer": {
+      "rom": "mo'ajjer",
+      "en": "lessor, landlord",
+      "fa": "مؤجر"
+    },
+    "tasdigh": {
+      "rom": "tasdigh",
+      "en": "certification, confirming",
+      "fa": "تصدیق"
+    },
+    "dowlati": {
+      "rom": "dowlati",
+      "en": "governmental, state",
+      "fa": "دولتی"
+    }
+  },
+  "lessons": [
+    {
+      "id": "u88l1",
+      "title": "In the office",
+      "intro": "Who and where.",
+      "teach": [
+        "moavven",
+        "monshi",
+        "hesaabdaar",
+        "maghaamaat",
+        "vezaarat",
+        "eghaamatgaah"
+      ],
+      "sentences": [
+        {
+          "id": "u88l1s1",
+          "rom": "Moavven-e modir ke-ye?",
+          "en": "Who is the deputy manager?",
+          "fa": "معاون مدیر کیه؟"
+        },
+        {
+          "id": "u88l1s2",
+          "rom": "Monshi ro bebin.",
+          "en": "See the secretary.",
+          "fa": "منشی رو ببین."
+        },
+        {
+          "id": "u88l1s3",
+          "rom": "Hesaabdaar nist.",
+          "en": "The accountant is not here.",
+          "fa": "حسابدار نیست."
+        },
+        {
+          "id": "u88l1s4",
+          "rom": "Maghaamaat ghabul kardan.",
+          "en": "The authorities accepted.",
+          "fa": "مقامات قبول کردن."
+        },
+        {
+          "id": "u88l1s5",
+          "rom": "Vezaarat-e farhang.",
+          "en": "The ministry of culture.",
+          "fa": "وزارت فرهنگ."
+        }
+      ],
+      "contrasts": [
+        {
+          "prompt": "Say \"see the secretary\".",
+          "right": "Monshi ro bebin",
+          "wrong": "Monshi ro nabin",
+          "why": "Nabin means do not see."
+        }
+      ]
+    },
+    {
+      "id": "u88l2",
+      "title": "Filling in a form",
+      "intro": "The parts of a form.",
+      "teach": [
+        "moshakhasaat",
+        "neshaani",
+        "elzaami",
+        "ekhtiyaari",
+        "moshakhas",
+        "tavzihaat",
+        "fish"
+      ],
+      "sentences": [
+        {
+          "id": "u88l2s1",
+          "rom": "Moshakhasaat-et ro benevis.",
+          "en": "Write your details.",
+          "fa": "مشخصاتت رو بنویس."
+        },
+        {
+          "id": "u88l2s2",
+          "rom": "Neshaani-e shomaa chi-e?",
+          "en": "What is your address?",
+          "fa": "نشانی شما چیه؟"
+        },
+        {
+          "id": "u88l2s3",
+          "rom": "In khaane elzaami-e.",
+          "en": "This box is compulsory.",
+          "fa": "این خونه الزامیه."
+        },
+        {
+          "id": "u88l2s4",
+          "rom": "In ekhtiyaari-e.",
+          "en": "This is optional.",
+          "fa": "این اختیاریه."
+        },
+        {
+          "id": "u88l2s5",
+          "rom": "Tavzihaat ro bekhoon.",
+          "en": "Read the explanations.",
+          "fa": "توضیحات رو بخون."
+        }
+      ],
+      "contrasts": [
+        {
+          "prompt": "Say \"this is optional\".",
+          "right": "In ekhtiyaari-e",
+          "wrong": "In elzaami-e",
+          "why": "Elzaami means compulsory."
+        }
+      ]
+    },
+    {
+      "id": "u88l3",
+      "title": "Documents",
+      "intro": "Certificates and dates.",
+      "teach": [
+        "gavaahi",
+        "bayegaani",
+        "mofad",
+        "enghezaa",
+        "modat",
+        "eblaagh"
+      ],
+      "sentences": [
+        {
+          "id": "u88l3s1",
+          "rom": "Gavaahi daari?",
+          "en": "Do you have the certificate?",
+          "fa": "گواهی داری؟"
+        },
+        {
+          "id": "u88l3s2",
+          "rom": "Modat-e eghaamat chand-e?",
+          "en": "How long is the stay?",
+          "fa": "مدت اقامت چنده؟"
+        },
+        {
+          "id": "u88l3s3",
+          "rom": "Enghezaa-ye man tamoom shod.",
+          "en": "Mine has expired.",
+          "fa": "انقضای من تموم شد."
+        },
+        {
+          "id": "u88l3s4",
+          "rom": "Eblaagh shod.",
+          "en": "It was served.",
+          "fa": "ابلاغ شد."
+        },
+        {
+          "id": "u88l3s5",
+          "rom": "Bayegaani kon.",
+          "en": "File it.",
+          "fa": "بایگانی کن."
+        }
+      ],
+      "contrasts": [
+        {
+          "prompt": "Ask \"do you have the certificate?\".",
+          "right": "Gavaahi daari",
+          "wrong": "Gavaahi nadaari",
+          "why": "Nadaari means you do not have."
+        }
+      ]
+    },
+    {
+      "id": "u88l4",
+      "title": "Rules",
+      "intro": "Regulations and what is legal.",
+      "teach": [
+        "aeennaame",
+        "moghararaat",
+        "bakhshnaame",
+        "ghaanuni",
+        "ejraa",
+        "ejraayi",
+        "ebtaal"
+      ],
+      "sentences": [
+        {
+          "id": "u88l4s1",
+          "rom": "Moghararaat chi migan?",
+          "en": "What do the regulations say?",
+          "fa": "مقررات چی میگن؟"
+        },
+        {
+          "id": "u88l4s2",
+          "rom": "In ghaanuni-e?",
+          "en": "Is this legal?",
+          "fa": "این قانونیه؟"
+        },
+        {
+          "id": "u88l4s3",
+          "rom": "Aeennaame jadid-e.",
+          "en": "The rules are new.",
+          "fa": "آیین‌نامه جدیده."
+        },
+        {
+          "id": "u88l4s4",
+          "rom": "Bakhshnaame omad.",
+          "en": "The circular came.",
+          "fa": "بخشنامه اومد."
+        },
+        {
+          "id": "u88l4s5",
+          "rom": "Ejraa shod.",
+          "en": "It was carried out.",
+          "fa": "اجرا شد."
+        }
+      ],
+      "contrasts": [
+        {
+          "prompt": "Ask \"is this legal?\".",
+          "right": "In ghaanuni-e",
+          "wrong": "In ghaanuni nist",
+          "why": "Nist means it is not."
+        }
+      ]
+    },
+    {
+      "id": "u88l5",
+      "title": "Agreements",
+      "intro": "Guarantees and rentals.",
+      "teach": [
+        "zaamen",
+        "zemaanat",
+        "pishpardaakht",
+        "moajjer",
+        "tasdigh",
+        "dowlati"
+      ],
+      "sentences": [
+        {
+          "id": "u88l5s1",
+          "rom": "Zaamen laazem-e.",
+          "en": "A guarantor is needed.",
+          "fa": "ضامن لازمه."
+        },
+        {
+          "id": "u88l5s2",
+          "rom": "Zemaanat daare.",
+          "en": "He has a guarantee.",
+          "fa": "ضمانت داره."
+        },
+        {
+          "id": "u88l5s3",
+          "rom": "Pishpardaakht chand-e?",
+          "en": "How much is the advance?",
+          "fa": "پیش‌پرداخت چنده؟"
+        },
+        {
+          "id": "u88l5s4",
+          "rom": "Mo'ajjer miyaad.",
+          "en": "The landlord is coming.",
+          "fa": "مؤجر میاد."
+        },
+        {
+          "id": "u88l5s5",
+          "rom": "Idaare-ye dowlati-e.",
+          "en": "It is a state office.",
+          "fa": "اداره دولتیه."
+        }
+      ],
+      "contrasts": [
+        {
+          "prompt": "Ask \"how much is the advance?\".",
+          "right": "Pishpardaakht chand-e",
+          "wrong": "Pishpardaakht kojaast",
+          "why": "Kojaast asks where."
+        }
+      ]
+    }
+  ],
+  "dialogues": [
+    {
+      "id": "rp-form-office",
+      "title": "At the registry office",
+      "scene": "You need a certificate stamped at an office.",
+      "level": "u88l2",
+      "nodes": [
+        {
+          "id": "start",
+          "t": "narr",
+          "text": "A clerk looks up from the desk.",
+          "next": "h1"
+        },
+        {
+          "id": "h1",
+          "t": "host",
+          "rom": "Moshakhasaat-e shomaa?",
+          "en": "Your details?",
+          "fa": "مشخصات شما؟",
+          "next": "c1"
+        },
+        {
+          "id": "c1",
+          "t": "choose",
+          "prompt": "Answer the clerk.",
+          "options": [
+            {
+              "rom": "Moshakhasaat-e man inja-st. Neshaani ham neveshtam.",
+              "grade": "best",
+              "say": "Right. You hand over the form."
+            },
+            {
+              "rom": "Elzaami nist, behet nemidam.",
+              "grade": "bad",
+              "say": "That refuses the form, which is rude."
+            },
+            {
+              "rom": "Hamin.",
+              "grade": "ok",
+              "say": "Too short."
+            }
+          ],
+          "next": "h2"
+        },
+        {
+          "id": "h2",
+          "t": "host",
+          "rom": "Gavaahi daari? Modat-e eghaamat?",
+          "en": "Do you have the certificate? How long is the stay?",
+          "fa": "گواهی داری؟ مدت اقامت؟",
+          "next": "t1"
+        },
+        {
+          "id": "t1",
+          "t": "type",
+          "prompt": "Say you have the certificate.",
+          "target": "Gavaahi daaram.",
+          "accept": [
+            "Gavaahi daaram, aaghaa",
+            "Baleh gavaahi daaram"
+          ],
+          "en": "I have the certificate.",
+          "fa": "گواهی دارم.",
+          "faAccept": [
+            "گواهی دارم"
+          ],
+          "next": "end"
+        },
+        {
+          "id": "end",
+          "t": "end",
+          "text": "The clerk stamps your papers."
+        }
+      ]
+    },
+    {
+      "id": "rp-form-rent",
+      "title": "Renting a flat",
+      "scene": "You help your cousin sign a rental agreement.",
+      "level": "u88l5",
+      "nodes": [
+        {
+          "id": "start",
+          "t": "narr",
+          "text": "The landlord shows the agreement.",
+          "next": "h1"
+        },
+        {
+          "id": "h1",
+          "t": "host",
+          "rom": "Zaamen daari? Pishpardaakht chand-e?",
+          "en": "Do you have a guarantor? How much is the advance?",
+          "fa": "ضامن داری؟ پیش‌پرداخت چنده؟",
+          "next": "c1"
+        },
+        {
+          "id": "c1",
+          "t": "choose",
+          "prompt": "Reply carefully.",
+          "options": [
+            {
+              "rom": "Zaamen daaram, va pishpardaakht aamaade-ast.",
+              "grade": "best",
+              "say": "Right. Clear and ready."
+            },
+            {
+              "rom": "Zaamen? Un ke ghaanuni nist!",
+              "grade": "bad",
+              "say": "That challenges the law and the landlord."
+            },
+            {
+              "rom": "Ba'dan migam.",
+              "grade": "ok",
+              "say": "You delayed the answer."
+            }
+          ],
+          "next": "h2"
+        },
+        {
+          "id": "h2",
+          "t": "host",
+          "rom": "Mofad-e gharardaad ro bekhoon.",
+          "en": "Read the terms of the contract.",
+          "fa": "مفاد قرارداد رو بخون.",
+          "next": "t1"
+        },
+        {
+          "id": "t1",
+          "t": "type",
+          "prompt": "Say you will read the terms.",
+          "target": "Mofad ro mikhoonam.",
+          "accept": [
+            "Mofad ro mikhoonam",
+            "Man mofad ro mikhoonam"
+          ],
+          "en": "I will read the terms.",
+          "fa": "مفاد رو میخونم.",
+          "faAccept": [
+            "مفاد رو میخونم"
+          ],
+          "next": "end"
+        },
+        {
+          "id": "end",
+          "t": "end",
+          "text": "You both sign the rental agreement."
+        }
+      ]
+    }
+  ]
+}

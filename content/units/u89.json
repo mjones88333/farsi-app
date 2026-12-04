@@ -1,0 +1,587 @@
+{
+  "id": "u89",
+  "title": "Literary and written style",
+  "blurb": "The words of poets, writers and thoughtful essays, and how a formal text sounds different from speech.",
+  "review": true,
+  "grammar": [
+    {
+      "id": "g-style-written",
+      "title": "Written style versus speech",
+      "body": "Written Farsi keeps the full forms: *mikhaaham* not *mikham*, *ast* not *-e* after a consonant. Speech says *Khoobe*, writing says *Khoob ast*. When reading poetry or news, expect the longer forms."
+    },
+    {
+      "id": "g-style-literary",
+      "title": "Literary words in speech",
+      "body": "Cultured speakers drop poetry into talk: *Sokhan-e dorost* (a true saying). A line from a poet is common in a toast, often introduced by *Ghadimi-ha migan...* (the old folk say...)."
+    }
+  ],
+  "items": {
+    "sokhandaan": {
+      "rom": "sokhandaan",
+      "en": "eloquent speaker, scholar",
+      "fa": "سخندان"
+    },
+    "sokhanvar": {
+      "rom": "sokhanvar",
+      "en": "orator, poet",
+      "fa": "سخنور"
+    },
+    "adib": {
+      "rom": "adib",
+      "en": "man of letters",
+      "fa": "ادیب"
+    },
+    "ghessegu": {
+      "rom": "ghessegu",
+      "en": "storyteller",
+      "fa": "قصه‌گو"
+    },
+    "balaaghat": {
+      "rom": "balaaghat",
+      "en": "eloquence",
+      "fa": "بلاغت"
+    },
+    "fasaahat": {
+      "rom": "fasaahat",
+      "en": "fluency, purity of speech",
+      "fa": "فصاحت"
+    },
+    "zaraafat": {
+      "rom": "zaraafat",
+      "en": "subtlety, elegance",
+      "fa": "ظرافت"
+    },
+    "manzume": {
+      "rom": "manzume",
+      "en": "poem, verse work",
+      "fa": "منظومه"
+    },
+    "ghasideh": {
+      "rom": "ghasideh",
+      "en": "ode",
+      "fa": "قصیده"
+    },
+    "dobeyti": {
+      "rom": "dobeyti",
+      "en": "two-line poem",
+      "fa": "دوبیتی"
+    },
+    "matla": {
+      "rom": "matla'",
+      "en": "opening line",
+      "fa": "مطلع"
+    },
+    "ehaam": {
+      "rom": "ehaam",
+      "en": "ambiguity, pun",
+      "fa": "ایهام"
+    },
+    "esteaare": {
+      "rom": "esteaare",
+      "en": "metaphor",
+      "fa": "استعاره"
+    },
+    "adabi": {
+      "rom": "adabi",
+      "en": "literary",
+      "fa": "ادبی"
+    },
+    "kohan": {
+      "rom": "kohan",
+      "en": "ancient, old",
+      "fa": "کهن"
+    },
+    "latif": {
+      "rom": "latif",
+      "en": "delicate, subtle",
+      "fa": "لطیف"
+    },
+    "ramzi": {
+      "rom": "ramzi",
+      "en": "symbolic",
+      "fa": "رمزی"
+    },
+    "aasheghaane": {
+      "rom": "aasheghaane",
+      "en": "romantic, loving",
+      "fa": "عاشقانه"
+    },
+    "tasavvof": {
+      "rom": "tasavvof",
+      "en": "mysticism",
+      "fa": "تصوف"
+    },
+    "rowshanfekri": {
+      "rom": "rowshanfekri",
+      "en": "intellectualism",
+      "fa": "روشنفکری"
+    },
+    "tafakkor": {
+      "rom": "tafakkor",
+      "en": "thinking",
+      "fa": "تفکر"
+    },
+    "andishe": {
+      "rom": "andishe",
+      "en": "thought, idea",
+      "fa": "اندیشه"
+    },
+    "doshvaari": {
+      "rom": "doshvaari",
+      "en": "difficulty",
+      "fa": "دشواری"
+    },
+    "tafsir": {
+      "rom": "tafsir",
+      "en": "interpretation",
+      "fa": "تفسیر"
+    },
+    "estelaah": {
+      "rom": "estelaah",
+      "en": "term, idiom",
+      "fa": "اصطلاح"
+    },
+    "hamdami": {
+      "rom": "hamdami",
+      "en": "companionship, intimacy",
+      "fa": "همدمی"
+    },
+    "ghaaedatan": {
+      "rom": "ghaaedatan",
+      "en": "as a rule",
+      "fa": "قاعدتا"
+    },
+    "ghaleban": {
+      "rom": "ghaleban",
+      "en": "usually",
+      "fa": "غالبا"
+    },
+    "tarjihan": {
+      "rom": "tarjihan",
+      "en": "preferably",
+      "fa": "ترجیحا"
+    },
+    "tarraghi": {
+      "rom": "tarraghi",
+      "en": "progress",
+      "fa": "ترقی"
+    },
+    "hamsu": {
+      "rom": "hamsu",
+      "en": "aligned, in tune",
+      "fa": "همسو"
+    }
+  },
+  "lessons": [
+    {
+      "id": "u89l1",
+      "title": "Writers and speakers",
+      "intro": "People who work with words.",
+      "teach": [
+        "sokhandaan",
+        "sokhanvar",
+        "adib",
+        "ghessegu",
+        "balaaghat",
+        "fasaahat",
+        "zaraafat"
+      ],
+      "sentences": [
+        {
+          "id": "u89l1s1",
+          "rom": "Un ye adib-e.",
+          "en": "He is a man of letters.",
+          "fa": "اون یه ادیبه."
+        },
+        {
+          "id": "u89l1s2",
+          "rom": "Ghessegu khoob-e.",
+          "en": "He is a good storyteller.",
+          "fa": "قصه‌گو خوبه."
+        },
+        {
+          "id": "u89l1s3",
+          "rom": "Balaaghat-e kalam-esh khoob-e.",
+          "en": "His eloquence is good.",
+          "fa": "بلاغت کلامش خوبه."
+        },
+        {
+          "id": "u89l1s4",
+          "rom": "Zaraafat daare.",
+          "en": "It has subtlety.",
+          "fa": "ظرافت داره."
+        },
+        {
+          "id": "u89l1s5",
+          "rom": "Fasaahat-e zabaan-esh khoob-e.",
+          "en": "His speech is pure.",
+          "fa": "فصاحت زبانش خوبه."
+        }
+      ],
+      "contrasts": [
+        {
+          "prompt": "Say \"he is a good storyteller\".",
+          "right": "Ghessegu khoob-e",
+          "wrong": "Ghessegu bad-e",
+          "why": "Bad means bad."
+        }
+      ]
+    },
+    {
+      "id": "u89l2",
+      "title": "Poetry forms",
+      "intro": "Kinds of verse.",
+      "teach": [
+        "manzume",
+        "ghasideh",
+        "dobeyti",
+        "matla",
+        "ehaam",
+        "esteaare"
+      ],
+      "sentences": [
+        {
+          "id": "u89l2s1",
+          "rom": "Ye ghasideh bekhoon.",
+          "en": "Read an ode.",
+          "fa": "یه قصیده بخون."
+        },
+        {
+          "id": "u89l2s2",
+          "rom": "Dobeyti-ye ghashangi-e.",
+          "en": "It is a lovely couplet.",
+          "fa": "دوبیتی قشنگیه."
+        },
+        {
+          "id": "u89l2s3",
+          "rom": "Matla'-esh ghashang-e.",
+          "en": "Its opening is lovely.",
+          "fa": "مطلعش قشنگه."
+        },
+        {
+          "id": "u89l2s4",
+          "rom": "In ehaam daare.",
+          "en": "This has a pun.",
+          "fa": "این ایهام داره."
+        },
+        {
+          "id": "u89l2s5",
+          "rom": "Esteaare-ye khoobi-e.",
+          "en": "It is a good metaphor.",
+          "fa": "استعاره خوبیه."
+        }
+      ],
+      "contrasts": [
+        {
+          "prompt": "Say \"it is a lovely couplet\".",
+          "right": "Dobeyti-ye ghashangi-e",
+          "wrong": "Dobeyti-ye zeshti-e",
+          "why": "Zesht means ugly."
+        }
+      ]
+    },
+    {
+      "id": "u89l3",
+      "title": "Style of writing",
+      "intro": "Describing a text.",
+      "teach": [
+        "adabi",
+        "kohan",
+        "latif",
+        "ramzi",
+        "aasheghaane",
+        "tasavvof",
+        "rowshanfekri"
+      ],
+      "sentences": [
+        {
+          "id": "u89l3s1",
+          "rom": "Zabaan-e adabi-e.",
+          "en": "It is literary language.",
+          "fa": "زبان ادبیه."
+        },
+        {
+          "id": "u89l3s2",
+          "rom": "Matn-e kohan-e.",
+          "en": "It is an old text.",
+          "fa": "متن کهنه."
+        },
+        {
+          "id": "u89l3s3",
+          "rom": "Sabk-esh latif-e.",
+          "en": "Its style is delicate.",
+          "fa": "سبکش لطیفه."
+        },
+        {
+          "id": "u89l3s4",
+          "rom": "In she'r aasheghaane-e.",
+          "en": "This poem is romantic.",
+          "fa": "این شعر عاشقانه‌ست."
+        },
+        {
+          "id": "u89l3s5",
+          "rom": "Ramzi-e.",
+          "en": "It is symbolic.",
+          "fa": "رمزیه."
+        }
+      ],
+      "contrasts": [
+        {
+          "prompt": "Say \"it is an old text\".",
+          "right": "Matn-e kohan-e",
+          "wrong": "Matn-e jadid-e",
+          "why": "Jadid means new."
+        }
+      ]
+    },
+    {
+      "id": "u89l4",
+      "title": "Thinking aloud",
+      "intro": "Thought and meaning.",
+      "teach": [
+        "tafakkor",
+        "andishe",
+        "doshvaari",
+        "tafsir",
+        "estelaah",
+        "hamdami"
+      ],
+      "sentences": [
+        {
+          "id": "u89l4s1",
+          "rom": "Tafakkor mikonam.",
+          "en": "I am thinking.",
+          "fa": "تفکر میکنم."
+        },
+        {
+          "id": "u89l4s2",
+          "rom": "Andishe-ye khoobi-e.",
+          "en": "It is a good idea.",
+          "fa": "اندیشه خوبیه."
+        },
+        {
+          "id": "u89l4s3",
+          "rom": "Tafsir-e in chi-e?",
+          "en": "What is the interpretation?",
+          "fa": "تفسیر این چیه؟"
+        },
+        {
+          "id": "u89l4s4",
+          "rom": "In estelaah chi-e?",
+          "en": "What is this term?",
+          "fa": "این اصطلاح چیه؟"
+        }
+      ],
+      "contrasts": [
+        {
+          "prompt": "Ask \"what is this term?\".",
+          "right": "In estelaah chi-e",
+          "wrong": "In estelaah koo",
+          "why": "Koo asks where."
+        }
+      ]
+    },
+    {
+      "id": "u89l5",
+      "title": "Usually and preferably",
+      "intro": "Words that qualify.",
+      "teach": [
+        "ghaaedatan",
+        "ghaleban",
+        "tarjihan",
+        "tarraghi",
+        "hamsu"
+      ],
+      "sentences": [
+        {
+          "id": "u89l5s1",
+          "rom": "Ghaaedatan bayad biyaad.",
+          "en": "As a rule he should come.",
+          "fa": "قاعدتا باید بیاد."
+        },
+        {
+          "id": "u89l5s2",
+          "rom": "Ghaleban inja-st.",
+          "en": "He is usually here.",
+          "fa": "غالبا اینجاست."
+        },
+        {
+          "id": "u89l5s3",
+          "rom": "Tarjihan zood biya.",
+          "en": "Preferably come early.",
+          "fa": "ترجیحا زود بیا."
+        },
+        {
+          "id": "u89l5s4",
+          "rom": "Tarraghi kardan.",
+          "en": "They progressed.",
+          "fa": "ترقی کردن."
+        },
+        {
+          "id": "u89l5s5",
+          "rom": "Hamsu hastim.",
+          "en": "We are aligned.",
+          "fa": "همسو هستیم."
+        }
+      ],
+      "contrasts": [
+        {
+          "prompt": "Say \"preferably come early\".",
+          "right": "Tarjihan zood biya",
+          "wrong": "Tarjihan dir biyaa",
+          "why": "Dir means late."
+        }
+      ]
+    }
+  ],
+  "dialogues": [
+    {
+      "id": "rp-style-poem",
+      "title": "A line of poetry",
+      "scene": "An uncle quotes a couplet and waits to see if you understand.",
+      "level": "u89l2",
+      "nodes": [
+        {
+          "id": "start",
+          "t": "narr",
+          "text": "Everyone goes quiet as he recites.",
+          "next": "h1"
+        },
+        {
+          "id": "h1",
+          "t": "host",
+          "rom": "In ye dobeyti-ye kohan-e. Chi fekr mikoni?",
+          "en": "This is an old couplet. What do you think?",
+          "fa": "این یه دوبیتی کهنه. چی فکر میکنی؟",
+          "next": "c1"
+        },
+        {
+          "id": "c1",
+          "t": "choose",
+          "prompt": "Respond respectfully.",
+          "options": [
+            {
+              "rom": "Latif-e. Dobeyti-ye ghashangi-e. Tafsir-esh chi-e?",
+              "grade": "best",
+              "say": "Right. You show respect and ask."
+            },
+            {
+              "rom": "Eshtebaah mikhoone!",
+              "grade": "bad",
+              "say": "Telling an elder he reads it wrong is rude."
+            },
+            {
+              "rom": "Fahmidam.",
+              "grade": "ok",
+              "say": "Polite but short."
+            }
+          ],
+          "next": "h2"
+        },
+        {
+          "id": "h2",
+          "t": "host",
+          "rom": "Ramzi-e, ghaleban aasheghaane-e.",
+          "en": "It is symbolic, usually romantic.",
+          "fa": "رمزیه، غالبا عاشقانه‌ست.",
+          "next": "t1"
+        },
+        {
+          "id": "t1",
+          "t": "type",
+          "prompt": "Say it is a lovely poem.",
+          "target": "In she'r ghashang-e.",
+          "accept": [
+            "In she'r ghashang-e",
+            "In she'r ghashang-e"
+          ],
+          "en": "This poem is lovely.",
+          "fa": "این شعر قشنگه.",
+          "faAccept": [
+            "این شعر قشنگه"
+          ],
+          "next": "end"
+        },
+        {
+          "id": "end",
+          "t": "end",
+          "text": "He smiles and recites another line."
+        }
+      ]
+    },
+    {
+      "id": "rp-style-writer",
+      "title": "Praising a writer",
+      "scene": "A cousin tells you about a writer.",
+      "level": "u89l1",
+      "nodes": [
+        {
+          "id": "start",
+          "t": "narr",
+          "text": "She holds up a book.",
+          "next": "h1"
+        },
+        {
+          "id": "h1",
+          "t": "host",
+          "rom": "In adib-e. Balaaghat-esh khoob-e.",
+          "en": "He is a man of letters. His eloquence is good.",
+          "fa": "این ادیبه. بلاغتش خوبه.",
+          "next": "c1"
+        },
+        {
+          "id": "c1",
+          "t": "choose",
+          "prompt": "Say something about him.",
+          "options": [
+            {
+              "rom": "Fasaahat-e zabaan-esh khoob-e. Be nazar-e man ghessegu ham hast.",
+              "grade": "best",
+              "say": "Right. A specific compliment."
+            },
+            {
+              "rom": "Un ke dorooghgoo-st!",
+              "grade": "bad",
+              "say": "That calls him a liar for no reason."
+            },
+            {
+              "rom": "Nemidoonam.",
+              "grade": "ok",
+              "say": "You know nothing about him."
+            }
+          ],
+          "next": "h2"
+        },
+        {
+          "id": "h2",
+          "t": "host",
+          "rom": "Ketaab-ash ro mikhooni?",
+          "en": "Will you read his book?",
+          "fa": "کتابش رو میخونی؟",
+          "next": "t1"
+        },
+        {
+          "id": "t1",
+          "t": "type",
+          "prompt": "Say you will read it preferably early.",
+          "target": "Tarjihan zood.",
+          "accept": [
+            "Tarjihan zood mikhoonam",
+            "Tarjihan zood-tar"
+          ],
+          "en": "Preferably early.",
+          "fa": "ترجیحا زود.",
+          "faAccept": [
+            "ترجیحا زود"
+          ],
+          "next": "end"
+        },
+        {
+          "id": "end",
+          "t": "end",
+          "text": "She lends you the book."
+        }
+      ]
+    }
+  ]
+}
