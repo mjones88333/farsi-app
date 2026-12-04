@@ -1,0 +1,209 @@
+{
+  "id": "u67",
+  "title": "Music and the arts",
+  "blurb": "Songs and instruments, performers and concerts, painting and handicraft, the artists behind them, and the stage and screen.",
+  "review": true,
+  "grammar": [
+    {
+      "id": "g-art-play",
+      "title": "Playing an instrument: *mizanam*",
+      "body": "For instruments Farsi uses *zadan* (to hit, strike), not 'play'. *Setaar mizanam* means I play the setar, *gitaar mizanam* I play guitar.\n\nTo ask: *Che saazi mizani?* (What instrument do you play?). For singing use *khoondan*: *Mikhoonam*."
+    },
+    {
+      "id": "g-art-taste",
+      "title": "Saying what moves you",
+      "body": "Use *be del mi-nshine* (it sits in the heart) for something that touches you, or just *Kheyli khosh oomad* (I really liked it). To ask an opinion: *Nazar-et chi-e?* (What do you think?)."
+    }
+  ],
+  "items": {
+    "aahang": { "rom": "aahang", "en": "song, tune", "fa": "آهنگ" },
+    "tarane": { "rom": "tarane", "en": "song (lyrics)", "fa": "ترانه" },
+    "santoor": { "rom": "santoor", "en": "santur (hammered dulcimer)", "fa": "سنتور" },
+    "setaar": { "rom": "setaar", "en": "setar (long-necked lute)", "fa": "سه‌تار" },
+    "kamaanche": { "rom": "kamaanche", "en": "kamancheh (bowed spike fiddle)", "fa": "کمانچه" },
+    "tonbak": { "rom": "tonbak", "en": "tonbak (goblet drum)", "fa": "تنبک" },
+    "gitaar": { "rom": "gitaar", "en": "guitar", "fa": "گیتار" },
+
+    "khaanande": { "rom": "khaanande", "en": "singer", "fa": "خواننده" },
+    "navaazande": { "rom": "navaazande", "en": "instrumentalist", "fa": "نوازنده" },
+    "konsert": { "rom": "konsert", "en": "concert", "fa": "کنسرت" },
+    "piaano": { "rom": "piaano", "en": "piano", "fa": "پیانو" },
+    "violan": { "rom": "violan", "en": "violin", "fa": "ویولن" },
+    "daf": { "rom": "daf", "en": "daf (frame drum)", "fa": "دف" },
+    "oud": { "rom": "oud", "en": "oud (lute)", "fa": "عود" },
+
+    "tablo": { "rom": "tablo", "en": "painting, framed picture", "fa": "تابلو" },
+    "minyaatoor": { "rom": "minyaatoor", "en": "miniature painting", "fa": "مینیاتور" },
+    "khoshnevisi": { "rom": "khoshnevisi", "en": "calligraphy", "fa": "خوشنویسی" },
+    "gilim": { "rom": "gilim", "en": "kilim (flat-woven rug)", "fa": "گلیم" },
+    "sofaal": { "rom": "sofaal", "en": "pottery, ceramic", "fa": "سفال" },
+    "ghalamkaari": { "rom": "ghalamkaari", "en": "block-printed cloth", "fa": "قلمکاری" },
+    "minaakaari": { "rom": "minaakaari", "en": "enamel work", "fa": "میناکاری" },
+
+    "moarragh": { "rom": "moarragh", "en": "tile mosaic", "fa": "معرق" },
+    "khaatam": { "rom": "khaatam", "en": "khatam (inlay work)", "fa": "خاتم" },
+    "honar": { "rom": "honar", "en": "art", "fa": "هنر" },
+    "honarmand": { "rom": "honarmand", "en": "artist", "fa": "هنرمند" },
+    "honari": { "rom": "honari", "en": "artistic", "fa": "هنری" },
+    "negaarkhaane": { "rom": "negaarkhaane", "en": "art gallery", "fa": "نگارخانه" },
+    "mojassamesaaz": { "rom": "mojassamesaaz", "en": "sculptor", "fa": "مجسمه‌ساز" },
+
+    "sahne": { "rom": "sahne", "en": "stage", "fa": "صحنه" },
+    "teaatr": { "rom": "teaatr", "en": "theater", "fa": "تئاتر" },
+    "bazigar": { "rom": "bazigar", "en": "actor", "fa": "بازیگر" },
+    "filmbardaari": { "rom": "filmbardaari", "en": "filming", "fa": "فیلمبرداری" },
+    "tasnif": { "rom": "tasnif", "en": "tasnif (classical ballad)", "fa": "تصنیف" },
+    "radif": { "rom": "radif", "en": "radif (the classical repertoire)", "fa": "ردیف" }
+  },
+  "lessons": [
+    {
+      "id": "u67l1",
+      "title": "Songs and instruments",
+      "intro": "Tunes, lyrics and the instruments you hear at family gatherings.",
+      "teach": ["aahang", "tarane", "santoor", "setaar", "kamaanche", "tonbak", "gitaar"],
+      "sentences": [
+        { "id": "u67l1s1", "rom": "In aahang ro doost daaram.", "en": "I like this song.", "fa": "این آهنگ رو دوست دارم.", "faAccept": ["این آهنگ را دوست دارم"] },
+        { "id": "u67l1s2", "rom": "Setaar mizanam.", "en": "I play the setar.", "fa": "سه‌تار میزنم.", "faAccept": ["سه تار میزنم", "سه‌تار می‌زنم"] },
+        { "id": "u67l1s3", "rom": "Sedaaye tonbak kheyli ghashange.", "en": "The sound of the tonbak is very beautiful.", "fa": "صدای تنبک خیلی قشنگه." },
+        { "id": "u67l1s4", "rom": "Tarane-ye in aahang ro midooni?", "en": "Do you know the lyrics of this song?", "fa": "ترانه این آهنگ رو میدونی؟" }
+      ],
+      "contrasts": [
+        { "prompt": "Say \"I play the guitar\".", "right": "Gitaar mizanam", "wrong": "Gitaar mikhoram", "why": "Mikhoram means I eat or buy. Instruments take zadan: mizanam." }
+      ]
+    },
+    {
+      "id": "u67l2",
+      "title": "Performers and concerts",
+      "intro": "Singers, players, and going out to hear them.",
+      "teach": ["khaanande", "navaazande", "konsert", "piaano", "violan", "daf", "oud"],
+      "sentences": [
+        { "id": "u67l2s1", "rom": "In khaanande ro doost daaram.", "en": "I like this singer.", "fa": "این خواننده رو دوست دارم." },
+        { "id": "u67l2s2", "rom": "Shab konsert daarim.", "en": "We have a concert tonight.", "fa": "شب کنسرت داریم." },
+        { "id": "u67l2s3", "rom": "Che saazi mizani? Piaano mizanam.", "en": "What instrument do you play? I play the piano.", "fa": "چه سازی میزنی؟ پیانو میزنم." },
+        { "id": "u67l2s4", "rom": "Baabaam navaazande-ye oud-e.", "en": "My father plays the oud.", "fa": "بابام نوازنده عوده." }
+      ],
+      "contrasts": [
+        { "prompt": "Ask \"What instrument do you play?\"", "right": "Che saazi mizani", "wrong": "Che saazi mikhooni", "why": "Mikhooni means do you sing or read. Players use mizani." }
+      ]
+    },
+    {
+      "id": "u67l3",
+      "title": "Painting and handicraft",
+      "intro": "The crafts every Iranian home has a piece of.",
+      "teach": ["tablo", "minyaatoor", "khoshnevisi", "gilim", "sofaal", "ghalamkaari", "minaakaari"],
+      "sentences": [
+        { "id": "u67l3s1", "rom": "Tablo-ye ghashangi daari.", "en": "You have a beautiful painting.", "fa": "تابلوی قشنگی داری." },
+        { "id": "u67l3s2", "rom": "Maadar-bozorgam khoshnevisi mikone.", "en": "My grandmother does calligraphy.", "fa": "مادربزرگم خوشنویسی میکنه." },
+        { "id": "u67l3s3", "rom": "In gilim dast-baafte.", "en": "This kilim is hand-woven.", "fa": "این گلیم دستبافته." },
+        { "id": "u67l3s4", "rom": "Sofaal-e Esfahaan mashhoore.", "en": "Isfahan pottery is famous.", "fa": "سفال اصفهان مشهوره." }
+      ],
+      "contrasts": [
+        { "prompt": "Say \"this kilim is hand-woven\".", "right": "In gilim dast-baafte", "wrong": "In gilim dast-saazande", "why": "Dast-baafte means woven by hand. The other is not a phrase." }
+      ]
+    },
+    {
+      "id": "u67l4",
+      "title": "Artists and old crafts",
+      "intro": "Mosaic, inlay, and the people who make them.",
+      "teach": ["moarragh", "khaatam", "honar", "honarmand", "honari", "negaarkhaane", "mojassamesaaz"],
+      "sentences": [
+        { "id": "u67l4s1", "rom": "Kaashi-kaari-ye in masjed moarragh-e.", "en": "The tilework of this mosque is mosaic.", "fa": "کاشی‌کاری این مسجد معرقه." },
+        { "id": "u67l4s2", "rom": "Khaatam kaar-e honarmand-haaye Shiraaz-e.", "en": "Khatam is the work of Shiraz artists.", "fa": "خاتم کار هنرمندهای شیرازه." },
+        { "id": "u67l4s3", "rom": "Be negaarkhaane miram.", "en": "I am going to the gallery.", "fa": "به نگارخانه میرم." },
+        { "id": "u67l4s4", "rom": "Khaaleam mojassamesaaze.", "en": "My aunt is a sculptor.", "fa": "خاله‌ام مجسمه‌سازه." }
+      ],
+      "contrasts": [
+        { "prompt": "Say \"I like art\".", "right": "Honar ro doost daaram", "wrong": "Honar ro dooshambe", "why": "Dooshambe is Monday, so that makes no sense here." }
+      ]
+    },
+    {
+      "id": "u67l5",
+      "title": "Stage and screen",
+      "intro": "Theater, film, and the classical tradition.",
+      "teach": ["sahne", "teaatr", "bazigar", "filmbardaari", "tasnif", "radif"],
+      "sentences": [
+        { "id": "u67l5s1", "rom": "Emshab teaatr miram.", "en": "I am going to the theater tonight.", "fa": "امشب تئاتر میرم." },
+        { "id": "u67l5s2", "rom": "Bazigar roo sahne bood.", "en": "The actor was on the stage.", "fa": "بازیگر رو صحنه بود." },
+        { "id": "u67l5s3", "rom": "Filmbardaari-ye in film kheyli khoob bood.", "en": "The filming of this movie was very good.", "fa": "فیلمبرداری این فیلم خیلی خوب بود." },
+        { "id": "u67l5s4", "rom": "Pedar-bozorgam tasnif doost daare.", "en": "My grandfather likes classical ballads.", "fa": "پدربزرگم تصنیف دوست داره." }
+      ],
+      "contrasts": [
+        { "prompt": "Say \"The actor was on the stage\".", "right": "Bazigar roo sahne bood", "wrong": "Bazigar roo sahne nabood", "why": "Nabood means was not." }
+      ]
+    }
+  ],
+  "dialogues": [
+    {
+      "id": "rp-music-night",
+      "title": "A musical evening",
+      "scene": "Your father-in-law plays the setar and asks what you think.",
+      "level": "u67l1",
+      "nodes": [
+        { "id": "start", "t": "narr", "text": "After dinner your father-in-law picks up his setar and plays a slow tune.", "next": "h1" },
+        { "id": "h1", "t": "host", "rom": "In aahang ro doost daari? Setaar mizanam.", "en": "Do you like this tune? I play the setar.", "fa": "این آهنگ رو دوست داری؟ سه‌تار میزنم.", "next": "c1" },
+        { "id": "c1", "t": "choose", "prompt": "Respond to the music.", "options": [
+          { "rom": "Aafarin! Kheyli ghashang bood.", "grade": "best", "say": "Right. Bravo, it was beautiful." },
+          { "rom": "Gitaar mizanam.", "grade": "ok", "say": "True but off topic. He asked about his tune." },
+          { "rom": "Mikhaam bekhaabam.", "grade": "bad", "say": "That says I want to sleep." }
+        ], "next": "h2" },
+        { "id": "h2", "t": "host", "rom": "Shomaa saaz mizanin?", "en": "Do you play an instrument?", "fa": "شما ساز میزنین؟", "next": "t1" },
+        { "id": "t1", "t": "type", "prompt": "Say you play the guitar.", "target": "Gitaar mizanam.", "accept": ["Gitaar mizanam", "Man gitaar mizanam"], "en": "I play the guitar.", "fa": "گیتار میزنم.", "faAccept": ["گیتار می‌زنم", "من گیتار میزنم"], "hint": "gitaar + mizanam", "next": "end" },
+        { "id": "end", "t": "end", "text": "He smiles and hands you his guitar." }
+      ]
+    },
+    {
+      "id": "rp-concert-plans",
+      "title": "Concert plans",
+      "scene": "A cousin invites you to a concert.",
+      "level": "u67l2",
+      "nodes": [
+        { "id": "start", "t": "narr", "text": "Your wife's cousin calls with tickets.", "next": "h1" },
+        { "id": "h1", "t": "host", "rom": "Shab konsert daarim. Miyaai?", "en": "We have a concert tonight. Are you coming?", "fa": "شب کنسرت داریم. میای؟", "next": "c1" },
+        { "id": "c1", "t": "choose", "prompt": "Say yes and ask who sings.", "options": [
+          { "rom": "Aare! Khaanande kie?", "grade": "best", "say": "Right. Yes, and who is the singer?" },
+          { "rom": "Na, nemikhaam.", "grade": "bad", "say": "That is a flat no and sounds rude to an invitation." },
+          { "rom": "Piaano ro doost daaram.", "grade": "ok", "say": "Fine, but it does not answer him." }
+        ], "next": "h2" },
+        { "id": "h2", "t": "host", "rom": "Khaanande ro doost daari?", "en": "Do you like the singer?", "fa": "خواننده رو دوست داری؟", "next": "t1" },
+        { "id": "t1", "t": "type", "prompt": "Say you like this singer.", "target": "In khaanande ro doost daaram.", "accept": ["In khaanande ro doost daaram", "Khaanande ro doost daaram"], "en": "I like this singer.", "fa": "این خواننده رو دوست دارم.", "faAccept": ["این خواننده را دوست دارم"], "next": "end" },
+        { "id": "end", "t": "end", "text": "Great, he says, then bring a jacket." }
+      ]
+    },
+    {
+      "id": "rp-gallery-visit",
+      "title": "At the gallery",
+      "scene": "Your aunt, a sculptor, shows you around a gallery.",
+      "level": "u67l4",
+      "nodes": [
+        { "id": "start", "t": "narr", "text": "Your aunt meets you at the entrance of the gallery.", "next": "h1" },
+        { "id": "h1", "t": "host", "rom": "Be negaarkhaane khosh umadi! In kaar-e man-e.", "en": "Welcome to the gallery! This is my work.", "fa": "به نگارخانه خوش اومدی! این کار منه.", "next": "c1" },
+        { "id": "c1", "t": "choose", "prompt": "React to her work.", "options": [
+          { "rom": "Kheyli ghashange! Honarmand-i.", "grade": "best", "say": "Right. Very beautiful, you are an artist." },
+          { "rom": "In gilim-e?", "grade": "bad", "say": "It is a sculpture, and the question is a bit insulting." },
+          { "rom": "Mersi.", "grade": "ok", "say": "Polite but she gave you a work to look at." }
+        ], "next": "h2" },
+        { "id": "h2", "t": "host", "rom": "Honar ro doost daari?", "en": "Do you like art?", "fa": "هنر رو دوست داری؟", "next": "t1" },
+        { "id": "t1", "t": "type", "prompt": "Say you like art.", "target": "Honar ro doost daaram.", "accept": ["Honar ro doost daaram", "Man honar ro doost daaram"], "en": "I like art.", "fa": "هنر رو دوست دارم.", "faAccept": ["هنر را دوست دارم"], "next": "end" },
+        { "id": "end", "t": "end", "text": "She lights up and starts to explain each piece." }
+      ]
+    },
+    {
+      "id": "rp-theater-night",
+      "title": "A night at the theater",
+      "scene": "A friend asks about your evening plans.",
+      "level": "u67l5",
+      "nodes": [
+        { "id": "start", "t": "narr", "text": "A friend calls on the way home.", "next": "h1" },
+        { "id": "h1", "t": "host", "rom": "Emshab chikaar mikoni?", "en": "What are you doing tonight?", "fa": "امشب چیکار میکنی؟", "next": "c1" },
+        { "id": "c1", "t": "choose", "prompt": "Say you are going to the theater.", "options": [
+          { "rom": "Emshab teaatr miram.", "grade": "best", "say": "Right. Tonight I am going to the theater." },
+          { "rom": "Emshab teaatr nemiram.", "grade": "bad", "say": "That says you are not going." },
+          { "rom": "Teaatr khoobe.", "grade": "ok", "say": "True but it does not answer the question." }
+        ], "next": "h2" },
+        { "id": "h2", "t": "host", "rom": "Bazigar-haash khoob bood?", "en": "Were the actors good?", "fa": "بازیگراش خوب بود؟", "next": "t1" },
+        { "id": "t1", "t": "type", "prompt": "Say the actor was very good.", "target": "Bazigar kheyli khoob bood.", "accept": ["Bazigar kheyli khoob bood", "Bazigar-e kheyli khoob bood"], "en": "The actor was very good.", "fa": "بازیگر خیلی خوب بود.", "faAccept": ["بازیگر خیلی خوب بود"], "next": "end" },
+        { "id": "end", "t": "end", "text": "Your friend says to send photos." }
+      ]
+    }
+  ]
+}
