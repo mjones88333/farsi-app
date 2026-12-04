@@ -1,0 +1,239 @@
+{
+  "id": "u41",
+  "title": "In the kitchen",
+  "blurb": "Pots and pans, what you do with them, the basic ingredients, how things taste, and the words of a host serving a meal.",
+  "review": true,
+  "grammar": [
+    {
+      "id": "g-cooking-verbs",
+      "title": "Cooking verbs are compound",
+      "body": "Most cooking verbs are a noun or adjective plus *mikonam*: *sorkh mikonam* (I fry, literally I make red), *dam mikonam* (I steep, for tea and rice), *dorost mikonam* (I prepare), *khord mikonam* (I chop small).\n\nA few are single verbs: *mirizam* (I pour), *michesham* (I taste).\n\nWhat the food does by itself uses *mishe* or a plain verb: *Aab mijooshe* (the water boils), *polo pokhte mishe* (the rice gets cooked)."
+    },
+    {
+      "id": "g-taste-words",
+      "title": "Describing taste",
+      "body": "Put the taste after the food with the spoken -e: *Soop shoor-e* (the soup is salty), *Khoresht torsh-e* (the stew is sour).\n\nA host asks *Namak daare?* (does it have enough salt?). A polite guest answers *Kheli khoshmaze-s* even when it needs salt. If you must ask, *Ye kam namak mishe?* is gentle.\n\n*Pokhte* is cooked, *kham* is raw, *sookhte* is burnt. *Daagh* is hot to the touch, which is not the same as *garm*."
+    }
+  ],
+  "items": {
+    "dig": { "rom": "dig", "en": "cooking pot", "fa": "دیگ" },
+    "tabe": { "rom": "tabe", "en": "frying pan", "fa": "تابه" },
+    "kaase": { "rom": "kaase", "en": "bowl", "fa": "کاسه" },
+    "chaaghoo": { "rom": "chaaghoo", "en": "small knife", "fa": "چاقو" },
+    "gaaz": { "rom": "gaaz", "en": "gas, the stove", "fa": "گاز" },
+    "fer": { "rom": "fer", "en": "oven", "fa": "فر" },
+    "ghoori": { "rom": "ghoori", "en": "teapot", "fa": "قوری" },
+
+    "dorost-mikonam": { "rom": "dorost mikonam", "en": "I make, I prepare", "fa": "درست میکنم", "faAccept": ["درست می‌کنم"] },
+    "mirizam": { "rom": "mirizam", "en": "I pour", "fa": "میریزم", "faAccept": ["می‌ریزم"] },
+    "tikke-mikonam": { "rom": "tikke mikonam", "en": "I cut into pieces", "fa": "تکه میکنم", "faAccept": ["تکه می‌کنم"], "note": "For meat and vegetables. Single cuts of bread or fruit use *mibaram*, which is why it isn't taught here." },
+    "mijooshe": { "rom": "mijooshe", "en": "it boils", "fa": "میجوشه", "faAccept": ["می‌جوشه", "می‌جوشد"] },
+    "sorkh-mikonam": { "rom": "sorkh mikonam", "en": "I fry", "fa": "سرخ میکنم", "faAccept": ["سرخ می‌کنم"] },
+    "dam-mikonam": { "rom": "dam mikonam", "en": "I steep, I brew", "fa": "دم میکنم", "faAccept": ["دم می‌کنم"], "note": "For tea and for rice." },
+    "khord-mikonam": { "rom": "khord mikonam", "en": "I chop finely", "fa": "خرد میکنم", "faAccept": ["خرد می‌کنم"] },
+
+    "piyaaz": { "rom": "piyaaz", "en": "onion", "fa": "پیاز" },
+    "gojefarangi": { "rom": "gojefarangi", "en": "tomato", "fa": "گوجه فرنگی", "faAccept": ["گوجه‌فرنگی", "گوجهفرنگی"] },
+    "sibzamini": { "rom": "sibzamini", "en": "potato", "fa": "سیب زمینی", "faAccept": ["سیب‌زمینی", "سیبزمینی"] },
+    "havij": { "rom": "havij", "en": "carrot", "fa": "هویج" },
+    "roghan": { "rom": "roghan", "en": "oil, fat", "fa": "روغن" },
+    "kare": { "rom": "kare", "en": "butter", "fa": "کره" },
+    "berenj": { "rom": "berenj", "en": "rice (uncooked)", "fa": "برنج", "note": "Cooked rice on the plate is *polo*." },
+
+    "shoor": { "rom": "shoor", "en": "salty", "fa": "شور" },
+    "torsh": { "rom": "torsh", "en": "sour", "fa": "ترش" },
+    "chorb": { "rom": "chorb", "en": "fatty, oily", "fa": "چرب" },
+    "daagh": { "rom": "daagh", "en": "hot (to the touch)", "fa": "داغ" },
+    "pokhte": { "rom": "pokhte", "en": "cooked", "fa": "پخته" },
+    "kham": { "rom": "kham", "en": "raw, uncooked", "fa": "خام" },
+    "sookhte": { "rom": "sookhte", "en": "burnt", "fa": "سوخته" },
+
+    "pish-ghazaa": { "rom": "pish-ghazaa", "en": "starter", "fa": "پیش غذا", "faAccept": ["پیش‌غذا", "پیشغذا"] },
+    "deser": { "rom": "deser", "en": "dessert", "fa": "دسر" },
+    "mizbaan": { "rom": "mizbaan", "en": "host", "fa": "میزبان" },
+    "sini": { "rom": "sini", "en": "tray", "fa": "سینی" },
+    "michesham": { "rom": "michesham", "en": "I taste", "fa": "میچشم", "faAccept": ["می‌چشم"] },
+    "sabzi-khordan": { "rom": "sabzi-khordan", "en": "the herb plate on the table", "fa": "سبزی خوردن", "faAccept": ["سبزی‌خوردن"] },
+    "sar-e-miz": { "rom": "sar-e miz", "en": "at the table", "fa": "سر میز" }
+  },
+
+  "lessons": [
+    {
+      "id": "u41l1",
+      "title": "Pots, pans and the stove",
+      "intro": "Seven things in a kitchen. Name them, ask where they are, and say whether they are clean or hot.",
+      "teach": ["dig", "tabe", "kaase", "chaaghoo", "gaaz", "fer", "ghoori"],
+      "sentences": [
+        { "id": "u41l1s1", "rom": "Dig kojaast?", "en": "Where is the pot?", "fa": "دیگ کجاست؟" },
+        { "id": "u41l1s2", "rom": "Tabe tamiz-e.", "en": "The pan is clean.", "fa": "تابه تمیزه.", "faAccept": ["تابه تمیز است"] },
+        { "id": "u41l1s3", "rom": "Kaase por-e.", "en": "The bowl is full.", "fa": "کاسه پره.", "faAccept": ["کاسه پر است"] },
+        { "id": "u41l1s4", "rom": "Chaaghoo tiz-e.", "en": "The knife is sharp.", "fa": "چاقو تیزه.", "faAccept": ["چاقو تیز است"] },
+        { "id": "u41l1s5", "rom": "Gaaz roshan-e.", "en": "The stove is on.", "fa": "گاز روشنه.", "faAccept": ["گاز روشن است"] },
+        { "id": "u41l1s6", "rom": "Fer daagh-e.", "en": "The oven is hot.", "fa": "فر داغه.", "faAccept": ["فر داغ است"] },
+        { "id": "u41l1s7", "rom": "Ghoori khaali-e.", "en": "The teapot is empty.", "fa": "قوری خالیه.", "faAccept": ["قوری خالی است"] }
+      ],
+      "contrasts": [{ "prompt": "Say \"the stove is on\".", "right": "Gaaz roshan-e", "wrong": "Gaaz khaamoosh-e", "why": "Roshan is on. Khaamoosh is off." }]
+    },
+    {
+      "id": "u41l2",
+      "title": "What you do in the kitchen",
+      "intro": "Most cooking verbs are a word plus mikonam: sorkh mikonam, dam mikonam. Mirizam is a single verb.",
+      "teach": ["dorost-mikonam", "mirizam", "tikke-mikonam", "mijooshe", "sorkh-mikonam", "dam-mikonam", "khord-mikonam"],
+      "sentences": [
+        { "id": "u41l2s1", "rom": "Shaam dorost mikonam.", "en": "I'm making dinner.", "fa": "شام درست میکنم.", "faAccept": ["شام درست می‌کنم"] },
+        { "id": "u41l2s2", "rom": "Chaayi mirizam.", "en": "I'll pour the tea.", "fa": "چایی میریزم.", "faAccept": ["چایی می‌ریزم"] },
+        { "id": "u41l2s3", "rom": "Piyaaz tikke mikonam.", "en": "I'm cutting the onion up.", "fa": "پیاز تکه میکنم.", "faAccept": ["پیاز تکه می‌کنم"] },
+        { "id": "u41l2s4", "rom": "Aab mijooshe.", "en": "The water is boiling.", "fa": "آب میجوشه.", "faAccept": ["آب می‌جوشد"] },
+        { "id": "u41l2s5", "rom": "Mahi sorkh mikonam.", "en": "I'm frying the fish.", "fa": "ماهی سرخ میکنم.", "faAccept": ["ماهی سرخ می‌کنم"] },
+        { "id": "u41l2s6", "rom": "Chaayi dam mikonam.", "en": "I'm brewing the tea.", "fa": "چایی دم میکنم.", "faAccept": ["چایی دم می‌کنم"] },
+        { "id": "u41l2s7", "rom": "Sabzi khord mikonam.", "en": "I'm chopping the herbs.", "fa": "سبزی خرد میکنم.", "faAccept": ["سبزی خرد می‌کنم"] }
+      ],
+      "contrasts": [{ "prompt": "Say \"I'm cutting up the onion\".", "right": "Piyaaz tikke mikonam", "wrong": "Piyaaz sorkh mikonam", "why": "Sorkh mikonam is I fry. Tikke mikonam is I cut up." }]
+    },
+    {
+      "id": "u41l3",
+      "title": "Ingredients",
+      "intro": "The basics on any Iranian shelf. Rice, onions, tomatoes, potatoes, carrots, oil and butter.",
+      "teach": ["piyaaz", "gojefarangi", "sibzamini", "havij", "roghan", "kare", "berenj"],
+      "sentences": [
+        { "id": "u41l3s1", "rom": "Piyaaz daarin?", "en": "Do you have onions?", "fa": "پیاز دارین؟", "faAccept": ["پیاز دارید؟"] },
+        { "id": "u41l3s2", "rom": "Gojefarangi taaze-s.", "en": "The tomatoes are fresh.", "fa": "گوجه فرنگی تازه‌ست.", "faAccept": ["گوجه‌فرنگی تازه است"] },
+        { "id": "u41l3s3", "rom": "Sibzamini mikharam.", "en": "I'm buying potatoes.", "fa": "سیب زمینی میخرم.", "faAccept": ["سیب‌زمینی می‌خرم"] },
+        { "id": "u41l3s4", "rom": "Havij kam-e.", "en": "There are few carrots.", "fa": "هویج کمه.", "faAccept": ["هویج کم است"] },
+        { "id": "u41l3s5", "rom": "Roghan kojaast?", "en": "Where is the oil?", "fa": "روغن کجاست؟" },
+        { "id": "u41l3s6", "rom": "Kare ham mishe?", "en": "Could I have butter too?", "fa": "کره هم میشه؟", "faAccept": ["کره هم می‌شه؟"] },
+        { "id": "u41l3s7", "rom": "Berenj shesh kilo.", "en": "Six kilos of rice.", "fa": "برنج شش کیلو." }
+      ],
+      "contrasts": [{ "prompt": "Name the rice before it's cooked.", "right": "berenj", "wrong": "polo", "why": "Berenj is raw rice. Polo is the cooked rice on the plate." }]
+    },
+    {
+      "id": "u41l4",
+      "title": "How it tastes",
+      "intro": "Salty, sour, oily, hot, cooked, raw, burnt. Put the word after the food with -e.",
+      "teach": ["shoor", "torsh", "chorb", "daagh", "pokhte", "kham", "sookhte"],
+      "sentences": [
+        { "id": "u41l4s1", "rom": "Soop shoor-e.", "en": "The soup is salty.", "fa": "سوپ شوره.", "faAccept": ["سوپ شور است"] },
+        { "id": "u41l4s2", "rom": "Khoresht torsh-e.", "en": "The stew is sour.", "fa": "خورشت ترشه.", "faAccept": ["خورش ترش است"] },
+        { "id": "u41l4s3", "rom": "Kabaab chorb-e.", "en": "The kebab is oily.", "fa": "کباب چربه.", "faAccept": ["کباب چرب است"] },
+        { "id": "u41l4s4", "rom": "Chaayi daagh-e.", "en": "The tea is hot.", "fa": "چایی داغه.", "faAccept": ["چایی داغ است"] },
+        { "id": "u41l4s5", "rom": "Goosht pokhte-s.", "en": "The meat is cooked.", "fa": "گوشت پخته‌ست.", "faAccept": ["گوشت پخته است"] },
+        { "id": "u41l4s6", "rom": "Morgh kham-e.", "en": "The chicken is raw.", "fa": "مرغ خامه.", "faAccept": ["مرغ خام است"] },
+        { "id": "u41l4s7", "rom": "Nun sookhte-s.", "en": "The bread is burnt.", "fa": "نون سوخته‌ست.", "faAccept": ["نان سوخته است"] }
+      ],
+      "contrasts": [{ "prompt": "Say \"the chicken is raw\".", "right": "Morgh kham-e", "wrong": "Morgh pokhte-s", "why": "Kham is raw. Pokhte is cooked." }]
+    },
+    {
+      "id": "u41l5",
+      "title": "Serving a meal",
+      "intro": "The host is the mizbaan. A meal has a starter, a main and a dessert, and a plate of herbs always sits on the table.",
+      "teach": ["pish-ghazaa", "deser", "mizbaan", "sini", "michesham", "sabzi-khordan", "sar-e-miz"],
+      "sentences": [
+        { "id": "u41l5s1", "rom": "Pish-ghazaa soop-e.", "en": "The starter is soup.", "fa": "پیش غذا سوپه.", "faAccept": ["پیش‌غذا سوپ است"] },
+        { "id": "u41l5s2", "rom": "Deser shirini-e.", "en": "Dessert is sweets.", "fa": "دسر شیرینیه.", "faAccept": ["دسر شیرینی است"] },
+        { "id": "u41l5s3", "rom": "Mizbaan kheli mehrabun-e.", "en": "The host is very kind.", "fa": "میزبان خیلی مهربونه.", "faAccept": ["میزبان خیلی مهربان است"] },
+        { "id": "u41l5s4", "rom": "Sini kojaast?", "en": "Where is the tray?", "fa": "سینی کجاست؟" },
+        { "id": "u41l5s5", "rom": "Michesham.", "en": "I'll taste it.", "fa": "میچشم.", "faAccept": ["می‌چشم"] },
+        { "id": "u41l5s6", "rom": "Sabzi-khordan befarmaayin.", "en": "Please have some herbs.", "fa": "سبزی خوردن بفرمایین.", "faAccept": ["سبزی‌خوردن بفرمایید"] },
+        { "id": "u41l5s7", "rom": "Sar-e miz befarmaayin.", "en": "Please come to the table.", "fa": "سر میز بفرمایین.", "faAccept": ["سر میز بفرمایید"] }
+      ],
+      "contrasts": [{ "prompt": "Invite everyone to the table.", "right": "Sar-e miz befarmaayin", "wrong": "Sar-e miz bokhorim", "why": "Befarmaayin is the host's invitation. Bokhorim is let's eat." }]
+    }
+  ],
+
+  "dialogues": [
+    {
+      "id": "rp-help-cook",
+      "title": "Helping in the kitchen",
+      "scene": "You offer to help your host cook, and she gives you a job.",
+      "level": "u41l2",
+      "nodes": [
+        { "id": "start", "t": "narr", "text": "Your host is busy at the stove. You offer to help.", "next": "c1" },
+        {
+          "id": "c1",
+          "t": "choose",
+          "prompt": "Offer to help.",
+          "options": [
+            { "rom": "Komak mikhaayin?", "grade": "best", "say": "Right. Do you need a hand?" },
+            { "rom": "Komak mikhaam?", "grade": "bad", "say": "Mikhaam is I want. You're asking if she wants help: mikhaayin." },
+            { "rom": "Komak mikhoram?", "grade": "bad", "say": "Mikhoram is I eat." }
+          ],
+          "next": "h1"
+        },
+        { "id": "h1", "t": "host", "rom": "Mersi! Piyaaz miboram, shomaa sabzi khord konin.", "en": "Thanks! I'm cutting onions. You chop the herbs.", "fa": "مرسی! پیاز میبرم، شما سبزی خرد کنین.", "next": "t1" },
+        {
+          "id": "t1",
+          "t": "type",
+          "prompt": "Say you'll chop the herbs.",
+          "target": "Sabzi khord mikonam.",
+          "accept": ["Cheshm, sabzi khord mikonam", "Man sabzi khord mikonam"],
+          "en": "I'll chop the herbs.",
+          "fa": "سبزی خرد میکنم.",
+          "faAccept": ["چشم، سبزی خرد میکنم", "سبزی خرد می‌کنم"],
+          "hint": "sabzi + khord mikonam",
+          "traps": [{ "wrong": "mikonin", "why": "Mikonin is you. About yourself: mikonam." }],
+          "next": "h2"
+        },
+        { "id": "h2", "t": "host", "rom": "Aab mijooshe. Chaayi dam mikonam.", "en": "The water's boiling. I'll brew the tea.", "fa": "آب میجوشه. چایی دم میکنم.", "next": "c2" },
+        {
+          "id": "c2",
+          "t": "choose",
+          "prompt": "Say the kitchen smells wonderful.",
+          "options": [
+            { "rom": "Kheli khoshmaze-s! Bu-ye khoobi daare.", "grade": "best", "say": "Right. It smells good." },
+            { "rom": "Kheli shoor-e!", "grade": "bad", "say": "Shoor is salty, a complaint. You haven't tasted it yet." },
+            { "rom": "Sookhte-s!", "grade": "bad", "say": "That says it's burnt. Not what you mean." }
+          ],
+          "next": "end"
+        },
+        { "id": "end", "t": "end", "text": "You offered, took a job and complimented the cook. The best sort of guest." }
+      ]
+    },
+    {
+      "id": "rp-taste-it",
+      "title": "Does it need salt?",
+      "scene": "Your host asks you to taste the stew.",
+      "level": "u41l4",
+      "nodes": [
+        { "id": "start", "t": "narr", "text": "Your host holds out a spoon of stew and asks what you think.", "next": "h1" },
+        { "id": "h1", "t": "host", "rom": "Michesham? Namak daare?", "en": "Taste it. Does it have enough salt?", "fa": "بچش. نمک داره؟", "next": "c1" },
+        {
+          "id": "c1",
+          "t": "choose",
+          "prompt": "It needs a little salt. Say so kindly.",
+          "options": [
+            { "rom": "Kheli khoshmaze-s. Ye kam namak mishe.", "grade": "best", "say": "Right. Praise first, then a gentle suggestion." },
+            { "rom": "Khoshmaze-s.", "grade": "ok", "say": "Polite, but it doesn't answer her question." },
+            { "rom": "Bi-mazze-s.", "grade": "bad", "say": "That says it's flat. Too harsh for a host." }
+          ],
+          "next": "h2"
+        },
+        { "id": "h2", "t": "host", "rom": "Baashe. Namak mirizam. Khoob shod?", "en": "All right. I'll add salt. Is that better?", "fa": "باشه. نمک میریزم. خوب شد؟", "next": "t1" },
+        {
+          "id": "t1",
+          "t": "type",
+          "prompt": "Say it's perfect now.",
+          "target": "Aali shod.",
+          "accept": ["Aali-e", "Kheli khoob shod"],
+          "en": "It's perfect now.",
+          "fa": "عالی شد.",
+          "faAccept": ["عالیه", "خیلی خوب شد"],
+          "hint": "aali + shod",
+          "next": "h3"
+        },
+        { "id": "h3", "t": "host", "rom": "Mersi! Pas befarmaayin sar-e miz.", "en": "Thanks! Then please come to the table.", "fa": "مرسی! پس بفرمایین سر میز.", "next": "c2" },
+        {
+          "id": "c2",
+          "t": "choose",
+          "prompt": "Thank her.",
+          "options": [
+            { "rom": "Dast-e shomaa dard nakone.", "grade": "best", "say": "Right. Thank the cook." },
+            { "rom": "Khodaahaafez.", "grade": "bad", "say": "That's goodbye." },
+            { "rom": "Eshkaal nadaare.", "grade": "bad", "say": "That's the reply to sorry." }
+          ],
+          "next": "end"
+        },
+        { "id": "end", "t": "end", "text": "You tasted, suggested salt and thanked her. Honest and kind." }
+      ]
+    }
+  ]
+}

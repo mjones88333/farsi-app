@@ -1,0 +1,237 @@
+{
+  "id": "u42",
+  "title": "Dishes and restaurants",
+  "blurb": "The dishes on an Iranian table, breads and sides, sweets, ordering at a restaurant, and the argument over who pays.",
+  "review": true,
+  "grammar": [
+    {
+      "id": "g-ordering",
+      "title": "Ordering",
+      "body": "At a restaurant, say what you want and add *lotfan*: *Ye pors joojeh-kabaab, lotfan.* A *pors* is a portion. Ask for the bill with *Soorat-hesaab, lotfan.*\n\nTo change a dish say *bedoon-e*: *bedoon-e piyaaz* (without onion).\n\nA waiter says *Befarmaayin* when he brings the food. You say *Mersi*."
+    },
+    {
+      "id": "g-who-pays",
+      "title": "Who pays",
+      "body": "Splitting a bill is rare in Iran. One person pays, and everyone insists it is their turn. The ritual is *taarof*: *Man mehmoon-e shomaa* (you're my guest), *Na, man hesaab mikonam*, and so on.\n\nIf you are a guest, protest once, say *Sharmande-am*, and accept. If you really want to pay, quietly settle the bill earlier. *Nesf-e nesf* (half and half) is a modern, friendly way when you are with friends."
+    }
+  ],
+  "items": {
+    "ghormesabzi": { "rom": "ghormesabzi", "en": "ghormeh sabzi (herb and kidney-bean stew)", "fa": "قورمه سبزی", "faAccept": ["قورمه‌سبزی", "قورمهسبزی"] },
+    "ghaymeh": { "rom": "ghaymeh", "en": "gheymeh (split pea and meat stew)", "fa": "قیمه" },
+    "fesenjoon": { "rom": "fesenjoon", "en": "fesenjan (walnut and pomegranate stew)", "fa": "فسنجون", "faAccept": ["فسنجان"] },
+    "ash": { "rom": "ash", "en": "thick soup", "fa": "آش" },
+    "dizi": { "rom": "dizi", "en": "dizi (a lamb and chickpea stew)", "fa": "دیزی" },
+    "tahchin": { "rom": "tahchin", "en": "tahchin (baked saffron rice)", "fa": "ته چین", "faAccept": ["ته‌چین", "تهچین"] },
+    "joojeh-kabaab": { "rom": "joojeh-kabaab", "en": "chicken kebab", "fa": "جوجه کباب", "faAccept": ["جوجه‌کباب", "جوجهکباب"] },
+
+    "resturaan": { "rom": "resturaan", "en": "restaurant", "fa": "رستوران" },
+    "lazeez": { "rom": "lazeez", "en": "delicious (formal)", "fa": "لذیذ", "note": "More formal than *khoshmaze*. Often on menus." },
+    "garson": { "rom": "garson", "en": "waiter", "fa": "گارسون" },
+    "sefaaresh": { "rom": "sefaaresh", "en": "order", "fa": "سفارش", "note": "*Sefaaresh midam* is I order." },
+    "soorat-hesaab": { "rom": "soorat-hesaab", "en": "the bill", "fa": "صورت حساب", "faAccept": ["صورت‌حساب", "صورتحساب"] },
+    "rezerv": { "rom": "rezerv", "en": "reservation", "fa": "رزرو" },
+    "ghazaa-ye-rooz": { "rom": "ghazaa-ye rooz", "en": "dish of the day", "fa": "غذای روز" },
+
+    "sangak": { "rom": "sangak", "en": "sangak (stone-baked flatbread)", "fa": "سنگک" },
+    "lavaash": { "rom": "lavaash", "en": "lavash (thin bread)", "fa": "لواش" },
+    "barbari": { "rom": "barbari", "en": "barbari (thick flatbread)", "fa": "بربری" },
+    "taftoon": { "rom": "taftoon", "en": "taftoon (round soft bread)", "fa": "تافتون" },
+    "zeytoon": { "rom": "zeytoon", "en": "olives", "fa": "زیتون" },
+    "maast-o-khiyaar": { "rom": "maast-o-khiyaar", "en": "yogurt with cucumber", "fa": "ماست و خیار", "faAccept": ["ماست‌و‌خیار"] },
+    "kashk": { "rom": "kashk", "en": "kashk (whey sauce)", "fa": "کشک" },
+
+    "baaghlavaa": { "rom": "baaghlavaa", "en": "baklava", "fa": "باقلوا" },
+    "zoolbiyaa": { "rom": "zoolbiyaa", "en": "zoolbia (fried syrup sweet)", "fa": "زولبیا" },
+    "baamiye": { "rom": "baamiye", "en": "bamieh (fried syrup sweet)", "fa": "بامیه" },
+    "faloode": { "rom": "faloode", "en": "faloodeh (noodle ice dessert)", "fa": "فالوده" },
+    "bastani": { "rom": "bastani", "en": "ice cream", "fa": "بستنی" },
+    "gaz": { "rom": "gaz", "en": "gaz (nougat from Isfahan)", "fa": "گز" },
+    "sohaan": { "rom": "sohaan", "en": "sohan (saffron brittle)", "fa": "سوهان" },
+
+    "hesaab": { "rom": "hesaab", "en": "account, the bill", "fa": "حساب", "note": "*Hesaab mikonam* is I'll pay the bill." },
+    "pardaakht": { "rom": "pardaakht", "en": "payment", "fa": "پرداخت" },
+    "anaam": { "rom": "anaam", "en": "a tip", "fa": "انعام" },
+    "nesf": { "rom": "nesf", "en": "half", "fa": "نصف" },
+    "saham": { "rom": "saham", "en": "share", "fa": "سهم" },
+    "bepardaazam": { "rom": "bepardaazam", "en": "(that) I pay", "fa": "بپردازم" },
+    "mehmoon-e-man": { "rom": "mehmoon-e man", "en": "my guest", "fa": "مهمون من", "faAccept": ["مهمان من"], "note": "What the person insisting on paying says." }
+  },
+
+  "lessons": [
+    {
+      "id": "u42l1",
+      "title": "Famous dishes",
+      "intro": "Seven dishes you'll be offered. Name them and say you'd like some.",
+      "teach": ["ghormesabzi", "ghaymeh", "fesenjoon", "ash", "dizi", "tahchin", "joojeh-kabaab"],
+      "sentences": [
+        { "id": "u42l1s1", "rom": "Ghormesabzi doost daaram.", "en": "I like ghormeh sabzi.", "fa": "قورمه سبزی دوست دارم." },
+        { "id": "u42l1s2", "rom": "Ghaymeh khoshmaze-s.", "en": "The gheymeh is delicious.", "fa": "قیمه خوشمزه‌ست.", "faAccept": ["قیمه خوشمزه است"] },
+        { "id": "u42l1s3", "rom": "Fesenjoon mikhaam.", "en": "I'd like the fesenjan.", "fa": "فسنجون میخوام.", "faAccept": ["فسنجون می‌خوام"] },
+        { "id": "u42l1s4", "rom": "Ash garm-e.", "en": "The soup is hot.", "fa": "آش گرمه.", "faAccept": ["آش گرم است"] },
+        { "id": "u42l1s5", "rom": "Dizi mikhoram.", "en": "I'll have the dizi.", "fa": "دیزی میخورم.", "faAccept": ["دیزی می‌خورم"] },
+        { "id": "u42l1s6", "rom": "Tahchin ghashang-e.", "en": "The tahchin looks lovely.", "fa": "ته چین قشنگه.", "faAccept": ["ته‌چین قشنگ است"] },
+        { "id": "u42l1s7", "rom": "Joojeh-kabaab daarin?", "en": "Do you have chicken kebab?", "fa": "جوجه کباب دارین؟", "faAccept": ["جوجه‌کباب دارید؟"] }
+      ],
+      "contrasts": [{ "prompt": "Say \"I like ghormeh sabzi\".", "right": "Ghormesabzi doost daaram", "wrong": "Ghormesabzi doost hastam", "why": "Doost daaram is I like. Doost hastam is I'm a friend." }]
+    },
+    {
+      "id": "u42l2",
+      "title": "At the restaurant",
+      "intro": "Reserve, read the menu, order, and ask for the bill.",
+      "teach": ["resturaan", "lazeez", "garson", "sefaaresh", "soorat-hesaab", "rezerv", "ghazaa-ye-rooz"],
+      "sentences": [
+        { "id": "u42l2s1", "rom": "Resturaan nazdik-e.", "en": "The restaurant is close.", "fa": "رستوران نزدیکه.", "faAccept": ["رستوران نزدیک است"] },
+        { "id": "u42l2s2", "rom": "Kheli lazeez-e.", "en": "It is very delicious.", "fa": "خیلی لذیذه.", "faAccept": ["خیلی لذیذ است"] },
+        { "id": "u42l2s3", "rom": "Garson, bebakhshin.", "en": "Waiter, excuse me.", "fa": "گارسون، ببخشین.", "faAccept": ["گارسون، ببخشید"] },
+        { "id": "u42l2s4", "rom": "Sefaaresh midam.", "en": "I'll order.", "fa": "سفارش میدم.", "faAccept": ["سفارش می‌دم"] },
+        { "id": "u42l2s5", "rom": "Soorat-hesaab, lotfan.", "en": "The bill, please.", "fa": "صورت حساب، لطفا.", "faAccept": ["صورت‌حساب، لطفا"] },
+        { "id": "u42l2s6", "rom": "Rezerv daarim.", "en": "We have a reservation.", "fa": "رزرو داریم." },
+        { "id": "u42l2s7", "rom": "Ghazaa-ye rooz chiye?", "en": "What is the dish of the day?", "fa": "غذای روز چیه؟", "faAccept": ["غذای روز چیست؟"] }
+      ],
+      "contrasts": [{ "prompt": "Ask for the bill.", "right": "Soorat-hesaab, lotfan", "wrong": "Soorat-hesaab befarmaayin", "why": "Befarmaayin is the waiter's word. You ask with lotfan." }]
+    },
+    {
+      "id": "u42l3",
+      "title": "Bread and sides",
+      "intro": "Four breads, olives, yogurt with cucumber and kashk.",
+      "teach": ["sangak", "lavaash", "barbari", "taftoon", "zeytoon", "maast-o-khiyaar", "kashk"],
+      "sentences": [
+        { "id": "u42l3s1", "rom": "Sangak taaze-s.", "en": "The sangak is fresh.", "fa": "سنگک تازه‌ست.", "faAccept": ["سنگک تازه است"] },
+        { "id": "u42l3s2", "rom": "Lavaash mikhaam.", "en": "I'd like lavash.", "fa": "لواش میخوام.", "faAccept": ["لواش می‌خوام"] },
+        { "id": "u42l3s3", "rom": "Barbari daagh-e.", "en": "The barbari is hot.", "fa": "بربری داغه.", "faAccept": ["بربری داغ است"] },
+        { "id": "u42l3s4", "rom": "Taftoon ham mishe?", "en": "Could I have taftoon too?", "fa": "تافتون هم میشه؟", "faAccept": ["تافتون هم می‌شه؟"] },
+        { "id": "u42l3s5", "rom": "Zeytoon befarmaayin.", "en": "Please have some olives.", "fa": "زیتون بفرمایین.", "faAccept": ["زیتون بفرمایید"] },
+        { "id": "u42l3s6", "rom": "Maast-o-khiyaar khoshmaze-s.", "en": "The yogurt and cucumber is delicious.", "fa": "ماست و خیار خوشمزه‌ست.", "faAccept": ["ماست و خیار خوشمزه است"] },
+        { "id": "u42l3s7", "rom": "Kashk daarin?", "en": "Do you have kashk?", "fa": "کشک دارین؟", "faAccept": ["کشک دارید؟"] }
+      ],
+      "contrasts": [{ "prompt": "Say \"the bread is hot\".", "right": "Barbari daagh-e", "wrong": "Barbari kham-e", "why": "Daagh is hot. Kham is raw." }]
+    },
+    {
+      "id": "u42l4",
+      "title": "Sweets and ice cream",
+      "intro": "Seven sweets that come with tea or after a meal.",
+      "teach": ["baaghlavaa", "zoolbiyaa", "baamiye", "faloode", "bastani", "gaz", "sohaan"],
+      "sentences": [
+        { "id": "u42l4s1", "rom": "Baaghlavaa shirin-e.", "en": "The baklava is sweet.", "fa": "باقلوا شیرینه.", "faAccept": ["باقلوا شیرین است"] },
+        { "id": "u42l4s2", "rom": "Zoolbiyaa mikhoram.", "en": "I'll have zoolbia.", "fa": "زولبیا میخورم.", "faAccept": ["زولبیا می‌خورم"] },
+        { "id": "u42l4s3", "rom": "Baamiye ham befarmaayin.", "en": "Please have bamieh too.", "fa": "بامیه هم بفرمایین.", "faAccept": ["بامیه هم بفرمایید"] },
+        { "id": "u42l4s4", "rom": "Faloode khonak-e.", "en": "The faloodeh is cool.", "fa": "فالوده خنکه.", "faAccept": ["فالوده خنک است"] },
+        { "id": "u42l4s5", "rom": "Bastani doost daaram.", "en": "I like ice cream.", "fa": "بستنی دوست دارم." },
+        { "id": "u42l4s6", "rom": "Gaz soghaati-e.", "en": "The gaz is a souvenir.", "fa": "گز سوغاتیه.", "faAccept": ["گز سوغاتی است"] },
+        { "id": "u42l4s7", "rom": "Sohaan baraatoon aavordam.", "en": "I brought sohan for you.", "fa": "سوهان براتون آوردم.", "faAccept": ["سوهان برایتان آوردم"] }
+      ],
+      "contrasts": [{ "prompt": "Say \"the faloodeh is cool\".", "right": "Faloode khonak-e", "wrong": "Faloode daagh-e", "why": "Khonak is cool. Daagh is hot." }]
+    },
+    {
+      "id": "u42l5",
+      "title": "Who pays?",
+      "intro": "The bill is where taarof gets serious. Learn to insist, and to give in gracefully.",
+      "teach": ["hesaab", "pardaakht", "anaam", "nesf", "saham", "bepardaazam", "mehmoon-e-man"],
+      "sentences": [
+        { "id": "u42l5s1", "rom": "Hesaab mikonam.", "en": "I'll pay the bill.", "fa": "حساب میکنم.", "faAccept": ["حساب می‌کنم"] },
+        { "id": "u42l5s2", "rom": "Pardaakht baa kart.", "en": "Payment by card.", "fa": "پرداخت با کارت." },
+        { "id": "u42l5s3", "rom": "Anaam bedin.", "en": "Give a tip.", "fa": "انعام بدین.", "faAccept": ["انعام بدهید"] },
+        { "id": "u42l5s4", "rom": "Nesf-e nesf.", "en": "Half and half.", "fa": "نصف نصف." },
+        { "id": "u42l5s5", "rom": "Saham-e man chande?", "en": "How much is my share?", "fa": "سهم من چنده؟", "faAccept": ["سهم من چند است؟"] },
+        { "id": "u42l5s6", "rom": "Mikhaam bepardaazam.", "en": "I want to pay.", "fa": "میخوام بپردازم.", "faAccept": ["می‌خوام بپردازم"] },
+        { "id": "u42l5s7", "rom": "Shomaa mehmoon-e man hastin.", "en": "You are my guest.", "fa": "شما مهمون من هستین.", "faAccept": ["شما مهمان من هستید"] }
+      ],
+      "contrasts": [{ "prompt": "Insist on paying.", "right": "Shomaa mehmoon-e man hastin", "wrong": "Man mehmoon-e shomaa hastam", "why": "The one who pays says you are my guest." }]
+    }
+  ],
+
+  "dialogues": [
+    {
+      "id": "rp-order-meal",
+      "title": "Ordering a meal",
+      "scene": "A restaurant with a family. You order.",
+      "level": "u42l2",
+      "nodes": [
+        { "id": "start", "t": "narr", "text": "A restaurant. The family is seated and the waiter comes over.", "next": "h1" },
+        { "id": "h1", "t": "host", "rom": "Befarmaayin. Sefaaresh midin?", "en": "Please. Would you like to order?", "fa": "بفرمایین. سفارش میدین؟", "next": "c1" },
+        {
+          "id": "c1",
+          "t": "choose",
+          "prompt": "Ask what the dish of the day is.",
+          "options": [
+            { "rom": "Ghazaa-ye rooz chiye?", "grade": "best", "say": "Right." },
+            { "rom": "Ghazaa-ye rooz kojaast?", "grade": "bad", "say": "Kojaast is where. For what is it, chiye." },
+            { "rom": "Ghazaa-ye rooz befarmaayin.", "grade": "bad", "say": "Befarmaayin is the waiter's word." }
+          ],
+          "next": "h2"
+        },
+        { "id": "h2", "t": "host", "rom": "Ghormesabzi. Khoshmaze-s.", "en": "Ghormeh sabzi. It's delicious.", "fa": "قورمه سبزی. خوشمزه‌ست.", "next": "t1" },
+        {
+          "id": "t1",
+          "t": "type",
+          "prompt": "Order one portion of it.",
+          "target": "Ye pors ghormesabzi, lotfan.",
+          "accept": ["Ghormesabzi, lotfan", "Ye ghormesabzi, lotfan"],
+          "en": "One portion of ghormeh sabzi, please.",
+          "fa": "یه پرس قورمه سبزی، لطفا.",
+          "faAccept": ["قورمه سبزی، لطفا", "یه قورمه سبزی، لطفا"],
+          "next": "h3"
+        },
+        { "id": "h3", "t": "host", "rom": "Nushidani chi?", "en": "And to drink?", "fa": "نوشیدنی چی؟", "next": "c2" },
+        {
+          "id": "c2",
+          "t": "choose",
+          "prompt": "Ask for doogh.",
+          "options": [
+            { "rom": "Doogh, lotfan.", "grade": "best", "say": "Right." },
+            { "rom": "Doogh, befarmaayin.", "grade": "bad", "say": "Befarmaayin is the waiter's word." },
+            { "rom": "Doogh, sir shodam.", "grade": "bad", "say": "That says I'm full." }
+          ],
+          "next": "end"
+        },
+        { "id": "end", "t": "end", "text": "You ordered a dish and a drink. Dinner is on its way." }
+      ]
+    },
+    {
+      "id": "rp-who-pays",
+      "title": "Who pays?",
+      "scene": "The bill arrives and three people reach for it.",
+      "level": "u42l5",
+      "nodes": [
+        { "id": "start", "t": "narr", "text": "The bill arrives. Your uncle takes it before anyone else can.", "next": "h1" },
+        { "id": "h1", "t": "host", "rom": "Shomaa mehmoon-e man hastin. Hesaab mikonam.", "en": "You are my guest. I'll pay.", "fa": "شما مهمون من هستین. حساب میکنم.", "next": "c1" },
+        {
+          "id": "c1",
+          "t": "choose",
+          "prompt": "Protest once, politely.",
+          "options": [
+            { "rom": "Na, lotfan, man bepardaazam.", "grade": "best", "say": "Right. Please, let me pay." },
+            { "rom": "Aare, mersi, hesaab kon.", "grade": "bad", "say": "Too quick and too informal. Protest first." },
+            { "rom": "Khodaahaafez.", "grade": "bad", "say": "That's goodbye. You're still at the table." }
+          ],
+          "next": "h2"
+        },
+        { "id": "h2", "t": "host", "rom": "Nemishe! Mehmoon-e man baashin.", "en": "No! Be my guest.", "fa": "نمیشه! مهمون من باشین.", "next": "t1" },
+        {
+          "id": "t1",
+          "t": "type",
+          "prompt": "Give in, and say you're embarrassed.",
+          "target": "Baashe, sharmande-am.",
+          "accept": ["Sharmande kardin", "Baashe, sharmandam"],
+          "en": "All right, I'm embarrassed.",
+          "fa": "باشه، شرمندم.",
+          "faAccept": ["شرمنده کردین", "باشه، شرمنده‌ام"],
+          "next": "h3"
+        },
+        { "id": "h3", "t": "host", "rom": "Ghaabel nadaare.", "en": "It's nothing.", "fa": "قابل نداره.", "next": "c2" },
+        {
+          "id": "c2",
+          "t": "choose",
+          "prompt": "Say next time is yours.",
+          "options": [
+            { "rom": "Dafe-ye baad, mehmoon-e man.", "grade": "best", "say": "Right. Next time, my guest." },
+            { "rom": "Dafe-ye baad, mehmoon-e shomaa.", "grade": "bad", "say": "That says next time he pays again. You want it to be you." },
+            { "rom": "Eshkaal nadaare.", "grade": "bad", "say": "That's the reply to sorry." }
+          ],
+          "next": "end"
+        },
+        { "id": "end", "t": "end", "text": "You protested, gave in and promised the next time. That's the correct ending." }
+      ]
+    }
+  ]
+}
