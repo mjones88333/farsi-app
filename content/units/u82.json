@@ -1,0 +1,603 @@
+{
+  "id": "u82",
+  "title": "Reasoning and persuading",
+  "blurb": "Make a case, weigh both sides, and change someone's mind without raising your voice.",
+  "review": true,
+  "grammar": [
+    {
+      "id": "g-reason-because",
+      "title": "Giving reasons",
+      "body": "*Chon* (because) starts a reason in speech: *Chon khaste bood, raft* (because he was tired, he left). *Be dalil-e* (because of) is more formal. To ask for a reason: *Be che dalili?* (for what reason?)."
+    },
+    {
+      "id": "g-reason-but",
+      "title": "But, although, still",
+      "body": "*Vali* (but) is the everyday word. *Baad az hame-ye in-ha* (after all this) can open a conclusion. For a firm claim use *Ghat'i-e* (it is certain) and for a weak one *Mohtamel-e* (it is likely)."
+    }
+  ],
+  "items": {
+    "iqnaa": {
+      "rom": "iqnaa'",
+      "en": "persuasion",
+      "fa": "اقناع"
+    },
+    "targhib": {
+      "rom": "targhib",
+      "en": "encouragement, urging",
+      "fa": "ترغیب"
+    },
+    "tahdid": {
+      "rom": "tahdid",
+      "en": "threat",
+      "fa": "تهدید"
+    },
+    "vaade": {
+      "rom": "vaa'de",
+      "en": "promise",
+      "fa": "وعده"
+    },
+    "tazmin": {
+      "rom": "tazmin",
+      "en": "guarantee",
+      "fa": "تضمین"
+    },
+    "taahhod": {
+      "rom": "ta'ahhod",
+      "en": "commitment",
+      "fa": "تعهد"
+    },
+    "paziresh": {
+      "rom": "paziresh",
+      "en": "acceptance",
+      "fa": "پذیرش"
+    },
+    "manteghi": {
+      "rom": "manteghi",
+      "en": "logical",
+      "fa": "منطقی"
+    },
+    "ehsaasi": {
+      "rom": "ehsaasi",
+      "en": "emotional",
+      "fa": "احساسی"
+    },
+    "maghul": {
+      "rom": "ma'ghul",
+      "en": "reasonable",
+      "fa": "معقول"
+    },
+    "naamaghbul": {
+      "rom": "naamaghbul",
+      "en": "unacceptable",
+      "fa": "نامقبول"
+    },
+    "ghaabel": {
+      "rom": "ghaabel",
+      "en": "capable of, worthy",
+      "fa": "قابل"
+    },
+    "ehtemaali": {
+      "rom": "ehtemaali",
+      "en": "possible, probable",
+      "fa": "احتمالی"
+    },
+    "mohtamel": {
+      "rom": "mohtamel",
+      "en": "likely",
+      "fa": "محتمل"
+    },
+    "ghati": {
+      "rom": "ghat'i",
+      "en": "certain, final",
+      "fa": "قطعی"
+    },
+    "mosallam": {
+      "rom": "mosallam",
+      "en": "established, obvious",
+      "fa": "مسلم"
+    },
+    "bedihi": {
+      "rom": "bedihi",
+      "en": "self-evident",
+      "fa": "بدیهی"
+    },
+    "mobham": {
+      "rom": "mobham",
+      "en": "vague",
+      "fa": "مبهم"
+    },
+    "pichide": {
+      "rom": "pichide",
+      "en": "complicated",
+      "fa": "پیچیده"
+    },
+    "afraati": {
+      "rom": "afraati",
+      "en": "extreme",
+      "fa": "افراطی"
+    },
+    "mohaafezekaar": {
+      "rom": "mohaafezekaar",
+      "en": "conservative",
+      "fa": "محافظه‌کار"
+    },
+    "tondrow": {
+      "rom": "tondrow",
+      "en": "hardline",
+      "fa": "تندرو"
+    },
+    "nesbatan": {
+      "rom": "nesbatan",
+      "en": "relatively",
+      "fa": "نسبتا"
+    },
+    "jaddan": {
+      "rom": "jaddan",
+      "en": "seriously",
+      "fa": "جدا"
+    },
+    "sarihan": {
+      "rom": "sarihan",
+      "en": "frankly",
+      "fa": "صریحا"
+    },
+    "mostaghiman": {
+      "rom": "mostaghiman",
+      "en": "directly",
+      "fa": "مستقیما"
+    },
+    "kolli": {
+      "rom": "kolli",
+      "en": "general",
+      "fa": "کلی"
+    },
+    "jozyi": {
+      "rom": "jozyi",
+      "en": "minor, partial",
+      "fa": "جزئی"
+    },
+    "motafaavet": {
+      "rom": "motafaavet",
+      "en": "different",
+      "fa": "متفاوت"
+    },
+    "motezaad": {
+      "rom": "motezaad",
+      "en": "contradictory",
+      "fa": "متضاد"
+    },
+    "tahlil": {
+      "rom": "tahlil",
+      "en": "analysis",
+      "fa": "تحلیل"
+    },
+    "barresi": {
+      "rom": "barresi",
+      "en": "examination",
+      "fa": "بررسی"
+    },
+    "mahvar": {
+      "rom": "mahvar",
+      "en": "focus, axis",
+      "fa": "محور"
+    }
+  },
+  "lessons": [
+    {
+      "id": "u82l1",
+      "title": "Convincing",
+      "intro": "Words for winning someone over.",
+      "teach": [
+        "iqnaa",
+        "targhib",
+        "tahdid",
+        "vaade",
+        "tazmin",
+        "taahhod",
+        "paziresh"
+      ],
+      "sentences": [
+        {
+          "id": "u82l1s1",
+          "rom": "Iqnaa' kardan sakht-e.",
+          "en": "Persuading is hard.",
+          "fa": "اقناع کردن سخته."
+        },
+        {
+          "id": "u82l1s2",
+          "rom": "Tahdid nakon, lotfan.",
+          "en": "Do not threaten, please.",
+          "fa": "تهدید نکن لطفا."
+        },
+        {
+          "id": "u82l1s3",
+          "rom": "Vaa'de dadam.",
+          "en": "I made a promise.",
+          "fa": "وعده دادم."
+        },
+        {
+          "id": "u82l1s4",
+          "rom": "Tazmin nemikonam.",
+          "en": "I cannot guarantee.",
+          "fa": "تضمین نمیکنم."
+        },
+        {
+          "id": "u82l1s5",
+          "rom": "Paziresh-e in sakht-e.",
+          "en": "Accepting this is hard.",
+          "fa": "پذیرش این سخته."
+        }
+      ],
+      "contrasts": [
+        {
+          "prompt": "Say \"I made a promise\".",
+          "right": "Vaa'de dadam",
+          "wrong": "Vaa'de nadaadam",
+          "why": "Nadaadam means I did not give."
+        }
+      ]
+    },
+    {
+      "id": "u82l2",
+      "title": "Sensible or not",
+      "intro": "Judging an argument.",
+      "teach": [
+        "manteghi",
+        "ehsaasi",
+        "maghul",
+        "naamaghbul",
+        "ghaabel"
+      ],
+      "sentences": [
+        {
+          "id": "u82l2s1",
+          "rom": "Harf-e manteghi-e.",
+          "en": "What he says is logical.",
+          "fa": "حرف منطقیه."
+        },
+        {
+          "id": "u82l2s2",
+          "rom": "In khaali ehsaasi-e.",
+          "en": "This is very emotional.",
+          "fa": "این خیلی احساسیه."
+        },
+        {
+          "id": "u82l2s3",
+          "rom": "Pishnahaad-e ma'ghuli-e.",
+          "en": "It is a reasonable offer.",
+          "fa": "پیشنهاد معقولیه."
+        },
+        {
+          "id": "u82l2s4",
+          "rom": "In naamaghbul-e.",
+          "en": "This is unacceptable.",
+          "fa": "این نامقبوله."
+        },
+        {
+          "id": "u82l2s5",
+          "rom": "Ghaabel-e tavajjoh-e.",
+          "en": "It is worth attention.",
+          "fa": "قابل توجهه."
+        }
+      ],
+      "contrasts": [
+        {
+          "prompt": "Say \"this is unacceptable\".",
+          "right": "In naamaghbul-e",
+          "wrong": "In ma'ghul-e",
+          "why": "Ma'ghul means reasonable."
+        }
+      ]
+    },
+    {
+      "id": "u82l3",
+      "title": "How sure",
+      "intro": "Strong claims and weak ones.",
+      "teach": [
+        "ehtemaali",
+        "mohtamel",
+        "ghati",
+        "mosallam",
+        "bedihi",
+        "mobham"
+      ],
+      "sentences": [
+        {
+          "id": "u82l3s1",
+          "rom": "In mohtamel-e.",
+          "en": "This is likely.",
+          "fa": "این محتمله."
+        },
+        {
+          "id": "u82l3s2",
+          "rom": "Natije-ash ghat'i-e.",
+          "en": "The result is final.",
+          "fa": "نتیجه‌اش قطعیه."
+        },
+        {
+          "id": "u82l3s3",
+          "rom": "In bedihi-e.",
+          "en": "This is obvious.",
+          "fa": "این بدیهیه."
+        },
+        {
+          "id": "u82l3s4",
+          "rom": "Javaab-esh mobham bood.",
+          "en": "His answer was vague.",
+          "fa": "جوابش مبهم بود."
+        },
+        {
+          "id": "u82l3s5",
+          "rom": "Ehtemaali hast.",
+          "en": "It is possible.",
+          "fa": "احتمالی هست."
+        }
+      ],
+      "contrasts": [
+        {
+          "prompt": "Say \"this is obvious\".",
+          "right": "In bedihi-e",
+          "wrong": "In mobham-e",
+          "why": "Mobham means vague."
+        }
+      ]
+    },
+    {
+      "id": "u82l4",
+      "title": "Kinds of views",
+      "intro": "Describing how strong a view is.",
+      "teach": [
+        "pichide",
+        "afraati",
+        "mohaafezekaar",
+        "tondrow",
+        "nesbatan",
+        "jaddan"
+      ],
+      "sentences": [
+        {
+          "id": "u82l4s1",
+          "rom": "Mas'ale pichide-e.",
+          "en": "The matter is complicated.",
+          "fa": "مسئله پیچیده‌ست."
+        },
+        {
+          "id": "u82l4s2",
+          "rom": "Nazaresh afraati-e.",
+          "en": "His view is extreme.",
+          "fa": "نظرش افراطیه."
+        },
+        {
+          "id": "u82l4s3",
+          "rom": "Un mohaafezekaar-e.",
+          "en": "He is conservative.",
+          "fa": "اون محافظه‌کاره."
+        },
+        {
+          "id": "u82l4s4",
+          "rom": "Nesbatan khoob-e.",
+          "en": "It is relatively good.",
+          "fa": "نسبتا خوبه."
+        },
+        {
+          "id": "u82l4s5",
+          "rom": "Jaddan migi?",
+          "en": "Are you serious?",
+          "fa": "جدا میگی؟"
+        }
+      ],
+      "contrasts": [
+        {
+          "prompt": "Say \"are you serious?\".",
+          "right": "Jaddan migi",
+          "wrong": "Jaddan nemigi",
+          "why": "Nemigi means do you not say."
+        }
+      ]
+    },
+    {
+      "id": "u82l5",
+      "title": "Plain talk",
+      "intro": "Being direct and looking closely.",
+      "teach": [
+        "sarihan",
+        "mostaghiman",
+        "kolli",
+        "jozyi",
+        "motafaavet",
+        "motezaad",
+        "tahlil"
+      ],
+      "sentences": [
+        {
+          "id": "u82l5s1",
+          "rom": "Sarihan begam, nemidoonam.",
+          "en": "Frankly, I do not know.",
+          "fa": "صریحا بگم نمیدونم."
+        },
+        {
+          "id": "u82l5s2",
+          "rom": "Mostaghiman beporsam?",
+          "en": "May I ask directly?",
+          "fa": "مستقیما بپرسم؟"
+        },
+        {
+          "id": "u82l5s3",
+          "rom": "In ye mas'ale-ye kolli-e.",
+          "en": "It is a general matter.",
+          "fa": "این یه مسئله کلیه."
+        },
+        {
+          "id": "u82l5s4",
+          "rom": "Nazar-e maa motafaavet-e.",
+          "en": "Our views differ.",
+          "fa": "نظر ما متفاوته."
+        },
+        {
+          "id": "u82l5s5",
+          "rom": "Tahlil-esh kheyli dorost bood.",
+          "en": "His analysis was very right.",
+          "fa": "تحلیلش خیلی درست بود."
+        }
+      ],
+      "contrasts": [
+        {
+          "prompt": "Say \"frankly, I do not know\".",
+          "right": "Sarihan begam nemidoonam",
+          "wrong": "Sarihan begam midoonam",
+          "why": "Midoonam means I know."
+        }
+      ]
+    }
+  ],
+  "dialogues": [
+    {
+      "id": "rp-persuade-plan",
+      "title": "Winning someone over",
+      "scene": "You want your sister-in-law to try a new restaurant.",
+      "level": "u82l1",
+      "nodes": [
+        {
+          "id": "start",
+          "t": "narr",
+          "text": "She prefers the usual place.",
+          "next": "h1"
+        },
+        {
+          "id": "h1",
+          "t": "host",
+          "rom": "Chera unjaa? Hamishe ye jaa mirim.",
+          "en": "Why there? We always go to one place.",
+          "fa": "چرا اونجا؟ همیشه یه جا میریم.",
+          "next": "c1"
+        },
+        {
+          "id": "c1",
+          "t": "choose",
+          "prompt": "Persuade her.",
+          "options": [
+            {
+              "rom": "Pishnahaad-e ma'ghuli-e. Ye bar emtehaan konim.",
+              "grade": "best",
+              "say": "Right. Calm and reasonable."
+            },
+            {
+              "rom": "Tahdid mikonam, nemiyaam!",
+              "grade": "bad",
+              "say": "A threat does not persuade anyone."
+            },
+            {
+              "rom": "Harfi nadaaram.",
+              "grade": "ok",
+              "say": "You gave up."
+            }
+          ],
+          "next": "h2"
+        },
+        {
+          "id": "h2",
+          "t": "host",
+          "rom": "Tazmin mikoni khoob baashe?",
+          "en": "Do you guarantee it is good?",
+          "fa": "تضمین میکنی خوب باشه؟",
+          "next": "t1"
+        },
+        {
+          "id": "t1",
+          "t": "type",
+          "prompt": "Say you cannot guarantee.",
+          "target": "Tazmin nemikonam.",
+          "accept": [
+            "Tazmin nemikonam, vali mohtamel-e",
+            "Man tazmin nemikonam"
+          ],
+          "en": "I cannot guarantee.",
+          "fa": "تضمین نمیکنم.",
+          "faAccept": [
+            "تضمین نمیکنم"
+          ],
+          "next": "end"
+        },
+        {
+          "id": "end",
+          "t": "end",
+          "text": "She agrees to try it once."
+        }
+      ]
+    },
+    {
+      "id": "rp-persuade-vague",
+      "title": "A vague answer",
+      "scene": "A cousin gives an unclear answer and you want clarity.",
+      "level": "u82l3",
+      "nodes": [
+        {
+          "id": "start",
+          "t": "narr",
+          "text": "The cousin avoids a direct reply.",
+          "next": "h1"
+        },
+        {
+          "id": "h1",
+          "t": "host",
+          "rom": "Nazar-e man mobham-e, na?",
+          "en": "My answer is vague, no?",
+          "fa": "نظرم مبهمه، نه؟",
+          "next": "c1"
+        },
+        {
+          "id": "c1",
+          "t": "choose",
+          "prompt": "Ask for clarity.",
+          "options": [
+            {
+              "rom": "Sarihan begam, kheyli mobham bood. Mostaghiman begoo.",
+              "grade": "best",
+              "say": "Right. Frank but friendly."
+            },
+            {
+              "rom": "Jaddan? Harf-e mozakhraf!",
+              "grade": "bad",
+              "say": "Rude. It calls his words nonsense."
+            },
+            {
+              "rom": "Mohem nist.",
+              "grade": "ok",
+              "say": "You dropped the question."
+            }
+          ],
+          "next": "h2"
+        },
+        {
+          "id": "h2",
+          "t": "host",
+          "rom": "Baashe. Nazaram ye kam afraati bood.",
+          "en": "Fine. My view was a bit extreme.",
+          "fa": "باشه. نظرم یه کم افراطی بود.",
+          "next": "t1"
+        },
+        {
+          "id": "t1",
+          "t": "type",
+          "prompt": "Say it was a bit complicated.",
+          "target": "Mas'ale pichide-e.",
+          "accept": [
+            "Masale pichide-e",
+            "Mas'ale kheyli pichide-e"
+          ],
+          "en": "The matter is complicated.",
+          "fa": "مسئله پیچیده‌ست.",
+          "faAccept": [
+            "مسئله پیچیده‌ست"
+          ],
+          "next": "end"
+        },
+        {
+          "id": "end",
+          "t": "end",
+          "text": "You both relax."
+        }
+      ]
+    }
+  ]
+}

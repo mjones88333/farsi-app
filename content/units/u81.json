@@ -1,0 +1,599 @@
+{
+  "id": "u81",
+  "title": "Giving your opinion",
+  "blurb": "Agree, disagree, and say what you believe without starting a fight.",
+  "review": true,
+  "grammar": [
+    {
+      "id": "g-opinion-soft",
+      "title": "Opinions: soften them",
+      "body": "Start with *Be nazar-e man* (in my view) or *Man fekr mikonam* (I think). *Man mo'taghedam* (I am convinced) is stronger. Add *shaayad* (maybe) when you are not sure."
+    },
+    {
+      "id": "g-agree-scale",
+      "title": "Agree and disagree",
+      "body": "*Movaafegham* (I agree) and *Mokhaalefam* (I disagree) are short and clear. To disagree politely: *Be nazar-e man ye kam fargh daare* (in my view it is a bit different)."
+    }
+  ],
+  "items": {
+    "mo-taghed": {
+      "rom": "mo'taghed",
+      "en": "convinced, believing",
+      "fa": "معتقد"
+    },
+    "didgaah": {
+      "rom": "didgaah",
+      "en": "point of view",
+      "fa": "دیدگاه"
+    },
+    "tasavvor": {
+      "rom": "tasavvor",
+      "en": "assumption, imagination",
+      "fa": "تصور"
+    },
+    "mowze": {
+      "rom": "mowze'",
+      "en": "stance, position",
+      "fa": "موضع"
+    },
+    "ghatan": {
+      "rom": "ghat'an",
+      "en": "definitely",
+      "fa": "قطعا"
+    },
+    "haghighat": {
+      "rom": "haghighat",
+      "en": "truth",
+      "fa": "حقیقت"
+    },
+    "vaaghei": {
+      "rom": "vaaghe'i",
+      "en": "real, true",
+      "fa": "واقعی"
+    },
+    "movaafegh": {
+      "rom": "movaafegh",
+      "en": "in agreement",
+      "fa": "موافق"
+    },
+    "mokhaalef": {
+      "rom": "mokhaalef",
+      "en": "opposed",
+      "fa": "مخالف"
+    },
+    "hamfekr": {
+      "rom": "hamfekr",
+      "en": "of the same mind",
+      "fa": "همفکر"
+    },
+    "taaid": {
+      "rom": "taaid",
+      "en": "confirmation",
+      "fa": "تایید"
+    },
+    "eteraaz": {
+      "rom": "eteraaz",
+      "en": "objection",
+      "fa": "اعتراض"
+    },
+    "ghaane": {
+      "rom": "ghaane'",
+      "en": "convinced, satisfied",
+      "fa": "قانع"
+    },
+    "bahs": {
+      "rom": "bahs",
+      "en": "discussion, debate",
+      "fa": "بحث"
+    },
+    "mojaadele": {
+      "rom": "mojaadele",
+      "en": "dispute",
+      "fa": "مجادله"
+    },
+    "estedlaal": {
+      "rom": "estedlaal",
+      "en": "argument, reasoning",
+      "fa": "استدلال"
+    },
+    "eddea": {
+      "rom": "eddea",
+      "en": "claim",
+      "fa": "ادعا"
+    },
+    "ejmaa": {
+      "rom": "ejmaa'",
+      "en": "consensus",
+      "fa": "اجماع"
+    },
+    "enteghaad": {
+      "rom": "enteghaad",
+      "en": "criticism",
+      "fa": "انتقاد"
+    },
+    "ensaaf": {
+      "rom": "ensaaf",
+      "en": "fairness",
+      "fa": "انصاف"
+    },
+    "monsefaane": {
+      "rom": "monsefaane",
+      "en": "fair (adv.)",
+      "fa": "منصفانه"
+    },
+    "bitaraf": {
+      "rom": "bitaraf",
+      "en": "neutral, impartial",
+      "fa": "بیطرف"
+    },
+    "tarafgiri": {
+      "rom": "tarafgiri",
+      "en": "taking sides",
+      "fa": "طرفگیری"
+    },
+    "jaanebdaari": {
+      "rom": "jaanebdaari",
+      "en": "bias, favouring",
+      "fa": "جانبداری"
+    },
+    "tasaamoh": {
+      "rom": "tasaamoh",
+      "en": "tolerance",
+      "fa": "تسامح"
+    },
+    "shabaahat": {
+      "rom": "shabaahat",
+      "en": "similarity",
+      "fa": "شباهت"
+    },
+    "pishdaavari": {
+      "rom": "pishdaavari",
+      "en": "prejudice",
+      "fa": "پیشداوری"
+    },
+    "taassob": {
+      "rom": "ta'assob",
+      "en": "bigotry, zeal",
+      "fa": "تعصب"
+    },
+    "sahih": {
+      "rom": "sahih",
+      "en": "correct",
+      "fa": "صحیح"
+    },
+    "naadorost": {
+      "rom": "naadorost",
+      "en": "incorrect",
+      "fa": "نادرست"
+    },
+    "mo-tabar": {
+      "rom": "mo'tabar",
+      "en": "reliable, valid",
+      "fa": "معتبر"
+    },
+    "natijegiri": {
+      "rom": "natijegiri",
+      "en": "drawing a conclusion",
+      "fa": "نتیجه‌گیری"
+    }
+  },
+  "lessons": [
+    {
+      "id": "u81l1",
+      "title": "What I believe",
+      "intro": "Words for saying what you think.",
+      "teach": [
+        "mo-taghed",
+        "didgaah",
+        "tasavvor",
+        "mowze",
+        "ghatan",
+        "haghighat",
+        "vaaghei"
+      ],
+      "sentences": [
+        {
+          "id": "u81l1s1",
+          "rom": "Man mo'taghedam dorost-e.",
+          "en": "I am convinced it is right.",
+          "fa": "من معتقدم درسته."
+        },
+        {
+          "id": "u81l1s2",
+          "rom": "Didgaah-e shomaa chi-e?",
+          "en": "What is your point of view?",
+          "fa": "دیدگاه شما چیه؟"
+        },
+        {
+          "id": "u81l1s3",
+          "rom": "Ghat'an dorost migi.",
+          "en": "You are definitely right.",
+          "fa": "قطعا درست میگی."
+        },
+        {
+          "id": "u81l1s4",
+          "rom": "In haghighat-e.",
+          "en": "This is the truth.",
+          "fa": "این حقیقته."
+        },
+        {
+          "id": "u81l1s5",
+          "rom": "Tasavvor nemikardam.",
+          "en": "I did not imagine it.",
+          "fa": "تصور نمیکردم."
+        }
+      ],
+      "contrasts": [
+        {
+          "prompt": "Say \"I am convinced\".",
+          "right": "Man mo'taghedam",
+          "wrong": "Man mokhaalefam",
+          "why": "Mokhaalefam means I am opposed."
+        }
+      ]
+    },
+    {
+      "id": "u81l2",
+      "title": "Agree or disagree",
+      "intro": "Short ways to take a side.",
+      "teach": [
+        "movaafegh",
+        "mokhaalef",
+        "hamfekr",
+        "taaid",
+        "eteraaz",
+        "ghaane"
+      ],
+      "sentences": [
+        {
+          "id": "u81l2s1",
+          "rom": "Man movaafegham.",
+          "en": "I agree.",
+          "fa": "من موافقم."
+        },
+        {
+          "id": "u81l2s2",
+          "rom": "Man mokhaalefam.",
+          "en": "I disagree.",
+          "fa": "من مخالفم."
+        },
+        {
+          "id": "u81l2s3",
+          "rom": "Maa hamfekr hastim.",
+          "en": "We think alike.",
+          "fa": "ما همفکر هستیم."
+        },
+        {
+          "id": "u81l2s4",
+          "rom": "Eteraaz daaram.",
+          "en": "I object.",
+          "fa": "اعتراض دارم."
+        },
+        {
+          "id": "u81l2s5",
+          "rom": "Ghaane' shodam.",
+          "en": "I am convinced.",
+          "fa": "قانع شدم."
+        }
+      ],
+      "contrasts": [
+        {
+          "prompt": "Say \"I agree\".",
+          "right": "Man movaafegham",
+          "wrong": "Man mokhaalefam",
+          "why": "Mokhaalefam is the opposite."
+        }
+      ]
+    },
+    {
+      "id": "u81l3",
+      "title": "Debate",
+      "intro": "The words of a good argument.",
+      "teach": [
+        "bahs",
+        "mojaadele",
+        "estedlaal",
+        "eddea",
+        "ejmaa",
+        "enteghaad"
+      ],
+      "sentences": [
+        {
+          "id": "u81l3s1",
+          "rom": "Bahs-e khoobi bood.",
+          "en": "It was a good debate.",
+          "fa": "بحث خوبی بود."
+        },
+        {
+          "id": "u81l3s2",
+          "rom": "Estedlaal-esh ghavi-e.",
+          "en": "His argument is strong.",
+          "fa": "استدلالش قویه."
+        },
+        {
+          "id": "u81l3s3",
+          "rom": "Eddea-ash chi-e?",
+          "en": "What is his claim?",
+          "fa": "ادعاش چیه؟"
+        },
+        {
+          "id": "u81l3s4",
+          "rom": "Ejmaa' nadaarim.",
+          "en": "We have no consensus.",
+          "fa": "اجماع نداریم."
+        },
+        {
+          "id": "u81l3s5",
+          "rom": "Enteghaad mikonam.",
+          "en": "I am criticising.",
+          "fa": "انتقاد میکنم."
+        }
+      ],
+      "contrasts": [
+        {
+          "prompt": "Say \"it was a good debate\".",
+          "right": "Bahs-e khoobi bood",
+          "wrong": "Bahs-e khoobi nist",
+          "why": "Nist means it is not."
+        }
+      ]
+    },
+    {
+      "id": "u81l4",
+      "title": "Being fair",
+      "intro": "Fairness and bias.",
+      "teach": [
+        "ensaaf",
+        "monsefaane",
+        "bitaraf",
+        "tarafgiri",
+        "jaanebdaari",
+        "tasaamoh",
+        "shabaahat"
+      ],
+      "sentences": [
+        {
+          "id": "u81l4s1",
+          "rom": "Ensaaf daashte baash.",
+          "en": "Be fair.",
+          "fa": "انصاف داشته باش."
+        },
+        {
+          "id": "u81l4s2",
+          "rom": "Monsefaane ghezaavat kon.",
+          "en": "Judge fairly.",
+          "fa": "منصفانه قضاوت کن."
+        },
+        {
+          "id": "u81l4s3",
+          "rom": "Man bitaraf hastam.",
+          "en": "I am neutral.",
+          "fa": "من بیطرفم."
+        },
+        {
+          "id": "u81l4s4",
+          "rom": "Tarafgiri nakon.",
+          "en": "Do not take sides.",
+          "fa": "طرفگیری نکن."
+        },
+        {
+          "id": "u81l4s5",
+          "rom": "shabaahat-e zyaadi daaran.",
+          "en": "They are very alike.",
+          "fa": "شباهت زیادی دارن."
+        }
+      ],
+      "contrasts": [
+        {
+          "prompt": "Say \"I am neutral\".",
+          "right": "Man bitaraf hastam",
+          "wrong": "Man tarafdaar hastam",
+          "why": "Tarafdaar means a supporter."
+        }
+      ]
+    },
+    {
+      "id": "u81l5",
+      "title": "Right and wrong",
+      "intro": "Judging what is valid.",
+      "teach": [
+        "pishdaavari",
+        "taassob",
+        "sahih",
+        "naadorost",
+        "mo-tabar",
+        "natijegiri"
+      ],
+      "sentences": [
+        {
+          "id": "u81l5s1",
+          "rom": "In sahih-e.",
+          "en": "This is correct.",
+          "fa": "این صحیحه."
+        },
+        {
+          "id": "u81l5s2",
+          "rom": "In naadorost-e.",
+          "en": "This is incorrect.",
+          "fa": "این نادرسته."
+        },
+        {
+          "id": "u81l5s3",
+          "rom": "Pishdaavari nakon.",
+          "en": "Do not prejudge.",
+          "fa": "پیشداوری نکن."
+        },
+        {
+          "id": "u81l5s4",
+          "rom": "Manbaa mo'tabar-e?",
+          "en": "Is the source reliable?",
+          "fa": "منبع معتبره؟"
+        },
+        {
+          "id": "u81l5s5",
+          "rom": "Natijegiri zood-e.",
+          "en": "Drawing a conclusion is early.",
+          "fa": "نتیجه‌گیری زوده."
+        }
+      ],
+      "contrasts": [
+        {
+          "prompt": "Say \"this is correct\".",
+          "right": "In sahih-e",
+          "wrong": "In naadorost-e",
+          "why": "Naadorost means incorrect."
+        }
+      ]
+    }
+  ],
+  "dialogues": [
+    {
+      "id": "rp-opinion-tea",
+      "title": "Asked for your view",
+      "scene": "Your father-in-law asks what you think about a plan.",
+      "level": "u81l1",
+      "nodes": [
+        {
+          "id": "start",
+          "t": "narr",
+          "text": "Everyone looks at you after dinner.",
+          "next": "h1"
+        },
+        {
+          "id": "h1",
+          "t": "host",
+          "rom": "Didgaah-e shomaa chi-e?",
+          "en": "What is your point of view?",
+          "fa": "دیدگاه شما چیه؟",
+          "next": "c1"
+        },
+        {
+          "id": "c1",
+          "t": "choose",
+          "prompt": "Give a soft opinion.",
+          "options": [
+            {
+              "rom": "Man fekr mikonam sahih-e. Shomaa chi?",
+              "grade": "best",
+              "say": "Right. A view plus a question back."
+            },
+            {
+              "rom": "Tarafgiri nakon!",
+              "grade": "bad",
+              "say": "That tells him not to take sides, which is rude here."
+            },
+            {
+              "rom": "Nemidoonam.",
+              "grade": "ok",
+              "say": "Honest, but you were asked."
+            }
+          ],
+          "next": "h2"
+        },
+        {
+          "id": "h2",
+          "t": "host",
+          "rom": "Ghaane shodi?",
+          "en": "Are you convinced?",
+          "fa": "قانع شدی؟",
+          "next": "t1"
+        },
+        {
+          "id": "t1",
+          "t": "type",
+          "prompt": "Say you are convinced.",
+          "target": "Ghaane' shodam.",
+          "accept": [
+            "Ghaane shodam",
+            "Ghaane' shodam, mersi"
+          ],
+          "en": "I am convinced.",
+          "fa": "قانع شدم.",
+          "faAccept": [
+            "قانع شدم"
+          ],
+          "next": "end"
+        },
+        {
+          "id": "end",
+          "t": "end",
+          "text": "He nods and refills your tea."
+        }
+      ]
+    },
+    {
+      "id": "rp-opinion-disagree",
+      "title": "Disagreeing politely",
+      "scene": "A cousin says something you do not agree with.",
+      "level": "u81l2",
+      "nodes": [
+        {
+          "id": "start",
+          "t": "narr",
+          "text": "A cousin makes a bold claim.",
+          "next": "h1"
+        },
+        {
+          "id": "h1",
+          "t": "host",
+          "rom": "Movaafegh hasti?",
+          "en": "Do you agree?",
+          "fa": "موافقی؟",
+          "next": "c1"
+        },
+        {
+          "id": "c1",
+          "t": "choose",
+          "prompt": "Disagree politely.",
+          "options": [
+            {
+              "rom": "Be nazar-e man ye kam fargh daare.",
+              "grade": "best",
+              "say": "Right. Polite and clear."
+            },
+            {
+              "rom": "Mokhaalefam, to eshtebaah mikoni!",
+              "grade": "bad",
+              "say": "Too blunt for a first reply."
+            },
+            {
+              "rom": "Movaafegham.",
+              "grade": "ok",
+              "say": "Polite, but not what you think."
+            }
+          ],
+          "next": "h2"
+        },
+        {
+          "id": "h2",
+          "t": "host",
+          "rom": "Estedlaal-et chi-e?",
+          "en": "What is your reasoning?",
+          "fa": "استدلالت چیه؟",
+          "next": "t1"
+        },
+        {
+          "id": "t1",
+          "t": "type",
+          "prompt": "Say you object a little.",
+          "target": "Eteraaz daaram.",
+          "accept": [
+            "Eteraaz daaram",
+            "Man eteraaz daaram"
+          ],
+          "en": "I object.",
+          "fa": "اعتراض دارم.",
+          "faAccept": [
+            "اعتراض دارم"
+          ],
+          "next": "end"
+        },
+        {
+          "id": "end",
+          "t": "end",
+          "text": "He laughs and says you may be right."
+        }
+      ]
+    }
+  ]
+}
