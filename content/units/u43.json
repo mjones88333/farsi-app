@@ -1,0 +1,239 @@
+{
+  "id": "u43",
+  "title": "Shopping for food",
+  "blurb": "Vegetables, fruit, herbs and spices at the market, how to ask about quality and weight, and how to follow and give a simple recipe.",
+  "review": true,
+  "grammar": [
+    {
+      "id": "g-market-talk",
+      "title": "Talking to a market seller",
+      "body": "Ask the price with *Kilo-ye chand-e?* (what is it a kilo?). Ask about quality with *Taaze-s?* (is it fresh?). Say how much you want: *Do kilo, lotfan* or *Ye kam*.\n\nThe seller may say *Ghaabel nadaare* and name a lower price. In a market it is normal to answer *Ye kam kamtar mishe?* and settle in the middle.\n\nA scale is a *taraazoo*, weight is *vazn*."
+    },
+    {
+      "id": "g-recipe-commands",
+      "title": "Reading a recipe: commands",
+      "body": "A recipe uses the polite command: *piyaaz-o khord konin* (chop the onion), *namak ezaafe konin* (add salt), *ham bezanin* (stir).\n\nAmounts are *be andaaze* (as needed) or a measure like *ye ghaashogh-e chaayikhori* (a teaspoon). The list of ingredients is *mavaad*.\n\nWhen you tell someone how you cooked something, switch to the past: *Piyaaz-o sorkh kardam.*"
+    }
+  ],
+  "items": {
+    "esfenaaj": { "rom": "esfenaaj", "en": "spinach", "fa": "اسفناج" },
+    "kadoo": { "rom": "kadoo", "en": "squash, courgette", "fa": "کدو" },
+    "bademjoon": { "rom": "bademjoon", "en": "aubergine", "fa": "بادمجون", "faAccept": ["بادمجان"] },
+    "kalam": { "rom": "kalam", "en": "cabbage", "fa": "کلم" },
+    "loobiyaa": { "rom": "loobiyaa", "en": "green beans", "fa": "لوبیا" },
+    "nokhod": { "rom": "nokhod", "en": "chickpeas", "fa": "نخود" },
+    "lapeh": { "rom": "lapeh", "en": "split peas", "fa": "لپه" },
+
+    "haloo": { "rom": "haloo", "en": "peach", "fa": "هلو" },
+    "gilaas": { "rom": "gilaas", "en": "cherry", "fa": "گیلاس" },
+    "zardaaloo": { "rom": "zardaaloo", "en": "apricot", "fa": "زردآلو" },
+    "anjir": { "rom": "anjir", "en": "fig", "fa": "انجیر" },
+    "khormaa": { "rom": "khormaa", "en": "dates", "fa": "خرما" },
+    "toot": { "rom": "toot", "en": "mulberry", "fa": "توت" },
+    "hendoone-ye-shirin": { "rom": "hendoone-ye shirin", "en": "a sweet watermelon", "fa": "هندونه ی شیرین", "faAccept": ["هندونه‌ی شیرین"] },
+
+    "zardchoobe": { "rom": "zardchoobe", "en": "turmeric", "fa": "زردچوبه" },
+    "darchin": { "rom": "darchin", "en": "cinnamon", "fa": "دارچین" },
+    "advie": { "rom": "advie", "en": "spice mix", "fa": "ادویه" },
+    "naanaa": { "rom": "naanaa", "en": "mint", "fa": "نعناع" },
+    "reyhoon": { "rom": "reyhoon", "en": "basil", "fa": "ریحون" },
+    "tarkhoon": { "rom": "tarkhoon", "en": "tarragon", "fa": "ترخون" },
+    "shevid": { "rom": "shevid", "en": "dill", "fa": "شوید" },
+
+    "ghasaab": { "rom": "ghasaab", "en": "butcher", "fa": "قصاب" },
+    "gaav": { "rom": "gaav", "en": "cow, beef", "fa": "گاو" },
+    "gusfand": { "rom": "gusfand", "en": "sheep, lamb", "fa": "گوسفند" },
+    "keyfiyat": { "rom": "keyfiyat", "en": "quality", "fa": "کیفیت" },
+    "vazn": { "rom": "vazn", "en": "weight", "fa": "وزن" },
+    "taraazoo": { "rom": "taraazoo", "en": "scale", "fa": "ترازو" },
+    "toze": { "rom": "toze", "en": "freshly slaughtered, very fresh", "fa": "تازه کشته", "faAccept": ["تازه‌کشته"], "note": "Said of meat and fish at a good butcher." },
+
+    "dastoor-e-paakht": { "rom": "dastoor-e paakht", "en": "recipe", "fa": "دستور پخت" },
+    "mavaad": { "rom": "mavaad", "en": "ingredients", "fa": "مواد" },
+    "meghdaar": { "rom": "meghdaar", "en": "amount, quantity", "fa": "مقدار" },
+    "ghaashogh-chaayikhori": { "rom": "ghaashogh-e chaayikhori", "en": "teaspoon", "fa": "قاشق چایخوری", "faAccept": ["قاشق چای خوری"] },
+    "be-andaaze": { "rom": "be andaaze", "en": "as needed, in moderation", "fa": "به اندازه" },
+    "ezaafe-konin": { "rom": "ezaafe konin", "en": "add (polite command)", "fa": "اضافه کنین", "faAccept": ["اضافه کنید"], "register": "polite" },
+    "ham-bezanin": { "rom": "ham bezanin", "en": "stir (polite command)", "fa": "هم بزنین", "faAccept": ["هم بزنید"], "register": "polite" }
+  },
+
+  "lessons": [
+    {
+      "id": "u43l1",
+      "title": "Vegetables",
+      "intro": "Seven vegetables and pulses you'll see in stews.",
+      "teach": ["esfenaaj", "kadoo", "bademjoon", "kalam", "loobiyaa", "nokhod", "lapeh"],
+      "sentences": [
+        { "id": "u43l1s1", "rom": "Esfenaaj taaze-s.", "en": "The spinach is fresh.", "fa": "اسفناج تازه‌ست.", "faAccept": ["اسفناج تازه است"] },
+        { "id": "u43l1s2", "rom": "Kadoo mikharam.", "en": "I'm buying courgettes.", "fa": "کدو میخرم.", "faAccept": ["کدو می‌خرم"] },
+        { "id": "u43l1s3", "rom": "Bademjoon doost daaram.", "en": "I like aubergine.", "fa": "بادمجون دوست دارم." },
+        { "id": "u43l1s4", "rom": "Kalam gerun-e.", "en": "Cabbage is expensive.", "fa": "کلم گرونه.", "faAccept": ["کلم گران است"] },
+        { "id": "u43l1s5", "rom": "Loobiyaa tamoom shode.", "en": "The beans have run out.", "fa": "لوبیا تموم شده.", "faAccept": ["لوبیا تمام شده"] },
+        { "id": "u43l1s6", "rom": "Nokhod ham mikhaam.", "en": "I'd like chickpeas too.", "fa": "نخود هم میخوام.", "faAccept": ["نخود هم می‌خوام"] },
+        { "id": "u43l1s7", "rom": "Lapeh kojaast?", "en": "Where are the split peas?", "fa": "لپه کجاست؟" }
+      ],
+      "contrasts": [{ "prompt": "Say \"the beans have run out\".", "right": "Loobiyaa tamoom shode", "wrong": "Loobiyaa mojood-e", "why": "Mojood is in stock. Tamoom shode is run out." }]
+    },
+    {
+      "id": "u43l2",
+      "title": "Fruit",
+      "intro": "Summer fruit, dried fruit and dates.",
+      "teach": ["haloo", "gilaas", "zardaaloo", "anjir", "khormaa", "toot", "hendoone-ye-shirin"],
+      "sentences": [
+        { "id": "u43l2s1", "rom": "Haloo abdaar-e.", "en": "The peaches are juicy.", "fa": "هلو آبداره.", "faAccept": ["هلو آبدار است"] },
+        { "id": "u43l2s2", "rom": "Gilaas mikhoram.", "en": "I'll have cherries.", "fa": "گیلاس میخورم.", "faAccept": ["گیلاس می‌خورم"] },
+        { "id": "u43l2s3", "rom": "Zardaaloo shirin-e.", "en": "The apricots are sweet.", "fa": "زردآلو شیرینه.", "faAccept": ["زردآلو شیرین است"] },
+        { "id": "u43l2s4", "rom": "Anjir daarin?", "en": "Do you have figs?", "fa": "انجیر دارین؟", "faAccept": ["انجیر دارید؟"] },
+        { "id": "u43l2s5", "rom": "Khormaa baraam biyaarin.", "en": "Please bring me dates.", "fa": "خرما برام بیارین.", "faAccept": ["خرما برایم بیاورید"] },
+        { "id": "u43l2s6", "rom": "Toot taaze-s.", "en": "The mulberries are fresh.", "fa": "توت تازه‌ست.", "faAccept": ["توت تازه است"] },
+        { "id": "u43l2s7", "rom": "Hendoone-ye shirin mikhaam.", "en": "I want a sweet watermelon.", "fa": "هندونه ی شیرین میخوام.", "faAccept": ["هندونه‌ی شیرین می‌خوام"] }
+      ],
+      "contrasts": [{ "prompt": "Ask for figs politely.", "right": "Anjir daarin?", "wrong": "Anjir daari?", "why": "Daari is informal. Daarin goes with shomaa." }]
+    },
+    {
+      "id": "u43l3",
+      "title": "Herbs and spices",
+      "intro": "The herbs on a sabzi-khordan plate, and the spices in a stew.",
+      "teach": ["zardchoobe", "darchin", "advie", "naanaa", "reyhoon", "tarkhoon", "shevid"],
+      "sentences": [
+        { "id": "u43l3s1", "rom": "Zardchoobe ham mirizam.", "en": "I add turmeric too.", "fa": "زردچوبه هم میریزم.", "faAccept": ["زردچوبه هم می‌ریزم"] },
+        { "id": "u43l3s2", "rom": "Darchin khoshbu-ye.", "en": "Cinnamon smells good.", "fa": "دارچین خوشبوئه.", "faAccept": ["دارچین خوشبوست"] },
+        { "id": "u43l3s3", "rom": "Advie kojaast?", "en": "Where is the spice mix?", "fa": "ادویه کجاست؟" },
+        { "id": "u43l3s4", "rom": "Naanaa taaze-s.", "en": "The mint is fresh.", "fa": "نعناع تازه‌ست.", "faAccept": ["نعناع تازه است"] },
+        { "id": "u43l3s5", "rom": "Reyhoon befarmaayin.", "en": "Please have some basil.", "fa": "ریحون بفرمایین.", "faAccept": ["ریحون بفرمایید"] },
+        { "id": "u43l3s6", "rom": "Tarkhoon mikhaam.", "en": "I'd like tarragon.", "fa": "ترخون میخوام.", "faAccept": ["ترخون می‌خوام"] },
+        { "id": "u43l3s7", "rom": "Shevid khord mikonam.", "en": "I'm chopping the dill.", "fa": "شوید خرد میکنم.", "faAccept": ["شوید خرد می‌کنم"] }
+      ],
+      "contrasts": [{ "prompt": "Say \"I'm chopping the dill\".", "right": "Shevid khord mikonam", "wrong": "Shevid khord mikhoram", "why": "Mikonam is I do. Mikhoram is I eat." }]
+    },
+    {
+      "id": "u43l4",
+      "title": "At the butcher's",
+      "intro": "Beef or lamb, quality, weight and the scale.",
+      "teach": ["ghasaab", "gaav", "gusfand", "keyfiyat", "vazn", "taraazoo", "toze"],
+      "sentences": [
+        { "id": "u43l4s1", "rom": "Ghasaab door-e.", "en": "The butcher is far.", "fa": "قصاب دوره.", "faAccept": ["قصاب دور است"] },
+        { "id": "u43l4s2", "rom": "Goosht-e gaav mikhaam.", "en": "I'd like beef.", "fa": "گوشت گاو میخوام.", "faAccept": ["گوشت گاو می‌خوام"] },
+        { "id": "u43l4s3", "rom": "Goosht-e gusfand baraatoon mikharam.", "en": "I'm buying lamb for you.", "fa": "گوشت گوسفند براتون میخرم.", "faAccept": ["گوشت گوسفند برایتان می‌خرم"] },
+        { "id": "u43l4s4", "rom": "Keyfiyat khoob-e.", "en": "The quality is good.", "fa": "کیفیت خوبه.", "faAccept": ["کیفیت خوب است"] },
+        { "id": "u43l4s5", "rom": "Vazn-e in chande?", "en": "How much does this weigh?", "fa": "وزن این چنده؟", "faAccept": ["وزن این چند است؟"] },
+        { "id": "u43l4s6", "rom": "Taraazoo kojaast?", "en": "Where is the scale?", "fa": "ترازو کجاست؟" },
+        { "id": "u43l4s7", "rom": "Goosht toze-s.", "en": "The meat is very fresh.", "fa": "گوشت تازه کشته‌ست.", "faAccept": ["گوشت تازه‌کشته است"] }
+      ],
+      "contrasts": [{ "prompt": "Ask the weight.", "right": "Vazn-e in chande?", "wrong": "Vazn-e in kojaast?", "why": "Chand-e? asks how much. Kojaast? asks where." }]
+    },
+    {
+      "id": "u43l5",
+      "title": "A simple recipe",
+      "intro": "Ingredients, amounts and the polite commands a recipe uses.",
+      "teach": ["dastoor-e-paakht", "mavaad", "meghdaar", "ghaashogh-chaayikhori", "be-andaaze", "ezaafe-konin", "ham-bezanin"],
+      "sentences": [
+        { "id": "u43l5s1", "rom": "Dastoor-e paakht kheli saade-s.", "en": "The recipe is very simple.", "fa": "دستور پخت خیلی ساده‌ست.", "faAccept": ["دستور پخت خیلی ساده است"] },
+        { "id": "u43l5s2", "rom": "Mavaad chi daare?", "en": "What are the ingredients?", "fa": "مواد چی داره؟", "faAccept": ["مواد چه دارد؟"] },
+        { "id": "u43l5s3", "rom": "Meghdaar-e namak kam-e.", "en": "The amount of salt is small.", "fa": "مقدار نمک کمه.", "faAccept": ["مقدار نمک کم است"] },
+        { "id": "u43l5s4", "rom": "Ye ghaashogh-e chaayikhori roghan.", "en": "A teaspoon of oil.", "fa": "یه قاشق چایخوری روغن.", "faAccept": ["یک قاشق چای خوری روغن"] },
+        { "id": "u43l5s5", "rom": "Namak be andaaze.", "en": "Salt as needed.", "fa": "نمک به اندازه." },
+        { "id": "u43l5s6", "rom": "Piyaaz ezaafe konin.", "en": "Add the onion.", "fa": "پیاز اضافه کنین.", "faAccept": ["پیاز اضافه کنید"] },
+        { "id": "u43l5s7", "rom": "Ham bezanin.", "en": "Stir it.", "fa": "هم بزنین.", "faAccept": ["هم بزنید"] }
+      ],
+      "contrasts": [{ "prompt": "Tell someone to add the onion.", "right": "Piyaaz ezaafe konin", "wrong": "Piyaaz ezaafe mikonin", "why": "A command has no mi-. Mikonin is you add." }]
+    }
+  ],
+
+  "dialogues": [
+    {
+      "id": "rp-market",
+      "title": "At the market",
+      "scene": "You buy vegetables and herbs from a seller you don't know.",
+      "level": "u43l3",
+      "nodes": [
+        { "id": "start", "t": "narr", "text": "At the market, a seller waves you over.", "next": "h1" },
+        { "id": "h1", "t": "host", "rom": "Salaam! Befarmaayin. Esfenaaj taaze-s.", "en": "Hello! Come over. The spinach is fresh.", "fa": "سلام! بفرمایین. اسفناج تازه‌ست.", "next": "c1" },
+        {
+          "id": "c1",
+          "t": "choose",
+          "prompt": "Ask the price per kilo.",
+          "options": [
+            { "rom": "Kilo-ye chand-e?", "grade": "best", "say": "Right." },
+            { "rom": "Kilo-ye kojaast?", "grade": "bad", "say": "Kojaast is where." },
+            { "rom": "Kilo-ye chiye?", "grade": "bad", "say": "Chiye asks what it is. For price, chand-e." }
+          ],
+          "next": "h2"
+        },
+        { "id": "h2", "t": "host", "rom": "Kilo-ye hasht hezaar toomaan.", "en": "Eight thousand tomans a kilo.", "fa": "کیلوی هشت هزار تومان.", "next": "t1" },
+        {
+          "id": "t1",
+          "t": "type",
+          "prompt": "Ask if it can be a bit less.",
+          "target": "Ye kam kamtar mishe?",
+          "accept": ["Kamtar mishe?", "Ye kam takhfif mishe?"],
+          "en": "Could it be a bit less?",
+          "fa": "یه کم کمتر میشه؟",
+          "faAccept": ["کمتر میشه؟", "یه کم تخفیف میشه؟"],
+          "hint": "ye kam + kamtar + mishe",
+          "next": "h3"
+        },
+        { "id": "h3", "t": "host", "rom": "Baashe, shesh hezaar. Chand kilo?", "en": "All right, six thousand. How many kilos?", "fa": "باشه، شش هزار. چند کیلو؟", "next": "c2" },
+        {
+          "id": "c2",
+          "t": "choose",
+          "prompt": "Say two kilos, and a little mint.",
+          "options": [
+            { "rom": "Do kilo, lotfan. Ye kam naanaa ham.", "grade": "best", "say": "Right." },
+            { "rom": "Do kilo naanaa.", "grade": "bad", "say": "That says two kilos of mint. You wanted two of spinach and a little mint." },
+            { "rom": "Do dune esfenaaj.", "grade": "bad", "say": "Spinach is sold by the kilo, not by the piece." }
+          ],
+          "next": "end"
+        },
+        { "id": "end", "t": "end", "text": "You asked, bargained a little and ordered. A normal market trip." }
+      ]
+    },
+    {
+      "id": "rp-give-recipe",
+      "title": "Share the recipe",
+      "scene": "Your host's friend asks how she made the stew.",
+      "level": "u43l5",
+      "nodes": [
+        { "id": "start", "t": "narr", "text": "A guest asks your host how she made the stew. You help translate her answer.", "next": "h1" },
+        { "id": "h1", "t": "host", "rom": "Dastoor-e paakht saade-s. Avval piyaaz sorkh mikonam.", "en": "The recipe is simple. First I fry the onion.", "fa": "دستور پخت ساده‌ست. اول پیاز سرخ میکنم.", "next": "c1" },
+        {
+          "id": "c1",
+          "t": "choose",
+          "prompt": "What did she say?",
+          "options": [
+            { "rom": "Avval piyaaz sorkh mikonan.", "grade": "best", "say": "Right. First the onion is fried." },
+            { "rom": "Avval goosht sorkh mikonan.", "grade": "bad", "say": "She said piyaaz, onion." },
+            { "rom": "Aakhar piyaaz sorkh mikonan.", "grade": "bad", "say": "She said avval, first." }
+          ],
+          "next": "h2"
+        },
+        { "id": "h2", "t": "host", "rom": "Ba'd zardchoobe ezaafe konin, namak be andaaze.", "en": "Then add turmeric, salt as needed.", "fa": "بعد زردچوبه اضافه کنین، نمک به اندازه.", "next": "t1" },
+        {
+          "id": "t1",
+          "t": "type",
+          "prompt": "Ask if you should stir it.",
+          "target": "Ham bezanam?",
+          "accept": ["Bayad ham bezanam?", "Mishe ham bezanam?"],
+          "en": "Should I stir it?",
+          "fa": "هم بزنم؟",
+          "faAccept": ["باید هم بزنم؟", "میشه هم بزنم؟"],
+          "hint": "ham + bezanam",
+          "next": "h3"
+        },
+        { "id": "h3", "t": "host", "rom": "Baleh, ham bezanin. Ba'd ye ghaashogh-e chaayikhori advie.", "en": "Yes, stir. Then a teaspoon of spice mix.", "fa": "بله، هم بزنین. بعد یه قاشق چایخوری ادویه.", "next": "c2" },
+        {
+          "id": "c2",
+          "t": "choose",
+          "prompt": "Thank her for sharing it.",
+          "options": [
+            { "rom": "Mersi, dast-e shomaa dard nakone.", "grade": "best", "say": "Right." },
+            { "rom": "Mersi, eshkaal nadaare.", "grade": "bad", "say": "Eshkaal nadaare answers sorry." },
+            { "rom": "Mersi, nemikhaam.", "grade": "bad", "say": "That says I don't want any." }
+          ],
+          "next": "end"
+        },
+        { "id": "end", "t": "end", "text": "You followed a recipe in Farsi. That is a proper test of the polite command." }
+      ]
+    }
+  ]
+}

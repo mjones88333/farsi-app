@@ -1,0 +1,237 @@
+{
+  "id": "u44",
+  "title": "Hosting and table manners",
+  "blurb": "How a meal is offered and received: who goes first, serving, insisting, tea, and taking the leftovers home.",
+  "review": true,
+  "grammar": [
+    {
+      "id": "g-table-manners",
+      "title": "The rhythm of a meal",
+      "body": "The host serves, the guest protests, the host insists and the guest gives in. Learn the lines for both sides.\n\n- Host: *Tashrif biyaarin sar-e sofre.* Please come to the table. *Bokhorin! Esraar mikonam.* Eat, I insist.\n- Guest: *Avval shomaa.* You first. *Taarof nemikonam, vaaghan sir-am.* I'm not making a show, I'm really full.\n- After: *Afiyat baashe* (may it do you good) and *Dast-e shomaa dard nakone.*\n\n*Esraar nakonin* (don't insist) is how a guest ends it, kindly."
+    },
+    {
+      "id": "g-tea-and-leftovers",
+      "title": "Tea, sugar and the leftovers",
+      "body": "Tea comes in *estekaan* glasses, strong (*porrang*) or weak (*kamrang*), with a sugar lump (*ghand*) held between the teeth or stirred in. *Bi-ghand* is without sugar.\n\nAt the end of a meal a host often packs the leftovers: *Baa khodetoon bebarin.* Take it with you. Refusing twice and accepting is polite.\n\n*Jam mikonam* is I'll clear. The host will say *Laazem nist.* Insist once."
+    }
+  ],
+  "items": {
+    "mizbaani": { "rom": "mizbaani", "en": "hosting", "fa": "میزبانی" },
+    "khoshaamad": { "rom": "khoshaamad", "en": "welcome (formal)", "fa": "خوش آمد", "faAccept": ["خوشآمد", "خوش‌آمد"] },
+    "davat-mikonam": { "rom": "davat mikonam", "en": "I invite", "fa": "دعوت میکنم", "faAccept": ["دعوت می‌کنم"] },
+    "sar-e-sofre": { "rom": "sar-e sofre", "en": "at the cloth, at the meal", "fa": "سر سفره" },
+    "tashrif-biyaarin": { "rom": "tashrif biyaarin", "en": "please come in (honorific)", "fa": "تشریف بیارین", "faAccept": ["تشریف بیاورید"], "register": "polite" },
+    "ghabl-az-ghazaa": { "rom": "ghabl az ghazaa", "en": "before the meal", "fa": "قبل از غذا" },
+    "baad-az-ghazaa": { "rom": "baad az ghazaa", "en": "after the meal", "fa": "بعد از غذا" },
+
+    "afiyat": { "rom": "afiyat", "en": "may it do you good (after eating)", "fa": "عافیت", "note": "*Afiyat baashe* is said to someone who has just eaten." },
+    "avval-shomaa": { "rom": "avval shomaa", "en": "you first", "fa": "اول شما", "register": "polite" },
+    "bekesham": { "rom": "bekesham", "en": "(that) I serve, may I serve", "fa": "بکشم" },
+    "mikesham": { "rom": "mikesham", "en": "I serve (food), I draw", "fa": "میکشم", "faAccept": ["می‌کشم"] },
+    "dobaare-begirin": { "rom": "dobaare begirin", "en": "take some more", "fa": "دوباره بگیرین", "faAccept": ["دوباره بگیرید"], "register": "polite" },
+    "ghabl-az-shomaa": { "rom": "ghabl az shomaa", "en": "before you", "fa": "قبل از شما" },
+    "baraayat-bekesham": { "rom": "baraayat bekesham", "en": "may I serve you", "fa": "برات بکشم", "faAccept": ["برایتان بکشم"] },
+
+    "bi-nazir": { "rom": "bi-nazir", "en": "unmatched, peerless", "fa": "بی نظیر", "faAccept": ["بی‌نظیر", "بینظیر"] },
+    "delchasb": { "rom": "delchasb", "en": "pleasant, comforting", "fa": "دلچسب" },
+    "cheshidam": { "rom": "cheshidam", "en": "I tasted", "fa": "چشیدم" },
+    "esraar": { "rom": "esraar", "en": "insistence", "fa": "اصرار", "note": "*Esraar nakonin* is please don't insist." },
+    "taarof-nemikonam": { "rom": "taarof nemikonam", "en": "I'm not just being polite", "fa": "تعارف نمیکنم", "faAccept": ["تعارف نمی‌کنم"] },
+    "dige-nemitoonam": { "rom": "dige nemitoonam", "en": "I really can't (any more)", "fa": "دیگه نمیتونم", "faAccept": ["دیگه نمی‌تونم", "دیگر نمی‌توانم"] },
+    "sir-am": { "rom": "sir-am", "en": "I'm full", "fa": "سیرم", "faAccept": ["سیر هستم"] },
+
+    "ghand": { "rom": "ghand", "en": "sugar lump", "fa": "قند" },
+    "ghandoon": { "rom": "ghandoon", "en": "sugar bowl", "fa": "قندون", "faAccept": ["قندان"] },
+    "bi-ghand": { "rom": "bi-ghand", "en": "without sugar", "fa": "بی قند", "faAccept": ["بی‌قند", "بیقند"] },
+    "porrang": { "rom": "porrang", "en": "strong (of tea), dark", "fa": "پررنگ", "faAccept": ["پر رنگ"] },
+    "kamrang": { "rom": "kamrang", "en": "weak (of tea), pale", "fa": "کمرنگ", "faAccept": ["کم رنگ"] },
+    "taazedam": { "rom": "taazedam", "en": "freshly brewed", "fa": "تازه دم", "faAccept": ["تازه‌دم", "تازهدم"] },
+    "samovaar": { "rom": "samovaar", "en": "samovar (tea urn)", "fa": "سماور" },
+
+    "baaghimaande": { "rom": "baaghimaande", "en": "leftovers", "fa": "باقیمانده", "faAccept": ["باقی مانده", "باقی‌مانده"] },
+    "baa-khodetoon-bebarin": { "rom": "baa khodetoon bebarin", "en": "take it with you", "fa": "با خودتون ببرین", "faAccept": ["با خودتان ببرید"], "register": "polite" },
+    "jam-mikonam": { "rom": "jam mikonam", "en": "I'll clear, I'll gather up", "fa": "جمع میکنم", "faAccept": ["جمع می‌کنم"] },
+    "bi-zahmat": { "rom": "bi-zahmat", "en": "without trouble", "fa": "بی زحمت", "faAccept": ["بی‌زحمت", "بیزحمت"] },
+    "mande": { "rom": "mande", "en": "remaining, left", "fa": "مونده", "faAccept": ["مانده"] },
+    "bedin-man-bebaram": { "rom": "bedin man bebaram", "en": "let me carry it", "fa": "بدین من ببرم", "faAccept": ["بدهید من ببرم"] },
+    "saraasar": { "rom": "saraasar", "en": "throughout, all over", "fa": "سراسر" }
+  },
+
+  "lessons": [
+    {
+      "id": "u44l1",
+      "title": "Inviting and welcoming",
+      "intro": "The host's words at the door and the table.",
+      "teach": ["mizbaani", "khoshaamad", "davat-mikonam", "sar-e-sofre", "tashrif-biyaarin", "ghabl-az-ghazaa", "baad-az-ghazaa"],
+      "sentences": [
+        { "id": "u44l1s1", "rom": "Mizbaani-ye shomaa aali-e.", "en": "Your hosting is excellent.", "fa": "میزبانی شما عالیه.", "faAccept": ["میزبانی شما عالی است"] },
+        { "id": "u44l1s2", "rom": "Khoshaamad.", "en": "Welcome.", "fa": "خوش آمد." },
+        { "id": "u44l1s3", "rom": "Shomaa-ro davat mikonam.", "en": "I invite you.", "fa": "شما رو دعوت میکنم.", "faAccept": ["شما را دعوت می‌کنم"] },
+        { "id": "u44l1s4", "rom": "Sar-e sofre befarmaayin.", "en": "Please sit at the meal.", "fa": "سر سفره بفرمایین.", "faAccept": ["سر سفره بفرمایید"] },
+        { "id": "u44l1s5", "rom": "Tashrif biyaarin.", "en": "Please do come in.", "fa": "تشریف بیارین.", "faAccept": ["تشریف بیاورید"] },
+        { "id": "u44l1s6", "rom": "Ghabl az ghazaa chaayi mikhorin?", "en": "Do you want tea before the meal?", "fa": "قبل از غذا چایی میخورین؟", "faAccept": ["قبل از غذا چای می‌خورید؟"] },
+        { "id": "u44l1s7", "rom": "Baad az ghazaa shirini bokhorin.", "en": "Have sweets after the meal.", "fa": "بعد از غذا شیرینی بخورین.", "faAccept": ["بعد از غذا شیرینی بخورید"] }
+      ],
+      "contrasts": [{ "prompt": "Say \"before the meal\".", "right": "ghabl az ghazaa", "wrong": "baad az ghazaa", "why": "Ghabl is before. Baad is after." }]
+    },
+    {
+      "id": "u44l2",
+      "title": "You first, may I serve you",
+      "intro": "Who goes first, and how food gets onto your plate.",
+      "teach": ["afiyat", "avval-shomaa", "bekesham", "mikesham", "dobaare-begirin", "ghabl-az-shomaa", "baraayat-bekesham"],
+      "sentences": [
+        { "id": "u44l2s1", "rom": "Afiyat baashe.", "en": "May it do you good.", "fa": "عافیت باشه.", "faAccept": ["عافیت باشد"] },
+        { "id": "u44l2s2", "rom": "Avval shomaa.", "en": "You first.", "fa": "اول شما." },
+        { "id": "u44l2s3", "rom": "Bekesham?", "en": "May I serve?", "fa": "بکشم؟" },
+        { "id": "u44l2s4", "rom": "Man mikesham.", "en": "I'll serve.", "fa": "من میکشم.", "faAccept": ["من می‌کشم"] },
+        { "id": "u44l2s5", "rom": "Dobaare begirin.", "en": "Take some more.", "fa": "دوباره بگیرین.", "faAccept": ["دوباره بگیرید"] },
+        { "id": "u44l2s6", "rom": "Ghabl az shomaa nemikhoram.", "en": "I won't eat before you.", "fa": "قبل از شما نمیخورم.", "faAccept": ["قبل از شما نمی‌خورم"] },
+        { "id": "u44l2s7", "rom": "Baraayat bekesham?", "en": "Shall I serve you?", "fa": "برات بکشم؟", "faAccept": ["برایت بکشم؟"] }
+      ],
+      "contrasts": [{ "prompt": "Offer to serve someone.", "right": "Bekesham?", "wrong": "Mikesham?", "why": "After an offer use be-: may I serve." }]
+    },
+    {
+      "id": "u44l3",
+      "title": "Praise, insistence and polite refusals",
+      "intro": "Praise the food, refuse a refill without offending, and ask them not to insist.",
+      "teach": ["bi-nazir", "delchasb", "cheshidam", "esraar", "taarof-nemikonam", "dige-nemitoonam", "sir-am"],
+      "sentences": [
+        { "id": "u44l3s1", "rom": "Bi-nazir bood.", "en": "It was peerless.", "fa": "بی نظیر بود.", "faAccept": ["بی‌نظیر بود"] },
+        { "id": "u44l3s2", "rom": "Delchasb-e.", "en": "It's comforting.", "fa": "دلچسبه.", "faAccept": ["دلچسب است"] },
+        { "id": "u44l3s3", "rom": "Cheshidam, kheli khoshmaze-s.", "en": "I tasted it. It's delicious.", "fa": "چشیدم، خیلی خوشمزه‌ست.", "faAccept": ["چشیدم، خیلی خوشمزه است"] },
+        { "id": "u44l3s4", "rom": "Esraar nakonin.", "en": "Please don't insist.", "fa": "اصرار نکنین.", "faAccept": ["اصرار نکنید"] },
+        { "id": "u44l3s5", "rom": "Taarof nemikonam.", "en": "I'm not just being polite.", "fa": "تعارف نمیکنم.", "faAccept": ["تعارف نمی‌کنم"] },
+        { "id": "u44l3s6", "rom": "Dige nemitoonam.", "en": "I really can't.", "fa": "دیگه نمیتونم.", "faAccept": ["دیگه نمی‌تونم"] },
+        { "id": "u44l3s7", "rom": "Sir-am, mersi.", "en": "I'm full, thanks.", "fa": "سیرم، مرسی." }
+      ],
+      "contrasts": [{ "prompt": "Ask a host not to insist.", "right": "Esraar nakonin", "wrong": "Esraar konin", "why": "Na- makes it negative. Esraar konin says insist." }]
+    },
+    {
+      "id": "u44l4",
+      "title": "Tea, properly",
+      "intro": "Strong or weak, with a sugar lump or none, from a samovar.",
+      "teach": ["ghand", "ghandoon", "bi-ghand", "porrang", "kamrang", "taazedam", "samovaar"],
+      "sentences": [
+        { "id": "u44l4s1", "rom": "Ghand mikhaay?", "en": "Do you want sugar? (informal)", "fa": "قند میخوای؟", "faAccept": ["قند می‌خوای؟"] },
+        { "id": "u44l4s2", "rom": "Ghandoon kojaast?", "en": "Where is the sugar bowl?", "fa": "قندون کجاست؟" },
+        { "id": "u44l4s3", "rom": "Chaayi bi-ghand mikhaam.", "en": "I'd like tea without sugar.", "fa": "چایی بی قند میخوام.", "faAccept": ["چایی بی‌قند می‌خوام"] },
+        { "id": "u44l4s4", "rom": "Porrang doost daaram.", "en": "I like it strong.", "fa": "پررنگ دوست دارم." },
+        { "id": "u44l4s5", "rom": "Kamrang-e.", "en": "It's weak.", "fa": "کمرنگه.", "faAccept": ["کمرنگ است"] },
+        { "id": "u44l4s6", "rom": "Chaayi taazedam-e.", "en": "The tea is freshly brewed.", "fa": "چایی تازه دمه.", "faAccept": ["چایی تازه‌دم است"] },
+        { "id": "u44l4s7", "rom": "Samovaar roshan-e.", "en": "The samovar is on.", "fa": "سماور روشنه.", "faAccept": ["سماور روشن است"] }
+      ],
+      "contrasts": [{ "prompt": "Say you want tea without sugar.", "right": "bi-ghand", "wrong": "porrang", "why": "Bi-ghand is without sugar. Porrang is strong." }]
+    },
+    {
+      "id": "u44l5",
+      "title": "Clearing up and taking leftovers",
+      "intro": "Offer to clear, protest at being refused, and accept the leftovers they press on you.",
+      "teach": ["baaghimaande", "baa-khodetoon-bebarin", "jam-mikonam", "bi-zahmat", "mande", "bedin-man-bebaram", "saraasar"],
+      "sentences": [
+        { "id": "u44l5s1", "rom": "Baaghimaande kheli-e.", "en": "There are a lot of leftovers.", "fa": "باقیمانده خیلیه.", "faAccept": ["باقی مانده خیلی است"] },
+        { "id": "u44l5s2", "rom": "Baa khodetoon bebarin.", "en": "Take it with you.", "fa": "با خودتون ببرین.", "faAccept": ["با خودتان ببرید"] },
+        { "id": "u44l5s3", "rom": "Jam mikonam.", "en": "I'll clear up.", "fa": "جمع میکنم.", "faAccept": ["جمع می‌کنم"] },
+        { "id": "u44l5s4", "rom": "Bi-zahmat, ye lahze.", "en": "If it's no trouble, one moment.", "fa": "بی زحمت، یه لحظه.", "faAccept": ["بی‌زحمت، یک لحظه"] },
+        { "id": "u44l5s5", "rom": "Mande, mande.", "en": "It's left, it's left.", "fa": "مونده، مونده." },
+        { "id": "u44l5s6", "rom": "Bedin man bebaram.", "en": "Let me carry it.", "fa": "بدین من ببرم.", "faAccept": ["بدهید من ببرم"] },
+        { "id": "u44l5s7", "rom": "Saraasar-e shab.", "en": "All through the night.", "fa": "سراسر شب." }
+      ],
+      "contrasts": [{ "prompt": "Offer to carry something.", "right": "Bedin man bebaram", "wrong": "Bedin man mibaram", "why": "After bedin use be-: bebaram." }]
+    }
+  ],
+
+  "dialogues": [
+    {
+      "id": "rp-leftovers",
+      "title": "Taking food home",
+      "scene": "At the end of the evening your host packs the leftovers for you.",
+      "level": "u44l5",
+      "nodes": [
+        { "id": "start", "t": "narr", "text": "At the end of the evening, your host is putting food into a container for you.", "next": "h1" },
+        { "id": "h1", "t": "host", "rom": "Baa khodetoon bebarin. Baaghimaande kheli-e.", "en": "Take it with you. There are a lot of leftovers.", "fa": "با خودتون ببرین. باقیمانده خیلیه.", "next": "c1" },
+        {
+          "id": "c1",
+          "t": "choose",
+          "prompt": "Refuse once, kindly.",
+          "options": [
+            { "rom": "Zahmat nakeshin. Sharmande-am.", "grade": "best", "say": "Right. Don't go to trouble. I'm embarrassed." },
+            { "rom": "Aare, mersi.", "grade": "bad", "say": "Too quick. Refuse once first." },
+            { "rom": "Esraar konin.", "grade": "bad", "say": "That says insist. You want her to stop." }
+          ],
+          "next": "h2"
+        },
+        { "id": "h2", "t": "host", "rom": "Esraar mikonam! Ghabul konin.", "en": "I insist! Please accept.", "fa": "اصرار میکنم! قبول کنین.", "next": "t1" },
+        {
+          "id": "t1",
+          "t": "type",
+          "prompt": "Give in and thank her.",
+          "target": "Baashe, kheli mamnoon.",
+          "accept": ["Baashe, mamnoon", "Baashe, dast-e shomaa dard nakone"],
+          "en": "All right, thank you so much.",
+          "fa": "باشه، خیلی ممنون.",
+          "faAccept": ["باشه، ممنون", "باشه، دستتون درد نکنه"],
+          "next": "h3"
+        },
+        { "id": "h3", "t": "host", "rom": "Afiyat baashe! Salaam beresoonin.", "en": "May it do you good! Give my regards.", "fa": "عافیت باشه! سلام برسونین.", "next": "c2" },
+        {
+          "id": "c2",
+          "t": "choose",
+          "prompt": "Answer.",
+          "options": [
+            { "rom": "Cheshm. Salaamat baashin.", "grade": "best", "say": "Right." },
+            { "rom": "Afiyat baashe.", "grade": "bad", "say": "That's said to the person who eats." },
+            { "rom": "Eshkaal nadaare.", "grade": "bad", "say": "That answers sorry." }
+          ],
+          "next": "end"
+        },
+        { "id": "end", "t": "end", "text": "You refused, gave in and left with a warm box. That's how it ends." }
+      ]
+    },
+    {
+      "id": "rp-first-helping",
+      "title": "You first",
+      "scene": "Dinner starts and everyone insists someone else begin.",
+      "level": "u44l3",
+      "nodes": [
+        { "id": "start", "t": "narr", "text": "The food is on the cloth. Nobody wants to be the first to start.", "next": "h1" },
+        { "id": "h1", "t": "host", "rom": "Befarmaayin! Avval shomaa.", "en": "Please! You first.", "fa": "بفرمایین! اول شما.", "next": "c1" },
+        {
+          "id": "c1",
+          "t": "choose",
+          "prompt": "Return the courtesy.",
+          "options": [
+            { "rom": "Na, avval shomaa.", "grade": "best", "say": "Right. No, you first." },
+            { "rom": "Avval man.", "grade": "bad", "say": "That says me first, which defeats the courtesy." },
+            { "rom": "Khodaahaafez.", "grade": "bad", "say": "That's goodbye." }
+          ],
+          "next": "h2"
+        },
+        { "id": "h2", "t": "host", "rom": "Baashe. Baraayat bekesham?", "en": "All right. May I serve you?", "fa": "باشه. برات بکشم؟", "next": "t1" },
+        {
+          "id": "t1",
+          "t": "type",
+          "prompt": "Say yes, a little, please.",
+          "target": "Baleh, kam, lotfan.",
+          "accept": ["Kam, lotfan", "Baleh, ye kam"],
+          "en": "Yes, a little, please.",
+          "fa": "بله، کم، لطفا.",
+          "faAccept": ["کم، لطفا", "بله، یه کم"],
+          "next": "h3"
+        },
+        { "id": "h3", "t": "host", "rom": "Khoshmaze-s? Dobaare begirin.", "en": "Is it good? Take some more.", "fa": "خوشمزه‌ست؟ دوباره بگیرین.", "next": "c2" },
+        {
+          "id": "c2",
+          "t": "choose",
+          "prompt": "Say it's wonderful but you can't eat more.",
+          "options": [
+            { "rom": "Bi-nazir-e, vali dige nemitoonam.", "grade": "best", "say": "Right. Wonderful, but I really can't." },
+            { "rom": "Bi-nazir-e, dobaare mikhaam.", "grade": "ok", "say": "True if you want more, but the scene asks you to stop." },
+            { "rom": "Bi-mazze-s.", "grade": "bad", "say": "That says it's flat." }
+          ],
+          "next": "end"
+        },
+        { "id": "end", "t": "end", "text": "You deferred, took a little and declined more kindly." }
+      ]
+    }
+  ]
+}
