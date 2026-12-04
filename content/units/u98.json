@@ -1,0 +1,605 @@
+{
+  "id": "u98",
+  "title": "Family history",
+  "blurb": "Grandparents, ancestors and the stories a family hands down, and how to listen to a long one.",
+  "review": true,
+  "grammar": [
+    {
+      "id": "g-hist-past-cont",
+      "title": "Telling the past",
+      "body": "For a habit in the past use *mi-* with the past: *Har rooz miraftam* (I used to go every day). For one event use the simple past: *Raftam*. A long story mixes both, so listen for *mi-* to hear what was usual."
+    },
+    {
+      "id": "g-hist-then",
+      "title": "Moving the story",
+      "body": "Words that move the story: *Ba'd* (then), *Baad-az-un* (after that), *Taa-in-ke* (until), *Vali* (but). Elders also say *Be har haal* to return from a side-story."
+    }
+  ],
+  "items": {
+    "ajdaad": {
+      "rom": "ajdaad",
+      "en": "ancestors",
+      "fa": "اجداد"
+    },
+    "ajdaadi": {
+      "rom": "ajdaadi",
+      "en": "ancestral",
+      "fa": "اجدادی"
+    },
+    "ghabile": {
+      "rom": "ghabile",
+      "en": "tribe, clan",
+      "fa": "قبیله"
+    },
+    "shajare": {
+      "rom": "shajare",
+      "en": "family tree",
+      "fa": "شجره"
+    },
+    "shajarename": {
+      "rom": "shajarename",
+      "en": "genealogy",
+      "fa": "شجره‌نامه"
+    },
+    "aghvaam": {
+      "rom": "aghvaam",
+      "en": "relatives, kin",
+      "fa": "اقوام"
+    },
+    "khishaavand": {
+      "rom": "khishaavand",
+      "en": "relative",
+      "fa": "خویشاوند"
+    },
+    "pedarbozorg": {
+      "rom": "pedarbozorg",
+      "en": "grandfather",
+      "fa": "پدربزرگ"
+    },
+    "madarbozorg": {
+      "rom": "madarbozorg",
+      "en": "grandmother",
+      "fa": "مادربزرگ"
+    },
+    "pedaraan": {
+      "rom": "pedaraan",
+      "en": "fathers, forefathers",
+      "fa": "پدران"
+    },
+    "maadaraan": {
+      "rom": "maadaraan",
+      "en": "mothers",
+      "fa": "مادران"
+    },
+    "farzandaan": {
+      "rom": "farzandaan",
+      "en": "children",
+      "fa": "فرزندان"
+    },
+    "nabire": {
+      "rom": "nabire",
+      "en": "great-grandchild",
+      "fa": "نبیره"
+    },
+    "naneh": {
+      "rom": "naneh",
+      "en": "grandma, mum (affectionate)",
+      "fa": "ننه"
+    },
+    "koodaki": {
+      "rom": "koodaki",
+      "en": "childhood",
+      "fa": "کودکی"
+    },
+    "naojavaani": {
+      "rom": "naojavaani",
+      "en": "adolescence",
+      "fa": "نوجوانی"
+    },
+    "salkhordegi": {
+      "rom": "salkhordegi",
+      "en": "old age",
+      "fa": "سالخوردگی"
+    },
+    "salmandaan": {
+      "rom": "salmandaan",
+      "en": "the elderly",
+      "fa": "سالمندان"
+    },
+    "zaadgaah": {
+      "rom": "zaadgaah",
+      "en": "birthplace",
+      "fa": "زادگاه"
+    },
+    "zaadrooz": {
+      "rom": "zaadrooz",
+      "en": "birthday",
+      "fa": "زادروز"
+    },
+    "bozorgi": {
+      "rom": "bozorgi",
+      "en": "greatness, seniority",
+      "fa": "بزرگی"
+    },
+    "tarikhche": {
+      "rom": "tarikhche",
+      "en": "history, record",
+      "fa": "تاریخچه"
+    },
+    "yaadegaar": {
+      "rom": "yaadegaar",
+      "en": "keepsake, memento",
+      "fa": "یادگار"
+    },
+    "yaadmaan": {
+      "rom": "yaadmaan",
+      "en": "memorial",
+      "fa": "یادمان"
+    },
+    "khaaterenevis": {
+      "rom": "khaaterenevis",
+      "en": "memoir writer",
+      "fa": "خاطره‌نویس"
+    },
+    "aayin": {
+      "rom": "aayin",
+      "en": "ritual, custom",
+      "fa": "آیین"
+    },
+    "mojezeh": {
+      "rom": "mojezeh",
+      "en": "miracle",
+      "fa": "معجزه"
+    },
+    "delbastegi": {
+      "rom": "delbastegi",
+      "en": "attachment",
+      "fa": "دلبستگی"
+    },
+    "bazgasht": {
+      "rom": "bazgasht",
+      "en": "return",
+      "fa": "بازگشت"
+    },
+    "afsordegi": {
+      "rom": "afsordegi",
+      "en": "sadness, depression",
+      "fa": "افسردگی"
+    },
+    "ehsaasaat": {
+      "rom": "ehsaasaat",
+      "en": "feelings",
+      "fa": "احساسات"
+    },
+    "dar-badari": {
+      "rom": "dar-badari",
+      "en": "wandering, exile",
+      "fa": "دربدری"
+    },
+    "moraajaat": {
+      "rom": "moraajaat",
+      "en": "return",
+      "fa": "مراجعت"
+    }
+  },
+  "lessons": [
+    {
+      "id": "u98l1",
+      "title": "Roots",
+      "intro": "Ancestors and family trees.",
+      "teach": [
+        "ajdaad",
+        "ajdaadi",
+        "ghabile",
+        "shajare",
+        "shajarename",
+        "aghvaam",
+        "khishaavand"
+      ],
+      "sentences": [
+        {
+          "id": "u98l1s1",
+          "rom": "Ajdaad-e maa khorasani budan.",
+          "en": "Our ancestors were Khorasani.",
+          "fa": "اجداد ما خراسانی بودن."
+        },
+        {
+          "id": "u98l1s2",
+          "rom": "Khaane-ye ajdaadi.",
+          "en": "The ancestral house.",
+          "fa": "خونه اجدادی."
+        },
+        {
+          "id": "u98l1s3",
+          "rom": "Shajarename daaran.",
+          "en": "They have a family tree.",
+          "fa": "شجره‌نامه دارن."
+        },
+        {
+          "id": "u98l1s4",
+          "rom": "Khishaavand-e man-e.",
+          "en": "He is my relative.",
+          "fa": "خویشاوند منه."
+        },
+        {
+          "id": "u98l1s5",
+          "rom": "Aghvaam jam' shodan.",
+          "en": "The relatives gathered.",
+          "fa": "اقوام جمع شدن."
+        }
+      ],
+      "contrasts": [
+        {
+          "prompt": "Say \"the ancestral house\".",
+          "right": "Khaane-ye ajdaadi",
+          "wrong": "Khaane-ye jadid",
+          "why": "Jadid means new."
+        }
+      ]
+    },
+    {
+      "id": "u98l2",
+      "title": "Generations",
+      "intro": "From grandparents to descendants.",
+      "teach": [
+        "pedarbozorg",
+        "madarbozorg",
+        "pedaraan",
+        "maadaraan",
+        "farzandaan",
+        "nabire",
+        "naneh"
+      ],
+      "sentences": [
+        {
+          "id": "u98l2s1",
+          "rom": "Pedarbozorg-am mehrabun-e.",
+          "en": "My grandfather is kind.",
+          "fa": "پدربزرگم مهربونه."
+        },
+        {
+          "id": "u98l2s2",
+          "rom": "Madarbozorg-am pir-e.",
+          "en": "My grandmother is old.",
+          "fa": "مادربزرگم پیره."
+        },
+        {
+          "id": "u98l2s3",
+          "rom": "Farzandaan-e shomaa chand-an?",
+          "en": "How many children do you have?",
+          "fa": "فرزندان شما چندن؟"
+        },
+        {
+          "id": "u98l2s4",
+          "rom": "Naneh-am jaan-e man-e.",
+          "en": "My grandma is my dear.",
+          "fa": "ننه‌ام جان منه."
+        },
+        {
+          "id": "u98l2s5",
+          "rom": "Pedaraan-e maa.",
+          "en": "Our forefathers.",
+          "fa": "پدران ما."
+        }
+      ],
+      "contrasts": [
+        {
+          "prompt": "Say \"my grandfather is kind\".",
+          "right": "Pedarbozorg-am mehrabun-e",
+          "wrong": "Pedarbozorg-am bad-e",
+          "why": "Bad-e means bad."
+        }
+      ]
+    },
+    {
+      "id": "u98l3",
+      "title": "Stages of life",
+      "intro": "Childhood to old age.",
+      "teach": [
+        "koodaki",
+        "naojavaani",
+        "salkhordegi",
+        "salmandaan",
+        "zaadgaah",
+        "zaadrooz",
+        "bozorgi"
+      ],
+      "sentences": [
+        {
+          "id": "u98l3s1",
+          "rom": "Koodaki-ye khoobi daashtam.",
+          "en": "I had a good childhood.",
+          "fa": "کودکی خوبی داشتم."
+        },
+        {
+          "id": "u98l3s2",
+          "rom": "Naojavaani sakht-e.",
+          "en": "Adolescence is hard.",
+          "fa": "نوجوانی سخته."
+        },
+        {
+          "id": "u98l3s3",
+          "rom": "Salmandaan ro ehteraam kon.",
+          "en": "Respect the elderly.",
+          "fa": "سالمندان رو احترام کن."
+        },
+        {
+          "id": "u98l3s4",
+          "rom": "Zaadgaah-e man mashhad-e.",
+          "en": "My birthplace is Mashhad.",
+          "fa": "زادگاه من مشهده."
+        },
+        {
+          "id": "u98l3s5",
+          "rom": "Zaadrooz-et mobaarak.",
+          "en": "Happy birthday.",
+          "fa": "زادروزت مبارک."
+        }
+      ],
+      "contrasts": [
+        {
+          "prompt": "Say \"happy birthday\".",
+          "right": "Zaadrooz-et mobaarak",
+          "wrong": "Zaadrooz-et nist",
+          "why": "Nist means is not."
+        }
+      ]
+    },
+    {
+      "id": "u98l4",
+      "title": "Keepsakes and stories",
+      "intro": "What families keep.",
+      "teach": [
+        "tarikhche",
+        "yaadegaar",
+        "yaadmaan",
+        "khaaterenevis",
+        "aayin",
+        "mojezeh"
+      ],
+      "sentences": [
+        {
+          "id": "u98l4s1",
+          "rom": "In yaadegaar-e pedarbozorg-e.",
+          "en": "This is my grandfather's keepsake.",
+          "fa": "این یادگار پدربزرگه."
+        },
+        {
+          "id": "u98l4s2",
+          "rom": "Tarikhche-ye khaanevaade.",
+          "en": "The family history.",
+          "fa": "تاریخچه خانواده."
+        },
+        {
+          "id": "u98l4s3",
+          "rom": "Aayin-e ghadimi.",
+          "en": "An old custom.",
+          "fa": "آیین قدیمی."
+        },
+        {
+          "id": "u98l4s4",
+          "rom": "Mojezeh bood.",
+          "en": "It was a miracle.",
+          "fa": "معجزه بود."
+        },
+        {
+          "id": "u98l4s5",
+          "rom": "Khaaterenevis khaaterehaash ro neveshte.",
+          "en": "The memoir writer wrote his memories.",
+          "fa": "خاطره‌نویس خاطراتش رو نوشته."
+        }
+      ],
+      "contrasts": [
+        {
+          "prompt": "Say \"it was a miracle\".",
+          "right": "Mojezeh bood",
+          "wrong": "Mojezeh nabood",
+          "why": "Nabood means it was not."
+        }
+      ]
+    },
+    {
+      "id": "u98l5",
+      "title": "Feelings about the past",
+      "intro": "Attachment and return.",
+      "teach": [
+        "delbastegi",
+        "bazgasht",
+        "afsordegi",
+        "ehsaasaat",
+        "dar-badari",
+        "moraajaat"
+      ],
+      "sentences": [
+        {
+          "id": "u98l5s1",
+          "rom": "Delbastegi daaram.",
+          "en": "I feel attached.",
+          "fa": "دلبستگی دارم."
+        },
+        {
+          "id": "u98l5s2",
+          "rom": "Bazgasht-e shomaa mobaarak.",
+          "en": "Welcome back.",
+          "fa": "بازگشت شما مبارک."
+        },
+        {
+          "id": "u98l5s3",
+          "rom": "Afsordegi nadaare.",
+          "en": "He is not sad.",
+          "fa": "افسردگی نداره."
+        },
+        {
+          "id": "u98l5s4",
+          "rom": "Ehsaasaat-e khoobi daaram.",
+          "en": "I have good feelings.",
+          "fa": "احساسات خوبی دارم."
+        },
+        {
+          "id": "u98l5s5",
+          "rom": "Moraajaat kard.",
+          "en": "He came back.",
+          "fa": "مراجعت کرد."
+        }
+      ],
+      "contrasts": [
+        {
+          "prompt": "Say \"welcome back\".",
+          "right": "Bazgasht-e shomaa mobaarak",
+          "wrong": "Raftan-e shomaa mobaarak",
+          "why": "Raftan means leaving."
+        }
+      ]
+    }
+  ],
+  "dialogues": [
+    {
+      "id": "rp-hist-listen",
+      "title": "A grandfather's story",
+      "scene": "An elderly relative tells a long story about his childhood.",
+      "level": "u98l3",
+      "nodes": [
+        {
+          "id": "start",
+          "t": "narr",
+          "text": "Everyone settles in to listen.",
+          "next": "h1"
+        },
+        {
+          "id": "h1",
+          "t": "host",
+          "rom": "Koodaki-ye man dar mashhad bood. Pedarbozorg-am miraft bazaar.",
+          "en": "My childhood was in Mashhad. My grandfather used to go to the bazaar.",
+          "fa": "کودکی من در مشهد بود. پدربزرگم میرفت بازار.",
+          "next": "c1"
+        },
+        {
+          "id": "c1",
+          "t": "choose",
+          "prompt": "Show you are listening.",
+          "options": [
+            {
+              "rom": "Ajib-e! Ba'd chi shod?",
+              "grade": "best",
+              "say": "Right. Short and curious."
+            },
+            {
+              "rom": "Zood tamoom kon, khaste shodam.",
+              "grade": "bad",
+              "say": "Rude to an elder."
+            },
+            {
+              "rom": "Hmm.",
+              "grade": "ok",
+              "say": "Fine but passive."
+            }
+          ],
+          "next": "h2"
+        },
+        {
+          "id": "h2",
+          "t": "host",
+          "rom": "Ba'd, yek rooz, mojezeh shod.",
+          "en": "Then, one day, a miracle happened.",
+          "fa": "بعد، یک روز، معجزه شد.",
+          "next": "t1"
+        },
+        {
+          "id": "t1",
+          "t": "type",
+          "prompt": "Say \"it was a miracle\".",
+          "target": "Mojezeh bood.",
+          "accept": [
+            "Mojezeh bood, na?",
+            "Aare mojezeh bood"
+          ],
+          "en": "It was a miracle.",
+          "fa": "معجزه بود.",
+          "faAccept": [
+            "معجزه بود"
+          ],
+          "next": "end"
+        },
+        {
+          "id": "end",
+          "t": "end",
+          "text": "He nods and continues."
+        }
+      ]
+    },
+    {
+      "id": "rp-hist-keepsake",
+      "title": "The keepsake",
+      "scene": "A cousin shows you an old family object.",
+      "level": "u98l4",
+      "nodes": [
+        {
+          "id": "start",
+          "t": "narr",
+          "text": "She lifts a small box from a shelf.",
+          "next": "h1"
+        },
+        {
+          "id": "h1",
+          "t": "host",
+          "rom": "In yaadegaar-e madarbozorg-e.",
+          "en": "This is my grandmother's keepsake.",
+          "fa": "این یادگار مادربزرگه.",
+          "next": "c1"
+        },
+        {
+          "id": "c1",
+          "t": "choose",
+          "prompt": "Respond.",
+          "options": [
+            {
+              "rom": "Che yaadegaar-e ghashangi. Tarikhche-ash chi-e?",
+              "grade": "best",
+              "say": "Right. Admiring and curious."
+            },
+            {
+              "rom": "Kohne-e, door bendaaz!",
+              "grade": "bad",
+              "say": "Rude about a keepsake."
+            },
+            {
+              "rom": "Mersi.",
+              "grade": "ok",
+              "say": "Too brief."
+            }
+          ],
+          "next": "h2"
+        },
+        {
+          "id": "h2",
+          "t": "host",
+          "rom": "Ajdaad-e maa daashtan.",
+          "en": "Our ancestors had it.",
+          "fa": "اجداد ما داشتن.",
+          "next": "t1"
+        },
+        {
+          "id": "t1",
+          "t": "type",
+          "prompt": "Say \"welcome back\".",
+          "target": "Bazgasht-e shomaa mobaarak.",
+          "accept": [
+            "Bazgasht mobaarak",
+            "Bazgasht-e shomaa mobaarak, aziz"
+          ],
+          "en": "Welcome back.",
+          "fa": "بازگشت شما مبارک.",
+          "faAccept": [
+            "بازگشت شما مبارک"
+          ],
+          "next": "end"
+        },
+        {
+          "id": "end",
+          "t": "end",
+          "text": "She places the box in your hands."
+        }
+      ]
+    }
+  ]
+}

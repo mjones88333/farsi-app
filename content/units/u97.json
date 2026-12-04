@@ -1,0 +1,599 @@
+{
+  "id": "u97",
+  "title": "Following fast speech",
+  "blurb": "When people talk quickly: how to ask for it slower, shorter or again, and how to follow the shape of what is said.",
+  "review": true,
+  "grammar": [
+    {
+      "id": "g-fast-ask",
+      "title": "Asking for it slower",
+      "body": "*Ye kam aahesteh-tar, lotfan* (a bit slower, please). *Dobaare begoo* (say it again). *Nafahmidam* (I did not understand). Add a smile and say *Kheyli tond-e* (it is very fast)."
+    },
+    {
+      "id": "g-fast-shape",
+      "title": "The shape of what you hear",
+      "body": "Speakers open with *moghadame* (an introduction), go through the *mataalebe asli* (main points) and finish with a *jam'bandi* (summary). Listen for the summary if you lost the middle."
+    }
+  ],
+  "items": {
+    "kandi": {
+      "rom": "kandi",
+      "en": "slowness",
+      "fa": "کندی"
+    },
+    "ravaan": {
+      "rom": "ravaan",
+      "en": "fluent, flowing",
+      "fa": "روان"
+    },
+    "ravaani": {
+      "rom": "ravaani",
+      "en": "fluency",
+      "fa": "روانی"
+    },
+    "lakanat": {
+      "rom": "lakanat",
+      "en": "stammer",
+      "fa": "لکنت"
+    },
+    "hamzamaan": {
+      "rom": "hamzamaan",
+      "en": "at the same time",
+      "fa": "همزمان"
+    },
+    "moojaz": {
+      "rom": "moojaz",
+      "en": "brief, concise",
+      "fa": "موجز"
+    },
+    "mokhtasar": {
+      "rom": "mokhtasar",
+      "en": "short, brief",
+      "fa": "مختصر"
+    },
+    "vaazeh": {
+      "rom": "vaazeh",
+      "en": "clear",
+      "fa": "واضح"
+    },
+    "mofassal": {
+      "rom": "mofassal",
+      "en": "detailed",
+      "fa": "مفصل"
+    },
+    "ghaabelefahm": {
+      "rom": "ghaabelefahm",
+      "en": "understandable",
+      "fa": "قابل‌فهم"
+    },
+    "mokarrar": {
+      "rom": "mokarrar",
+      "en": "repeated",
+      "fa": "مکرر"
+    },
+    "taakid": {
+      "rom": "taakid",
+      "en": "emphasis",
+      "fa": "تاکید"
+    },
+    "ghate": {
+      "rom": "ghate'",
+      "en": "decisive, firm",
+      "fa": "قاطع"
+    },
+    "saaket": {
+      "rom": "saaket",
+      "en": "quiet",
+      "fa": "ساکت"
+    },
+    "zamzame": {
+      "rom": "zamzame",
+      "en": "murmur",
+      "fa": "زمزمه"
+    },
+    "hamsedaa": {
+      "rom": "hamsedaa",
+      "en": "in unison",
+      "fa": "همصدا"
+    },
+    "sedaayi": {
+      "rom": "sedaayi",
+      "en": "audible, vocal",
+      "fa": "صدایی"
+    },
+    "hamsaan": {
+      "rom": "hamsaan",
+      "en": "alike, equal",
+      "fa": "همسان"
+    },
+    "talaffozi": {
+      "rom": "talaffozi",
+      "en": "pronounced",
+      "fa": "تلفظی"
+    },
+    "shenavaayi": {
+      "rom": "shenavaayi",
+      "en": "hearing",
+      "fa": "شنوایی"
+    },
+    "shenavande": {
+      "rom": "shenavande",
+      "en": "listener",
+      "fa": "شنونده"
+    },
+    "hoosh": {
+      "rom": "hoosh",
+      "en": "intelligence",
+      "fa": "هوش"
+    },
+    "fahm": {
+      "rom": "fahm",
+      "en": "understanding",
+      "fa": "فهم"
+    },
+    "sooetafahom": {
+      "rom": "sooetafahom",
+      "en": "misunderstanding",
+      "fa": "سوءتفاهم"
+    },
+    "yaadgiri": {
+      "rom": "yaadgiri",
+      "en": "learning",
+      "fa": "یادگیری"
+    },
+    "moghadame": {
+      "rom": "moghadame",
+      "en": "introduction",
+      "fa": "مقدمه"
+    },
+    "jambandi": {
+      "rom": "jam'bandi",
+      "en": "summary",
+      "fa": "جمع‌بندی"
+    },
+    "ejmaal": {
+      "rom": "ejmaal",
+      "en": "brevity, summing up",
+      "fa": "اجمال"
+    },
+    "tafsili": {
+      "rom": "tafsili",
+      "en": "in detail",
+      "fa": "تفصیلی"
+    },
+    "ejmaali": {
+      "rom": "ejmaali",
+      "en": "in brief",
+      "fa": "اجمالی"
+    },
+    "tekraari": {
+      "rom": "tekraari",
+      "en": "repetitive",
+      "fa": "تکراری"
+    },
+    "ijaaz": {
+      "rom": "ijaaz",
+      "en": "conciseness",
+      "fa": "ایجاز"
+    }
+  },
+  "lessons": [
+    {
+      "id": "u97l1",
+      "title": "The pace",
+      "intro": "Fast, slow and smooth.",
+      "teach": [
+        "kandi",
+        "ravaan",
+        "ravaani",
+        "lakanat",
+        "hamzamaan",
+        "moojaz",
+        "mokhtasar"
+      ],
+      "sentences": [
+        {
+          "id": "u97l1s1",
+          "rom": "Ravaan sohbat mikone.",
+          "en": "He speaks fluently.",
+          "fa": "روان صحبت میکنه."
+        },
+        {
+          "id": "u97l1s2",
+          "rom": "Ravaani-ye khoobi daare.",
+          "en": "He has good fluency.",
+          "fa": "روانی خوبی داره."
+        },
+        {
+          "id": "u97l1s3",
+          "rom": "Mokhtasar begoo.",
+          "en": "Say it briefly.",
+          "fa": "مختصر بگو."
+        },
+        {
+          "id": "u97l1s4",
+          "rom": "Hamzamaan sohbat nakonin.",
+          "en": "Do not speak at the same time.",
+          "fa": "همزمان صحبت نکنین."
+        },
+        {
+          "id": "u97l1s5",
+          "rom": "Kandi nist.",
+          "en": "It is not slow.",
+          "fa": "کندی نیست."
+        }
+      ],
+      "contrasts": [
+        {
+          "prompt": "Say \"say it briefly\".",
+          "right": "Mokhtasar begoo",
+          "wrong": "Mofassal begoo",
+          "why": "Mofassal means in detail."
+        }
+      ]
+    },
+    {
+      "id": "u97l2",
+      "title": "Clear and detailed",
+      "intro": "Making things easy to follow.",
+      "teach": [
+        "vaazeh",
+        "mofassal",
+        "ghaabelefahm",
+        "mokarrar",
+        "taakid",
+        "ghate"
+      ],
+      "sentences": [
+        {
+          "id": "u97l2s1",
+          "rom": "Vaazeh begoo.",
+          "en": "Say it clearly.",
+          "fa": "واضح بگو."
+        },
+        {
+          "id": "u97l2s2",
+          "rom": "Mofassal tozih bede.",
+          "en": "Explain in detail.",
+          "fa": "مفصل توضیح بده."
+        },
+        {
+          "id": "u97l2s3",
+          "rom": "In ghaabelefahm-e.",
+          "en": "This is understandable.",
+          "fa": "این قابل‌فهمه."
+        },
+        {
+          "id": "u97l2s4",
+          "rom": "Mokarrar goftam.",
+          "en": "I said it repeatedly.",
+          "fa": "مکرر گفتم."
+        },
+        {
+          "id": "u97l2s5",
+          "rom": "Taakid kard.",
+          "en": "He emphasised it.",
+          "fa": "تاکید کرد."
+        }
+      ],
+      "contrasts": [
+        {
+          "prompt": "Say \"say it clearly\".",
+          "right": "Vaazeh begoo",
+          "wrong": "Mobham begoo",
+          "why": "Mobham means vague."
+        }
+      ]
+    },
+    {
+      "id": "u97l3",
+      "title": "Voice and sound",
+      "intro": "The way the voice carries.",
+      "teach": [
+        "saaket",
+        "zamzame",
+        "hamsedaa",
+        "sedaayi",
+        "hamsaan",
+        "talaffozi"
+      ],
+      "sentences": [
+        {
+          "id": "u97l3s1",
+          "rom": "Saaket baash.",
+          "en": "Be quiet.",
+          "fa": "ساکت باش."
+        },
+        {
+          "id": "u97l3s2",
+          "rom": "Zamzame mikone.",
+          "en": "He is murmuring.",
+          "fa": "زمزمه میکنه."
+        },
+        {
+          "id": "u97l3s3",
+          "rom": "Hamsedaa hastim.",
+          "en": "We are in unison.",
+          "fa": "همصدا هستیم."
+        },
+        {
+          "id": "u97l3s4",
+          "rom": "Talaffoz-e hamsaan daaran.",
+          "en": "They pronounce alike.",
+          "fa": "تلفظ همسان دارن."
+        },
+        {
+          "id": "u97l3s5",
+          "rom": "In sedaayi-e.",
+          "en": "This is audible.",
+          "fa": "این صداییه."
+        }
+      ],
+      "contrasts": [
+        {
+          "prompt": "Say \"be quiet\".",
+          "right": "Saaket baash",
+          "wrong": "Saaket nabaash",
+          "why": "Nabaash means do not be."
+        }
+      ]
+    },
+    {
+      "id": "u97l4",
+      "title": "Listening well",
+      "intro": "How to take it in.",
+      "teach": [
+        "shenavaayi",
+        "shenavande",
+        "hoosh",
+        "fahm",
+        "sooetafahom",
+        "yaadgiri"
+      ],
+      "sentences": [
+        {
+          "id": "u97l4s1",
+          "rom": "Shenavande-ye khoobi-e.",
+          "en": "He is a good listener.",
+          "fa": "شنونده خوبیه."
+        },
+        {
+          "id": "u97l4s2",
+          "rom": "Hoosh-e khoobi daare.",
+          "en": "He has good intelligence.",
+          "fa": "هوش خوبی داره."
+        },
+        {
+          "id": "u97l4s3",
+          "rom": "Fahm-e in sakht-e.",
+          "en": "Understanding this is hard.",
+          "fa": "فهم این سخته."
+        },
+        {
+          "id": "u97l4s4",
+          "rom": "Sooetafahom shod.",
+          "en": "There was a misunderstanding.",
+          "fa": "سوءتفاهم شد."
+        },
+        {
+          "id": "u97l4s5",
+          "rom": "Yaadgiri sakht-e.",
+          "en": "Learning is hard.",
+          "fa": "یادگیری سخته."
+        }
+      ],
+      "contrasts": [
+        {
+          "prompt": "Say \"there was a misunderstanding\".",
+          "right": "Sooetafahom shod",
+          "wrong": "Sooetafahom nashod",
+          "why": "Nashod means there was none."
+        }
+      ]
+    },
+    {
+      "id": "u97l5",
+      "title": "Shape of a talk",
+      "intro": "Opening, middle and summary.",
+      "teach": [
+        "moghadame",
+        "jambandi",
+        "ejmaal",
+        "tafsili",
+        "ejmaali",
+        "tekraari",
+        "ijaaz"
+      ],
+      "sentences": [
+        {
+          "id": "u97l5s1",
+          "rom": "Moghadame ro bekhoon.",
+          "en": "Read the introduction.",
+          "fa": "مقدمه رو بخون."
+        },
+        {
+          "id": "u97l5s2",
+          "rom": "Jam'bandi kon.",
+          "en": "Sum it up.",
+          "fa": "جمع‌بندی کن."
+        },
+        {
+          "id": "u97l5s3",
+          "rom": "Ejmaali begoo.",
+          "en": "Say it in brief.",
+          "fa": "اجمالی بگو."
+        },
+        {
+          "id": "u97l5s4",
+          "rom": "Tafsili begoo.",
+          "en": "Say it in detail.",
+          "fa": "تفصیلی بگو."
+        },
+        {
+          "id": "u97l5s5",
+          "rom": "Tekraari nagoo.",
+          "en": "Do not repeat.",
+          "fa": "تکراری نگو."
+        }
+      ],
+      "contrasts": [
+        {
+          "prompt": "Say \"sum it up\".",
+          "right": "Jam'bandi kon",
+          "wrong": "Jam'bandi nakon",
+          "why": "Nakon means do not."
+        }
+      ]
+    }
+  ],
+  "dialogues": [
+    {
+      "id": "rp-fast-slow",
+      "title": "Please slower",
+      "scene": "Your mother-in-law and aunts are chatting fast.",
+      "level": "u97l1",
+      "nodes": [
+        {
+          "id": "start",
+          "t": "narr",
+          "text": "The talk is quick and overlapping.",
+          "next": "h1"
+        },
+        {
+          "id": "h1",
+          "t": "host",
+          "rom": "Chi goftam? Fahmidi?",
+          "en": "What did I say? Did you understand?",
+          "fa": "چی گفتم؟ فهمیدی؟",
+          "next": "c1"
+        },
+        {
+          "id": "c1",
+          "t": "choose",
+          "prompt": "Ask for slower.",
+          "options": [
+            {
+              "rom": "Bebakhshid, tond bood. Ye kam aahesteh-tar, lotfan.",
+              "grade": "best",
+              "say": "Right. Polite and clear."
+            },
+            {
+              "rom": "Saaket baashin!",
+              "grade": "bad",
+              "say": "Telling elders to be quiet is rude."
+            },
+            {
+              "rom": "Hmm.",
+              "grade": "ok",
+              "say": "They will not know you were lost."
+            }
+          ],
+          "next": "h2"
+        },
+        {
+          "id": "h2",
+          "t": "host",
+          "rom": "Baashe, mokhtasar migam.",
+          "en": "Fine, I will say it briefly.",
+          "fa": "باشه، مختصر میگم.",
+          "next": "t1"
+        },
+        {
+          "id": "t1",
+          "t": "type",
+          "prompt": "Say \"say it clearly\".",
+          "target": "Vaazeh begoo.",
+          "accept": [
+            "Vaazeh begin",
+            "Vaazeh begoo, lotfan"
+          ],
+          "en": "Say it clearly.",
+          "fa": "واضح بگو.",
+          "faAccept": [
+            "واضح بگو"
+          ],
+          "next": "end"
+        },
+        {
+          "id": "end",
+          "t": "end",
+          "text": "They slow down and smile."
+        }
+      ]
+    },
+    {
+      "id": "rp-fast-sum",
+      "title": "Asking for the summary",
+      "scene": "A relative tells a long story and you lost the thread.",
+      "level": "u97l5",
+      "nodes": [
+        {
+          "id": "start",
+          "t": "narr",
+          "text": "He talks for several minutes.",
+          "next": "h1"
+        },
+        {
+          "id": "h1",
+          "t": "host",
+          "rom": "Fahmidi? Moghadame bood, alaan mataalebe asli.",
+          "en": "Did you follow? That was the introduction, now the main points.",
+          "fa": "فهمیدی؟ مقدمه بود، الان مطالب اصلی.",
+          "next": "c1"
+        },
+        {
+          "id": "c1",
+          "t": "choose",
+          "prompt": "Ask for a summary.",
+          "options": [
+            {
+              "rom": "Jam'bandi mikoni? Sooetafahom nashe.",
+              "grade": "best",
+              "say": "Right. Polite and honest."
+            },
+            {
+              "rom": "Tekraari-e, shoro nakon!",
+              "grade": "bad",
+              "say": "That shuts him down."
+            },
+            {
+              "rom": "Aare.",
+              "grade": "ok",
+              "say": "You lost the thread but said nothing."
+            }
+          ],
+          "next": "h2"
+        },
+        {
+          "id": "h2",
+          "t": "host",
+          "rom": "Ejmaali migam, umadan.",
+          "en": "In brief: they came.",
+          "fa": "اجمالی میگم: اومدن.",
+          "next": "t1"
+        },
+        {
+          "id": "t1",
+          "t": "type",
+          "prompt": "Say \"I did not understand\".",
+          "target": "Nafahmidam.",
+          "accept": [
+            "Man nafahmidam",
+            "Nafahmidam, bebakhshid"
+          ],
+          "en": "I did not understand.",
+          "fa": "نفهمیدم.",
+          "faAccept": [
+            "نفهمیدم"
+          ],
+          "next": "end"
+        },
+        {
+          "id": "end",
+          "t": "end",
+          "text": "He gives you a short version."
+        }
+      ]
+    }
+  ]
+}

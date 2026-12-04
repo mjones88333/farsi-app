@@ -1,0 +1,599 @@
+{
+  "id": "u99",
+  "title": "Telling a long story",
+  "blurb": "Build a story with a setting, a turn and an ending, and keep your listeners with you.",
+  "review": true,
+  "grammar": [
+    {
+      "id": "g-tell-order",
+      "title": "Order of a story",
+      "body": "Set the scene (*zamaan* time, *makaan* place), build to a *gereh* (knot, the problem), reach the *avj* (peak) and close with *paayaanbandi* (the ending). Listeners enjoy *Taa-in-ke...* (until...) before the turn."
+    },
+    {
+      "id": "g-tell-ordinals",
+      "title": "First, second, third",
+      "body": "Ordinals add *-om*: *avval* (first), *dovvom* (second), *sevvom* (third), *aakhar* (last). For *the*: *avvalin*, *dovomin*, *sevvomin*, *aakharin* (the first, second, third, last)."
+    }
+  ],
+  "items": {
+    "fazaa": {
+      "rom": "fazaa",
+      "en": "atmosphere, space",
+      "fa": "فضا"
+    },
+    "makaan": {
+      "rom": "makaan",
+      "en": "place",
+      "fa": "مکان"
+    },
+    "zamaan": {
+      "rom": "zamaan",
+      "en": "time",
+      "fa": "زمان"
+    },
+    "gereh": {
+      "rom": "gereh",
+      "en": "knot, problem",
+      "fa": "گره"
+    },
+    "gerehgoshaa": {
+      "rom": "gerehgoshaa",
+      "en": "solver, problem-solver",
+      "fa": "گره‌گشا"
+    },
+    "avj": {
+      "rom": "avj",
+      "en": "peak, climax",
+      "fa": "اوج"
+    },
+    "paayaanbandi": {
+      "rom": "paayaanbandi",
+      "en": "ending, conclusion",
+      "fa": "پایان‌بندی"
+    },
+    "hayajaan": {
+      "rom": "hayajaan",
+      "en": "excitement",
+      "fa": "هیجان"
+    },
+    "hayajaanangiz": {
+      "rom": "hayajaanangiz",
+      "en": "exciting",
+      "fa": "هیجان‌انگیز"
+    },
+    "mohayyaj": {
+      "rom": "mohayyaj",
+      "en": "thrilling",
+      "fa": "مهیج"
+    },
+    "jazzaab": {
+      "rom": "jazzaab",
+      "en": "attractive, gripping",
+      "fa": "جذاب"
+    },
+    "jazzaabiyat": {
+      "rom": "jazzaabiyat",
+      "en": "appeal",
+      "fa": "جذابیت"
+    },
+    "sargarm": {
+      "rom": "sargarm",
+      "en": "entertained, busy",
+      "fa": "سرگرم"
+    },
+    "sargarmi": {
+      "rom": "sargarmi",
+      "en": "amusement",
+      "fa": "سرگرمی"
+    },
+    "heyrat": {
+      "rom": "heyrat",
+      "en": "amazement",
+      "fa": "حیرت"
+    },
+    "heyratangiz": {
+      "rom": "heyratangiz",
+      "en": "amazing",
+      "fa": "حیرت‌انگیز"
+    },
+    "shegeft": {
+      "rom": "shegeft",
+      "en": "astonishment",
+      "fa": "شگفت"
+    },
+    "shegeftangiz": {
+      "rom": "shegeftangiz",
+      "en": "astonishing",
+      "fa": "شگفت‌انگیز"
+    },
+    "taajob": {
+      "rom": "taajob",
+      "en": "surprise",
+      "fa": "تعجب"
+    },
+    "gheyrmontazere": {
+      "rom": "gheyrmontazere",
+      "en": "unexpected",
+      "fa": "غیرمنتظره"
+    },
+    "naagahaani": {
+      "rom": "naagahaani",
+      "en": "sudden",
+      "fa": "ناگهانی"
+    },
+    "tavaghgho": {
+      "rom": "tavaghgho",
+      "en": "expectation",
+      "fa": "توقع"
+    },
+    "entezaar": {
+      "rom": "entezaar",
+      "en": "waiting, expectation",
+      "fa": "انتظار"
+    },
+    "pishbini": {
+      "rom": "pishbini",
+      "en": "prediction",
+      "fa": "پیش‌بینی"
+    },
+    "tashvish": {
+      "rom": "tashvish",
+      "en": "worry, unease",
+      "fa": "تشویش"
+    },
+    "tavaazon": {
+      "rom": "tavaazon",
+      "en": "balance",
+      "fa": "توازن"
+    },
+    "sargarmkonande": {
+      "rom": "sargarmkonande",
+      "en": "entertaining",
+      "fa": "سرگرم‌کننده"
+    },
+    "avvali": {
+      "rom": "avvali",
+      "en": "the first one",
+      "fa": "اولی"
+    },
+    "dovomin": {
+      "rom": "dovomin",
+      "en": "the second",
+      "fa": "دومین"
+    },
+    "sevvomin": {
+      "rom": "sevvomin",
+      "en": "the third",
+      "fa": "سومین"
+    },
+    "aakhari": {
+      "rom": "aakhari",
+      "en": "the last one",
+      "fa": "آخری"
+    },
+    "gharib": {
+      "rom": "gharib",
+      "en": "strange, foreign",
+      "fa": "غریب"
+    }
+  },
+  "lessons": [
+    {
+      "id": "u99l1",
+      "title": "Setting and plot",
+      "intro": "The shape of a story.",
+      "teach": [
+        "fazaa",
+        "makaan",
+        "zamaan",
+        "gereh",
+        "gerehgoshaa",
+        "avj",
+        "paayaanbandi"
+      ],
+      "sentences": [
+        {
+          "id": "u99l1s1",
+          "rom": "Fazaa-ye ghashangi daare.",
+          "en": "It has a lovely atmosphere.",
+          "fa": "فضای قشنگی داره."
+        },
+        {
+          "id": "u99l1s2",
+          "rom": "Zamaan va makaan-e dastaan.",
+          "en": "The time and place of the tale.",
+          "fa": "زمان و مکان داستان."
+        },
+        {
+          "id": "u99l1s3",
+          "rom": "Gereh-e dastaan chi bood?",
+          "en": "What was the knot of the tale?",
+          "fa": "گره داستان چی بود؟"
+        },
+        {
+          "id": "u99l1s4",
+          "rom": "Avj-e dastaan inja-st.",
+          "en": "The peak is here.",
+          "fa": "اوج داستان اینجاست."
+        },
+        {
+          "id": "u99l1s5",
+          "rom": "Paayaanbandi khoob bood.",
+          "en": "The ending was good.",
+          "fa": "پایان‌بندی خوب بود."
+        }
+      ],
+      "contrasts": [
+        {
+          "prompt": "Say \"the ending was good\".",
+          "right": "Paayaanbandi khoob bood",
+          "wrong": "Paayaanbandi bad bood",
+          "why": "Bad bood means bad."
+        }
+      ]
+    },
+    {
+      "id": "u99l2",
+      "title": "Gripping and fun",
+      "intro": "What holds an audience.",
+      "teach": [
+        "hayajaan",
+        "hayajaanangiz",
+        "mohayyaj",
+        "jazzaab",
+        "jazzaabiyat",
+        "sargarm",
+        "sargarmi"
+      ],
+      "sentences": [
+        {
+          "id": "u99l2s1",
+          "rom": "Hayajaan-angiz bood.",
+          "en": "It was exciting.",
+          "fa": "هیجان‌انگیز بود."
+        },
+        {
+          "id": "u99l2s2",
+          "rom": "Mohayyaj-e.",
+          "en": "It is thrilling.",
+          "fa": "مهیجه."
+        },
+        {
+          "id": "u99l2s3",
+          "rom": "Jazzaab-e.",
+          "en": "It is gripping.",
+          "fa": "جذابه."
+        },
+        {
+          "id": "u99l2s4",
+          "rom": "Sargarmi-ye khoobi-e.",
+          "en": "It is a good pastime.",
+          "fa": "سرگرمی خوبیه."
+        },
+        {
+          "id": "u99l2s5",
+          "rom": "Hayajaan daaram.",
+          "en": "I am excited.",
+          "fa": "هیجان دارم."
+        }
+      ],
+      "contrasts": [
+        {
+          "prompt": "Say \"it is gripping\".",
+          "right": "Jazzaab-e",
+          "wrong": "Jazzaab nist",
+          "why": "Nist means is not."
+        }
+      ]
+    },
+    {
+      "id": "u99l3",
+      "title": "Surprise",
+      "intro": "Reacting to a turn.",
+      "teach": [
+        "heyrat",
+        "heyratangiz",
+        "shegeft",
+        "shegeftangiz",
+        "taajob",
+        "gheyrmontazere",
+        "naagahaani"
+      ],
+      "sentences": [
+        {
+          "id": "u99l3s1",
+          "rom": "Heyratangiz bood.",
+          "en": "It was amazing.",
+          "fa": "حیرت‌انگیز بود."
+        },
+        {
+          "id": "u99l3s2",
+          "rom": "Shegeftangiz-e.",
+          "en": "It is astonishing.",
+          "fa": "شگفت‌انگیزه."
+        },
+        {
+          "id": "u99l3s3",
+          "rom": "Taajob kardam.",
+          "en": "I was surprised.",
+          "fa": "تعجب کردم."
+        },
+        {
+          "id": "u99l3s4",
+          "rom": "Gheyrmontazere bood.",
+          "en": "It was unexpected.",
+          "fa": "غیرمنتظره بود."
+        },
+        {
+          "id": "u99l3s5",
+          "rom": "Naagahaani raft.",
+          "en": "He left suddenly.",
+          "fa": "ناگهانی رفت."
+        }
+      ],
+      "contrasts": [
+        {
+          "prompt": "Say \"it was unexpected\".",
+          "right": "Gheyrmontazere bood",
+          "wrong": "Montazere bood",
+          "why": "Montazere means expected."
+        }
+      ]
+    },
+    {
+      "id": "u99l4",
+      "title": "Expecting",
+      "intro": "What you anticipate.",
+      "teach": [
+        "tavaghgho",
+        "entezaar",
+        "pishbini",
+        "tashvish",
+        "tavaazon",
+        "sargarmkonande"
+      ],
+      "sentences": [
+        {
+          "id": "u99l4s1",
+          "rom": "Tavaghgho daashtam.",
+          "en": "I expected it.",
+          "fa": "توقع داشتم."
+        },
+        {
+          "id": "u99l4s2",
+          "rom": "Entezaar daaram.",
+          "en": "I am waiting.",
+          "fa": "انتظار دارم."
+        },
+        {
+          "id": "u99l4s3",
+          "rom": "Pishbini kardam.",
+          "en": "I predicted it.",
+          "fa": "پیش‌بینی کردم."
+        },
+        {
+          "id": "u99l4s4",
+          "rom": "Tashvish nadaare.",
+          "en": "There is no worry.",
+          "fa": "تشویش نداره."
+        },
+        {
+          "id": "u99l4s5",
+          "rom": "Sargarmkonande-ye khoobi-e.",
+          "en": "It is entertaining.",
+          "fa": "سرگرم‌کننده خوبیه."
+        }
+      ],
+      "contrasts": [
+        {
+          "prompt": "Say \"I am waiting\".",
+          "right": "Entezaar daaram",
+          "wrong": "Entezaar nadaaram",
+          "why": "Nadaaram means I do not."
+        }
+      ]
+    },
+    {
+      "id": "u99l5",
+      "title": "In order",
+      "intro": "First, second and last.",
+      "teach": [
+        "avvali",
+        "dovomin",
+        "sevvomin",
+        "aakhari",
+        "gharib"
+      ],
+      "sentences": [
+        {
+          "id": "u99l5s1",
+          "rom": "Avvali kheyli khoob bood.",
+          "en": "The first one was very good.",
+          "fa": "اولی خیلی خوب بود."
+        },
+        {
+          "id": "u99l5s2",
+          "rom": "Dovomin ghashang-e.",
+          "en": "The second is lovely.",
+          "fa": "دومین قشنگه."
+        },
+        {
+          "id": "u99l5s3",
+          "rom": "Sevvomin ro bekhoon.",
+          "en": "Read the third.",
+          "fa": "سومین رو بخون."
+        },
+        {
+          "id": "u99l5s4",
+          "rom": "Aakhari mondeh.",
+          "en": "The last one remains.",
+          "fa": "آخری مونده."
+        },
+        {
+          "id": "u99l5s5",
+          "rom": "Harf-e gharibi bood.",
+          "en": "It was a strange thing to say.",
+          "fa": "حرف غریبی بود."
+        }
+      ],
+      "contrasts": [
+        {
+          "prompt": "Say \"the first one was good\".",
+          "right": "Avvali khoob bood",
+          "wrong": "Aakhari khoob bood",
+          "why": "Aakhari means the last one."
+        }
+      ]
+    }
+  ],
+  "dialogues": [
+    {
+      "id": "rp-tell-story",
+      "title": "Telling your own story",
+      "scene": "The family asks you to tell a story from your life.",
+      "level": "u99l1",
+      "nodes": [
+        {
+          "id": "start",
+          "t": "narr",
+          "text": "Everyone looks at you expectantly.",
+          "next": "h1"
+        },
+        {
+          "id": "h1",
+          "t": "host",
+          "rom": "Yek dastaan begoo! Avvali-ro begoo.",
+          "en": "Tell a story! Tell the first one.",
+          "fa": "یک داستان بگو! اولی رو بگو.",
+          "next": "c1"
+        },
+        {
+          "id": "c1",
+          "t": "choose",
+          "prompt": "Begin the story.",
+          "options": [
+            {
+              "rom": "Baleh. Yek rooz, dar yek shahr-e gharib, ye maajeraa shod.",
+              "grade": "best",
+              "say": "Right. A clear opening."
+            },
+            {
+              "rom": "Nemidoonam, khaste-am.",
+              "grade": "bad",
+              "say": "You refused when asked."
+            },
+            {
+              "rom": "Hmm.",
+              "grade": "ok",
+              "say": "They are waiting."
+            }
+          ],
+          "next": "h2"
+        },
+        {
+          "id": "h2",
+          "t": "host",
+          "rom": "Hayajaan daaram! Ba'd chi shod?",
+          "en": "I am excited! Then what happened?",
+          "fa": "هیجان دارم! بعد چی شد؟",
+          "next": "t1"
+        },
+        {
+          "id": "t1",
+          "t": "type",
+          "prompt": "Say \"it was unexpected\".",
+          "target": "Gheyrmontazere bood.",
+          "accept": [
+            "Kheyli gheyrmontazere bood",
+            "Aare gheyrmontazere bood"
+          ],
+          "en": "It was unexpected.",
+          "fa": "غیرمنتظره بود.",
+          "faAccept": [
+            "غیرمنتظره بود"
+          ],
+          "next": "end"
+        },
+        {
+          "id": "end",
+          "t": "end",
+          "text": "They lean in to hear more."
+        }
+      ]
+    },
+    {
+      "id": "rp-tell-ending",
+      "title": "The ending",
+      "scene": "You reach the end of your story.",
+      "level": "u99l1",
+      "nodes": [
+        {
+          "id": "start",
+          "t": "narr",
+          "text": "The room is quiet.",
+          "next": "h1"
+        },
+        {
+          "id": "h1",
+          "t": "host",
+          "rom": "Paayaanbandi-ash chi bood?",
+          "en": "What was the ending?",
+          "fa": "پایان‌بندیش چی بود؟",
+          "next": "c1"
+        },
+        {
+          "id": "c1",
+          "t": "choose",
+          "prompt": "Finish it.",
+          "options": [
+            {
+              "rom": "Dar aakhar, hame khosh-haal shodan. Hamin.",
+              "grade": "best",
+              "say": "Right. Short and warm."
+            },
+            {
+              "rom": "Tamoom shod, boro!",
+              "grade": "bad",
+              "say": "Rude."
+            },
+            {
+              "rom": "Nemidoonam.",
+              "grade": "ok",
+              "say": "You lost the thread."
+            }
+          ],
+          "next": "h2"
+        },
+        {
+          "id": "h2",
+          "t": "host",
+          "rom": "Sargarmkonande bood! Jazzaab bood.",
+          "en": "It was entertaining! It was gripping.",
+          "fa": "سرگرم‌کننده بود! جذاب بود.",
+          "next": "t1"
+        },
+        {
+          "id": "t1",
+          "t": "type",
+          "prompt": "Say \"the ending was good\".",
+          "target": "Paayaanbandi khoob bood.",
+          "accept": [
+            "Paayaanbandi khoob bood, na?",
+            "Paayaanbandi khoob"
+          ],
+          "en": "The ending was good.",
+          "fa": "پایان‌بندی خوب بود.",
+          "faAccept": [
+            "پایان‌بندی خوب بود"
+          ],
+          "next": "end"
+        },
+        {
+          "id": "end",
+          "t": "end",
+          "text": "They applaud and pour more tea."
+        }
+      ]
+    }
+  ]
+}

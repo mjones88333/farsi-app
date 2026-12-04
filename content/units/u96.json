@@ -1,0 +1,611 @@
+{
+  "id": "u96",
+  "title": "Regions and accents",
+  "blurb": "Where Iranians come from, which languages they speak at home, and how to ask about an accent without offending.",
+  "review": true,
+  "grammar": [
+    {
+      "id": "g-region-i",
+      "title": "Where someone is from",
+      "body": "Add *-i* to a place: *Esfahan* gives *Esfahani*, *Tabriz* gives *Tabrizi*, *Khorasan* gives *Khorasani*. *Man Khorasani-am* means I am from Khorasan. Ask *Shomaa ahl-e kojaayin?* (where are you from?)."
+    },
+    {
+      "id": "g-region-accent",
+      "title": "Naming an accent",
+      "body": "*Lahje* (accent) takes *-i*: *lahje-ye khorasani* (the Khorasani accent). Say *Lahje-ye shomaa ghashang-e* (your accent is lovely) before asking what a word means."
+    }
+  ],
+  "items": {
+    "khorasani": {
+      "rom": "khorasani",
+      "en": "from Khorasan",
+      "fa": "خراسانی"
+    },
+    "tehraani": {
+      "rom": "tehraani",
+      "en": "from Tehran",
+      "fa": "تهرانی"
+    },
+    "esfahani": {
+      "rom": "esfahani",
+      "en": "from Isfahan",
+      "fa": "اصفهانی"
+    },
+    "shirazi": {
+      "rom": "shirazi",
+      "en": "from Shiraz",
+      "fa": "شیرازی"
+    },
+    "tabrizi": {
+      "rom": "tabrizi",
+      "en": "from Tabriz",
+      "fa": "تبریزی"
+    },
+    "afghaani": {
+      "rom": "afghaani",
+      "en": "Afghan",
+      "fa": "افغانی"
+    },
+    "tajiki": {
+      "rom": "tajiki",
+      "en": "Tajik",
+      "fa": "تاجیکی"
+    },
+    "gilaki": {
+      "rom": "gilaki",
+      "en": "Gilaki (language)",
+      "fa": "گیلکی"
+    },
+    "kordi": {
+      "rom": "kordi",
+      "en": "Kurdish",
+      "fa": "کردی"
+    },
+    "torki": {
+      "rom": "torki",
+      "en": "Turkic",
+      "fa": "ترکی"
+    },
+    "baluchi": {
+      "rom": "baluchi",
+      "en": "Baluchi",
+      "fa": "بلوچی"
+    },
+    "lori": {
+      "rom": "lori",
+      "en": "Luri",
+      "fa": "لری"
+    },
+    "daari": {
+      "rom": "daari",
+      "en": "Dari",
+      "fa": "دری"
+    },
+    "faarsizabaan": {
+      "rom": "faarsizabaan",
+      "en": "Persian-speaking",
+      "fa": "فارسی‌زبان"
+    },
+    "mohaavere": {
+      "rom": "mohaavere",
+      "en": "conversation, colloquial",
+      "fa": "محاوره"
+    },
+    "mohaavereyi": {
+      "rom": "mohaavereyi",
+      "en": "colloquial",
+      "fa": "محاوره‌ای"
+    },
+    "ammiyaane": {
+      "rom": "ammiyaane",
+      "en": "popular, common",
+      "fa": "عامیانه"
+    },
+    "kuchehbaazaari": {
+      "rom": "kuchehbaazaari",
+      "en": "street-level, slangy",
+      "fa": "کوچه‌بازاری"
+    },
+    "ammi": {
+      "rom": "ammi",
+      "en": "common, ordinary",
+      "fa": "عامی"
+    },
+    "shahrestaan": {
+      "rom": "shahrestaan",
+      "en": "county, provincial town",
+      "fa": "شهرستان"
+    },
+    "ostaani": {
+      "rom": "ostaani",
+      "en": "provincial",
+      "fa": "استانی"
+    },
+    "hamvatan": {
+      "rom": "hamvatan",
+      "en": "compatriot",
+      "fa": "هموطن"
+    },
+    "ghoom": {
+      "rom": "ghoom",
+      "en": "tribe, ethnic group",
+      "fa": "قوم"
+    },
+    "tabaar": {
+      "rom": "tabaar",
+      "en": "lineage, descent",
+      "fa": "تبار"
+    },
+    "nasab": {
+      "rom": "nasab",
+      "en": "ancestry",
+      "fa": "نسب"
+    },
+    "asl": {
+      "rom": "asl",
+      "en": "origin",
+      "fa": "اصل"
+    },
+    "asaalat": {
+      "rom": "asaalat",
+      "en": "authenticity",
+      "fa": "اصالت"
+    },
+    "bumi": {
+      "rom": "bumi",
+      "en": "native, local",
+      "fa": "بومی"
+    },
+    "koshide": {
+      "rom": "koshide",
+      "en": "drawn out, long",
+      "fa": "کشیده"
+    },
+    "hejaa": {
+      "rom": "hejaa",
+      "en": "syllable",
+      "fa": "هجا"
+    },
+    "vaaj": {
+      "rom": "vaaj",
+      "en": "phoneme, sound",
+      "fa": "واج"
+    },
+    "hamkhaan": {
+      "rom": "hamkhaan",
+      "en": "consonant",
+      "fa": "همخوان"
+    },
+    "saakhtaar": {
+      "rom": "saakhtaar",
+      "en": "structure",
+      "fa": "ساختار"
+    },
+    "vaazhegaan": {
+      "rom": "vaazhegaan",
+      "en": "vocabulary",
+      "fa": "واژگان"
+    }
+  },
+  "lessons": [
+    {
+      "id": "u96l1",
+      "title": "People of places",
+      "intro": "Where someone is from.",
+      "teach": [
+        "khorasani",
+        "tehraani",
+        "esfahani",
+        "shirazi",
+        "tabrizi",
+        "afghaani",
+        "tajiki"
+      ],
+      "sentences": [
+        {
+          "id": "u96l1s1",
+          "rom": "Man tehraani-am.",
+          "en": "I am from Tehran.",
+          "fa": "من تهرانیم."
+        },
+        {
+          "id": "u96l1s2",
+          "rom": "Un esfahani-e.",
+          "en": "He is from Isfahan.",
+          "fa": "اون اصفهانیه."
+        },
+        {
+          "id": "u96l1s3",
+          "rom": "Shirazi-haa shaad-an.",
+          "en": "Shirazis are cheerful.",
+          "fa": "شیرازی‌ها شادن."
+        },
+        {
+          "id": "u96l1s4",
+          "rom": "Khorasani-haa mehmoon-navaaz-an.",
+          "en": "Khorasanis are hospitable.",
+          "fa": "خراسانی‌ها مهمون‌نوازن."
+        },
+        {
+          "id": "u96l1s5",
+          "rom": "Tabrizi-e.",
+          "en": "He is from Tabriz.",
+          "fa": "تبریزیه."
+        }
+      ],
+      "contrasts": [
+        {
+          "prompt": "Say \"I am from Tehran\".",
+          "right": "Man tehraani-am",
+          "wrong": "Man shirazi-am",
+          "why": "Shirazi means from Shiraz."
+        }
+      ]
+    },
+    {
+      "id": "u96l2",
+      "title": "Languages at home",
+      "intro": "The languages of Iran.",
+      "teach": [
+        "gilaki",
+        "kordi",
+        "torki",
+        "baluchi",
+        "lori",
+        "daari",
+        "faarsizabaan"
+      ],
+      "sentences": [
+        {
+          "id": "u96l2s1",
+          "rom": "Gilaki sohbat mikone.",
+          "en": "He speaks Gilaki.",
+          "fa": "گیلکی صحبت میکنه."
+        },
+        {
+          "id": "u96l2s2",
+          "rom": "Kordi balad-e.",
+          "en": "He knows Kurdish.",
+          "fa": "کردی بلده."
+        },
+        {
+          "id": "u96l2s3",
+          "rom": "Torki midoonam.",
+          "en": "I know some Turkic.",
+          "fa": "ترکی میدونم."
+        },
+        {
+          "id": "u96l2s4",
+          "rom": "Daari ham faarsi-e.",
+          "en": "Dari is also Persian.",
+          "fa": "دری هم فارسیه."
+        },
+        {
+          "id": "u96l2s5",
+          "rom": "Un faarsizabaan-e.",
+          "en": "He is Persian-speaking.",
+          "fa": "اون فارسی‌زبانه."
+        }
+      ],
+      "contrasts": [
+        {
+          "prompt": "Say \"he speaks Kurdish\".",
+          "right": "Kordi sohbat mikone",
+          "wrong": "Gilaki sohbat mikone",
+          "why": "Gilaki is Gilaki."
+        }
+      ]
+    },
+    {
+      "id": "u96l3",
+      "title": "Casual and common",
+      "intro": "Everyday register.",
+      "teach": [
+        "mohaavere",
+        "mohaavereyi",
+        "ammiyaane",
+        "kuchehbaazaari",
+        "ammi",
+        "shahrestaan",
+        "ostaani"
+      ],
+      "sentences": [
+        {
+          "id": "u96l3s1",
+          "rom": "Zabaan-e mohaavere-ye ghashangi-e.",
+          "en": "Colloquial speech is lovely.",
+          "fa": "زبان محاوره‌ای قشنگیه."
+        },
+        {
+          "id": "u96l3s2",
+          "rom": "In ye jomle-ye ammiyaane-ast.",
+          "en": "This is a common sentence.",
+          "fa": "این یه جمله عامیانه‌ست."
+        },
+        {
+          "id": "u96l3s3",
+          "rom": "Kuchehbaazaari harf nazan.",
+          "en": "Do not talk slangily.",
+          "fa": "کوچه‌بازاری حرف نزن."
+        },
+        {
+          "id": "u96l3s4",
+          "rom": "Shahrestaan-e khoobi-e.",
+          "en": "It is a nice provincial town.",
+          "fa": "شهرستان خوبیه."
+        },
+        {
+          "id": "u96l3s5",
+          "rom": "Lahje-ye ostaani daare.",
+          "en": "He has a provincial accent.",
+          "fa": "لهجه استانی داره."
+        }
+      ],
+      "contrasts": [
+        {
+          "prompt": "Say \"do not talk slangily\".",
+          "right": "Kuchehbaazaari harf nazan",
+          "wrong": "Kuchehbaazaari harf bezan",
+          "why": "Bezan means talk."
+        }
+      ]
+    },
+    {
+      "id": "u96l4",
+      "title": "Roots and belonging",
+      "intro": "Where people come from.",
+      "teach": [
+        "hamvatan",
+        "ghoom",
+        "tabaar",
+        "nasab",
+        "asl",
+        "asaalat",
+        "bumi"
+      ],
+      "sentences": [
+        {
+          "id": "u96l4s1",
+          "rom": "Hamvatan-e man-e.",
+          "en": "He is my compatriot.",
+          "fa": "هموطن منه."
+        },
+        {
+          "id": "u96l4s2",
+          "rom": "Ghoom-e maa kheyli bozorg-e.",
+          "en": "Our tribe is large.",
+          "fa": "قوم ما خیلی بزرگه."
+        },
+        {
+          "id": "u96l4s3",
+          "rom": "Asl-e man khorasani-e.",
+          "en": "My origin is Khorasani.",
+          "fa": "اصل من خراسانیه."
+        },
+        {
+          "id": "u96l4s4",
+          "rom": "Asaalat daare.",
+          "en": "It has authenticity.",
+          "fa": "اصالت داره."
+        },
+        {
+          "id": "u96l4s5",
+          "rom": "Bumi-e inja.",
+          "en": "He is native here.",
+          "fa": "بومی اینجاست."
+        }
+      ],
+      "contrasts": [
+        {
+          "prompt": "Say \"he is my compatriot\".",
+          "right": "Hamvatan-e man-e",
+          "wrong": "Khaareji-e",
+          "why": "Khaareji means foreign."
+        }
+      ]
+    },
+    {
+      "id": "u96l5",
+      "title": "Sounds of speech",
+      "intro": "What an accent is made of.",
+      "teach": [
+        "koshide",
+        "hejaa",
+        "vaaj",
+        "hamkhaan",
+        "saakhtaar",
+        "vaazhegaan"
+      ],
+      "sentences": [
+        {
+          "id": "u96l5s1",
+          "rom": "Koshide sohbat mikone.",
+          "en": "He draws out his words.",
+          "fa": "کشیده صحبت میکنه."
+        },
+        {
+          "id": "u96l5s2",
+          "rom": "In kalame se hejaa daare.",
+          "en": "This word has three syllables.",
+          "fa": "این کلمه سه هجا داره."
+        },
+        {
+          "id": "u96l5s3",
+          "rom": "Vaaj-e jadid-e.",
+          "en": "It is a new sound.",
+          "fa": "واج جدیده."
+        },
+        {
+          "id": "u96l5s4",
+          "rom": "Saakhtaar-e jomle ro bebin.",
+          "en": "Look at the sentence structure.",
+          "fa": "ساختار جمله رو ببین."
+        },
+        {
+          "id": "u96l5s5",
+          "rom": "Vaazhegaan-e ziyaadi daare.",
+          "en": "He has a large vocabulary.",
+          "fa": "واژگان زیادی داره."
+        }
+      ],
+      "contrasts": [
+        {
+          "prompt": "Say \"this word has three syllables\".",
+          "right": "In kalame se hejaa daare",
+          "wrong": "In kalame se hejaa nadaare",
+          "why": "Nadaare means has none."
+        }
+      ]
+    }
+  ],
+  "dialogues": [
+    {
+      "id": "rp-region-accent",
+      "title": "Asking about an accent",
+      "scene": "You notice your father-in-law's accent and want to ask politely.",
+      "level": "u96l3",
+      "nodes": [
+        {
+          "id": "start",
+          "t": "narr",
+          "text": "You hear a different way of saying a word.",
+          "next": "h1"
+        },
+        {
+          "id": "h1",
+          "t": "host",
+          "rom": "Chi shod? Goosh midi?",
+          "en": "What is it? Are you listening?",
+          "fa": "چی شد؟ گوش میدی؟",
+          "next": "c1"
+        },
+        {
+          "id": "c1",
+          "t": "choose",
+          "prompt": "Ask about the accent.",
+          "options": [
+            {
+              "rom": "Lahje-ye shomaa ghashang-e. Shomaa khorasani hastin, na?",
+              "grade": "best",
+              "say": "Right. Compliment first, then ask."
+            },
+            {
+              "rom": "Lahje-ye shomaa ajib-e!",
+              "grade": "bad",
+              "say": "Calling it strange is rude."
+            },
+            {
+              "rom": "Hich.",
+              "grade": "ok",
+              "say": "You asked nothing."
+            }
+          ],
+          "next": "h2"
+        },
+        {
+          "id": "h2",
+          "t": "host",
+          "rom": "Aare, asl-e maa khorasani-e. Shomaa?",
+          "en": "Yes, our roots are Khorasani. And you?",
+          "fa": "آره، اصل ما خراسانیه. شما؟",
+          "next": "t1"
+        },
+        {
+          "id": "t1",
+          "t": "type",
+          "prompt": "Say you are from Tehran.",
+          "target": "Man tehraani-am.",
+          "accept": [
+            "Man tehraani hastam",
+            "Tehraani-am"
+          ],
+          "en": "I am from Tehran.",
+          "fa": "من تهرانیم.",
+          "faAccept": [
+            "من تهرانیم"
+          ],
+          "next": "end"
+        },
+        {
+          "id": "end",
+          "t": "end",
+          "text": "He smiles, pleased you asked."
+        }
+      ]
+    },
+    {
+      "id": "rp-region-casual",
+      "title": "Casual or formal",
+      "scene": "A cousin asks if a phrase is polite.",
+      "level": "u96l3",
+      "nodes": [
+        {
+          "id": "start",
+          "t": "narr",
+          "text": "She reads a message from a friend.",
+          "next": "h1"
+        },
+        {
+          "id": "h1",
+          "t": "host",
+          "rom": "In jomle ammiyaane-ast yaa rasmi?",
+          "en": "Is this a common phrase or a formal one?",
+          "fa": "این جمله عامیانه‌ست یا رسمی؟",
+          "next": "c1"
+        },
+        {
+          "id": "c1",
+          "t": "choose",
+          "prompt": "Answer.",
+          "options": [
+            {
+              "rom": "Ammiyaane-ast, vali mohaavereyi-e. Kuchehbaazaari nist.",
+              "grade": "best",
+              "say": "Right. Clear and fair."
+            },
+            {
+              "rom": "Kheyli ajib-e, nakhoon!",
+              "grade": "bad",
+              "say": "Dismissive."
+            },
+            {
+              "rom": "Nemidoonam.",
+              "grade": "ok",
+              "say": "Honest."
+            }
+          ],
+          "next": "h2"
+        },
+        {
+          "id": "h2",
+          "t": "host",
+          "rom": "Be dard-e man mikhore.",
+          "en": "It is useful to me.",
+          "fa": "به درد من میخوره.",
+          "next": "t1"
+        },
+        {
+          "id": "t1",
+          "t": "type",
+          "prompt": "Say \"he is native here\".",
+          "target": "Bumi-e inja.",
+          "accept": [
+            "Bumi-ye inja-st",
+            "Un bumi-e inja"
+          ],
+          "en": "He is native here.",
+          "fa": "بومی اینجاست.",
+          "faAccept": [
+            "بومی اینجاست"
+          ],
+          "next": "end"
+        },
+        {
+          "id": "end",
+          "t": "end",
+          "text": "She thanks you for the explanation."
+        }
+      ]
+    }
+  ]
+}
