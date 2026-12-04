@@ -1,0 +1,184 @@
+{
+  "id": "u65",
+  "title": "History and ancient Persia",
+  "blurb": "Centuries and dynasties, kings and empires, armies and victories, monuments, and the legends of the Shahnameh.",
+  "review": true,
+  "grammar": [
+    {
+      "id": "g-narrative-past",
+      "title": "Telling the past",
+      "body": "History in Farsi is told in the simple past: *Koorosh pirooz shod* (Cyrus won), *Shaah umad* (the king came). A date goes first: *Dar ghaarn-e panjom...* (In the fifth century...).\n\nTo place something far back, say *Hezaaraan saal pish* (thousands of years ago)."
+    },
+    {
+      "id": "g-heritage-pride",
+      "title": "Talking about heritage",
+      "body": "Iranians often take pride in the past. *Taarikh-e ghadim-e ma* (our ancient history) and *Iraan sarzamin-e baastaan-e* (Iran is an ancient land) are safe, warm things to say to in-laws. Add *Kheili jaaleb-e* (very interesting) to show you are listening."
+    }
+  ],
+  "items": {
+    "taarikh": { "rom": "taarikh", "en": "history, date", "fa": "تاریخ" },
+    "ghadim": { "rom": "ghadim", "en": "ancient, old", "fa": "قدیم" },
+    "ghaarn": { "rom": "ghaarn", "en": "century", "fa": "قرن" },
+    "dowre": { "rom": "dowre", "en": "era, period", "fa": "دوره" },
+    "selsele": { "rom": "selsele", "en": "dynasty, chain", "fa": "سلسله" },
+    "baastaan": { "rom": "baastaan", "en": "ancient times", "fa": "باستان" },
+    "hokoomat": { "rom": "hokoomat", "en": "rule, government", "fa": "حکومت" },
+
+    "shaah": { "rom": "shaah", "en": "king", "fa": "شاه" },
+    "shahanshah": { "rom": "shaahanshaah", "en": "king of kings", "fa": "شاهنشاه" },
+    "saltanat": { "rom": "saltanat", "en": "reign, kingship", "fa": "سلطنت" },
+    "emperaatoori": { "rom": "emperaatoori", "en": "empire", "fa": "امپراتوری" },
+    "koorosh": { "rom": "koorosh", "en": "Cyrus", "fa": "کوروش" },
+    "dariush": { "rom": "daariyoosh", "en": "Darius", "fa": "داریوش" },
+    "sarzamin": { "rom": "sarzamin", "en": "land", "fa": "سرزمین" },
+
+    "lashkar": { "rom": "lashkar", "en": "army", "fa": "لشکر" },
+    "sarbaaz": { "rom": "sarbaaz", "en": "soldier", "fa": "سرباز" },
+    "farmaandeh": { "rom": "farmaandeh", "en": "commander", "fa": "فرمانده" },
+    "pirooz": { "rom": "pirooz", "en": "victorious", "fa": "پیروز" },
+    "shekast": { "rom": "shekast", "en": "defeat", "fa": "شکست" },
+    "fatih": { "rom": "faateh", "en": "conqueror", "fa": "فاتح" },
+    "ghalamro": { "rom": "ghalamro", "en": "territory, domain", "fa": "قلمرو" },
+
+    "ghasr": { "rom": "ghasr", "en": "palace", "fa": "قصر" },
+    "mojassame": { "rom": "mojassame", "en": "statue", "fa": "مجسمه" },
+    "yaadbood": { "rom": "yaadbood", "en": "memorial", "fa": "یادبود" },
+    "bastanshenaasi": { "rom": "baastaanshenaasi", "en": "archaeology", "fa": "باستان شناسی", "faAccept": ["باستان‌شناسی", "باستانشناسی"] },
+    "hakhaamaneshi": { "rom": "hakhaamaneshi", "en": "Achaemenid", "fa": "هخامنشی" },
+    "safavi": { "rom": "safavi", "en": "Safavid", "fa": "صفوی" },
+    "ghajaar": { "rom": "ghajaar", "en": "Qajar", "fa": "قاجار" },
+
+    "pahlavaan": { "rom": "pahlavaan", "en": "hero, champion", "fa": "پهلوان" },
+    "dastaan": { "rom": "dastaan", "en": "tale", "fa": "داستان" },
+    "afsaane": { "rom": "afsaane", "en": "legend", "fa": "افسانه" },
+    "asatir": { "rom": "asatir", "en": "myths", "fa": "اساطیر" },
+    "rostam": { "rom": "rostam", "en": "Rostam (hero)", "fa": "رستم" },
+    "sohraab": { "rom": "sohraab", "en": "Sohrab (Rostam's son)", "fa": "سهراب" },
+    "simorgh": { "rom": "simorgh", "en": "Simorgh (mythic bird)", "fa": "سیمرغ" }
+  },
+  "lessons": [
+    {
+      "id": "u65l1",
+      "title": "Time and eras",
+      "intro": "Centuries, periods, dynasties and ancient times.",
+      "teach": ["taarikh", "ghadim", "ghaarn", "dowre", "selsele", "baastaan", "hokoomat"],
+      "sentences": [
+        { "id": "u65l1s1", "rom": "Taarikh dooset daaram.", "en": "I like history.", "fa": "تاریخ دوست دارم." },
+        { "id": "u65l1s2", "rom": "In ghaarn-e panjom bood.", "en": "This was the fifth century.", "fa": "این قرن پنجم بود." },
+        { "id": "u65l1s3", "rom": "Iraan ghadim-e.", "en": "Iran is ancient.", "fa": "ایران قدیمه.", "faAccept": ["ایران قدیم است"] },
+        { "id": "u65l1s4", "rom": "Selsele-ye jadid umad.", "en": "A new dynasty came.", "fa": "سلسله جدید اومد.", "faAccept": ["سلسله ی جدید آمد"] }
+      ],
+      "contrasts": [{ "prompt": "Say \"I like history\".", "right": "Taarikh dooset daaram", "wrong": "Taarikh dooset nadaaram", "why": "Nadaaram means I don't." }]
+    },
+    {
+      "id": "u65l2",
+      "title": "Kings and empires",
+      "intro": "Rulers, reigns and the names Cyrus and Darius.",
+      "teach": ["shaah", "shahanshah", "saltanat", "emperaatoori", "koorosh", "dariush", "sarzamin"],
+      "sentences": [
+        { "id": "u65l2s1", "rom": "Koorosh shaah bood.", "en": "Cyrus was king.", "fa": "کوروش شاه بود." },
+        { "id": "u65l2s2", "rom": "Emperaatoori bozorg bood.", "en": "The empire was great.", "fa": "امپراتوری بزرگ بود." },
+        { "id": "u65l2s3", "rom": "Saltanat-e Daariyoosh tool keshid.", "en": "Darius's reign lasted a long time.", "fa": "سلطنت داریوش طول کشید." },
+        { "id": "u65l2s4", "rom": "Sarzamin-e maa ghadim-e.", "en": "Our land is ancient.", "fa": "سرزمین ما قدیمه.", "faAccept": ["سرزمین ما قدیم است"] }
+      ],
+      "contrasts": [{ "prompt": "Say \"Cyrus was king\".", "right": "Koorosh shaah bood", "wrong": "Koorosh shaah shod", "why": "Bood is was. Shod is became." }]
+    },
+    {
+      "id": "u65l3",
+      "title": "Armies and victories",
+      "intro": "Soldiers, commanders, wins and losses.",
+      "teach": ["lashkar", "sarbaaz", "farmaandeh", "pirooz", "shekast", "fatih", "ghalamro"],
+      "sentences": [
+        { "id": "u65l3s1", "rom": "Lashkar umad.", "en": "The army came.", "fa": "لشکر اومد.", "faAccept": ["لشکر آمد"] },
+        { "id": "u65l3s2", "rom": "Farmaandeh pirooz shod.", "en": "The commander won.", "fa": "فرمانده پیروز شد." },
+        { "id": "u65l3s3", "rom": "Shekast khord.", "en": "He was defeated.", "fa": "شکست خورد." },
+        { "id": "u65l3s4", "rom": "Sarbaaz-haa khaste shodan.", "en": "The soldiers got tired.", "fa": "سرباز ها خسته شدن.", "faAccept": ["سربازها خسته شدن"] }
+      ],
+      "contrasts": [{ "prompt": "Say \"the commander won\".", "right": "Farmaandeh pirooz shod", "wrong": "Farmaandeh shekast khord", "why": "Shekast khord is was defeated." }]
+    },
+    {
+      "id": "u65l4",
+      "title": "Palaces and dynasties",
+      "intro": "Palaces, statues, archaeology and three dynasties.",
+      "teach": ["ghasr", "mojassame", "yaadbood", "bastanshenaasi", "hakhaamaneshi", "safavi", "ghajaar"],
+      "sentences": [
+        { "id": "u65l4s1", "rom": "Ghasr ghashang-e.", "en": "The palace is beautiful.", "fa": "قصر قشنگه.", "faAccept": ["قصر قشنگ است"] },
+        { "id": "u65l4s2", "rom": "Mojassame-ro didam.", "en": "I saw the statue.", "fa": "مجسمه رو دیدم.", "faAccept": ["مجسمه را دیدم"] },
+        { "id": "u65l4s3", "rom": "Safavi ghadim-e.", "en": "The Safavids are old.", "fa": "صفوی قدیمه.", "faAccept": ["صفوی قدیم است"] },
+        { "id": "u65l4s4", "rom": "Baastaanshenaasi mikhoonam.", "en": "I'm studying archaeology.", "fa": "باستان شناسی میخونم.", "faAccept": ["باستان‌شناسی می‌خوانم"] }
+      ],
+      "contrasts": [{ "prompt": "Say \"I saw the statue\".", "right": "Mojassame-ro didam", "wrong": "Mojassame-ro mibinam", "why": "Didam is I saw. Mibinam is I see." }]
+    },
+    {
+      "id": "u65l5",
+      "title": "Legends and heroes",
+      "intro": "The Shahnameh: Rostam, Sohrab and the Simorgh.",
+      "teach": ["pahlavaan", "dastaan", "afsaane", "asatir", "rostam", "sohraab", "simorgh"],
+      "sentences": [
+        { "id": "u65l5s1", "rom": "Rostam pahlavaan bood.", "en": "Rostam was a hero.", "fa": "رستم پهلوان بود." },
+        { "id": "u65l5s2", "rom": "In dastaan jaaleb-e.", "en": "This tale is interesting.", "fa": "این داستان جالبه.", "faAccept": ["این داستان جالب است"] },
+        { "id": "u65l5s3", "rom": "Simorgh afsaane-ye.", "en": "The Simorgh is a legend.", "fa": "سیمرغ افسانه ست.", "faAccept": ["سیمرغ افسانه‌ست", "سیمرغ افسانه است"] },
+        { "id": "u65l5s4", "rom": "Sohraab pesar-e Rostam bood.", "en": "Sohrab was Rostam's son.", "fa": "سهراب پسر رستم بود." }
+      ],
+      "contrasts": [{ "prompt": "Say \"Rostam was a hero\".", "right": "Rostam pahlavaan bood", "wrong": "Rostam pahlavaan hast", "why": "Bood is was. Hast is is." }]
+    }
+  ],
+  "dialogues": [
+    {
+      "id": "rp-history-talk",
+      "title": "History with your father-in-law",
+      "scene": "He loves ancient Persia and tells you about it.",
+      "level": "u65l2",
+      "nodes": [
+        { "id": "start", "t": "narr", "text": "Your father-in-law opens a book on ancient Persia.", "next": "h1" },
+        { "id": "h1", "t": "host", "rom": "Koorosh shaah bood. Emperaatoori bozorg bood.", "en": "Cyrus was king. The empire was great.", "fa": "کوروش شاه بود. امپراتوری بزرگ بود.", "next": "c1" },
+        {
+          "id": "c1",
+          "t": "choose",
+          "prompt": "Show interest.",
+          "options": [
+            { "rom": "Kheyli jaaleb-e! Taarikh-e ghadim-e shomaa ghashang-e.", "grade": "best", "say": "Right. Warm and respectful." },
+            { "rom": "Man taarikh dooset nadaaram.", "grade": "bad", "say": "That says I don't like history. Not the moment." },
+            { "rom": "Emperaatoori chande?", "grade": "bad", "say": "That asks what the empire costs." }
+          ],
+          "next": "h2"
+        },
+        { "id": "h2", "t": "host", "rom": "Biya, in ghasr-o bebin.", "en": "Come, look at this palace.", "fa": "بیا، این قصرو ببین.", "next": "t1" },
+        {
+          "id": "t1",
+          "t": "type",
+          "prompt": "Say it's beautiful.",
+          "target": "Ghasr ghashang-e.",
+          "accept": ["Kheyli ghashang-e", "Ghashang-e"],
+          "en": "The palace is beautiful.",
+          "fa": "قصر قشنگه.",
+          "faAccept": ["قشنگه", "قصر قشنگ است"],
+          "next": "end"
+        },
+        { "id": "end", "t": "end", "text": "He turns the page, pleased." }
+      ]
+    },
+    {
+      "id": "rp-shahnameh",
+      "title": "A tale from the Shahnameh",
+      "scene": "An aunt tells you the story of Rostam and Sohrab.",
+      "level": "u65l5",
+      "nodes": [
+        { "id": "start", "t": "narr", "text": "An aunt sits you down and begins a story.", "next": "h1" },
+        { "id": "h1", "t": "host", "rom": "Rostam pahlavaan bood. Sohraab pesar-esh bood.", "en": "Rostam was a hero. Sohrab was his son.", "fa": "رستم پهلوان بود. سهراب پسرش بود.", "next": "c1" },
+        {
+          "id": "c1",
+          "t": "choose",
+          "prompt": "Say you'd like to hear more.",
+          "options": [
+            { "rom": "Lotfan baghiye-ro begin.", "grade": "best", "say": "Right. Please tell me the rest." },
+            { "rom": "Simorgh kojaast?", "grade": "bad", "say": "That asks where the Simorgh is, before the story's done." },
+            { "rom": "Dastaan tamoom shod.", "grade": "bad", "say": "That says the story ended. It hasn't." }
+          ],
+          "next": "end"
+        },
+        { "id": "end", "t": "end", "text": "She leans closer and goes on." }
+      ]
+    }
+  ]
+}
